@@ -2,8 +2,8 @@
  "format": 2,
  "fach": "finanzprodukte",
  "name": "Finanzprodukte · Möbius",
- "stand": "2026-11-26",
- "hinweis": "Bisher Aktien, Anleihen und Discount-Zertifikat aus den erarbeiteten Kochrezepten. Es fehlen noch Derivate, Bonus-Zertifikate, Indexpolicen und Fonds (Skript schicken).",
+ "stand": "2026-11-28",
+ "hinweis": "Klausur 16.12.: Großteil Rechnen – orientiert an den Moodle-Übungsaufgaben (alle hier als „Moodle“-Aufgaben nachgebaut). Eine Aufgabe eher Single Choice mit Wissensfragen (Ankreuzen-Aufgaben). Alle 6 Einheiten: Aktien, Anleihen, Fonds, Derivate, Zertifikate, Indexpolicen & Bitcoin.",
  "themen": [
   {
    "id": "aktie",
@@ -1295,10 +1295,2034 @@
    ]
   },
   {
+   "id": "fonds",
+   "ast": "1.3 Fonds",
+   "titel": "Was ist ein Investmentfonds – und warum ist das Geld darin sicher?",
+   "folien": "Skript S. 90–95",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist ein Investmentfonds?",
+     "inhalt": "Ein **Investmentfonds** sammelt das Geld vieler Anleger und legt es gemeinsam an, zum Beispiel in Aktien oder Anleihen. Verwaltet wird das Geld **treuhänderisch** von einer **Kapitalanlagegesellschaft (KAG)**. Jeder Anleger bekommt dafür **Fondsanteile**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was bedeutet Sondervermögen?",
+     "inhalt": "Das Fondsvermögen ist ein **Sondervermögen**. Es ist **getrennt** vom eigenen Vermögen der KAG und liegt auf einem **gesperrten Konto** bei der Verwahrstelle (Depotbank). Geht die KAG insolvent, verlieren die Anleger deshalb **nichts** – das Geld gehört nicht zur Insolvenzmasse."
+    },
+    {
+     "typ": "frage",
+     "titel": "Welche Regeln gelten nach dem Kapitalanlagegesetzbuch (KAGB)?",
+     "inhalt": "Das **KAGB** (früher Investmentgesetz) regelt die Fonds. Die KAG ist ein Kreditinstitut und steht unter **BaFin-Aufsicht**. Wichtig sind außerdem Transparenz bei Preis, Vermögen und Kosten sowie genug **Liquidität**, damit Anleger ihre Anteile jederzeit zurückgeben können."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was besagt die 5/10/40-Regel?",
+     "inhalt": "Die **Streuungsvorschrift** verhindert Klumpenrisiken:\n**Grundregel:** Ein einzelnes Wertpapier darf höchstens **5 %** des Fonds ausmachen.\n**Ausnahme:** Bis zu **10 %** sind erlaubt, aber alle Werte über 5 % zusammen höchstens **40 %**.\nDaraus folgt eine **Mindeststreuung von 16 Wertpapieren**."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "16 WP",
+       "Mindeststreuung"
+      ],
+      " = ",
+      [
+       "4 · 10 %",
+       "Ausnahmen bis 40 %"
+      ],
+      " + ",
+      [
+       "12 · 5 %",
+       "Rest nach Grundregel"
+      ]
+     ],
+     "inhalt": "16 WP = 4 · 10 % + 12 · 5 %"
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist das Investmentdreieck?",
+     "inhalt": "Drei Parteien arbeiten zusammen:\n**Anleger:** kauft und gibt Fondsanteile zurück.\n**Kapitalanlagegesellschaft:** managt und verwaltet den Fonds.\n**Depotbank (Verwahrstelle):** verwahrt das Fondsvermögen, überwacht die KAG und wickelt Ausgabe, Rücknahme und Zahlungen ab."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist der Unterschied zwischen UCITS-Fonds und AIF?",
+     "inhalt": "**UCITS** (deutsch **OGAW**) sind standardisierte Fonds, die in Wertpapiere, Geldmarktpapiere, Bankguthaben, Fondsanteile und Derivate investieren. **AIF** sind alternative Investmentfonds, zum Beispiel offene Immobilienfonds oder Spezialfonds."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Sondervermögen ≠ Garantie",
+     "inhalt": "Das Sondervermögen schützt vor der **Insolvenz der KAG**, nicht vor **Kursverlusten**.",
+     "falsch": "„Im Fonds kann ich nichts verlieren, weil es Sondervermögen ist.“",
+     "richtig": "„Bei Insolvenz der KAG bleibt mein Geld erhalten – Kursverluste trage ich aber selbst.“"
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Fonds = Sondervermögen, getrennt vom KAG-Vermögen, verwahrt bei der Depotbank. Streuung nach 5/10/40 → mindestens 16 Wertpapiere."
+    }
+   ],
+   "puzzle": [
+    "Sondervermögen: getrennt von der KAG",
+    "5/10/40 → mind. 16 Wertpapiere",
+    "Dreieck: Anleger, KAG, Depotbank"
+   ],
+   "karten": [
+    {
+     "id": "fonds-1",
+     "titel": "Sondervermögen und Investmentdreieck",
+     "frage": "Warum sind Anlegergelder im Fonds bei einer Insolvenz der KAG geschützt, und wer ist am Investmentdreieck beteiligt?",
+     "kernpunkte": [
+      "Das Fondsvermögen ist ein Sondervermögen.",
+      "Es ist getrennt vom Vermögen der KAG und liegt auf einem gesperrten Konto bei der Depotbank.",
+      "Bei Insolvenz der KAG entsteht den Anlegern kein Vermögensschaden.",
+      "Investmentdreieck: Anleger, Kapitalanlagegesellschaft, Depotbank.",
+      "Rechtsgrundlage: KAGB, Aufsicht durch die BaFin."
+     ],
+     "zuordnen": [
+      [
+       "Sondervermögen",
+       "Fondsvermögen, getrennt vom eigenen Vermögen der KAG"
+      ],
+      [
+       "Depotbank",
+       "Verwahrt das Fondsvermögen und überwacht die KAG"
+      ],
+      [
+       "Kapitalanlagegesellschaft",
+       "Managt und verwaltet den Fonds"
+      ],
+      [
+       "UCITS",
+       "Standardisierte Fonds für Wertpapiere, Geldmarktpapiere, Bankguthaben und Derivate"
+      ]
+     ],
+     "luecken": [
+      "Das Fondsvermögen ist ein {{Sondervermögen}}.",
+      "Das Gesetz für Fonds heißt {{KAGB|Kapitalanlagegesetzbuch}}."
+     ]
+    },
+    {
+     "id": "fonds-2",
+     "titel": "Die 5/10/40-Regel",
+     "frage": "Erkläre die Streuungsvorschrift und warum daraus mindestens 16 Wertpapiere folgen.",
+     "kernpunkte": [
+      "Grundregel: ein Wert höchstens 5 % des Fonds.",
+      "Ausnahme: bis 10 % je Wert erlaubt.",
+      "Alle Werte über 5 % zusammen höchstens 40 %.",
+      "4 Werte zu 10 % + 12 Werte zu 5 % = 16 Wertpapiere Mindeststreuung."
+     ],
+     "luecken": [
+      "Ein einzelner Wert darf grundsätzlich höchstens {{5 %|5}} des Fonds betragen.",
+      "Die Ausnahmen über 5 % dürfen zusammen höchstens {{40 %|40}} ausmachen.",
+      "Die Mindeststreuung liegt bei {{16}} Wertpapieren."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fonds-preis",
+   "ast": "1.3 Fonds",
+   "titel": "Wie berechnet man den Preis eines Fondsanteils?",
+   "folien": "Skript S. 96–102",
+   "art": "rechnen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist der Nettoinventarwert?",
+     "inhalt": "Der **Nettoinventarwert (NIW)** ist der Wert des ganzen Fonds: alle Vermögensteile zum Tageswert plus Bankguthaben minus Verbindlichkeiten."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "NIW",
+       "Nettoinventarwert"
+      ],
+      " = ",
+      [
+       "Vermögen",
+       "Tageswert"
+      ],
+      " + ",
+      [
+       "Bankguthaben",
+       ""
+      ],
+      " − ",
+      [
+       "Verbindlichkeiten",
+       ""
+      ]
+     ],
+     "inhalt": "NIW = Vermögen + Bankguthaben − Verbindlichkeiten"
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie kommt man vom NIW zum Anteilspreis?",
+     "inhalt": "Der NIW wird durch die Zahl der umlaufenden Anteile geteilt. Das Ergebnis ist der **Anteilspreis** – zu diesem Preis nimmt die KAG Anteile zurück, deshalb heißt er auch **Rücknahmepreis**."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "Anteilspreis",
+       "= Rücknahmepreis"
+      ],
+      " = ",
+      [
+       "NIW",
+       ""
+      ],
+      " ÷ ",
+      [
+       "Anteile",
+       "umlaufend"
+      ]
+     ],
+     "inhalt": "Anteilspreis = NIW ÷ Anteile"
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist der Ausgabeaufschlag?",
+     "inhalt": "Wer Anteile kauft, zahlt oft einen **Ausgabeaufschlag** (Front-End-Load) auf den Rücknahmepreis. Er deckt die **Vertriebskosten**. Je nach Fonds liegt er zwischen 0 % und 6 %; über Fondsshop oder Börse meist 0 %, bei fondsgebundenen Rentenversicherungen in der Regel 0 %."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "Ausgabepreis",
+       "Kaufpreis"
+      ],
+      " = ",
+      [
+       "Rücknahmepreis",
+       ""
+      ],
+      " · (1 + ",
+      [
+       "Ausgabeaufschlag",
+       "in %"
+      ],
+      ")"
+     ],
+     "inhalt": "Ausgabepreis = Rücknahmepreis · (1 + Ausgabeaufschlag)"
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Beispiel aus dem Skript (S. 98–99)",
+     "gegeben": [
+      [
+       "Aktien 1.942.127.409,40 €",
+       ""
+      ],
+      [
+       "Bankguthaben 203.424.749,29 €",
+       ""
+      ],
+      [
+       "Sonstiges 2.130.311,90 €",
+       ""
+      ],
+      [
+       "Rückstellungen −16.644,29 €",
+       ""
+      ],
+      [
+       "17.000.453 Anteile, Ausgabeaufschlag 5 %",
+       ""
+      ]
+     ],
+     "rechnung": [
+      "NIW = 2.147.665.826,30 €",
+      "Anteilspreis = 2.147.665.826,30 ÷ 17.000.453 = **126,33 €**",
+      "Ausgabepreis = 126,33 · 1,05 = **132,65 €**"
+     ],
+     "fazit": "Der Anleger zahlt 132,65 €, bekommt bei Rückgabe aber nur den Rücknahmepreis."
+    },
+    {
+     "typ": "frage",
+     "titel": "Welche Kosten hat eine Fondsanlage?",
+     "inhalt": "**Beim Anleger:** Ausgabeaufschlag und Depotentgelt.\n**Im Fonds:** Verwaltungsgebühr (Management Fee), sonstige Kosten wie Depotbank, Marketing und Wirtschaftsprüfung, außerdem Transaktionskosten und eine eventuelle Performance Fee.\nVerwaltungsgebühr und sonstige Kosten werden als **Total Expense Ratio (TER)** zusammengefasst."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was sind Anteilsklassen?",
+     "inhalt": "Ein Fonds kann mehrere **Anteilsklassen** haben, die sich unterscheiden in **Ertragsverwendung** (ausschüttend oder thesaurierend), Ausgabeaufschlag, Währung und Management Fee. So spricht ein Fonds mehrere Zielgruppen günstig an."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Aufschlag auf den Rücknahmepreis",
+     "inhalt": "Der Ausgabeaufschlag wird auf den **Rücknahmepreis** gerechnet, nicht vom Ausgabepreis abgezogen.",
+     "falsch": "Rücknahmepreis = 132,65 · 0,95 = 126,02 €",
+     "richtig": "Rücknahmepreis = 132,65 ÷ 1,05 = 126,33 €"
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** NIW ÷ Anteile = Rücknahmepreis. Ausgabepreis = Rücknahmepreis · (1 + Ausgabeaufschlag). TER = laufende Kosten im Fonds."
+    }
+   ],
+   "puzzle": [
+    "NIW ÷ Anteile = Rücknahmepreis",
+    "Ausgabepreis = RP · (1 + AA)",
+    "TER = laufende Fondskosten"
+   ],
+   "karten": [
+    {
+     "id": "fonds-preis-1",
+     "titel": "Anteilspreis und Ausgabepreis",
+     "frage": "Wie berechnest du Anteilspreis und Ausgabepreis eines Fonds?",
+     "kernpunkte": [
+      "NIW = Vermögen zum Tageswert + Bankguthaben − Verbindlichkeiten.",
+      "Anteilspreis = NIW ÷ umlaufende Anteile = Rücknahmepreis.",
+      "Ausgabepreis = Rücknahmepreis · (1 + Ausgabeaufschlag).",
+      "Der Ausgabeaufschlag deckt die Vertriebskosten (0 bis 6 %)."
+     ],
+     "zuordnen": [
+      [
+       "Nettoinventarwert",
+       "Vermögen plus Bankguthaben minus Verbindlichkeiten"
+      ],
+      [
+       "Rücknahmepreis",
+       "NIW geteilt durch die umlaufenden Anteile"
+      ],
+      [
+       "Ausgabeaufschlag",
+       "Aufschlag für Vertriebskosten auf den Rücknahmepreis"
+      ],
+      [
+       "Total Expense Ratio",
+       "Laufende Kosten im Fonds: Verwaltungsgebühr plus sonstige Kosten"
+      ],
+      [
+       "thesaurierend",
+       "Erträge bleiben im Fonds und werden wieder angelegt"
+      ]
+     ],
+     "luecken": [
+      "Anteilspreis = NIW ÷ umlaufende {{Anteile}}",
+      "Ausgabepreis = {{Rücknahmepreis}} · (1 + Ausgabeaufschlag)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "etf",
+   "ast": "1.3 Fonds",
+   "titel": "Was ist ein ETF – und was unterscheidet ihn von einem ETC?",
+   "folien": "Skript S. 103–106",
+   "art": "wissen",
+   "relevanz": "mittel",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist ein ETF?",
+     "inhalt": "Ein **Exchange Traded Fund (ETF)** ist ein **börsengehandelter Indexfonds**: börsengehandelt + Index + Fonds. Er bildet einen Index wie den DAX passiv nach. ETFs sind **kostengünstig, transparent, breit diversifiziert** und jederzeit über die Börse handelbar. Als Fonds ist das Geld **Sondervermögen**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie bildet ein ETF den Index nach?",
+     "inhalt": "Es gibt drei **Replikationsmethoden**:"
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Vollständige Replikation (physisch)",
+       "Der ETF kauft alle Indexwerte 1:1 in Indexgewichtung, z. B. DAX, Euro Stoxx 50."
+      ],
+      [
+       "Sampling (physisch)",
+       "Der ETF kauft nur eine repräsentative Auswahl, z. B. MSCI World mit tausenden Werten."
+      ],
+      [
+       "Synthetisch (Swap)",
+       "Der ETF hält einen anderen Korb und tauscht dessen Rendite per Swap gegen die Indexrendite."
+      ]
+     ],
+     "kopf": [
+      "Methode",
+      "So funktioniert sie"
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist ein ETC – und warum ist er riskanter?",
+     "inhalt": "Ein **Exchange Traded Commodity (ETC)** bildet z. B. Rohstoffe wie Gold nach. Er ist aber **kein Sondervermögen**, sondern eine **Schuldverschreibung** des Anbieters. Der Anleger trägt deshalb ein **Emittentenrisiko**. Anbieter versuchen, das durch **Besicherung** zu verringern."
+    },
+    {
+     "typ": "frage",
+     "titel": "Worauf achtet man beim Vergleich zweier ETFs?",
+     "inhalt": "Wie im Moodle-Rechercheauftrag (Vanguard FTSE All-World vs. SPDR MSCI ACWI IMI): Fondsgröße (AuM), Anzahl der Positionen, Länder- und Branchenaufteilung, Top-10-Positionen, **Gesamtkostenquote (TER)**, Dividendenrendite, KGV und Wertentwicklung über 3 und 5 Jahre."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: ETF ≠ ETC",
+     "inhalt": "Nur der ETF ist geschütztes Sondervermögen.",
+     "falsch": "„Ein Gold-ETC ist wie ein ETF insolvenzgeschützt.“",
+     "richtig": "„Ein ETC ist eine Schuldverschreibung – es besteht Emittentenrisiko.“"
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** ETF = börsengehandelter Indexfonds (Sondervermögen). Replikation: vollständig, Sampling oder synthetisch per Swap. ETC = Schuldverschreibung mit Emittentenrisiko."
+    }
+   ],
+   "puzzle": [
+    "ETF = Börse + Index + Fonds",
+    "Replikation: voll, Sampling, Swap",
+    "ETC: Schuldverschreibung → Emittentenrisiko"
+   ],
+   "karten": [
+    {
+     "id": "etf-1",
+     "titel": "ETF und ETC",
+     "frage": "Was ist ein ETF, wie bildet er seinen Index nach und warum ist ein ETC riskanter?",
+     "kernpunkte": [
+      "ETF = börsengehandelter Indexfonds, bildet einen Index passiv nach.",
+      "Vorteile: günstig, transparent, diversifiziert, jederzeit handelbar.",
+      "Replikation: vollständig, Sampling oder synthetisch über Swaps.",
+      "ETC ist kein Sondervermögen, sondern eine Schuldverschreibung → Emittentenrisiko."
+     ],
+     "zuordnen": [
+      [
+       "Vollständige Replikation",
+       "Alle Indexwerte werden 1:1 gekauft"
+      ],
+      [
+       "Sampling",
+       "Nur eine repräsentative Auswahl der Indexwerte wird gekauft"
+      ],
+      [
+       "Synthetisch",
+       "Die Indexrendite wird über einen Swap eingetauscht"
+      ],
+      [
+       "ETC",
+       "Schuldverschreibung auf Rohstoffe mit Emittentenrisiko"
+      ]
+     ],
+     "luecken": [
+      "Beim ETC trägt der Anleger ein {{Emittentenrisiko}}."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "derivate",
+   "ast": "2.1 Derivate: Grundlagen",
+   "titel": "Was ist ein Derivat – und wie unterscheidet man Termingeschäfte?",
+   "folien": "Skript S. 108–131",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist ein Derivat?",
+     "inhalt": "Ein **Derivat** (lat. „derivare“ = ableiten) ist ein **Termingeschäft**, dessen Wert sich von einem **Basiswert (Underlying)** ableitet, zum Beispiel einer Aktie, einem Index, einem Zins oder einem Rohstoff. Der Wert hängt ab von der **Wertentwicklung** und der **Volatilität** des Underlyings sowie der **Restlaufzeit**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was unterscheidet Kassa- und Termingeschäft?",
+     "inhalt": "Beim **Kassageschäft** fallen Abschluss und Erfüllung (Lieferung und Bezahlung) fast zusammen. Beim **Termingeschäft** liegen **Abschluss und Erfüllung zeitlich auseinander**: Preis und Menge werden heute festgelegt, geliefert und bezahlt wird später."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist ein unbedingtes Termingeschäft?",
+     "inhalt": "Beim **unbedingten** Termingeschäft sind **Käufer und Verkäufer beide verpflichtet**, zu einem künftigen Termin eine festgelegte Menge des Underlyings zum vereinbarten Preis abzunehmen bzw. zu liefern. Dazu gehören **Forwards, Swaps und Futures**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist ein bedingtes Termingeschäft?",
+     "inhalt": "Beim **bedingten** Termingeschäft hat nur der **Käufer ein Recht**: Er kann ausüben oder verfallen lassen. Der **Verkäufer (Stillhalter)** ist verpflichtet, wenn der Käufer ausübt. Dafür bekommt er die Optionsprämie. Das sind die **Optionen**."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Forward",
+       "unbedingt",
+       "außerbörslich (OTC), individuell"
+      ],
+      [
+       "Swap",
+       "unbedingt",
+       "außerbörslich (OTC), mehrere Tauschtermine"
+      ],
+      [
+       "Future",
+       "unbedingt",
+       "Börse, standardisiert"
+      ],
+      [
+       "Option",
+       "bedingt",
+       "Börse oder OTC"
+      ]
+     ],
+     "kopf": [
+      "Derivat",
+      "Erfüllungspflicht",
+      "Handel"
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Was bedeuten Long und Short?",
+     "inhalt": "**Long** = Käufer-Position, **Short** = Verkäufer-Position. Bei Optionen gibt es vier Grundpositionen: Long Call, Short Call, Long Put, Short Put."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie kann man Derivate sonst noch einteilen?",
+     "inhalt": "Nach dem **Underlying** (Commodities wie Agrarprodukte und Rohstoffe oder Finanzinstrumente wie Aktien, Zinsen, Devisen, Indizes), nach der **Andienung** (physische Lieferung oder **Cash-Settlement** = Barausgleich), nach dem **Handel** (OTC oder Börse) und nach dem abgesicherten **Risiko** (Aktien-, Zins-, Währungs-, Kreditderivate)."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was heißt Glattstellung (Closing)?",
+     "inhalt": "Ein Termingeschäft wird vor Fälligkeit **glattgestellt**, indem man ein **Gegengeschäft** abschließt: Wer gekauft hat, verkauft dasselbe Termingeschäft wieder. Der Gewinn oder Verlust steht dann fest."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Stillhalter ist verpflichtet",
+     "inhalt": "Bei Optionen hat nur der Käufer ein Wahlrecht.",
+     "falsch": "„Bei einer Option können beide Seiten entscheiden, ob sie erfüllen.“",
+     "richtig": "„Der Käufer hat das Recht, der Verkäufer (Stillhalter) die Pflicht.“"
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Unbedingt (beide verpflichtet): Forward, Swap, Future. Bedingt (nur Käufer hat das Recht): Option. Termingeschäft = Abschluss heute, Erfüllung später."
+    }
+   ],
+   "puzzle": [
+    "Termingeschäft: Abschluss ≠ Erfüllung",
+    "unbedingt: Forward, Swap, Future",
+    "bedingt: Option"
+   ],
+   "karten": [
+    {
+     "id": "derivate-1",
+     "titel": "Unbedingt vs. bedingt",
+     "frage": "Was unterscheidet unbedingte von bedingten Termingeschäften? Nenne je die Beispiele.",
+     "kernpunkte": [
+      "Derivat = Termingeschäft, dessen Wert vom Underlying abhängt.",
+      "Unbedingt: Käufer und Verkäufer sind beide verpflichtet.",
+      "Beispiele unbedingt: Forwards, Swaps, Futures.",
+      "Bedingt: nur der Käufer hat das Recht, der Stillhalter die Pflicht.",
+      "Beispiel bedingt: Optionen."
+     ],
+     "zuordnen": [
+      [
+       "Underlying",
+       "Basiswert, von dem sich der Wert des Derivats ableitet"
+      ],
+      [
+       "Stillhalter",
+       "Verkäufer einer Option, der bei Ausübung liefern bzw. abnehmen muss"
+      ],
+      [
+       "Cash-Settlement",
+       "Barausgleich statt Lieferung des Underlyings"
+      ],
+      [
+       "OTC",
+       "Außerbörslicher, individuell vereinbarter Handel"
+      ],
+      [
+       "Glattstellung",
+       "Schließen einer Position durch ein Gegengeschäft"
+      ]
+     ],
+     "luecken": [
+      "Forwards, Swaps und Futures sind {{unbedingte}} Termingeschäfte.",
+      "Optionen sind {{bedingte}} Termingeschäfte.",
+      "Der Verkäufer einer Option heißt {{Stillhalter}}."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "motive",
+   "ast": "2.1 Derivate: Grundlagen",
+   "titel": "Wozu setzt man Derivate ein? (Hedging, Spekulation, Arbitrage)",
+   "folien": "Skript S. 111–118",
+   "art": "rechnen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Welche Motive gibt es für Derivate?",
+     "inhalt": "**Hedging:** Absicherung gegen künftige Preisänderungen.\n**Spekulation:** Gewinne mit **Hebeleffekt** erzielen.\n**Short Selling:** auf fallende Kurse setzen.\n**Arbitrage:** einen sicheren Gewinn aus Preisunterschieden zwischen Kassa- und Terminmarkt mitnehmen."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie sieht Hedging mit einem Put aus?",
+     "inhalt": "Ein Anleger hält 500 Allianz-Aktien zu 130 € (65.000 €) und fürchtet Kursverluste. Er kauft Puts mit Basispreis 125 € zu 6 € je Aktie. 1 Kontrakt = 100 Aktien, also braucht er **5 Kontrakte für 3.000 €**. Fällt die Aktie, kann er trotzdem zu 125 € verkaufen."
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Hedging Allianz (S. 112)",
+     "gegeben": [
+      [
+       "500 Aktien, Basispreis 125 €",
+       ""
+      ],
+      [
+       "Prämie 6 € je Aktie",
+       ""
+      ]
+     ],
+     "rechnung": [
+      "Mindestwert Aktien = 500 · 125 € = 62.500 €",
+      "Prämie = 500 · 6 € = 3.000 €",
+      "Mindestvermögen = 62.500 − 3.000 = **59.500 €**"
+     ],
+     "fazit": "Mehr als 5.500 € kann er durch Kursverluste nicht mehr verlieren."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist der Hebeleffekt bei der Spekulation?",
+     "inhalt": "Mit einem Call bewegt man mit wenig Kapital viele Aktien. Beispiel E.ON: 10.000 € Kapital, Aktie 100 €, Call mit Basispreis 103 € kostet 5 €. Steigt die Aktie auf 130 €:\n**Direktkauf:** 100 Aktien · 30 € = **3.000 € Gewinn**.\n**Calls:** 2.000 Calls · 27 € = 54.000 € brutto − 10.000 € = **44.000 € Gewinn**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist Arbitrage?",
+     "inhalt": "**Arbitrage** ist ein **sicherer Gewinn (Free Lunch)** ohne Eigenkapital. Man kauft heute auf Kredit am Kassamarkt und verkauft gleichzeitig auf Termin. Zu beachten sind die **Cost of Carry (CoC)**: Finanzierungs- und Haltekosten minus Erträge bis zur Fälligkeit."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "Arbitragegewinn",
+       ""
+      ],
+      " = ",
+      [
+       "Terminpreis",
+       ""
+      ],
+      " − ",
+      [
+       "Kassapreis",
+       ""
+      ],
+      " − ",
+      [
+       "CoC",
+       "Cost of Carry"
+      ]
+     ],
+     "inhalt": "Arbitragegewinn = Terminpreis − Kassapreis − CoC"
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Arbitrage mit Kühen (S. 116–117)",
+     "gegeben": [
+      [
+       "Kassapreis 2.000 €, Terminpreis in 6 Monaten 2.100 €",
+       ""
+      ],
+      [
+       "Kredit 8 % p.a., Futter 500 €, Stall 400 €, Milch 950 €",
+       ""
+      ]
+     ],
+     "rechnung": [
+      "CoC = 2.000 · 8 % · 180/360 + 500 + 400 − 950 = **30 €**",
+      "Arbitragegewinn = 2.100 − 2.000 − 30 = **70 €** je Kuh"
+     ],
+     "fazit": "Kauf heute auf Kredit + Verkauf auf Termin bringt sicher 70 € je Kuh."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie funktioniert Short Selling auf Termin?",
+     "inhalt": "Die Anlegerin hält die Telekom-Aktie (15 €) für überbewertet und **verkauft auf Termin** zu 15 €. Fällt der Kurs auf 12 €, kauft sie bei Fälligkeit am Kassamarkt zu 12 € und liefert zu 15 € → **3 € Gewinn**. Steigt er auf 20 €, macht sie **5 € Verlust**."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Erträge senken die Cost of Carry",
+     "inhalt": "Erträge (hier die Milch) werden abgezogen.",
+     "falsch": "CoC = 80 + 500 + 400 + 950 = 1.930 €",
+     "richtig": "CoC = 80 + 500 + 400 − 950 = 30 €"
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Hedging sichert ab, Spekulation nutzt den Hebel, Arbitrage = sicherer Gewinn aus Terminpreis − Kassapreis − Cost of Carry."
+    }
+   ],
+   "puzzle": [
+    "Hedging = absichern",
+    "Spekulation = Hebel",
+    "Arbitrage = Terminpreis − Kassapreis − CoC"
+   ],
+   "karten": [
+    {
+     "id": "motive-1",
+     "titel": "Die vier Motive",
+     "frage": "Nenne die Motive für Derivate und erkläre jedes in einem Satz.",
+     "kernpunkte": [
+      "Hedging: Absicherung gegen künftige Preisänderungen.",
+      "Spekulation: Gewinne mit Hebeleffekt.",
+      "Short Selling: Gewinne bei fallenden Kursen durch Verkauf auf Termin.",
+      "Arbitrage: sicherer Gewinn aus Preisunterschieden zwischen Kassa- und Terminmarkt unter Beachtung der Cost of Carry."
+     ],
+     "zuordnen": [
+      [
+       "Hedging",
+       "Absicherung einer bestehenden Position gegen Preisänderungen"
+      ],
+      [
+       "Hebeleffekt",
+       "Mit wenig Kapitaleinsatz stark an Kursbewegungen teilnehmen"
+      ],
+      [
+       "Arbitrage",
+       "Sicherer Gewinn ohne Eigenkapital durch Preisunterschiede"
+      ],
+      [
+       "Cost of Carry",
+       "Finanzierungs- und Haltekosten minus Erträge bis zur Fälligkeit"
+      ]
+     ],
+     "luecken": [
+      "Arbitragegewinn = Terminpreis − Kassapreis − {{Cost of Carry|CoC|Cost-of-Carry}}"
+     ]
+    },
+    {
+     "id": "fall-arbitrage",
+     "typ": "fall",
+     "titel": "Arbitrage mit Kühen",
+     "folien": "Skript S. 116–117",
+     "sachverhalt": "Eine Kuh kostet heute 2.000 € und kann in einem halben Jahr auf Termin für 2.100 € verkauft werden. Kredit 8 % p.a., Futter 500 €, Stallmiete 400 €, Milchertrag 950 € je Halbjahr.",
+     "frage": "Ist Arbitrage möglich und wie hoch ist der Gewinn je Kuh?",
+     "loesung": [
+      [
+       "Zinsen",
+       "2.000 € · 8 % · 180/360 = 80 €"
+      ],
+      [
+       "Cost of Carry",
+       "80 + 500 + 400 − 950 = 30 €"
+      ],
+      [
+       "Gesamtkosten",
+       "2.000 + 30 = 2.030 €"
+      ],
+      [
+       "Arbitragegewinn",
+       "2.100 − 2.030 = 70 €"
+      ]
+     ],
+     "ergebnis": "Ja: 70 € Free Lunch je Kuh (ohne Krankheitsrisiko und Transaktionskosten).",
+     "merke": "Erträge senken die Cost of Carry."
+    }
+   ]
+  },
+  {
+   "id": "fra",
+   "ast": "2.2 Derivate: Formen",
+   "titel": "Wie funktioniert ein Forward Rate Agreement (FRA)?",
+   "folien": "Skript S. 134–142 · Moodle Forwards",
+   "art": "rechnen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist ein Forward?",
+     "inhalt": "Ein **Forward** ist ein **unbedingtes Termingeschäft**, das die Partner **individuell** gestalten (Underlying, Volumen, Termin). Weil es nicht standardisiert ist, wird es **außerbörslich (OTC)** gehandelt – das ist der Unterschied zum Future."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist ein Forward Rate Agreement?",
+     "inhalt": "Ein **FRA** ist ein außerbörsliches **Zinstermingeschäft**: Man vereinbart heute einen Zins (**Forward Rate, FR**) für eine Anlage oder Aufnahme in der Zukunft. Festgelegt werden die **Referenzperiode**, die Höhe der FR, die **Art** des Referenzzinses (z. B. Euribor, nicht seine Höhe) und der **Nominalbetrag**. Geld fließt nur als **Ausgleichszahlung**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was bedeutet „5 gegen 8“?",
+     "inhalt": "Die erste Zahl ist die **Vorlaufzeit** in Monaten, die zweite die **Gesamtlaufzeit**. „5 gegen 8“ heißt: Start in 5 Monaten, Ende nach 8 Monaten → **3 Monate Referenzperiode**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wer bekommt die Ausgleichszahlung?",
+     "inhalt": "Der **Käufer** sichert sich gegen **steigende** Zinsen ab (typisch: künftiger Kreditnehmer). Er bekommt Geld, wenn der Referenzzins über der FR liegt.\nDer **Verkäufer** sichert sich gegen **fallende** Zinsen ab (typisch: künftiger Anleger). Er bekommt Geld, wenn der Referenzzins unter der FR liegt."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "AZ",
+       "Ausgleichszahlung"
+      ],
+      " = |",
+      [
+       "RZ",
+       "Referenzzins"
+      ],
+      " − ",
+      [
+       "FR",
+       "Forward Rate"
+      ],
+      "| · ",
+      [
+       "RP ÷ 360",
+       "Tage der Referenzperiode"
+      ],
+      " · ",
+      [
+       "AV",
+       "Nominalbetrag"
+      ]
+     ],
+     "inhalt": "AZ = |RZ − FR| · RP ÷ 360 · AV"
+    },
+    {
+     "typ": "frage",
+     "titel": "Warum wird die Ausgleichszahlung abgezinst?",
+     "inhalt": "Gezahlt wird in der Praxis **am Anfang der Referenzperiode**, nicht am Ende. Deshalb wird der Betrag mit dem Referenzzins für die Referenzperiode **abgezinst**."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "AZ am Anfang",
+       ""
+      ],
+      " = ",
+      [
+       "AZ am Ende",
+       ""
+      ],
+      " ÷ (1 + ",
+      [
+       "RZ · RP/360",
+       "Zins der Referenzperiode"
+      ],
+      ")"
+     ],
+     "inhalt": "AZ am Anfang = AZ am Ende ÷ (1 + RZ · RP/360)"
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Moodle-Aufgabe zu Forwards",
+     "gegeben": [
+      [
+       "Unternehmen will in 5 Monaten 3-Monats-Termingeld anlegen",
+       "FRA 5 gegen 8"
+      ],
+      [
+       "Betrag 5 Mio. €, FR 2,3 %, 90 Tage",
+       ""
+      ],
+      [
+       "3-M-Euribor bei Start: 2 %",
+       ""
+      ]
+     ],
+     "rechnung": [
+      "a) Es will sich gegen fallende Zinsen absichern → **Verkäufer (Short)**",
+      "b) AZ = (2,3 % − 2 %) · 90/360 · 5 Mio. = 3.750 € (Ende, t = 8)",
+      "Abgezinst: 3.750 ÷ (1 + 2 % · 90/360) = **3.731,34 €** (t = 5)"
+     ],
+     "fazit": "Das Unternehmen erhält 3.731,34 €, weil der Zins unter die FR gefallen ist."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie stellt man ein FRA glatt?",
+     "inhalt": "Man schließt ein **Gegengeschäft** für dieselbe Referenzperiode. Beispiel: Kauf „3 gegen 6“ zu 4,53 %, nach 4 Wochen Verkauf „2 gegen 5“ zu 5 % → **0,47 % Gewinn**, egal wie der Euribor am Ende steht."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Anleger ist Verkäufer",
+     "inhalt": "Wer Geld anlegen will, fürchtet fallende Zinsen und verkauft das FRA.",
+     "falsch": "„Das Unternehmen will Geld anlegen, also kauft es das FRA (Long).“",
+     "richtig": "„Anlage → Schutz vor fallenden Zinsen → Verkauf (Short).“"
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** FRA = Zinstermingeschäft, nur Ausgleichszahlung. Käufer schützt sich vor steigenden, Verkäufer vor fallenden Zinsen. AZ = Zinsdifferenz · Tage/360 · Betrag, abgezinst auf den Beginn der Referenzperiode."
+    }
+   ],
+   "puzzle": [
+    "„5 gegen 8“ = 3 Monate Referenzperiode",
+    "Anleger = Short, Kreditnehmer = Long",
+    "AZ abzinsen auf den Start"
+   ],
+   "karten": [
+    {
+     "id": "fra-1",
+     "titel": "FRA: Positionen und Ausgleichszahlung",
+     "frage": "Wer kauft, wer verkauft ein FRA, und wie berechnest du die Ausgleichszahlung?",
+     "kernpunkte": [
+      "FRA = außerbörsliches Zinstermingeschäft, nur Ausgleichszahlung.",
+      "Käufer: Schutz vor steigenden Zinsen, erhält AZ wenn RZ > FR.",
+      "Verkäufer: Schutz vor fallenden Zinsen, erhält AZ wenn FR > RZ.",
+      "AZ = Zinsdifferenz · RP/360 · Nominalbetrag.",
+      "Zahlung am Anfang der Referenzperiode → abzinsen mit (1 + RZ · RP/360)."
+     ],
+     "zuordnen": [
+      [
+       "Forward Rate",
+       "Heute vereinbarter Zins für die künftige Referenzperiode"
+      ],
+      [
+       "Referenzperiode",
+       "Zeitraum, für den der Zins gesichert wird"
+      ],
+      [
+       "Vorlaufzeit",
+       "Zeit bis zum Beginn der Referenzperiode"
+      ],
+      [
+       "Verkäufer",
+       "Sichert sich gegen fallende Zinsen ab"
+      ],
+      [
+       "Käufer",
+       "Sichert sich gegen steigende Zinsen ab"
+      ]
+     ],
+     "luecken": [
+      "Bei „5 gegen 8“ beträgt die Referenzperiode {{3}} Monate.",
+      "Ein künftiger Anleger nimmt die Position des {{Verkäufers|Verkäufer|Short}} ein."
+     ]
+    },
+    {
+     "id": "fall-fra",
+     "typ": "fall",
+     "titel": "Moodle: FRA 5 gegen 8",
+     "folien": "Moodle-Aufgabe Forwards",
+     "sachverhalt": "Ein Industrieunternehmen will sich heute den Zins für ein in 5 Monaten anzulegendes 3-Monats-Termingeld sichern. FRA „5 gegen 8“, 5 Mio. €, Forward Rate 2,3 %, 90 Tage. Zu Beginn der Referenzperiode steht der 3-M-Euribor bei 2 %.",
+     "frage": "a) Welche Position nimmt das Unternehmen ein? b) Wie hoch ist die Ausgleichszahlung?",
+     "loesung": [
+      [
+       "a) Position",
+       "Geldanlage → Angst vor fallenden Zinsen → Verkäufer (Short)."
+      ],
+      [
+       "b) AZ am Ende",
+       "(2,3 % − 2 %) · 90/360 · 5.000.000 = 3.750 €"
+      ],
+      [
+       "Abzinsen",
+       "3.750 ÷ (1 + 0,02 · 90/360) = 3.750 ÷ 1,005 = 3.731,34 €"
+      ],
+      [
+       "Wer zahlt?",
+       "FR > RZ → der Käufer (Bank) zahlt an das Unternehmen."
+      ]
+     ],
+     "ergebnis": "Short; Ausgleichszahlung 3.731,34 € zu Beginn der Referenzperiode.",
+     "merke": "Zinsfaktor q = 1 + i, Abzinsungsfaktor 1/q."
+    }
+   ]
+  },
+  {
+   "id": "swap",
+   "ast": "2.2 Derivate: Formen",
+   "titel": "Wie funktioniert ein Zinsswap – und woher kommt der Zinsvorteil?",
+   "folien": "Skript S. 145–158 · Moodle Swaps",
+   "art": "rechnen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist ein Swap?",
+     "inhalt": "Ein **Swap** (engl. Tausch) ist ein außerbörsliches, **unbedingtes** Termingeschäft, bei dem zwei Partner künftige **Zahlungsströme tauschen**, z. B. Zinsen oder Währungen. Anders als beim Forward wird an **mehreren Terminen** getauscht."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist ein Zinsswap – wer ist Payer, wer Receiver?",
+     "inhalt": "Beim **Plain-Vanilla-Zinsswap** tauschen die Partner **feste gegen variable Zinsen** auf einen fiktiven Nominalbetrag. Getauscht werden nur die Zinsen, nicht das Kapital.\n**Payer (Swapkäufer):** zahlt den **Festzins**, erhält den variablen Zins.\n**Receiver (Swapverkäufer):** erhält den Festzins, zahlt den variablen Zins."
+    },
+    {
+     "typ": "frage",
+     "titel": "Welche Motive gibt es für Swaps?",
+     "inhalt": "**Hedging** von Zins- und Währungsrisiken (Liability-Swap für Verbindlichkeiten, Asset-Swap für Forderungen), **Spekulation** auf steigende oder fallende Zinsen und vor allem ein **komparativer Vorteil**: Zwei Firmen mit unterschiedlicher Bonität teilen sich einen Zinsvorteil."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie findet man den komparativen Vorteil?",
+     "inhalt": "Man vergleicht die Zinsdifferenz am **Festzinsmarkt** mit der am **variablen Markt**. Der Unterschied der beiden Differenzen ist der **Gesamtvorteil (Arbitragepotenzial)**, den sich die Partner teilen. Jeder nimmt den Kredit dort auf, wo er **relativ** besser ist, und tauscht dann."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "Gesamtvorteil",
+       ""
+      ],
+      " = ",
+      [
+       "Differenz Festzins",
+       ""
+      ],
+      " − ",
+      [
+       "Differenz variabel",
+       ""
+      ]
+     ],
+     "inhalt": "Gesamtvorteil = Differenz Festzins − Differenz variabel"
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Moodle-Aufgabe zu Swaps",
+     "gegeben": [
+      [
+       "A: fest 11,75 %, variabel 6-M-Libor + 1,0 %",
+       ""
+      ],
+      [
+       "B: fest 10,25 %, variabel 6-M-Libor + 0,5 %",
+       ""
+      ],
+      [
+       "150 Mio. €, 4 Jahre; A will fest, B will variabel",
+       ""
+      ]
+     ],
+     "rechnung": [
+      "Gesamtvorteil = (11,75 − 10,25) − (1,0 − 0,5) = 1,5 − 0,5 = **1 %**",
+      "A nimmt variabel (Libor + 1 %), B nimmt fest (10,25 %) am Kapitalmarkt",
+      "Swap: A zahlt 10,25 % an B, B zahlt Libor an A",
+      "A: −(L + 1 %) − 10,25 % + L = **−11,25 %** statt 11,75 % → 0,5 % Vorteil",
+      "B: −10,25 % + 10,25 % − L = **−L** statt L + 0,5 % → 0,5 % Vorteil",
+      "Je 150 Mio. · 0,5 % = **750.000 € pro Jahr**"
+     ],
+     "fazit": "Beide sparen 0,5 % = 750.000 € jährlich. A ist Payer, B ist Receiver."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie zeichnet man das Swap-Schaubild?",
+     "inhalt": "Oben stehen **A (Payer)** und **B (Receiver)** mit den Swap-Pfeilen: Festzins 10,25 % von A nach B, Libor von B nach A. Unten steht der **Kapitalmarkt (KM)**: A zahlt Libor + 1 %, B zahlt 10,25 % an den KM."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Gesamtkosten richtig saldieren",
+     "inhalt": "Für jede Firma alle drei Zahlungen addieren: Kapitalmarkt, Swap gezahlt, Swap erhalten.",
+     "falsch": "A zahlt nur 10,25 % → Vorteil 1,5 %",
+     "richtig": "A zahlt (L + 1 %) + 10,25 % − L = 11,25 % → Vorteil 0,5 %"
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Payer zahlt fest, Receiver zahlt variabel. Gesamtvorteil = Differenz fest − Differenz variabel. Jeder verschuldet sich dort, wo er relativ besser ist, und tauscht."
+    }
+   ],
+   "puzzle": [
+    "Payer zahlt fest, erhält variabel",
+    "Vorteil = ΔFest − ΔVariabel",
+    "Saldo: KM + Swap gezahlt − Swap erhalten"
+   ],
+   "karten": [
+    {
+     "id": "swap-1",
+     "titel": "Zinsswap und komparativer Vorteil",
+     "frage": "Was ist ein Zinsswap, wer ist Payer bzw. Receiver, und wie berechnest du den komparativen Vorteil?",
+     "kernpunkte": [
+      "Swap = außerbörsliches unbedingtes Termingeschäft, Tausch von Zahlungsströmen an mehreren Terminen.",
+      "Zinsswap: fest gegen variabel auf fiktiven Nominalbetrag.",
+      "Payer zahlt den Festzins, Receiver zahlt den variablen Zins.",
+      "Gesamtvorteil = Zinsdifferenz fest − Zinsdifferenz variabel.",
+      "Jeder verschuldet sich, wo er relativ besser ist, und tauscht dann."
+     ],
+     "zuordnen": [
+      [
+       "Payer",
+       "Zahlt den Festzins und erhält den variablen Zins"
+      ],
+      [
+       "Receiver",
+       "Erhält den Festzins und zahlt den variablen Zins"
+      ],
+      [
+       "Liability-Swap",
+       "Absicherung von Verbindlichkeiten"
+      ],
+      [
+       "Asset-Swap",
+       "Absicherung von Forderungen"
+      ],
+      [
+       "komparativer Vorteil",
+       "Zinsvorteil durch unterschiedliche Bonität zweier Partner"
+      ]
+     ],
+     "luecken": [
+      "Der Swapkäufer heißt {{Payer}} und zahlt den {{Festzins|festen Zins}}."
+     ]
+    },
+    {
+     "id": "fall-swap",
+     "typ": "fall",
+     "titel": "Moodle: Zinsswap A und B",
+     "folien": "Moodle-Aufgabe Swaps",
+     "sachverhalt": "A hat einen variablen Kredit über 150 Mio. € und möchte fest zahlen, B hat eine Festzinsanleihe und möchte variabel zahlen (4 Jahre). Konditionen: A fest 11,75 %, variabel 6-M-Libor + 1,0 %; B fest 10,25 %, variabel 6-M-Libor + 0,5 %. B zahlt A den Libor, A trägt die Festzinsen von B.",
+     "frage": "a) Skizziere Kapitalmarktgeschäft und Swap. b) Wie verändert sich die jährliche Zinsbelastung beider Firmen?",
+     "loesung": [
+      [
+       "a) Kapitalmarkt",
+       "A zahlt Libor + 1 %, B zahlt 10,25 % an den Kapitalmarkt."
+      ],
+      [
+       "a) Swap",
+       "A zahlt 10,25 % an B (A = Payer), B zahlt Libor an A (B = Receiver)."
+      ],
+      [
+       "b) A",
+       "−(L + 1 %) − 10,25 % + L = −11,25 %; Alternative 11,75 % → 0,50 % Vorteil"
+      ],
+      [
+       "b) B",
+       "−10,25 % + 10,25 % − L = −L; Alternative L + 0,5 % → 0,50 % Vorteil"
+      ],
+      [
+       "absolut",
+       "150 Mio. € · 0,5 % = 750.000 € je Firma und Jahr"
+      ]
+     ],
+     "ergebnis": "Beide sparen 0,5 % bzw. 750.000 € pro Jahr; Gesamtvorteil 1 %.",
+     "merke": "Gesamtvorteil vorab prüfen: 1,5 % − 0,5 % = 1 %."
+    }
+   ]
+  },
+  {
+   "id": "future",
+   "ast": "2.2 Derivate: Formen",
+   "titel": "Was ist ein Future – und wie berechnet man Gewinn und Hebel?",
+   "folien": "Skript S. 161–178",
+   "art": "rechnen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist ein Future?",
+     "inhalt": "Ein **Future** ist ein **unbedingtes, standardisiertes Termingeschäft**, das an einer **Terminbörse** (z. B. EUREX) gehandelt wird. Standardisiert sind Underlying, **Kontraktgröße**, **Verfalltermine** (3. Freitag im März, Juni, September, Dezember), Handelszeiten, Mindestpreisänderung (**Tick-Size**) und die Art der Andienung."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was macht die Clearingstelle – und was ist Margin?",
+     "inhalt": "Die **Clearingstelle** steht zwischen Käufer und Verkäufer. Sie übernimmt Matching, Bonitätsprüfung, **Margin-Erhebung** und Abwicklung.\n**Initial Margin:** Sicherheitsleistung beim Kauf.\n**Variation Margin:** tägliche Gutschrift oder Belastung der Kursänderungen.\n**Maintenance Margin:** Untergrenze – wird sie unterschritten, kommt ein **Margin Call** (Nachschusspflicht)."
+    },
+    {
+     "typ": "frage",
+     "titel": "Welche Position nimmt man ein?",
+     "inhalt": "Spekulation auf **steigende** Kurse → **Future kaufen (Long)**. Auf **fallende** Kurse → **Future verkaufen (Short)**. Beim Hedging sichert man eine vorhandene Position mit einem **Short Hedge** ab, einen geplanten Kauf mit einem **Long Hedge**."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "Gewinn",
+       ""
+      ],
+      " = (",
+      [
+       "Verkaufskurs",
+       ""
+      ],
+      " − ",
+      [
+       "Kaufkurs",
+       ""
+      ],
+      ") · ",
+      [
+       "25 €",
+       "je DAX-Punkt"
+      ],
+      " · ",
+      [
+       "n",
+       "Kontrakte"
+      ]
+     ],
+     "inhalt": "Gewinn = (Verkaufskurs − Kaufkurs) · 25 € · n"
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Long-Spekulation DAX-Future (S. 177–178)",
+     "gegeben": [
+      [
+       "5 FDAX gekauft zu 6.730, verkauft zu 6.772",
+       ""
+      ],
+      [
+       "Initial Margin 10.250 € je Kontrakt",
+       ""
+      ]
+     ],
+     "rechnung": [
+      "Gewinn = (6.772 − 6.730) · 25 € · 5 = **5.250 €**",
+      "DAX-Rendite = 6.772 ÷ 6.730 − 1 = 0,624 %",
+      "Future-Rendite = 5.250 ÷ (10.250 · 5) = 10,24 %",
+      "Hebel = 10,24 % ÷ 0,624 % = **16,41**"
+     ],
+     "fazit": "Chance und Risiko sind beim Future gut 16-mal so groß wie beim Kassageschäft."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "Hebel",
+       ""
+      ],
+      " = ",
+      [
+       "Rendite Future",
+       "Gewinn ÷ eingesetzte Margin"
+      ],
+      " ÷ ",
+      [
+       "Rendite Underlying",
+       ""
+      ]
+     ],
+     "inhalt": "Hebel = Rendite Future ÷ Rendite Underlying"
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie viele Kontrakte braucht ein Hedge?",
+     "inhalt": "Die **Hedge Ratio** gibt an, wie viele Kontrakte man verkaufen muss, um ein Portfolio abzusichern."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "Hedge Ratio",
+       ""
+      ],
+      " = ",
+      [
+       "Portfoliowert",
+       ""
+      ],
+      " ÷ (",
+      [
+       "Indexstand",
+       ""
+      ],
+      " · ",
+      [
+       "Kontraktwert",
+       "€ je Punkt"
+      ],
+      ")"
+     ],
+     "inhalt": "Hedge Ratio = Portfoliowert ÷ (Indexstand · Kontraktwert)"
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Hedge Ratio (S. 173)",
+     "gegeben": [
+      [
+       "Portfolio 1 Mio. €",
+       ""
+      ],
+      [
+       "Euro-Stoxx-50-Future 4.450 Punkte, 10 € je Punkt",
+       ""
+      ]
+     ],
+     "rechnung": [
+      "1.000.000 ÷ (4.450 · 10) = **22,47**"
+     ],
+     "fazit": "Rund 22 Kontrakte verkaufen. Ein perfekter Hedge ist in der Realität selten (Laufzeit, Volumen, Basis)."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Short-Gewinn",
+     "inhalt": "Beim Short wird zuerst verkauft und später zurückgekauft.",
+     "falsch": "Gewinn = (6.588 − 6.649,50) · 25 = −1.537,50 €",
+     "richtig": "Gewinn = (6.649,50 − 6.588) · 25 = +1.537,50 €",
+     "hinweis": "Short-Future zu 6.649,50, glattgestellt bei 6.588"
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Future = standardisiert, Börse, Clearing mit Margin. Gewinn = Kursdifferenz · Kontraktwert · Anzahl. Hebel = Future-Rendite auf Margin ÷ Rendite des Underlyings."
+    }
+   ],
+   "puzzle": [
+    "Future: standardisiert, Börse",
+    "Margin: initial, variation, maintenance",
+    "Hebel = Rendite Future ÷ Rendite Kasse"
+   ],
+   "karten": [
+    {
+     "id": "future-1",
+     "titel": "Future und Margin",
+     "frage": "Was ist ein Future, und welche Margin-Arten gibt es?",
+     "kernpunkte": [
+      "Unbedingtes, standardisiertes Termingeschäft an der Terminbörse.",
+      "Standardisiert: Underlying, Kontraktgröße, Verfalltermine, Tick-Size, Andienung.",
+      "Clearingstelle: Matching, Bonität, Margin, Abwicklung.",
+      "Initial Margin = Ersteinschuss; Variation Margin = tägliche Gewinne/Verluste; Maintenance Margin = Untergrenze mit Nachschusspflicht."
+     ],
+     "zuordnen": [
+      [
+       "Initial Margin",
+       "Sicherheitsleistung beim Abschluss"
+      ],
+      [
+       "Variation Margin",
+       "Tägliche Gutschrift oder Belastung der Kursänderungen"
+      ],
+      [
+       "Maintenance Margin",
+       "Untergrenze, unter der nachgeschossen werden muss"
+      ],
+      [
+       "Tick-Size",
+       "Kleinste mögliche Preisänderung"
+      ],
+      [
+       "Hedge Ratio",
+       "Anzahl der Kontrakte, um ein Portfolio abzusichern"
+      ]
+     ],
+     "luecken": [
+      "Der DAX-Future hat einen Kontraktwert von {{25}} € je Punkt.",
+      "Wer auf fallende Kurse setzt, {{verkauft}} den Future."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bund-future",
+   "ast": "2.2 Derivate: Formen",
+   "titel": "Wie funktioniert der Euro-Bund-Future – und welche Anleihe ist CTD?",
+   "folien": "Skript S. 179–187 · Moodle Futures",
+   "art": "rechnen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist der Euro-Bund-Future (FGBL)?",
+     "inhalt": "Der **FGBL** ist ein Zinsfuture auf eine **synthetische Anleihe** (fiktive Bundesanleihe) mit **6 % Kupon** und **10 Jahren Laufzeit**. Die konstante Laufzeit und der feste Kupon verhindern, dass der Kontrakt durch Zeitablauf oder unterschiedliche Kupons verzerrt wird."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Underlying",
+       "fiktive Bundesanleihe, 6 % Kupon, 10 Jahre"
+      ],
+      [
+       "Kontraktgröße",
+       "100.000 €"
+      ],
+      [
+       "Tick-Size / Tick-Wert",
+       "0,01 % = 10 €"
+      ],
+      [
+       "Lieferbare Anleihen",
+       "Restlaufzeit 8,5 bis 10,5 Jahre, Mindestvolumen 5 Mrd. €"
+      ],
+      [
+       "Laufzeit",
+       "max. 9 Monate, genau 3 Kontrakte parallel (März/Juni/Sept./Dez.)"
+      ],
+      [
+       "Andienung",
+       "physisch: echte Bundesanleihe, Verkäufer wählt (Seller's Option)"
+      ]
+     ],
+     "kopf": [
+      "Spezifikation",
+      "Wert"
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie positioniert sich ein Spekulant auf steigende Zinsen?",
+     "inhalt": "**Short**, also Future verkaufen. Steigen die Zinsen, **fallen die Anleihekurse**:\n**Finanzmathematisch:** Die künftigen Zahlungen (Kupons und Rückzahlung) werden stärker abgezinst, der Barwert sinkt.\n**Ökonomisch:** Neue Anleihen bringen mehr Zins, die alte mit festem Kupon wird unattraktiver, die Nachfrage und damit der Preis sinken."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wozu gibt es den Konvertierungsfaktor?",
+     "inhalt": "Die lieferbaren Anleihen haben **andere Kupons und Laufzeiten** als die fiktive 6 %-Anleihe. Der **Konvertierungsfaktor (KF)** rechnet den Futurepreis in einen fairen Preis für die konkret gelieferte Anleihe um. Er entspricht dem Barwert der Anleihe, abgezinst mit 6 %, geteilt durch 100."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "Umrechnungskurs",
+       "erhält der Verkäufer"
+      ],
+      " = ",
+      [
+       "Futurekurs",
+       ""
+      ],
+      " · ",
+      [
+       "KF",
+       "Konvertierungsfaktor"
+      ]
+     ],
+     "inhalt": "Umrechnungskurs = Futurekurs · KF"
+    },
+    {
+     "typ": "frage",
+     "titel": "Welche Anleihe ist Cheapest to Deliver (CTD)?",
+     "inhalt": "Der Verkäufer darf wählen und nimmt die Anleihe, bei der er am **wenigsten verliert**: Differenz = Umrechnungskurs − Börsenkurs der Anleihe. Die Anleihe mit der **größten** (am wenigsten negativen) Differenz ist die **CTD-Anleihe**."
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Moodle-Aufgabe FGBL, Verfalltag 21.09.2018",
+     "gegeben": [
+      [
+       "Future 161,17",
+       ""
+      ],
+      [
+       "Anleihe 1: KF 0,594455, Kurs 95,97",
+       ""
+      ],
+      [
+       "Anleihe 2: KF 0,594839, Kurs 97,41",
+       ""
+      ]
+     ],
+     "rechnung": [
+      "Anleihe 1: 161,17 · 0,594455 = 95,81 → 95,81 − 95,97 = **−0,16**",
+      "Anleihe 2: 161,17 · 0,594839 = 95,87 → 95,87 − 97,41 = **−1,54**"
+     ],
+     "fazit": "Anleihe 1 ist CTD, weil der Verlust am kleinsten ist. Stückzinsen spielen keine Rolle, weil sie auf beiden Seiten gleich anfallen."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Steigende Zinsen = Short",
+     "inhalt": "Anleihekurs und Zins laufen gegenläufig.",
+     "falsch": "„Ich erwarte steigende Zinsen, also kaufe ich den Bund-Future.“",
+     "richtig": "„Steigende Zinsen → fallende Kurse → Bund-Future verkaufen (Short).“"
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** FGBL = fiktive 6 %-Bundesanleihe, 10 Jahre, 100.000 €. Umrechnungskurs = Futurekurs · KF. CTD = Anleihe mit dem kleinsten Verlust (Umrechnungskurs − Kurs)."
+    }
+   ],
+   "puzzle": [
+    "FGBL: 6 %, 10 Jahre, 100.000 €",
+    "Zinsen ↑ → Kurse ↓ → Short",
+    "CTD: Futurekurs · KF − Kurs am größten"
+   ],
+   "karten": [
+    {
+     "id": "bund-future-1",
+     "titel": "Bund-Future und CTD",
+     "frage": "Wie ist der Euro-Bund-Future konstruiert, wozu dient der Konvertierungsfaktor und wie bestimmst du die CTD-Anleihe?",
+     "kernpunkte": [
+      "Synthetische Bundesanleihe mit 6 % Kupon und 10 Jahren Laufzeit, Kontraktgröße 100.000 €.",
+      "Lieferbar: Bundesanleihen mit 8,5 bis 10,5 Jahren Restlaufzeit, mindestens 5 Mrd. € Volumen.",
+      "Tick 0,01 % = 10 €, max. 9 Monate, 3 Kontrakte parallel.",
+      "Konvertierungsfaktor gleicht unterschiedliche Kupons und Laufzeiten aus.",
+      "CTD: Umrechnungskurs (Future · KF) minus Anleihekurs – kleinster Verlust wird geliefert."
+     ],
+     "zuordnen": [
+      [
+       "Konvertierungsfaktor",
+       "Rechnet den Futurepreis in den Preis der gelieferten Anleihe um"
+      ],
+      [
+       "CTD-Anleihe",
+       "Anleihe, die für den Verkäufer am günstigsten zu liefern ist"
+      ],
+      [
+       "Seller's Option",
+       "Der Verkäufer wählt die zu liefernde Anleihe"
+      ],
+      [
+       "synthetische Anleihe",
+       "Fiktive Anleihe mit festem Kupon und konstanter Laufzeit"
+      ]
+     ],
+     "luecken": [
+      "Die fiktive Anleihe des FGBL hat einen Kupon von {{6 %|6}}.",
+      "Lieferbare Anleihen haben eine Restlaufzeit von 8,5 bis {{10,5}} Jahren."
+     ]
+    },
+    {
+     "id": "fall-fgbl",
+     "typ": "fall",
+     "titel": "Moodle: Euro-Bund-Future",
+     "folien": "Moodle-Aufgabe Futures",
+     "sachverhalt": "Für den FGBL September 2018 sind zwei Anleihen lieferbar: 0,00 % fällig 15.08.2026 (KF 0,594455, Kurs 95,97) und 0,25 % fällig 15.02.2027 (KF 0,594839, Kurs 97,41). Am Verfalltag 21.09.2018 notiert der Future bei 161,17.",
+     "frage": "a) Konstruktion und drei Spezifikationen? b) Position bei erwartet steigenden Zinsen? c) Wozu der Konvertierungsfaktor? d) Welche Anleihe ist CTD?",
+     "loesung": [
+      [
+       "a)",
+       "Synthetische Anleihe, 6 % Kupon, 10 Jahre; 100.000 €; Tick 0,01 % = 10 €; physische Lieferung; 8,5–10,5 Jahre Restlaufzeit; 5 Mrd. € Mindestvolumen."
+      ],
+      [
+       "b)",
+       "Short – steigende Zinsen senken den Barwert und die Nachfrage, also den Kurs."
+      ],
+      [
+       "c)",
+       "Unterschiedliche Kupons/Laufzeiten → Umrechnung des Futurepreises in den Preis der gelieferten Anleihe."
+      ],
+      [
+       "d) Anleihe 1",
+       "161,17 · 0,594455 = 95,81; − 95,97 = −0,16"
+      ],
+      [
+       "d) Anleihe 2",
+       "161,17 · 0,594839 = 95,87; − 97,41 = −1,54"
+      ]
+     ],
+     "ergebnis": "Anleihe 1 (DE0001102408) ist CTD."
+    }
+   ]
+  },
+  {
+   "id": "optionen",
+   "ast": "2.2 Derivate: Formen",
+   "titel": "Welche vier Grundpositionen gibt es bei Optionen?",
+   "folien": "Skript S. 190–210",
+   "art": "rechnen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist eine Option?",
+     "inhalt": "Eine **Option** verbrieft das **Recht**, einen Basiswert zum **Basispreis X** zu kaufen (**Call**) oder zu verkaufen (**Put**). Der Käufer (**Long**) zahlt dafür die **Optionsprämie** und darf ausüben oder verfallen lassen. Der Verkäufer (**Short, Stillhalter**) bekommt die Prämie und muss liefern bzw. abnehmen."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist der innere Wert?",
+     "inhalt": "Als **innerer Wert** gilt der Betrag, den man bei sofortiger Ausübung gewinnen würde: beim Call max(0; S − X), beim Put max(0; X − S). Der Optionspreis besteht aus innerem Wert plus **Zeitwert**."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Long Call",
+       "steigende Kurse",
+       "max(0; S_T − X) − C",
+       "−C",
+       "unbegrenzt",
+       "X + C"
+      ],
+      [
+       "Short Call",
+       "fallende/gleiche Kurse",
+       "C − max(0; S_T − X)",
+       "unbegrenzt",
+       "C",
+       "X + C"
+      ],
+      [
+       "Long Put",
+       "fallende Kurse",
+       "max(0; X − S_T) − P",
+       "−P",
+       "X − P",
+       "X − P"
+      ],
+      [
+       "Short Put",
+       "steigende/gleiche Kurse",
+       "P − max(0; X − S_T)",
+       "P − X",
+       "P",
+       "X − P"
+      ]
+     ],
+     "kopf": [
+      "Position",
+      "Erwartung",
+      "Gewinn G",
+      "max. Verlust",
+      "max. Gewinn",
+      "Break-even"
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Was zeigen die „Hockeysticks“?",
+     "inhalt": "Das Gewinn-Verlust-Diagramm am Verfalltag sieht aus wie ein Hockeyschläger: Beim **Long Call** waagerecht bei −C bis zum Basispreis, danach steigt die Linie. **Short-Positionen** sind das Spiegelbild der Long-Positionen an der x-Achse – was der eine gewinnt, verliert der andere."
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Long Call aus dem Skript (S. 199–200)",
+     "gegeben": [
+      [
+       "Basispreis 47 €, Prämie 2,53 € je Aktie",
+       ""
+      ],
+      [
+       "1 Kontrakt = 100 Aktien → 253 €",
+       ""
+      ]
+     ],
+     "rechnung": [
+      "Kurs 44 €: nicht ausüben → **−253 €**",
+      "Kurs 49,53 €: 253 − 253 = **0 €** (Break-even = 47 + 2,53)",
+      "Kurs 56 €: (56 − 47) · 100 − 253 = **647 €**"
+     ],
+     "fazit": "Der Short Call hat genau die umgekehrten Werte."
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Long Put aus dem Skript (S. 205–206)",
+     "gegeben": [
+      [
+       "Basispreis 47 €, Prämie 1,72 €",
+       ""
+      ]
+     ],
+     "rechnung": [
+      "Break-even = 47 − 1,72 = **45,28 €**",
+      "Kurs 40 €: (47 − 40) · 100 − 172 = **528 €**",
+      "Kurs 50 €: verfallen lassen → **−172 €**"
+     ]
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Break-even beim Put",
+     "inhalt": "Beim Put wird die Prämie vom Basispreis abgezogen.",
+     "falsch": "Break-even Long Put = X + P",
+     "richtig": "Break-even Long Put = X − P"
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Long = Recht, zahlt Prämie, Verlust begrenzt. Short = Pflicht, erhält Prämie. Call-Break-even X + C, Put-Break-even X − P. Short ist immer das Spiegelbild von Long."
+    }
+   ],
+   "puzzle": [
+    "Long Call: G = max(0; S−X) − C",
+    "Long Put: G = max(0; X−S) − P",
+    "Short = Spiegelbild von Long"
+   ],
+   "karten": [
+    {
+     "id": "optionen-1",
+     "titel": "Vier Grundpositionen",
+     "frage": "Beschreibe Long Call, Short Call, Long Put und Short Put mit Erwartung, Gewinngleichung und Break-even.",
+     "kernpunkte": [
+      "Long Call: Erwartung steigend, G = max(0; S_T − X) − C, Verlust max. C, Break-even X + C.",
+      "Short Call: Erwartung fallend, G = C − max(0; S_T − X), Gewinn max. C, Verlust unbegrenzt.",
+      "Long Put: Erwartung fallend, G = max(0; X − S_T) − P, max. Gewinn X − P, Break-even X − P.",
+      "Short Put: Erwartung steigend, G = P − max(0; X − S_T), Gewinn max. P."
+     ],
+     "zuordnen": [
+      [
+       "Long Call",
+       "Kauf einer Kaufoption – Hausse-Strategie"
+      ],
+      [
+       "Short Call",
+       "Verkauf einer Kaufoption – Prämie kassieren, unbegrenztes Risiko"
+      ],
+      [
+       "Long Put",
+       "Kauf einer Verkaufsoption – Baisse-Strategie"
+      ],
+      [
+       "Short Put",
+       "Verkauf einer Verkaufsoption – Prämie kassieren bei steigenden Kursen"
+      ],
+      [
+       "innerer Wert",
+       "Gewinn bei sofortiger Ausübung"
+      ]
+     ],
+     "luecken": [
+      "Break-even Long Call: S_T = X + {{C}}",
+      "Break-even Long Put: S_T = X − {{P}}"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "optionen-tk",
+   "ast": "2.2 Derivate: Formen",
+   "titel": "Ab welchem Kurs lohnt sich eine Option mit Transaktionskosten?",
+   "folien": "Moodle-Aufgabe Optionen",
+   "art": "rechnen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Worum geht es bei dieser Aufgabe?",
+     "inhalt": "In der Moodle-Aufgabe kosten Kauf, Ausübung und Aktienhandel **Gebühren**. Man sucht zwei Grenzen: ab wann das **Gesamtgeschäft Gewinn** bringt, und bis wann sich die **Ausübung** trotzdem lohnt, weil sie den Verlust **verkleinert**."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Kauf/Verkauf Option (TK_C bzw. TK_P)",
+       "0,64 € + 0,5 % des Optionspreises"
+      ],
+      [
+       "Ausübung (TK_A)",
+       "0,34 € + 0,5 % des Basispreises"
+      ],
+      [
+       "Kauf/Verkauf Aktie (TK_S)",
+       "1,1 % des Aktienkurses S_T"
+      ]
+     ],
+     "kopf": [
+      "Transaktion",
+      "Kosten"
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie rechnet man beim Long Call?",
+     "inhalt": "Der Inhaber übt aus, kauft zu X und verkauft die Aktie sofort an der Börse.\n**Gewinnschwelle:** Erlös muss alle Kosten decken, also auch die Prämie.\n**Ausübungsschwelle:** Die Prämie ist schon weg (**versunkene Kosten**). Ausüben lohnt sich, solange S_T − X die Kosten von Ausübung und Aktienverkauf deckt."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "S_T",
+       "Gewinn ab"
+      ],
+      " > (X + C + TK_C + TK_A) ÷ ",
+      [
+       "0,989",
+       "1 − 1,1 %"
+      ]
+     ],
+     "inhalt": "S_T > (X + C + TK_C + TK_A) ÷ 0,989",
+     "titel": "Call: Gewinnschwelle"
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "S_T",
+       "Ausüben ab"
+      ],
+      " > (X + TK_A) ÷ ",
+      [
+       "0,989",
+       ""
+      ]
+     ],
+     "inhalt": "S_T > (X + TK_A) ÷ 0,989",
+     "titel": "Call: Ausübungsschwelle"
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Long Call: X = 600 €, C = 45 €",
+     "gegeben": [
+      [
+       "TK_C = 0,64 + 0,5 % · 45 = 0,865 €",
+       ""
+      ],
+      [
+       "TK_A = 0,34 + 0,5 % · 600 = 3,34 €",
+       ""
+      ]
+     ],
+     "rechnung": [
+      "Gewinn: S_T > (600 + 45 + 0,865 + 3,34) ÷ 0,989 = 649,205 ÷ 0,989 = **656,43 €**",
+      "Ausüben: S_T > (600 + 3,34) ÷ 0,989 = **610,05 €**"
+     ],
+     "fazit": "Zwischen 610,05 € und 656,43 € übt er mit Verlust aus, weil der Verlust so kleiner ist als −45,87 € (Prämie + TK_C)."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie rechnet man beim Long Put?",
+     "inhalt": "Der Inhaber muss die Aktie erst **an der Börse kaufen** (+1,1 %) und liefert sie dann zum Basispreis X. Deshalb steht S_T mit dem Faktor **1,011** auf der Kostenseite."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "S_T",
+       "Gewinn unter"
+      ],
+      " < (X − P − TK_P − TK_A) ÷ ",
+      [
+       "1,011",
+       "1 + 1,1 %"
+      ]
+     ],
+     "inhalt": "S_T < (X − P − TK_P − TK_A) ÷ 1,011",
+     "titel": "Put: Gewinnschwelle"
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "S_T",
+       "Ausüben unter"
+      ],
+      " < (X − TK_A) ÷ ",
+      [
+       "1,011",
+       ""
+      ]
+     ],
+     "inhalt": "S_T < (X − TK_A) ÷ 1,011",
+     "titel": "Put: Ausübungsschwelle"
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Long Put: X = 650 €, P = 28 €",
+     "gegeben": [
+      [
+       "TK_P = 0,64 + 0,5 % · 28 = 0,78 €",
+       ""
+      ],
+      [
+       "TK_A = 0,34 + 0,5 % · 650 = 3,59 €",
+       ""
+      ]
+     ],
+     "rechnung": [
+      "Gewinn: S_T < (650 − 28 − 3,59 − 0,78) ÷ 1,011 = 617,63 ÷ 1,011 = **610,91 €**",
+      "Ausüben: S_T < (650 − 3,59) ÷ 1,011 = **639,38 €**"
+     ],
+     "fazit": "Über 639,38 € verfällt der Put, der Verlust ist −28,78 € (P + TK_P)."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: 0,989 beim Call, 1,011 beim Put",
+     "inhalt": "Beim Call wird die Aktie verkauft (Erlös minus 1,1 %), beim Put gekauft (Kosten plus 1,1 %).",
+     "falsch": "Put: S_T < 617,63 ÷ 0,989",
+     "richtig": "Put: S_T < 617,63 ÷ 1,011 = 610,91 €"
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Gewinnschwelle: alle Kosten inkl. Prämie. Ausübungsschwelle: Prämie ist versunken, nur Ausübungs- und Aktienkosten zählen. Call teilt durch 0,989, Put durch 1,011."
+    }
+   ],
+   "puzzle": [
+    "Gewinnschwelle: inkl. Prämie",
+    "Ausübungsschwelle: Prämie versunken",
+    "Call ÷ 0,989, Put ÷ 1,011"
+   ],
+   "karten": [
+    {
+     "id": "optionen-tk-1",
+     "titel": "Zwei Schwellen mit Transaktionskosten",
+     "frage": "Wie bestimmst du beim Long Call bzw. Long Put mit Transaktionskosten die Gewinnschwelle und die Ausübungsschwelle?",
+     "kernpunkte": [
+      "Gewinnschwelle: Ausübungsgewinn muss Prämie, Optionsgebühr, Ausübungsgebühr und Aktiengebühr decken.",
+      "Ausübungsschwelle: Prämie und Optionsgebühr sind versunken; es reicht, Ausübungs- und Aktiengebühr zu decken.",
+      "Call: S_T − X > Kosten + 0,011 · S_T → durch 0,989 teilen.",
+      "Put: X − S_T > Kosten + 0,011 · S_T → durch 1,011 teilen.",
+      "Zwischen beiden Schwellen wird mit Verlust ausgeübt, um den Verlust zu verringern."
+     ],
+     "zuordnen": [
+      [
+       "Gewinnschwelle",
+       "Kurs, ab dem das Gesamtgeschäft inklusive Prämie Gewinn bringt"
+      ],
+      [
+       "Ausübungsschwelle",
+       "Kurs, ab dem die Ausübung den Verlust verringert"
+      ],
+      [
+       "versunkene Kosten",
+       "Bereits gezahlte Prämie, die für die Ausübungsentscheidung keine Rolle spielt"
+      ]
+     ],
+     "luecken": [
+      "Beim Call teilt man durch {{0,989}}, beim Put durch {{1,011}}."
+     ]
+    },
+    {
+     "id": "fall-optionen",
+     "typ": "fall",
+     "titel": "Moodle: Long Call und Long Put mit Kosten",
+     "folien": "Moodle-Aufgabe Optionen",
+     "sachverhalt": "Long Call: Basispreis 600 €, Prämie 45 €. Long Put: Basispreis 650 €, Prämie 28 €. Kosten: Option 0,64 € + 0,5 % des Optionspreises; Ausübung 0,34 € + 0,5 % des Basispreises; Aktie 1,1 % des Kurses.",
+     "frage": "a) Ab welchem Kurs Gewinn beim Call, bis wohin wird ausgeübt? b) Bis zu welchem Kurs Gewinn beim Put, bis wohin wird ausgeübt?",
+     "loesung": [
+      [
+       "Call Kosten",
+       "TK_C = 0,865 €; TK_A = 3,34 €"
+      ],
+      [
+       "Call Gewinn",
+       "S_T > 649,205 ÷ 0,989 = 656,43 €"
+      ],
+      [
+       "Call Ausübung",
+       "S_T > 603,34 ÷ 0,989 = 610,05 €"
+      ],
+      [
+       "Put Kosten",
+       "TK_P = 0,78 €; TK_A = 3,59 €"
+      ],
+      [
+       "Put Gewinn",
+       "S_T < 617,63 ÷ 1,011 = 610,91 €"
+      ],
+      [
+       "Put Ausübung",
+       "S_T < 646,41 ÷ 1,011 = 639,38 €"
+      ]
+     ],
+     "ergebnis": "Call: Gewinn ab 656,43 €, Ausübung ab 610,05 €. Put: Gewinn unter 610,91 €, Ausübung unter 639,38 €.",
+     "merke": "Im Diagramm: max. Verlust Call −45,87 €, Put −28,78 €."
+    }
+   ]
+  },
+  {
+   "id": "zertifikate",
+   "ast": "3.1 Zertifikate",
+   "titel": "Was sind Zertifikate – und warum tragen sie ein Emittentenrisiko?",
+   "folien": "Skript S. 212–220",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was unterscheidet verbriefte von unverbrieften Derivaten?",
+     "inhalt": "**Unverbriefte Derivate** wie Futures und Optionen sind standardisiert, werden an Terminbörsen gehandelt und richten sich an **institutionelle Anleger**.\n**Verbriefte Derivate** wie **Zertifikate** sind **Schuldverschreibungen** einer Bank. Sie richten sich an **Privatanleger**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist das Emittentenrisiko?",
+     "inhalt": "Ein Zertifikat ist ein Zahlungsversprechen der ausgebenden Bank (Emittent). Wird die Bank **insolvent**, droht ein **Totalverlust** – egal, wie sich der Basiswert entwickelt hat. Anders als ein Fonds ist ein Zertifikat **kein Sondervermögen**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist ein strukturiertes Produkt?",
+     "inhalt": "Ein **strukturiertes Produkt** verbindet einen oder mehrere **Basiswerte** (z. B. Aktien, Anleihen) mit einer **derivativen Komponente** (Optionen, Futures) zu einem neuen Produkt (**Financial Engineering**). So entsteht ein Produkt für eine ganz bestimmte Markterwartung."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Anlagezertifikate",
+       "Index-, Garantie-, Discount-, Bonus-, Express-Zertifikate"
+      ],
+      [
+       "Hebelprodukte",
+       "Optionsscheine, Knock-out-Zertifikate, exotische Produkte"
+      ]
+     ],
+     "kopf": [
+      "Gruppe",
+      "Beispiele"
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie funktioniert ein Garantie-Zertifikat?",
+     "inhalt": "Der Emittent garantiert die Rückzahlung (z. B. 100 %) des eingesetzten Kapitals. Dafür nimmt der Anleger nur **unterproportional** an Kurssteigerungen teil (**Partizipationsrate**). Konstruktion: **Zero-Bond + Long Call**."
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Garantie-Zertifikat (S. 218)",
+     "gegeben": [
+      [
+       "Ausgabepreis 100 €, Garantie 100 %",
+       ""
+      ],
+      [
+       "Euro Stoxx 50 von 4.000 auf 5.000 (+25 %)",
+       "Partizipation 80 %"
+      ]
+     ],
+     "rechnung": [
+      "Ertrag = 25 % · 80 % = 20 %",
+      "Rückzahlung = **120 €**"
+     ],
+     "fazit": "Fällt der Index unter 4.000 Punkte, gibt es mindestens 100 € zurück."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Garantie-Zertifikat",
+       "besser",
+       "besser oder schlechter",
+       "schlechter",
+       "Zero-Bond + Long Call"
+      ],
+      [
+       "Discount-Zertifikat",
+       "besser",
+       "besser",
+       "schlechter",
+       "Zero-Strike-Call − Call mit Strike = Cap"
+      ],
+      [
+       "Bonus-Zertifikat",
+       "gleich schlecht",
+       "besser",
+       "gleich gut",
+       "Zero-Strike-Call + Down-and-out-Put"
+      ]
+     ],
+     "kopf": [
+      "Zertifikat",
+      "fallender Markt",
+      "Seitwärtsmarkt",
+      "steigender Markt",
+      "Konstruktion"
+     ]
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Garantie nur so gut wie der Emittent",
+     "inhalt": "Auch beim Garantie-Zertifikat bleibt das Emittentenrisiko.",
+     "falsch": "„Mit 100 % Garantie kann ich nichts verlieren.“",
+     "richtig": "„Geht der Emittent pleite, droht trotz Garantie der Totalverlust.“"
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Zertifikate = verbriefte Derivate = Schuldverschreibungen einer Bank → Emittentenrisiko. Strukturiertes Produkt = Basiswert + Derivat."
+    }
+   ],
+   "puzzle": [
+    "Zertifikat = Schuldverschreibung",
+    "Emittentenrisiko → Totalverlust",
+    "Strukturiert = Basiswert + Derivat"
+   ],
+   "karten": [
+    {
+     "id": "zertifikate-1",
+     "titel": "Zertifikate und Emittentenrisiko",
+     "frage": "Was sind Zertifikate, worin unterscheiden sie sich von Futures und Optionen, und welches Risiko tragen Anleger?",
+     "kernpunkte": [
+      "Zertifikate sind verbriefte Derivate in Form einer Schuldverschreibung einer Bank.",
+      "Zielgruppe: Privatanleger; Futures/Optionen: institutionelle Anleger an der Terminbörse.",
+      "Bei Insolvenz des Emittenten droht der Totalverlust (Emittentenrisiko).",
+      "Strukturierte Produkte verbinden Basiswerte mit einer derivativen Komponente."
+     ],
+     "zuordnen": [
+      [
+       "Garantie-Zertifikat",
+       "Zero-Bond plus Long Call, Kapitalgarantie, unterproportionale Teilnahme"
+      ],
+      [
+       "Discount-Zertifikat",
+       "Abschlag auf den Basiswert, Gewinn durch Cap begrenzt"
+      ],
+      [
+       "Bonus-Zertifikat",
+       "Bonusbetrag, solange die Sicherheitsschwelle nie berührt wird"
+      ],
+      [
+       "Emittentenrisiko",
+       "Totalverlust bei Insolvenz der ausgebenden Bank"
+      ]
+     ],
+     "luecken": [
+      "Ein Garantie-Zertifikat besteht aus einem {{Zero-Bond|Zerobond|Nullkuponanleihe}} und einem Long Call."
+     ]
+    }
+   ]
+  },
+  {
    "id": "discount",
-   "ast": "3 Zertifikate",
+   "ast": "3.1 Zertifikate",
    "titel": "Wie funktioniert ein Discount-Zertifikat?",
-   "folien": "Moodle-Aufgabe",
+   "folien": "Skript S. 221–226 · Moodle S. 182",
    "art": "rechnen",
    "relevanz": "kern",
    "ansehen": [
@@ -1416,6 +3440,32 @@
      "inhalt": "Du kaufst, deshalb rechnest du immer mit dem **Briefkurs**. Den Discount gibst du in % vom Aktienkurs an, den maximalen Ertrag in % vom Zertifikatspreis.",
      "falsch": "Z₀ = 34,90",
      "richtig": "Z₀ = 35"
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie ist ein Discount-Zertifikat konstruiert?",
+     "inhalt": "Ein Discount-Zertifikat besteht aus einem **Long Call mit Strike 0 €** (bildet die Aktie nach) und einem **Short Call mit Strike = Cap**. Die Prämie aus dem Short Call ist der **Discount**. Im Vergleich zur Aktie ist es im **fallenden** und **seitwärts** laufenden Markt besser, im **stark steigenden** Markt schlechter."
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Moodle-Aufgabe Discount-Zertifikat RWE",
+     "gegeben": [
+      [
+       "Brief 50,16 €, Aktie 57,79 €, Cap 60 €",
+       ""
+      ],
+      [
+       "Aktie am Fälligkeitstag 66 €",
+       ""
+      ]
+     ],
+     "rechnung": [
+      "a) Discount = 57,79 − 50,16 = **7,63 €** = 13,2 % des Aktienkurses",
+      "b) Max. Ertrag = 60 − 50,16 = **9,84 €** = 19,6 %",
+      "d) Zertifikat 19,6 % vs. Direktkauf (66 − 57,79) ÷ 57,79 = 14,2 % → Zertifikat besser",
+      "e) Indifferent bei 57,79 · 1,196 = **69,13 €**"
+     ],
+     "fazit": "Im Diagramm: Zertifikat steigt bis zum Cap (60 €) und läuft dann waagerecht bei +9,84 €; die Aktie ist eine Gerade durch 57,79 €."
     }
    ],
    "puzzle": [
@@ -1455,6 +3505,596 @@
       "Der maximale Ertrag in % bezieht sich auf den {{Zertifikatspreis|Briefkurs}}.",
       "Bei Fälligkeit erhältst du min(S_T; {{Cap}}).",
       "Du kaufst, deshalb rechnest du mit dem {{Briefkurs}}."
+     ]
+    },
+    {
+     "id": "fall-discount",
+     "typ": "fall",
+     "titel": "Moodle: Discount-Zertifikat RWE",
+     "folien": "Moodle-Aufgabe Discount-Zertifikat",
+     "sachverhalt": "UBS-Discount-Zertifikat auf RWE: Geld 50,08 €, Brief 50,16 €. Aktie 57,79 €, Cap 60 €, Fälligkeit 28.05.2010.",
+     "frage": "a) Discount absolut und in %? b) Maximaler Ertrag? d) Aktie bei Fälligkeit 66 € – Zertifikat oder Direktkauf? e) Indifferenzkurs?",
+     "loesung": [
+      [
+       "a)",
+       "57,79 − 50,16 = 7,63 € → 7,63 ÷ 57,79 = 13,2 %"
+      ],
+      [
+       "b)",
+       "60 − 50,16 = 9,84 € → 9,84 ÷ 50,16 = 19,6 %"
+      ],
+      [
+       "d)",
+       "Zertifikat 19,6 % (Cap); Aktie (66 − 57,79) ÷ 57,79 = 14,2 %"
+      ],
+      [
+       "e)",
+       "(x − 57,79) ÷ 57,79 = 19,6 % → x = 69,13 €"
+      ]
+     ],
+     "ergebnis": "Zertifikat ist bei 66 € besser; erst ab 69,13 € gewinnt der Direktkauf.",
+     "merke": "Immer zum Briefkurs kaufen."
+    }
+   ]
+  },
+  {
+   "id": "bonus",
+   "ast": "3.1 Zertifikate",
+   "titel": "Wie funktioniert ein Bonus-Zertifikat?",
+   "folien": "Skript S. 227–234 · Moodle S. 298",
+   "art": "rechnen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist ein Bonus-Zertifikat?",
+     "inhalt": "Der Inhaber bekommt am Laufzeitende **mindestens den Bonuslevel**, solange der Basiswert die **Sicherheitsschwelle** (Barriere, Knock-in-Schwelle) **nie berührt oder unterschritten** hat. Steigt die Aktie über den Bonuslevel, bekommt er den höheren Aktienkurs. Wird die Schwelle berührt, wird das Zertifikat sofort zu einem normalen **Partizipations-Zertifikat** und zahlt nur den Aktienkurs."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie hoch ist die Bonusrendite?",
+     "inhalt": "Die **Bonusrendite** ist die Rendite, wenn am Ende genau der Bonuslevel ausgezahlt wird. Gekauft wird zum **Briefkurs**."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "Bonusrendite",
+       ""
+      ],
+      " = (",
+      [
+       "Bonuslevel",
+       ""
+      ],
+      " − ",
+      [
+       "Briefkurs",
+       "Kaufpreis"
+      ],
+      ") ÷ ",
+      [
+       "Briefkurs",
+       ""
+      ]
+     ],
+     "inhalt": "Bonusrendite = (Bonuslevel − Briefkurs) ÷ Briefkurs"
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Moodle-Aufgabe Bonus-Zertifikat RWE",
+     "gegeben": [
+      [
+       "Brief 76,99 €, Aktie 57,91 €",
+       ""
+      ],
+      [
+       "Bonuslevel 93 €, Schwelle 44 €",
+       ""
+      ],
+      [
+       "Dividende vor Fälligkeit 3,58 €",
+       ""
+      ]
+     ],
+     "rechnung": [
+      "a) Bonusrendite = (93 − 76,99) ÷ 76,99 = **20,79 %**",
+      "d) Aktie am Ende 65 €, Schwelle nie berührt → Zertifikat zahlt 93 € → 20,79 %",
+      "Direktkauf = (65 − 57,91 + 3,58) ÷ 57,91 = **18,4 %**"
+     ],
+     "fazit": "Das Zertifikat ist besser, obwohl der Direktanleger die Dividende bekommt."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie sieht das Gewinn-Verlust-Diagramm aus?",
+     "inhalt": "Die **Aktie** ist eine steigende Gerade durch ihren Kaufkurs 57,91 €. Das **Zertifikat** verläuft **waagerecht auf Höhe des Bonuslevels 93 €** zwischen Schwelle (44 €) und Bonuslevel. Über 93 € läuft es mit der Aktie mit. Wird 44 € berührt, fällt das Zertifikat auf die Aktienlinie zurück. Eingezeichnet werden Bonuslevel, Sicherheitsschwelle und der Kaufkurs 76,99 €."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wann lohnt sich ein Bonus-Zertifikat?",
+     "inhalt": "In **Seitwärtsmärkten** und bei **leicht steigenden oder leicht fallenden** Kursen, solange die Schwelle nicht berührt wird. Im fallenden Markt (Schwelle gerissen) ist es **gleich schlecht** wie die Aktie, im stark steigenden Markt **gleich gut** – abzüglich der Dividende, die der Zertifikatinhaber nicht bekommt."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie ist ein Bonus-Zertifikat konstruiert?",
+     "inhalt": "**Zero-Strike-Call** (bildet die Aktie nach) + **Long Down-and-out-Put** mit Strike = Bonuslevel und Knock-out = Sicherheitsschwelle. Finanziert wird der Put über die **Dividenden**, auf die der Inhaber verzichtet. Beim **Cap-Bonus-Zertifikat** kommt ein **Short Call** mit Strike = Bonuslevel dazu, die Auszahlung ist dann gedeckelt."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Dividende nur beim Direktkauf",
+     "inhalt": "Der Zertifikatinhaber bekommt keine Dividende.",
+     "falsch": "Direktrendite = (65 − 57,91) ÷ 57,91 = 12,2 %",
+     "richtig": "Direktrendite = (65 − 57,91 + 3,58) ÷ 57,91 = 18,4 %"
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Bonus = mindestens Bonuslevel, solange die Schwelle nie berührt wird. Bonusrendite = (Bonuslevel − Brief) ÷ Brief. Konstruktion: Zero-Strike-Call + Down-and-out-Put."
+    }
+   ],
+   "puzzle": [
+    "Schwelle nie berührt → mind. Bonuslevel",
+    "Bonusrendite = (Bonus − Brief) ÷ Brief",
+    "Seitwärtsmarkt besser als Aktie"
+   ],
+   "karten": [
+    {
+     "id": "bonus-1",
+     "titel": "Bonus-Zertifikat",
+     "frage": "Wie funktioniert ein Bonus-Zertifikat, wie berechnest du die Bonusrendite und wann lohnt es sich?",
+     "kernpunkte": [
+      "Mindestens Bonuslevel, wenn die Sicherheitsschwelle nie berührt oder unterschritten wird.",
+      "Über dem Bonuslevel nimmt es an der Aktie teil.",
+      "Schwelle berührt → normales Partizipations-Zertifikat, zahlt Aktienkurs.",
+      "Bonusrendite = (Bonuslevel − Briefkurs) ÷ Briefkurs.",
+      "Lohnt sich im Seitwärtsmarkt; Inhaber verzichtet auf die Dividende."
+     ],
+     "zuordnen": [
+      [
+       "Bonuslevel",
+       "Mindestauszahlung, wenn die Schwelle nie berührt wurde"
+      ],
+      [
+       "Sicherheitsschwelle",
+       "Barriere, deren Berührung den Bonus entfallen lässt"
+      ],
+      [
+       "Down-and-out-Put",
+       "Put, der beim Erreichen der Barriere wertlos wird"
+      ],
+      [
+       "Cap-Bonus-Zertifikat",
+       "Bonus-Zertifikat mit gedeckelter Auszahlung durch einen Short Call"
+      ]
+     ],
+     "luecken": [
+      "Bonusrendite = (Bonuslevel − {{Briefkurs|Brief}}) ÷ Briefkurs"
+     ]
+    },
+    {
+     "id": "fall-bonus",
+     "typ": "fall",
+     "titel": "Moodle: Bonus-Zertifikat RWE",
+     "folien": "Moodle-Aufgabe Bonus-Zertifikat",
+     "sachverhalt": "Bonus-Zertifikat auf RWE: Geld 76,94 €, Brief 76,99 €. Aktie 57,91 €, Bonuslevel 93 €, Sicherheitsschwelle 44 €, Fälligkeit 30.06.2010. Erwartete Dividende 3,58 € am 23.04.2010.",
+     "frage": "a) Bonusrendite? c) Wann lohnt es sich? d) Aktie am 30.06.2010 bei 65 € – Zertifikat oder Direktkauf besser?",
+     "loesung": [
+      [
+       "a)",
+       "(93 − 76,99) ÷ 76,99 = 20,79 % (Kauf zum Briefkurs)"
+      ],
+      [
+       "c)",
+       "Seitwärts bis leicht steigend/fallend, solange 44 € nie berührt wird; maximal sinnvoll bis 93 €."
+      ],
+      [
+       "d) Zertifikat",
+       "Schwelle nicht berührt → 93 € → 20,79 %"
+      ],
+      [
+       "d) Direktkauf",
+       "(65 − 57,91 + 3,58) ÷ 57,91 = 18,4 %"
+      ]
+     ],
+     "ergebnis": "Das Zertifikat ist mit 20,79 % besser als der Direktkauf mit 18,4 %.",
+     "merke": "Dividende beim Direktkauf nicht vergessen."
+    }
+   ]
+  },
+  {
+   "id": "knockout",
+   "ast": "3.1 Zertifikate",
+   "titel": "Wie funktionieren Hebel- und Knock-out-Zertifikate?",
+   "folien": "Skript S. 236–242",
+   "art": "rechnen",
+   "relevanz": "mittel",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist ein Knock-out-Zertifikat?",
+     "inhalt": "Ein **Knock-out-Zertifikat** (Turbo) ist ein **Hebelprodukt**. Der Emittent finanziert den **Basispreis zu 100 %**, der Anleger zahlt nur die Differenz zwischen Kurs und Basispreis. Die **Knock-out-Schwelle** entspricht dem Basispreis: Wird sie berührt, **verfällt** das Zertifikat fast wertlos (z. B. 0,001 €). Über das **Bezugsverhältnis** (z. B. 100:1) bezieht es sich nur auf einen Bruchteil des Basiswerts."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "Preis Bull",
+       ""
+      ],
+      " = (",
+      [
+       "Kurs Basiswert",
+       ""
+      ],
+      " − ",
+      [
+       "Basispreis",
+       ""
+      ],
+      ") · ",
+      [
+       "BV",
+       "Bezugsverhältnis"
+      ],
+      " + ",
+      [
+       "Aufgeld",
+       "z. B. Zinsen"
+      ]
+     ],
+     "inhalt": "Preis Bull = (Kurs Basiswert − Basispreis) · BV + Aufgeld"
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "Preis Bear",
+       ""
+      ],
+      " = (",
+      [
+       "Basispreis",
+       ""
+      ],
+      " − ",
+      [
+       "Kurs Basiswert",
+       ""
+      ],
+      ") · ",
+      [
+       "BV",
+       ""
+      ],
+      " + ",
+      [
+       "Aufgeld",
+       ""
+      ]
+     ],
+     "inhalt": "Preis Bear = (Basispreis − Kurs Basiswert) · BV + Aufgeld"
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "Hebel",
+       ""
+      ],
+      " = ",
+      [
+       "Kurs · BV",
+       ""
+      ],
+      " ÷ ",
+      [
+       "Preis des Zertifikats",
+       ""
+      ]
+     ],
+     "inhalt": "Hebel = Kurs · BV ÷ Preis des Zertifikats"
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Bull-Knock-out (S. 239)",
+     "gegeben": [
+      [
+       "Index 1.000 Punkte, Basispreis/Barriere 700",
+       ""
+      ],
+      [
+       "Bezugsverhältnis 100:1, Zins 4 % p.a.",
+       ""
+      ]
+     ],
+     "rechnung": [
+      "Index anteilig: 1.000 · 0,01 = 10 €",
+      "− Basispreis 7 € + Zinsen 700 · 4 % · 0,01 = 0,28 €",
+      "Preis = **3,28 €**",
+      "Hebel = 10 ÷ 3,28 = **3,05** (ohne Aufgeld 10 ÷ 3 = 3,33)"
+     ],
+     "fazit": "Steigt der Index um 30 %, gewinnt das Zertifikat rund 100 %."
+    },
+    {
+     "typ": "frage",
+     "titel": "Woraus besteht das Aufgeld?",
+     "inhalt": "Aus den **Finanzierungskosten** des Basispreises (beim Bull) und **Risikokosten** für Gap- und Liquiditätsrisiko. Das Aufgeld baut sich über die Laufzeit ab."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Bull = steigend, Bear = fallend",
+     "inhalt": "Bull setzt auf steigende, Bear auf fallende Kurse.",
+     "falsch": "Preis Bear = (Kurs − Basispreis) · BV",
+     "richtig": "Preis Bear = (Basispreis − Kurs) · BV"
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Knock-out: Emittent finanziert den Basispreis, Anleger zahlt nur die Differenz → Hebel. Barriere berührt = fast Totalverlust."
+    }
+   ],
+   "puzzle": [
+    "Preis = (Kurs − Basispreis) · BV",
+    "Hebel = Kurs · BV ÷ Preis",
+    "Barriere = Basispreis → Verfall"
+   ],
+   "karten": [
+    {
+     "id": "knockout-1",
+     "titel": "Knock-out-Zertifikate",
+     "frage": "Wie funktioniert ein Bull-Knock-out-Zertifikat, wie berechnest du Preis und Hebel?",
+     "kernpunkte": [
+      "Emittent finanziert den Basispreis zu 100 %.",
+      "Preis Bull = (Kurs − Basispreis) · Bezugsverhältnis + Aufgeld.",
+      "Hebel = Kurs · Bezugsverhältnis ÷ Zertifikatspreis.",
+      "Knock-out-Schwelle = Basispreis; Berührung → Verfall.",
+      "Aufgeld: Finanzierungs- und Risikokosten."
+     ],
+     "zuordnen": [
+      [
+       "Bezugsverhältnis",
+       "Auf welchen Bruchteil des Basiswerts sich das Zertifikat bezieht"
+      ],
+      [
+       "Knock-out-Schwelle",
+       "Barriere, bei deren Berührung das Zertifikat verfällt"
+      ],
+      [
+       "Bull",
+       "Setzt auf steigende Kurse"
+      ],
+      [
+       "Bear",
+       "Setzt auf fallende Kurse"
+      ]
+     ],
+     "luecken": [
+      "Hebel = Kurs · Bezugsverhältnis ÷ {{Preis|Zertifikatspreis}}"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indexpolice",
+   "ast": "3.2 Indexpolicen & Bitcoin",
+   "titel": "Wie funktioniert eine Indexpolice?",
+   "folien": "Skript S. 244–258 · Moodle Indexpolice",
+   "art": "rechnen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist eine Indexpolice?",
+     "inhalt": "Eine **Indexpolice** ist eine Lebens- bzw. Rentenversicherung, die als **strukturiertes Produkt** funktioniert. Der Sparbeitrag fließt komplett ins **Sicherungsvermögen des Lebensversicherers**. Der Kunde entscheidet **jedes Jahr neu**: **sichere Verzinsung** oder **Indexpartizipation**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie wird die Indexpartizipation finanziert?",
+     "inhalt": "Statt die laufende Überschussbeteiligung gutzuschreiben, kauft der Versicherer damit **Optionen** auf den Index. Der Kunde **verzichtet auf die Gesamtverzinsung** und bekommt dafür die Chance auf die Indexrendite. Das Kapital selbst bleibt im Sicherungsvermögen."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist das Lock-in-Prinzip?",
+     "inhalt": "Einmal gutgeschriebene Erträge sind **dauerhaft gesichert**. Ein schlechtes Indexjahr bringt **0 %**, aber **keinen Verlust** der Vorjahresgewinne: Die Jahresrendite ist das **Maximum aus 0 % und der Indexrendite**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Welche Varianten der Indexpartizipation gibt es?",
+     "inhalt": "**Cap:** Monatsrenditen werden addiert; positive Monate höchstens bis zum Cap, negative Monate **voll**.\n**Indexquote:** positive Monate nur zu einem Anteil (z. B. 70 %), negative voll.\n**Partizipationsquote:** Anteil (z. B. 50 %) an der **Jahres**veränderung des Index.\n**Hybrid:** Kombinationen."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "Jahresrendite (Cap)",
+       ""
+      ],
+      " = max(0; ",
+      [
+       "Σ min(r_Monat; Cap)",
+       "negative Monate voll"
+      ],
+      ")"
+     ],
+     "inhalt": "Jahresrendite (Cap) = max(0; Σ min(r_Monat; Cap))"
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Moodle-Aufgabe Euro Stoxx 50 (Nov. 2018 – Nov. 2019)",
+     "gegeben": [
+      [
+       "12 Monatsrenditen von −6,66 % bis +5,89 %",
+       ""
+      ],
+      [
+       "Index 3.173,13 → 3.703,58 (+16,72 %)",
+       ""
+      ]
+     ],
+     "rechnung": [
+      "Cap 3,2 %: alle positiven Monate über 3,2 % auf 3,2 % kappen, negative voll → Summe **7,92 %**",
+      "Indexquote 70 %: positive Monate · 0,7, negative voll → **7,52 %**",
+      "Partizipationsquote 50 %: 16,72 % · 0,5 = **8,36 %**"
+     ],
+     "fazit": "Hier wäre die Partizipationsquote die beste Variante."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wovon hängt die Höhe des Caps ab?",
+     "inhalt": "Der monatliche Cap wird **jährlich neu** festgelegt. Er sinkt, wenn die **Überschussverzinsung** sinkt (weniger Geld für Optionen), wenn die **Volatilität** steigt (Optionen teurer), wenn die **Dividenden** steigen und laut Skript, wenn das **Marktzinsniveau** steigt."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Negative Monate werden nicht gekappt",
+     "inhalt": "Nur positive Monatsrenditen werden gedeckelt oder gekürzt.",
+     "falsch": "Mai −6,66 % · 70 % = −4,66 %",
+     "richtig": "Mai −6,66 % zählt voll mit −6,66 %"
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Indexpolice = Sicherungsvermögen + Optionen aus der Überschussbeteiligung. Jährliche Wahl sicher/Index. Lock-in: schlechtestes Jahr 0 %. Cap und Indexquote rechnen monatlich, Partizipationsquote jährlich."
+    }
+   ],
+   "puzzle": [
+    "Jährliche Wahl: sicher oder Index",
+    "Lock-in: min. 0 % je Jahr",
+    "Cap/Indexquote monatlich, Quote jährlich"
+   ],
+   "karten": [
+    {
+     "id": "indexpolice-1",
+     "titel": "Indexpolice",
+     "frage": "Wie funktioniert eine Indexpolice, wie wird sie finanziert und welche Varianten der Indexpartizipation gibt es?",
+     "kernpunkte": [
+      "Sparbeitrag fließt ins Sicherungsvermögen des Lebensversicherers.",
+      "Jährliche Wahl zwischen sicherer Verzinsung und Indexpartizipation.",
+      "Finanzierung der Indexbeteiligung über Verzicht auf die Gesamtverzinsung (Optionen).",
+      "Lock-in: Jahresrendite mindestens 0 %, Vorjahresgewinne bleiben.",
+      "Varianten: Cap, Indexquote, Partizipationsquote, Hybrid."
+     ],
+     "zuordnen": [
+      [
+       "Cap",
+       "Positive Monatsrenditen werden bis zu einer Obergrenze angerechnet"
+      ],
+      [
+       "Indexquote",
+       "Positive Monatsrenditen werden nur anteilig angerechnet"
+      ],
+      [
+       "Partizipationsquote",
+       "Anteil an der Jahresveränderung des Index"
+      ],
+      [
+       "Lock-in-Prinzip",
+       "Einmal erzielte Erträge bleiben dauerhaft gesichert"
+      ]
+     ],
+     "luecken": [
+      "Bei der Cap-Variante zählen negative Monatsrenditen {{voll}}."
+     ]
+    },
+    {
+     "id": "fall-indexpolice",
+     "typ": "fall",
+     "titel": "Moodle: Indexpolice Euro Stoxx 50",
+     "folien": "Moodle-Aufgabe Indexpolice",
+     "sachverhalt": "Monatsrenditen des Euro Stoxx 50 (Dez. bis Nov.): −5,41 %; 5,26 %; 4,39 %; 1,62 %; 4,86 %; −6,66 %; 5,89 %; −0,20 %; −1,16 %; 4,16 %; 0,98 %; 2,75 %. Index von 3.173,13 auf 3.703,58.",
+     "frage": "Jahresrendite bei a) Indexquote 70 %, b) Cap 3,2 %, c) Partizipationsquote 50 %?",
+     "loesung": [
+      [
+       "a) Indexquote",
+       "positive Monate · 0,7: 3,68 + 3,07 + 1,13 + 3,40 + 4,12 + 2,91 + 0,69 + 1,93 = 20,94 %; negative voll: −13,43 % → 7,51 % (exakt mit ungerundeten Monatswerten 7,52 %)"
+      ],
+      [
+       "b) Cap",
+       "positive Monate gekappt: 3,2 + 3,2 + 1,62 + 3,2 + 3,2 + 3,2 + 0,98 + 2,75 = 21,35 %; negative −13,43 % → 7,92 %"
+      ],
+      [
+       "c) Partizipation",
+       "3.703,58 ÷ 3.173,13 − 1 = 16,72 %; · 50 % = 8,36 %"
+      ]
+     ],
+     "ergebnis": "a) 7,52 % · b) 7,92 % · c) 8,36 %",
+     "merke": "Negative Monate immer voll abziehen, Ergebnis mindestens 0 %."
+    }
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "ast": "3.2 Indexpolicen & Bitcoin",
+   "titel": "Was ist Bitcoin – und wie funktioniert Mining?",
+   "folien": "Präsentation Bitcoin (Moodle)",
+   "art": "wissen",
+   "relevanz": "mittel",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist eine Kryptowährung?",
+     "inhalt": "Eine **Kryptowährung** (gr. kryptos = verborgen) existiert **nur digital** und ist kryptografisch gesichert. Anders als der Euro wird sie **nicht von einer Zentralbank**, sondern von den Teilnehmern selbst erzeugt und verwaltet. Die bekanntesten sind **Bitcoin (2008/2009)**, Ripple und Ethereum."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist Bitcoin?",
+     "inhalt": "**Bitcoin** wurde 2009 von „Satoshi Nakamoto“ gestartet. Es ist **vollständig dezentral** – ohne Staat, Bank oder Institution. Alle Transaktionen stehen in der **Blockchain**, einem öffentlichen Register, das alle Teilnehmer prüfen. Der Preis entsteht durch **Angebot und Nachfrage**; aufbewahrt werden Bitcoins in einer **Wallet**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie funktioniert Mining?",
+     "inhalt": "Beim **Mining** fassen Miner Transaktionen zu **Blöcken** zusammen, prüfen sie und lösen ein **kryptografisches Rätsel** durch Ausprobieren. Wer zuerst den passenden „Fingerabdruck“ findet, darf den Block anhängen und bekommt **neue Bitcoins** als Belohnung. Die Schwierigkeit wird so angepasst, dass etwa **alle 10 Minuten** ein Block entsteht. Das braucht viel Strom."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist das Halving?",
+     "inhalt": "Die Menge ist auf rund **21 Mio. Bitcoin** begrenzt. Alle **210.000 Blöcke** (etwa alle **4 Jahre**) halbiert sich die Belohnung je Block: 50 → 25 → 12,5 → 6,25 … So wird Bitcoin immer knapper."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Kein Zentralbankgeld",
+     "inhalt": "Bitcoin hat keinen Emittenten und keine Einlagensicherung.",
+     "falsch": "„Bitcoin wird wie der Euro von einer Zentralbank gesteuert.“",
+     "richtig": "„Bitcoin ist dezentral; der Wert entsteht nur aus Angebot und Nachfrage.“"
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Bitcoin = dezentrale Kryptowährung auf der Blockchain. Mining: Blöcke prüfen und Rätsel lösen (~10 Min.), Belohnung halbiert sich alle 210.000 Blöcke (~4 Jahre), max. ~21 Mio. BTC."
+    }
+   ],
+   "puzzle": [
+    "Dezentral, Blockchain",
+    "Mining ~ alle 10 Minuten",
+    "Halving alle ~4 Jahre, max. 21 Mio."
+   ],
+   "karten": [
+    {
+     "id": "bitcoin-1",
+     "titel": "Bitcoin und Mining",
+     "frage": "Was ist Bitcoin, wie funktioniert Mining und was bedeutet Halving?",
+     "kernpunkte": [
+      "Bitcoin ist eine dezentrale, rein digitale Kryptowährung ohne Zentralbank.",
+      "Alle Transaktionen werden in der Blockchain gespeichert und von den Teilnehmern geprüft.",
+      "Mining: Transaktionen in Blöcken prüfen und ein Rechenrätsel lösen, Belohnung in neuen Bitcoins.",
+      "Etwa alle 10 Minuten entsteht ein Block.",
+      "Halving: alle 210.000 Blöcke (~4 Jahre) halbiert sich die Belohnung; Obergrenze ~21 Mio. BTC."
+     ],
+     "zuordnen": [
+      [
+       "Blockchain",
+       "Öffentliches Register aller Transaktionen"
+      ],
+      [
+       "Mining",
+       "Erzeugen neuer Blöcke durch Rechenleistung gegen Belohnung"
+      ],
+      [
+       "Wallet",
+       "Digitale Brieftasche für Bitcoins"
+      ],
+      [
+       "Halving",
+       "Halbierung der Belohnung je Block etwa alle vier Jahre"
+      ]
+     ],
+     "luecken": [
+      "Ein Halving findet alle {{210.000|210000}} Blöcke statt."
      ]
     }
    ]
@@ -1756,6 +4396,1252 @@
     "min(50; 63) = 50",
     "(50 − 52,50) ÷ 52,50 = -4,76 %",
     "Aktie: (50 − 60) ÷ 60 = −16,67 % → Zertifikat verliert weniger"
+   ]
+  },
+  {
+   "id": "fp-ap",
+   "thema": "fonds-preis",
+   "titel": "Anteilspreis",
+   "text": "Ein Fonds hat Vermögen von 980 Mio. €, Bankguthaben 40 Mio. € und Verbindlichkeiten 20 Mio. €. Es sind 8 Mio. Anteile im Umlauf. Wie hoch ist der Rücknahmepreis?",
+   "antwort": 125,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "NIW = 980 + 40 − 20 = 1.000 Mio. €",
+    "1.000 ÷ 8 = 125 €"
+   ]
+  },
+  {
+   "id": "fp-ag",
+   "thema": "fonds-preis",
+   "titel": "Ausgabepreis",
+   "text": "Rücknahmepreis 126,33 €, Ausgabeaufschlag 5 %. Wie hoch ist der Ausgabepreis?",
+   "antwort": 132.65,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "126,33 · 1,05 = 132,65 €"
+   ]
+  },
+  {
+   "id": "fp-rp",
+   "thema": "fonds-preis",
+   "titel": "Rücknahmepreis aus Ausgabepreis",
+   "text": "Ausgabepreis 52,50 €, Ausgabeaufschlag 5 %. Wie hoch ist der Rücknahmepreis?",
+   "antwort": 50,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "52,50 ÷ 1,05 = 50,00 €",
+    "Nicht 52,50 · 0,95!"
+   ]
+  },
+  {
+   "id": "mo-coc",
+   "thema": "motive",
+   "titel": "Cost of Carry",
+   "text": "Kassapreis 2.000 €, Kredit 8 % p.a. für 180 Tage, Futter 500 €, Stall 400 €, Milchertrag 950 €. Cost of Carry?",
+   "antwort": 30,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "2.000 · 8 % · 180/360 = 80",
+    "80 + 500 + 400 − 950 = 30 €"
+   ]
+  },
+  {
+   "id": "mo-arb",
+   "thema": "motive",
+   "titel": "Arbitragegewinn",
+   "text": "Wie oben, Terminpreis 2.100 €. Arbitragegewinn je Kuh?",
+   "antwort": 70,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "2.100 − 2.000 − 30 = 70 €"
+   ]
+  },
+  {
+   "id": "mo-hedge",
+   "thema": "motive",
+   "titel": "Hedging mit Puts",
+   "text": "500 Aktien, Put mit Basispreis 125 € zu 6 € je Aktie. Mindestvermögen am Verfalltag nach Prämie?",
+   "antwort": 59500,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "500 · 125 = 62.500 €",
+    "− Prämie 500 · 6 = 3.000 €",
+    "= 59.500 €"
+   ]
+  },
+  {
+   "id": "mo-call",
+   "thema": "motive",
+   "titel": "Hebel mit Calls",
+   "text": "10.000 € Kapital, Call auf E.ON mit Basispreis 103 € kostet 5 €. Kurs steigt auf 130 €. Nettogewinn mit Calls?",
+   "antwort": 44000,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "10.000 ÷ 5 = 2.000 Calls",
+    "2.000 · (130 − 103) = 54.000 € brutto",
+    "− 10.000 € = 44.000 €"
+   ]
+  },
+  {
+   "id": "fra-az8",
+   "thema": "fra",
+   "titel": "Moodle: Ausgleichszahlung am Ende",
+   "text": "FRA 5 gegen 8, 5 Mio. €, Forward Rate 2,3 %, 90 Tage, 3-M-Euribor 2 %. Ausgleichszahlung am Ende der Referenzperiode?",
+   "antwort": 3750,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "(2,3 % − 2 %) · 90/360 · 5.000.000 = 3.750 €"
+   ]
+  },
+  {
+   "id": "fra-az5",
+   "thema": "fra",
+   "titel": "Moodle: Ausgleichszahlung abgezinst",
+   "text": "Wie oben. Ausgleichszahlung zu Beginn der Referenzperiode (abgezinst)?",
+   "antwort": 3731.34,
+   "toleranz": 0.02,
+   "einheit": "€",
+   "weg": [
+    "3.750 ÷ (1 + 0,02 · 90/360)",
+    "= 3.750 ÷ 1,005 = 3.731,34 €"
+   ]
+  },
+  {
+   "id": "fra-v",
+   "thema": "fra",
+   "titel": "FRA-Variante",
+   "text": "FRA 3 gegen 9, 10 Mio. €, Forward Rate 3 %, 180 Tage. Der 6-M-Euribor steht bei Start auf 3,5 %. Ausgleichszahlung am Ende der Referenzperiode an den Käufer?",
+   "antwort": 25000,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "(3,5 % − 3 %) · 180/360 · 10 Mio. = 25.000 €",
+    "RZ > FR → Käufer erhält"
+   ]
+  },
+  {
+   "id": "sw-ges",
+   "thema": "swap",
+   "titel": "Moodle: Gesamtvorteil Swap",
+   "text": "A: fest 11,75 %, variabel Libor + 1,0 %. B: fest 10,25 %, variabel Libor + 0,5 %. Gesamter Zinsvorteil in %?",
+   "antwort": 1,
+   "toleranz": 0.01,
+   "einheit": "%",
+   "weg": [
+    "Differenz fest: 11,75 − 10,25 = 1,5 %",
+    "Differenz variabel: 1,0 − 0,5 = 0,5 %",
+    "1,5 − 0,5 = 1 %"
+   ]
+  },
+  {
+   "id": "sw-a",
+   "thema": "swap",
+   "titel": "Moodle: Zinslast A",
+   "text": "Wie oben. A zahlt am Kapitalmarkt Libor + 1 %, im Swap 10,25 % an B und erhält Libor. Wie hoch ist A's Zinslast in %?",
+   "antwort": 11.25,
+   "toleranz": 0.01,
+   "einheit": "%",
+   "weg": [
+    "−(L + 1 %) − 10,25 % + L = −11,25 %",
+    "Ersparnis gegenüber 11,75 %: 0,5 %"
+   ]
+  },
+  {
+   "id": "sw-abs",
+   "thema": "swap",
+   "titel": "Moodle: Ersparnis in €",
+   "text": "Wie oben, Nominal 150 Mio. €. Jährliche Ersparnis je Unternehmen in €?",
+   "antwort": 750000,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "150 Mio. · 0,5 % = 750.000 €"
+   ]
+  },
+  {
+   "id": "sw-skript",
+   "thema": "swap",
+   "titel": "Skript: Vorteil aufteilen",
+   "text": "A: Anleihe 10 %, Floater Euribor + 1 %. B: Anleihe 8 %, Floater Euribor. Der Vorteil wird 40 : 60 (A : B) geteilt. Wie viel % spart A?",
+   "antwort": 0.4,
+   "toleranz": 0.01,
+   "einheit": "%",
+   "weg": [
+    "Differenz fest 2 %, variabel 1 % → Vorteil 1 %",
+    "A: 40 % · 1 % = 0,4 % → zahlt 9,6 % statt 10 %"
+   ]
+  },
+  {
+   "id": "fu-short",
+   "thema": "future",
+   "titel": "Short-Spekulation FDAX",
+   "text": "Verkauf eines DAX-Futures zu 6.649,50, Glattstellung zu 6.588. Gewinn (25 € je Punkt)?",
+   "antwort": 1537.5,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "(6.649,50 − 6.588) · 25 € · 1 = 1.537,50 €"
+   ]
+  },
+  {
+   "id": "fu-long",
+   "thema": "future",
+   "titel": "Long-Spekulation FDAX",
+   "text": "Kauf von 5 FDAX zu 6.730, Verkauf zu 6.772. Gewinn?",
+   "antwort": 5250,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "(6.772 − 6.730) · 25 · 5 = 5.250 €"
+   ]
+  },
+  {
+   "id": "fu-hebel",
+   "thema": "future",
+   "titel": "Hebel FDAX",
+   "text": "Wie oben, Initial Margin 10.250 € je Kontrakt. Hebel (2 Nachkommastellen)?",
+   "antwort": 16.41,
+   "toleranz": 0.05,
+   "einheit": "",
+   "weg": [
+    "DAX-Rendite = 6.772 ÷ 6.730 − 1 = 0,624 %",
+    "Future-Rendite = 5.250 ÷ 51.250 = 10,24 %",
+    "Hebel = 10,24 ÷ 0,624 = 16,41"
+   ]
+  },
+  {
+   "id": "fu-hr",
+   "thema": "future",
+   "titel": "Hedge Ratio",
+   "text": "Portfolio 1 Mio. €, Euro-Stoxx-50-Future bei 4.450 Punkten, 10 € je Punkt. Hedge Ratio (2 Nachkommastellen)?",
+   "antwort": 22.47,
+   "toleranz": 0.02,
+   "einheit": "Kontrakte",
+   "weg": [
+    "1.000.000 ÷ (4.450 · 10) = 22,47"
+   ]
+  },
+  {
+   "id": "bf-u1",
+   "thema": "bund-future",
+   "titel": "Moodle: Umrechnungskurs Anleihe 1",
+   "text": "Bund-Future 161,17, Konvertierungsfaktor 0,594455. Umrechnungskurs?",
+   "antwort": 95.81,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "161,17 · 0,594455 = 95,81"
+   ]
+  },
+  {
+   "id": "bf-d1",
+   "thema": "bund-future",
+   "titel": "Moodle: Differenz Anleihe 1",
+   "text": "Wie oben, Kurs der Anleihe 95,97. Differenz Umrechnungskurs − Kurs?",
+   "antwort": -0.16,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "95,81 − 95,97 = −0,16 → kleinster Verlust → CTD"
+   ]
+  },
+  {
+   "id": "bf-d2",
+   "thema": "bund-future",
+   "titel": "Moodle: Differenz Anleihe 2",
+   "text": "Bund-Future 161,17, KF 0,594839, Kurs 97,41. Differenz Umrechnungskurs − Kurs?",
+   "antwort": -1.54,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "161,17 · 0,594839 = 95,87",
+    "95,87 − 97,41 = −1,54"
+   ]
+  },
+  {
+   "id": "op-be",
+   "thema": "optionen",
+   "titel": "Break-even Long Call",
+   "text": "Call mit Basispreis 47 €, Prämie 2,53 €. Break-even-Kurs?",
+   "antwort": 49.53,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "X + C = 47 + 2,53 = 49,53 €"
+   ]
+  },
+  {
+   "id": "op-lc",
+   "thema": "optionen",
+   "titel": "Gewinn Long Call",
+   "text": "Wie oben, 1 Kontrakt = 100 Aktien, Kurs am Verfalltag 56 €. Gesamtgewinn?",
+   "antwort": 647,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "(56 − 47) · 100 = 900 €",
+    "− Prämie 253 € = 647 €"
+   ]
+  },
+  {
+   "id": "op-lp",
+   "thema": "optionen",
+   "titel": "Gewinn Long Put",
+   "text": "Put mit Basispreis 47 €, Prämie 1,72 €, 100 Aktien, Kurs am Verfalltag 40 €. Gesamtgewinn?",
+   "antwort": 528,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "(47 − 40) · 100 = 700 €",
+    "− 172 € = 528 €"
+   ]
+  },
+  {
+   "id": "op-sp",
+   "thema": "optionen",
+   "titel": "Short Put",
+   "text": "Wie oben, aber du bist Stillhalter (Short Put). Ergebnis bei Kurs 40 €?",
+   "antwort": -528,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "Prämie +172 €",
+    "Lieferpflicht: −(47 − 40) · 100 = −700 €",
+    "= −528 € (Spiegelbild des Long Put)"
+   ]
+  },
+  {
+   "id": "tk-cg",
+   "thema": "optionen-tk",
+   "titel": "Moodle: Call Gewinnschwelle",
+   "text": "Long Call X = 600 €, C = 45 €. Kosten: Option 0,64 € + 0,5 % des Optionspreises, Ausübung 0,34 € + 0,5 % des Basispreises, Aktienverkauf 1,1 %. Ab welchem Kurs Gewinn?",
+   "antwort": 656.43,
+   "toleranz": 0.02,
+   "einheit": "€",
+   "weg": [
+    "TK_C = 0,865; TK_A = 3,34",
+    "S_T > (600 + 45 + 0,865 + 3,34) ÷ 0,989 = 656,43 €"
+   ]
+  },
+  {
+   "id": "tk-ca",
+   "thema": "optionen-tk",
+   "titel": "Moodle: Call Ausübungsschwelle",
+   "text": "Wie oben. Ab welchem Kurs übt der Inhaber zur Verlustminimierung aus?",
+   "antwort": 610.05,
+   "toleranz": 0.02,
+   "einheit": "€",
+   "weg": [
+    "S_T > (600 + 3,34) ÷ 0,989 = 610,05 €"
+   ]
+  },
+  {
+   "id": "tk-pg",
+   "thema": "optionen-tk",
+   "titel": "Moodle: Put Gewinnschwelle",
+   "text": "Long Put X = 650 €, P = 28 €. Gleiche Kosten, Aktie muss gekauft werden (1,1 %). Unter welchem Kurs Gewinn?",
+   "antwort": 610.91,
+   "toleranz": 0.02,
+   "einheit": "€",
+   "weg": [
+    "TK_P = 0,78; TK_A = 3,59",
+    "S_T < (650 − 28 − 3,59 − 0,78) ÷ 1,011 = 610,91 €"
+   ]
+  },
+  {
+   "id": "tk-pa",
+   "thema": "optionen-tk",
+   "titel": "Moodle: Put Ausübungsschwelle",
+   "text": "Wie oben. Bis zu welchem Kurs übt der Inhaber noch aus?",
+   "antwort": 639.38,
+   "toleranz": 0.02,
+   "einheit": "€",
+   "weg": [
+    "S_T < (650 − 3,59) ÷ 1,011 = 639,38 €"
+   ]
+  },
+  {
+   "id": "tk-cv",
+   "thema": "optionen-tk",
+   "titel": "Moodle: maximaler Verlust Call",
+   "text": "Wie oben beim Call (C = 45 €, TK_C = 0,865 €). Maximaler Verlust (negativ)?",
+   "antwort": -45.87,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "Verfallen lassen: −(45 + 0,865) = −45,87 €"
+   ]
+  },
+  {
+   "id": "ga-z",
+   "thema": "zertifikate",
+   "titel": "Garantie-Zertifikat",
+   "text": "Ausgabepreis 100 €, Garantie 100 %, Partizipation 80 %. Index steigt von 4.000 auf 5.000. Rückzahlung?",
+   "antwort": 120,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "Indexanstieg 25 %",
+    "25 % · 80 % = 20 % → 120 €"
+   ]
+  },
+  {
+   "id": "ko-p",
+   "thema": "knockout",
+   "titel": "Preis Bull-Knock-out",
+   "text": "Index 1.000, Basispreis 700, Bezugsverhältnis 100:1, Zinsen 4 % p.a. (1 Jahr). Preis des Zertifikats?",
+   "antwort": 3.28,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "(1.000 − 700) · 0,01 = 3,00 €",
+    "+ 700 · 4 % · 0,01 = 0,28 €",
+    "= 3,28 €"
+   ]
+  },
+  {
+   "id": "ko-h",
+   "thema": "knockout",
+   "titel": "Hebel Bull-Knock-out",
+   "text": "Wie oben. Hebel (2 Nachkommastellen)?",
+   "antwort": 3.05,
+   "toleranz": 0.01,
+   "einheit": "",
+   "weg": [
+    "1.000 · 0,01 ÷ 3,28 = 3,05"
+   ]
+  },
+  {
+   "id": "ip-cap",
+   "thema": "indexpolice",
+   "titel": "Moodle: Cap 3,2 %",
+   "text": "Monatsrenditen: −5,41; 5,26; 4,39; 1,62; 4,86; −6,66; 5,89; −0,20; −1,16; 4,16; 0,98; 2,75 (%). Jahresrendite bei Cap 3,2 % (2 Nachkommastellen)?",
+   "antwort": 7.92,
+   "toleranz": 0.02,
+   "einheit": "%",
+   "weg": [
+    "Positive gekappt: 3,2+3,2+1,62+3,2+3,2+3,2+0,98+2,75 = 21,35",
+    "Negative voll: −13,43",
+    "21,35 − 13,43 = 7,92 %"
+   ]
+  },
+  {
+   "id": "ip-iq",
+   "thema": "indexpolice",
+   "titel": "Moodle: Indexquote 70 %",
+   "text": "Gleiche Monatsrenditen. Jahresrendite bei Indexquote 70 % (2 Nachkommastellen)?",
+   "antwort": 7.52,
+   "toleranz": 0.03,
+   "einheit": "%",
+   "weg": [
+    "Summe positive 29,91 · 0,7 = 20,94",
+    "Negative voll −13,43",
+    "= 7,52 % (exakt mit ungerundeten Monatsrenditen)"
+   ]
+  },
+  {
+   "id": "ip-pq",
+   "thema": "indexpolice",
+   "titel": "Moodle: Partizipationsquote 50 %",
+   "text": "Index von 3.173,13 auf 3.703,58. Jahresrendite bei Partizipationsquote 50 % (2 Nachkommastellen)?",
+   "antwort": 8.36,
+   "toleranz": 0.02,
+   "einheit": "%",
+   "weg": [
+    "3.703,58 ÷ 3.173,13 − 1 = 16,72 %",
+    "· 50 % = 8,36 %"
+   ]
+  },
+  {
+   "id": "ip-neg",
+   "thema": "indexpolice",
+   "titel": "Lock-in bei schlechtem Jahr",
+   "text": "Cap 3 %. Monatsrenditen: 6 × +4 % und 6 × −3 %. Gutgeschriebene Jahresrendite?",
+   "antwort": 0,
+   "toleranz": 0.01,
+   "einheit": "%",
+   "weg": [
+    "Positive: 6 · 3 % = 18 %",
+    "Negative: 6 · −3 % = −18 %",
+    "max(0; 0 %) = 0 %"
+   ]
+  },
+  {
+   "id": "m-kgv-mk",
+   "thema": "kgv",
+   "titel": "Moodle 1: Marktkapitalisierung",
+   "text": "Ein Unternehmen hat 200 Mio. Aktien ausgegeben, Kurs 49,50 €. Wie hoch ist die Marktkapitalisierung in Mrd. €?",
+   "antwort": 9.9,
+   "toleranz": 0.01,
+   "einheit": "Mrd. €",
+   "weg": [
+    "200 Mio. · 49,50 € = 9.900 Mio. € = 9,9 Mrd. €"
+   ]
+  },
+  {
+   "id": "m-kgv",
+   "thema": "kgv",
+   "titel": "Moodle 1: KGV",
+   "text": "Wie oben (200 Mio. Aktien, Kurs 49,50 €). Für nächstes Jahr wird ein Gewinn von 1,2 Mrd. € geschätzt. Wie hoch ist das KGV?",
+   "antwort": 8.25,
+   "toleranz": 0.01,
+   "einheit": "",
+   "weg": [
+    "Marktkapitalisierung = 9,9 Mrd. €",
+    "KGV = 9,9 ÷ 1,2 = 8,25"
+   ]
+  },
+  {
+   "id": "m-capm-mp",
+   "thema": "capm",
+   "titel": "Moodle 2a: Marktrisikoprämie",
+   "text": "CAPM: Aktie A hat 15 % erwartete Rendite bei Beta 0,5, Aktie B 25 % bei Beta 1,5. Wie hoch ist die Marktrisikoprämie (Steigung der Wertpapiermarktlinie) in %?",
+   "antwort": 10,
+   "toleranz": 0.01,
+   "einheit": "%",
+   "weg": [
+    "(25 % − 15 %) ÷ (1,5 − 0,5) = 10 %",
+    "SML: E(r) = 10 % + 10 % · β"
+   ]
+  },
+  {
+   "id": "m-capm-rf",
+   "thema": "capm",
+   "titel": "Moodle 2a: risikoloser Zins",
+   "text": "Wie oben (A: 15 %, β 0,5; B: 25 %, β 1,5). Wie hoch ist der risikolose Zins r_f in %?",
+   "antwort": 10,
+   "toleranz": 0.01,
+   "einheit": "%",
+   "weg": [
+    "15 % = r_f + 0,5 · 10 %",
+    "r_f = 15 % − 5 % = 10 %"
+   ]
+  },
+  {
+   "id": "m-capm-m",
+   "thema": "capm",
+   "titel": "Moodle 2b: Rendite Marktportfolio",
+   "text": "Wie oben, SML E(r) = 10 % + 10 % · β. Rendite des Marktportfolios in %?",
+   "antwort": 20,
+   "toleranz": 0.01,
+   "einheit": "%",
+   "weg": [
+    "Marktportfolio hat β = 1",
+    "E(r_M) = 10 % + 10 % · 1 = 20 %"
+   ]
+  },
+  {
+   "id": "m-capm-3",
+   "thema": "capm",
+   "titel": "Moodle 2c: Beta 3",
+   "text": "Wie oben. Erwartete Rendite einer Aktie mit β = 3 in %?",
+   "antwort": 40,
+   "toleranz": 0.01,
+   "einheit": "%",
+   "weg": [
+    "E(r) = 10 % + 10 % · 3 = 40 %"
+   ]
+  },
+  {
+   "id": "m-capm-d",
+   "thema": "capm",
+   "titel": "Moodle 2d: Aktie beurteilen",
+   "text": "Wie oben. Eine Aktie hat β = 1,2 und eine erwartete Rendite von 15 %. Um wie viele Prozentpunkte liegt sie unter der CAPM-Rendite (als negative Zahl)?",
+   "antwort": -7,
+   "toleranz": 0.01,
+   "einheit": "%-Punkte",
+   "weg": [
+    "CAPM: 10 % + 10 % · 1,2 = 22 %",
+    "15 % − 22 % = −7 %-Punkte",
+    "Erwartet 15 % < gefordert 22 % → überbewertet, verkaufen"
+   ]
+  },
+  {
+   "id": "m-dcf",
+   "thema": "dcf",
+   "titel": "Moodle 3a: Unternehmenswert",
+   "text": "Freie Cashflows: 100, 120, 140, 160 Mio. € in Jahr 1–4, ab Jahr 4 Wachstum 2 %, Diskontrate 9 %. Unternehmenswert in Mio. € (wie in der Musterlösung: Endwert = 160 ÷ (0,09 − 0,02))?",
+   "antwort": 2033.46,
+   "toleranz": 0.5,
+   "einheit": "Mio. €",
+   "weg": [
+    "Endwert in t = 4: 160 ÷ 0,07 = 2.285,71",
+    "100/1,09 + 120/1,09² + 140/1,09³ + (160 + 2.285,71)/1,09⁴",
+    "= 2.033,46 Mio. €"
+   ]
+  },
+  {
+   "id": "m-dcf-8",
+   "thema": "dcf",
+   "titel": "Moodle 3b: Diskontrate 8 %",
+   "text": "Wie oben, aber Diskontrate 8 %. Unternehmenswert in Mio. €?",
+   "antwort": 2384.29,
+   "toleranz": 0.5,
+   "einheit": "Mio. €",
+   "weg": [
+    "Endwert = 160 ÷ 0,06 = 2.666,67",
+    "100/1,08 + 120/1,08² + 140/1,08³ + (160 + 2.666,67)/1,08⁴ = 2.384,29",
+    "+17,3 % gegenüber 9 %"
+   ]
+  },
+  {
+   "id": "m-dcf-10",
+   "thema": "dcf",
+   "titel": "Moodle 3b: Diskontrate 10 %",
+   "text": "Wie oben, aber Diskontrate 10 %. Unternehmenswert in Mio. €?",
+   "antwort": 1770.58,
+   "toleranz": 0.5,
+   "einheit": "Mio. €",
+   "weg": [
+    "Endwert = 160 ÷ 0,08 = 2.000",
+    "100/1,1 + 120/1,1² + 140/1,1³ + 2.160/1,1⁴ = 1.770,58",
+    "−12,9 % gegenüber 9 % → sehr empfindlich"
+   ]
+  },
+  {
+   "id": "m-idx-p",
+   "thema": "index",
+   "titel": "Moodle 4a: preisgewichteter Index",
+   "text": "Kurse t0 → t1: A 100 → 90, B 50 → 60, C 20 → 25, D 30 → 40. Rendite eines preisgewichteten Index in %?",
+   "antwort": 7.5,
+   "toleranz": 0.01,
+   "einheit": "%",
+   "weg": [
+    "Summe t0 = 200, Summe t1 = 215",
+    "215 ÷ 200 − 1 = 7,5 %"
+   ]
+  },
+  {
+   "id": "m-idx-k",
+   "thema": "index",
+   "titel": "Moodle 4b: kapitalisierungsgewichteter Index",
+   "text": "Wie oben, Aktienanzahl A 2.000, B 1.000, C 5.000, D 4.000. Rendite eines kapitalisierungsgewichteten Index in % (2 Nachkommastellen)?",
+   "antwort": 11.7,
+   "toleranz": 0.02,
+   "einheit": "%",
+   "weg": [
+    "t0: 200.000 + 50.000 + 100.000 + 120.000 = 470.000",
+    "t1: 180.000 + 60.000 + 125.000 + 160.000 = 525.000",
+    "525.000 ÷ 470.000 − 1 = 11,70 %"
+   ]
+  },
+  {
+   "id": "m-anl-sz",
+   "thema": "stueckzinsen",
+   "titel": "Moodle Anleihe 1: Stückzinsen",
+   "text": "Kauf am 1. April 00: 6,25 %-Bundesanleihe, Zinstermin 1. Juni, Fälligkeit 06, Nennwert 100 €, Marktrendite 5,8 %. Wie hoch sind die Stückzinsen (Musterlösung: 30/360)?",
+   "antwort": 5.21,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "Letzter Kupon am 1. Juni 99 → 10 Monate aufgelaufen",
+    "5/6 · 6,25 € = 5,21 €"
+   ]
+  },
+  {
+   "id": "m-anl-dp",
+   "thema": "stueckzinsen",
+   "titel": "Moodle Anleihe 1: Dirty Price",
+   "text": "Wie oben. Bis zum nächsten Kupon sind es 2 Monate (1/6 Jahr), danach noch 7 Kupons (Juni 00 bis Juni 06). Wie hoch ist der Dirty Price?",
+   "antwort": 107.46,
+   "toleranz": 0.03,
+   "einheit": "€",
+   "weg": [
+    "Wert am 1. Juni 99 (= 7 Zahlungen ab Juni 00, eine Periode vorher): 6,25 · (1,058⁷ − 1)/(0,058 · 1,058⁷) + 100/1,058⁷ = 102,53",
+    "Aufzinsen um 5/6 Jahr: 102,53 · 1,058^(5/6) = 107,46"
+   ]
+  },
+  {
+   "id": "m-anl-cp",
+   "thema": "stueckzinsen",
+   "titel": "Moodle Anleihe 1: Clean Price",
+   "text": "Wie oben. Clean Price der Anleihe?",
+   "antwort": 102.25,
+   "toleranz": 0.03,
+   "einheit": "€",
+   "weg": [
+    "Clean Price = Dirty Price − Stückzinsen",
+    "107,46 − 5,21 = 102,25 €"
+   ]
+  },
+  {
+   "id": "m-anl-pv",
+   "thema": "kurs",
+   "titel": "Moodle Anleihe 2: Kurs mit NBW",
+   "text": "6 %-Anleihe, Restlaufzeit genau 7 Jahre, Marktzins 4,5 %. Kurs mit NBW() in Excel?",
+   "antwort": 108.84,
+   "toleranz": 0.02,
+   "einheit": "€",
+   "weg": [
+    "=NBW(4,5 %; 6; 6; 6; 6; 6; 6; 106)",
+    "= 108,84 €"
+   ]
+  },
+  {
+   "id": "m-anl-ikv",
+   "thema": "rendite",
+   "titel": "Moodle Anleihe 3: Rendite mit IKV",
+   "text": "5 %-Anleihe, Restlaufzeit genau 3 Jahre, Kurs 96,50 €. Rendite mit IKV() in % (2 Nachkommastellen)?",
+   "antwort": 6.32,
+   "toleranz": 0.02,
+   "einheit": "%",
+   "weg": [
+    "Zahlungsreihe: −96,50; 5; 5; 105",
+    "=IKV(…) = 6,32 %"
+   ]
+  },
+  {
+   "id": "m-dc-d",
+   "thema": "discount",
+   "titel": "Moodle: Discount absolut",
+   "text": "Discount-Zertifikat auf RWE: Brief 50,16 €, Aktie 57,79 €, Cap 60 €. Discount in €?",
+   "antwort": 7.63,
+   "toleranz": 0.01,
+   "einheit": "€",
+   "weg": [
+    "57,79 − 50,16 = 7,63 € (Kauf zum Briefkurs)"
+   ]
+  },
+  {
+   "id": "m-dc-dp",
+   "thema": "discount",
+   "titel": "Moodle: Discount in %",
+   "text": "Wie oben. Discount in % des Aktienkurses (1 Nachkommastelle)?",
+   "antwort": 13.2,
+   "toleranz": 0.05,
+   "einheit": "%",
+   "weg": [
+    "7,63 ÷ 57,79 = 13,2 %"
+   ]
+  },
+  {
+   "id": "m-dc-max",
+   "thema": "discount",
+   "titel": "Moodle: Maximalrendite",
+   "text": "Wie oben. Maximale Rendite in % (1 Nachkommastelle)?",
+   "antwort": 19.6,
+   "toleranz": 0.05,
+   "einheit": "%",
+   "weg": [
+    "Max. Ertrag = 60 − 50,16 = 9,84 €",
+    "9,84 ÷ 50,16 = 19,6 %"
+   ]
+  },
+  {
+   "id": "m-dc-dir",
+   "thema": "discount",
+   "titel": "Moodle: Direktkauf bei 66 €",
+   "text": "Wie oben, Aktie am Fälligkeitstag 66 €. Rendite des Direktkaufs in % (1 Nachkommastelle)?",
+   "antwort": 14.2,
+   "toleranz": 0.05,
+   "einheit": "%",
+   "weg": [
+    "(66 − 57,79) ÷ 57,79 = 14,2 %",
+    "Zertifikat: 19,6 % (Cap erreicht) → Zertifikat besser"
+   ]
+  },
+  {
+   "id": "m-dc-ind",
+   "thema": "discount",
+   "titel": "Moodle: Indifferenzkurs",
+   "text": "Wie oben. Ab welchem Aktienkurs ist der Direktkauf genauso gut wie das Zertifikat?",
+   "antwort": 69.13,
+   "toleranz": 0.03,
+   "einheit": "€",
+   "weg": [
+    "Direktrendite = Maximalrendite 19,62 %",
+    "57,79 · 1,1962 = 69,13 €"
+   ]
+  },
+  {
+   "id": "m-bo-r",
+   "thema": "bonus",
+   "titel": "Moodle: Bonusrendite",
+   "text": "Bonus-Zertifikat RWE: Brief 76,99 €, Bonuslevel 93 €, Schwelle 44 €. Bonusrendite in %?",
+   "antwort": 20.79,
+   "toleranz": 0.02,
+   "einheit": "%",
+   "weg": [
+    "(93 − 76,99) ÷ 76,99 = 20,79 %"
+   ]
+  },
+  {
+   "id": "m-bo-dir",
+   "thema": "bonus",
+   "titel": "Moodle: Direktkauf mit Dividende",
+   "text": "Aktie gekauft zu 57,91 €, Dividende 3,58 €, Kurs am Ende 65 €. Rendite in % (1 Nachkommastelle)?",
+   "antwort": 18.4,
+   "toleranz": 0.05,
+   "einheit": "%",
+   "weg": [
+    "(65 − 57,91 + 3,58) ÷ 57,91 = 18,4 %"
+   ]
+  },
+  {
+   "id": "sc-idx1",
+   "thema": "index",
+   "titel": "Preisgewichteter Index",
+   "text": "Welche Aussage zu Aktienindizes ist richtig?",
+   "optionen": [
+    "Beim DAX handelt es sich um einen preisgewichteten Index.",
+    "Der Dow Jones Industrial Average ist ein preisgewichteter Index.",
+    "Beim Performance-Index werden Dividenden nicht reinvestiert.",
+    "Beim kapitalisierungsgewichteten Index hat jede Aktie das gleiche Gewicht."
+   ],
+   "richtig": 1,
+   "weg": [
+    "Der Dow Jones ist preisgewichtet: teure Aktien haben mehr Gewicht.",
+    "Der DAX ist kapitalisierungsgewichtet (Streubesitz).",
+    "Beim Performance-Index werden Dividenden reinvestiert – beim Kursindex nicht."
+   ]
+  },
+  {
+   "id": "sc-idx2",
+   "thema": "index",
+   "titel": "Indexgewichtung",
+   "text": "Was gilt für einen preisgewichteten Aktienindex?",
+   "optionen": [
+    "Von jeder Aktie wird genau ein Stück in den Index aufgenommen.",
+    "Jede Aktie wird nach ihrer Marktkapitalisierung gewichtet.",
+    "Dividenden werden automatisch reinvestiert.",
+    "Er umfasst immer mehr als 2.750 Aktien."
+   ],
+   "richtig": 0,
+   "weg": [
+    "Preisgewichtet = je eine Aktie, Gewicht hängt nur vom Kurs ab.",
+    "Nach Marktkapitalisierung gewichtet ist der kapitalisierungsgewichtete Index (z. B. DAX)."
+   ]
+  },
+  {
+   "id": "sc-fonds",
+   "thema": "fonds",
+   "titel": "Sondervermögen",
+   "text": "Was passiert mit dem Fondsvermögen, wenn die Kapitalanlagegesellschaft insolvent wird?",
+   "optionen": [
+    "Es fällt in die Insolvenzmasse der KAG.",
+    "Es ist als Sondervermögen geschützt, die Anleger erleiden keinen Vermögensschaden.",
+    "Die Einlagensicherung zahlt bis 100.000 € je Anleger.",
+    "Die Anleger erhalten nur den Ausgabeaufschlag zurück."
+   ],
+   "richtig": 1,
+   "weg": [
+    "Fondsvermögen ist Sondervermögen, getrennt vom KAG-Vermögen und bei der Depotbank verwahrt."
+   ]
+  },
+  {
+   "id": "sc-5-10-40",
+   "thema": "fonds",
+   "titel": "5/10/40-Regel",
+   "text": "Wie viele Wertpapiere muss ein Fonds nach der 5/10/40-Regel mindestens halten?",
+   "optionen": [
+    "10",
+    "16",
+    "20",
+    "40"
+   ],
+   "richtig": 1,
+   "weg": [
+    "4 Werte zu je 10 % (= 40 %) + 12 Werte zu je 5 % (= 60 %) = 16 Wertpapiere."
+   ]
+  },
+  {
+   "id": "sc-etc",
+   "thema": "etf",
+   "titel": "ETF vs. ETC",
+   "text": "Welche Aussage zum ETC (Exchange Traded Commodity) ist richtig?",
+   "optionen": [
+    "Ein ETC ist wie ein ETF ein insolvenzgeschütztes Sondervermögen.",
+    "Ein ETC ist eine Schuldverschreibung, der Anleger trägt ein Emittentenrisiko.",
+    "Ein ETC darf nur Aktien enthalten.",
+    "Ein ETC wird ausschließlich außerbörslich gehandelt."
+   ],
+   "richtig": 1,
+   "weg": [
+    "ETC = Schuldverschreibung des Anbieters → Emittentenrisiko, Besicherung soll es mindern."
+   ]
+  },
+  {
+   "id": "sc-unbed",
+   "thema": "derivate",
+   "titel": "Bedingte Termingeschäfte",
+   "text": "Welches Derivat ist ein bedingtes Termingeschäft?",
+   "optionen": [
+    "Forward",
+    "Swap",
+    "Future",
+    "Option"
+   ],
+   "richtig": 3,
+   "weg": [
+    "Nur bei der Option hat der Käufer ein Wahlrecht.",
+    "Forwards, Swaps und Futures verpflichten beide Seiten."
+   ]
+  },
+  {
+   "id": "sc-otc",
+   "thema": "derivate",
+   "titel": "OTC oder Börse",
+   "text": "Welches Paar wird typischerweise außerbörslich (OTC) gehandelt?",
+   "optionen": [
+    "Futures und Optionen",
+    "Forwards und Swaps",
+    "Futures und Swaps",
+    "Optionen und Futures"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Forwards und Swaps sind individuell gestaltet und nicht standardisiert → OTC.",
+    "Futures sind standardisiert und börsengehandelt."
+   ]
+  },
+  {
+   "id": "sc-arb",
+   "thema": "motive",
+   "titel": "Arbitrage",
+   "text": "Was beschreibt Arbitrage?",
+   "optionen": [
+    "Absicherung einer bestehenden Aktienposition mit einem Put.",
+    "Gewinn mit Hebel durch Kauf von Calls.",
+    "Sicherer Gewinn aus Preisunterschieden zwischen Kassa- und Terminmarkt ohne Eigenkapital.",
+    "Verkauf auf Termin in Erwartung fallender Kurse."
+   ],
+   "richtig": 2,
+   "weg": [
+    "Arbitrage = Free Lunch unter Beachtung der Cost of Carry.",
+    "A = Hedging, B = Spekulation, D = Short Selling."
+   ]
+  },
+  {
+   "id": "sc-fra",
+   "thema": "fra",
+   "titel": "FRA-Position",
+   "text": "Ein Unternehmen will in 5 Monaten Geld für 3 Monate anlegen und sich heute den Zins sichern. Welche Position nimmt es beim FRA ein?",
+   "optionen": [
+    "Käufer (Long), weil es steigende Zinsen fürchtet.",
+    "Verkäufer (Short), weil es fallende Zinsen fürchtet.",
+    "Payer, weil es den Festzins zahlt.",
+    "Es braucht kein FRA, sondern einen Future."
+   ],
+   "richtig": 1,
+   "weg": [
+    "Anleger fürchten fallende Zinsen → Verkäufer des FRA.",
+    "Liegt der Referenzzins unter der Forward Rate, erhält der Verkäufer die Ausgleichszahlung."
+   ]
+  },
+  {
+   "id": "sc-fra2",
+   "thema": "fra",
+   "titel": "FRA-Bezeichnung",
+   "text": "Was bedeutet ein FRA „6 gegen 18“?",
+   "optionen": [
+    "6 Monate Referenzperiode, 18 Monate Vorlauf",
+    "6 Monate Vorlauf, 18 Monate Gesamtlaufzeit, also 12 Monate Referenzperiode",
+    "6 % gegen 18 % Zins",
+    "6 Monate Vorlauf, 18 Monate Referenzperiode"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Erste Zahl = Vorlauf, zweite Zahl = Gesamtlaufzeit; Differenz = Referenzperiode."
+   ]
+  },
+  {
+   "id": "sc-swap",
+   "thema": "swap",
+   "titel": "Payer-Swap",
+   "text": "Wer ist beim Zinsswap der Payer?",
+   "optionen": [
+    "Die Partei, die den variablen Zins zahlt.",
+    "Die Partei, die den Festzins zahlt und den variablen Zins erhält.",
+    "Die Bank, die den Swap vermittelt.",
+    "Die Partei, die das Nominalkapital zahlt."
+   ],
+   "richtig": 1,
+   "weg": [
+    "Payer = Swapkäufer = zahlt fest, erhält variabel.",
+    "Receiver = Swapverkäufer = zahlt variabel, erhält fest.",
+    "Das Nominalkapital wird beim Zinsswap nicht getauscht."
+   ]
+  },
+  {
+   "id": "sc-margin",
+   "thema": "future",
+   "titel": "Margin Call",
+   "text": "Wann kommt es beim Future zu einem Margin Call?",
+   "optionen": [
+    "Bei Abschluss des Kontrakts.",
+    "Wenn das Margin-Konto die Maintenance Margin unterschreitet.",
+    "Am dritten Freitag jedes Quartalsmonats.",
+    "Wenn der Future im Gewinn ist."
+   ],
+   "richtig": 1,
+   "weg": [
+    "Maintenance Margin = Untergrenze; darunter besteht Nachschusspflicht.",
+    "Initial Margin = Ersteinschuss bei Abschluss."
+   ]
+  },
+  {
+   "id": "sc-bund",
+   "thema": "bund-future",
+   "titel": "Bund-Future bei steigenden Zinsen",
+   "text": "Ein Spekulant erwartet steigende Zinsen im 10-jährigen Bereich. Wie positioniert er sich beim Euro-Bund-Future?",
+   "optionen": [
+    "Long, weil steigende Zinsen die Anleihekurse erhöhen.",
+    "Short, weil steigende Zinsen die Anleihekurse senken.",
+    "Long, weil der Kupon von 6 % steigt.",
+    "Er kann sich nicht positionieren, weil physisch geliefert wird."
+   ],
+   "richtig": 1,
+   "weg": [
+    "Zinsen ↑ → künftige Zahlungen stärker abgezinst → Barwert/Kurs ↓ → Short."
+   ]
+  },
+  {
+   "id": "sc-ctd",
+   "thema": "bund-future",
+   "titel": "Konvertierungsfaktor",
+   "text": "Welche Funktion hat der Konvertierungsfaktor beim Bund-Future?",
+   "optionen": [
+    "Er rechnet den Futurepreis in den Preis der konkret gelieferten Anleihe um.",
+    "Er legt die Initial Margin fest.",
+    "Er bestimmt die Tick-Size.",
+    "Er rechnet Stückzinsen in den Clean Price um."
+   ],
+   "richtig": 0,
+   "weg": [
+    "Lieferbare Anleihen haben andere Kupons und Laufzeiten als die fiktive 6 %-Anleihe; der KF gleicht das aus."
+   ]
+  },
+  {
+   "id": "sc-fgbl",
+   "thema": "bund-future",
+   "titel": "FGBL-Spezifikation",
+   "text": "Welche Angabe zum Euro-Bund-Future ist richtig?",
+   "optionen": [
+    "Fiktive Anleihe mit 4 % Kupon und 30 Jahren Laufzeit",
+    "Kontraktgröße 100.000 €, Restlaufzeit lieferbarer Anleihen 8,5 bis 10,5 Jahre",
+    "Cash-Settlement statt Lieferung",
+    "Kontraktgröße 25 € je Indexpunkt"
+   ],
+   "richtig": 1,
+   "weg": [
+    "FGBL: 6 % Kupon, 10 Jahre, 100.000 €, Tick 0,01 % = 10 €, physische Lieferung.",
+    "25 € je Punkt ist der DAX-Future."
+   ]
+  },
+  {
+   "id": "sc-sc",
+   "thema": "optionen",
+   "titel": "Short Call",
+   "text": "Welche Aussage zum Short Call ist richtig?",
+   "optionen": [
+    "Maximaler Verlust ist die Prämie.",
+    "Der Stillhalter erhält die Prämie, sein Verlust ist bei steigenden Kursen unbegrenzt.",
+    "Er lohnt sich bei stark steigenden Kursen.",
+    "Break-even liegt bei X − C."
+   ],
+   "richtig": 1,
+   "weg": [
+    "Short Call: max. Gewinn C, Verlust unbegrenzt, Break-even X + C, Erwartung fallend/seitwärts."
+   ]
+  },
+  {
+   "id": "sc-lp",
+   "thema": "optionen",
+   "titel": "Long Put",
+   "text": "Wie hoch ist der maximale Gewinn eines Long Put?",
+   "optionen": [
+    "unbegrenzt",
+    "die Prämie P",
+    "X − P",
+    "X + P"
+   ],
+   "richtig": 2,
+   "weg": [
+    "Die Aktie kann höchstens auf 0 fallen → Gewinn höchstens X − 0 − P = X − P."
+   ]
+  },
+  {
+   "id": "sc-tk",
+   "thema": "optionen-tk",
+   "titel": "Ausübung trotz Verlust",
+   "text": "Warum übt der Inhaber eines Calls auch zwischen 610,05 € und 656,43 € aus, obwohl er insgesamt Verlust macht?",
+   "optionen": [
+    "Weil er gesetzlich zur Ausübung verpflichtet ist.",
+    "Weil die Prämie versunken ist und die Ausübung den Verlust verringert.",
+    "Weil sonst Transaktionskosten für den Verfall anfallen.",
+    "Weil der Stillhalter die Ausübung verlangt."
+   ],
+   "richtig": 1,
+   "weg": [
+    "Die gezahlte Prämie ist weg. Jeder Euro, den die Ausübung über ihre eigenen Kosten bringt, verkleinert den Verlust."
+   ]
+  },
+  {
+   "id": "sc-zert",
+   "thema": "zertifikate",
+   "titel": "Emittentenrisiko",
+   "text": "Warum tragen Zertifikate ein Emittentenrisiko?",
+   "optionen": [
+    "Weil sie an der Terminbörse gehandelt werden.",
+    "Weil sie Schuldverschreibungen der ausgebenden Bank sind.",
+    "Weil sie Sondervermögen sind.",
+    "Weil der Basiswert ausfallen kann."
+   ],
+   "richtig": 1,
+   "weg": [
+    "Zertifikat = Zahlungsversprechen der Bank; bei Insolvenz droht Totalverlust."
+   ]
+  },
+  {
+   "id": "sc-disc",
+   "thema": "discount",
+   "titel": "Discount-Zertifikat Konstruktion",
+   "text": "Woraus besteht ein Discount-Zertifikat?",
+   "optionen": [
+    "Zero-Bond + Long Call",
+    "Long Call mit Strike 0 € + Short Call mit Strike = Cap",
+    "Zero-Strike-Call + Down-and-out-Put",
+    "Long Put + Short Call"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Discount = Zero-Strike-Call minus Short Call auf den Cap. Die Prämie des Short Calls ist der Discount."
+   ]
+  },
+  {
+   "id": "sc-disc2",
+   "thema": "discount",
+   "titel": "Discount im Marktvergleich",
+   "text": "In welchem Markt schneidet ein Discount-Zertifikat schlechter ab als die Aktie?",
+   "optionen": [
+    "im fallenden Markt",
+    "im Seitwärtsmarkt",
+    "im stark steigenden Markt",
+    "in keinem Markt"
+   ],
+   "richtig": 2,
+   "weg": [
+    "Wegen des Caps ist der Gewinn begrenzt – im Haussemarkt ist die Aktie besser."
+   ]
+  },
+  {
+   "id": "sc-bonus",
+   "thema": "bonus",
+   "titel": "Bonus-Zertifikat Schwelle",
+   "text": "Was passiert, wenn die Aktie während der Laufzeit die Sicherheitsschwelle berührt?",
+   "optionen": [
+    "Das Zertifikat verfällt wertlos.",
+    "Der Bonusbetrag wird sofort ausgezahlt.",
+    "Das Zertifikat wird zu einem normalen Partizipations-Zertifikat und zahlt den Aktienkurs.",
+    "Der Bonuslevel wird halbiert."
+   ],
+   "richtig": 2,
+   "weg": [
+    "Der Bonusanspruch entfällt; am Ende gibt es den Aktienkurs. Wertlos verfallen würde ein Knock-out-Zertifikat."
+   ]
+  },
+  {
+   "id": "sc-bonus2",
+   "thema": "bonus",
+   "titel": "Bonus-Zertifikat Markt",
+   "text": "In welchem Markt ist ein Bonus-Zertifikat besser als die Aktie?",
+   "optionen": [
+    "stark fallender Markt",
+    "Seitwärtsmarkt",
+    "stark steigender Markt",
+    "immer"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Seitwärts besser (Bonus), steigend gleich gut, fallend (Schwelle gerissen) gleich schlecht."
+   ]
+  },
+  {
+   "id": "sc-ko",
+   "thema": "knockout",
+   "titel": "Knock-out",
+   "text": "Was gilt für ein Bull-Knock-out-Zertifikat?",
+   "optionen": [
+    "Der Anleger zahlt den vollen Kurs des Basiswerts.",
+    "Der Emittent finanziert den Basispreis; wird die Barriere berührt, verfällt es fast wertlos.",
+    "Es setzt auf fallende Kurse.",
+    "Es hat eine Kapitalgarantie."
+   ],
+   "richtig": 1,
+   "weg": [
+    "Preis = (Kurs − Basispreis) · Bezugsverhältnis + Aufgeld; Bull = steigende Kurse."
+   ]
+  },
+  {
+   "id": "sc-ip",
+   "thema": "indexpolice",
+   "titel": "Indexpolice Cap",
+   "text": "Wie wird bei der Cap-Variante einer Indexpolice gerechnet?",
+   "optionen": [
+    "Alle Monatsrenditen werden gedeckelt, auch die negativen.",
+    "Positive Monatsrenditen werden bis zum Cap angerechnet, negative voll; das Jahresergebnis ist mindestens 0 %.",
+    "Die Jahresveränderung des Index wird mit dem Cap multipliziert.",
+    "Nur negative Monate werden gedeckelt."
+   ],
+   "richtig": 1,
+   "weg": [
+    "Monatlich addieren, positive gekappt, negative voll, Lock-in: max(0; Summe)."
+   ]
+  },
+  {
+   "id": "sc-ip2",
+   "thema": "indexpolice",
+   "titel": "Finanzierung Indexpolice",
+   "text": "Wie wird die Indexbeteiligung einer Indexpolice finanziert?",
+   "optionen": [
+    "Durch einen zusätzlichen Beitrag des Kunden.",
+    "Durch Verzicht auf die laufende Überschussbeteiligung, mit der Optionen gekauft werden.",
+    "Durch Entnahme aus dem garantierten Kapital.",
+    "Durch einen Kredit des Versicherers."
+   ],
+   "richtig": 1,
+   "weg": [
+    "Das Kapital bleibt im Sicherungsvermögen; nur die Überschüsse fließen in die Indexoptionen."
+   ]
+  },
+  {
+   "id": "sc-ip3",
+   "thema": "indexpolice",
+   "titel": "Cap-Höhe",
+   "text": "Wie wirkt eine steigende Volatilität des Referenzindex auf den Cap?",
+   "optionen": [
+    "Der Cap steigt.",
+    "Der Cap sinkt.",
+    "Kein Einfluss.",
+    "Der Cap entfällt."
+   ],
+   "richtig": 1,
+   "weg": [
+    "Höhere Volatilität macht Optionen teurer → mit gleichem Budget weniger Beteiligung → Cap ↓."
+   ]
+  },
+  {
+   "id": "sc-btc",
+   "thema": "bitcoin",
+   "titel": "Bitcoin Halving",
+   "text": "Was passiert beim Bitcoin-Halving?",
+   "optionen": [
+    "Der Bitcoin-Kurs halbiert sich.",
+    "Die Belohnung je neuem Block halbiert sich, etwa alle 4 Jahre.",
+    "Die Zahl der Miner halbiert sich.",
+    "Die Blockzeit halbiert sich auf 5 Minuten."
+   ],
+   "richtig": 1,
+   "weg": [
+    "Alle 210.000 Blöcke (~4 Jahre): 50 → 25 → 12,5 → 6,25 BTC je Block; Obergrenze ~21 Mio. BTC."
    ]
   }
  ]
