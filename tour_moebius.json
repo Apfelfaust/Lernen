@@ -1,0 +1,820 @@
+{
+ "titel": "Folien-Tour Finanzprodukte",
+ "modus": "einfuehrung",
+ "w": 960.0,
+ "h": 540.0,
+ "kapitel": [
+  {
+   "titel": "1.1 Aktien",
+   "stops": [
+    {
+     "img": "tour/moebius/s7.jpg",
+     "folie": 7,
+     "spot": [
+      14.57,
+      21.3,
+      57.99,
+      49.86
+     ],
+     "titel": "Was eine Aktie ist",
+     "text": "Eine **Aktie** ist ein Anteil am **Grundkapital** einer AG. Rahmen ist das **Aktiengesetz**. Aktien sind meist börsengehandelt und damit sehr liquide – mit historisch **hohen Renditen bei hohen Risiken**.",
+     "tid": "aktie"
+    },
+    {
+     "img": "tour/moebius/s9.jpg",
+     "folie": 9,
+     "spot": [
+      14.57,
+      33.5,
+      70.74,
+      44.12
+     ],
+     "titel": "Börsenkurs vs. innerer Wert",
+     "text": "Der **Börsenkurs** entsteht aus Angebot und Nachfrage, also aus den Erwartungen der Anleger. Der **innere Wert** wird aus den Fundamentaldaten berechnet (fairer Kurs). Liegt der Kurs darunter, gilt die Aktie als günstig.",
+     "tid": "aktie"
+    },
+    {
+     "img": "tour/moebius/s12.jpg",
+     "folie": 12,
+     "spot": [
+      14.58,
+      29.35,
+      69.81,
+      48.92
+     ],
+     "titel": "Preis- oder kapitalisierungsgewichtet?",
+     "text": "Beim **preisgewichteten** Index kauft man von jeder Aktie **genau ein Stück** (Dow Jones, Nikkei) – teure Aktien zählen mehr. Beim **kapitalisierungsgewichteten** Index zählt die **Marktkapitalisierung** (DAX). Genau das rechnest du in der Moodle-Aufgabe 4.",
+     "tid": "index"
+    },
+    {
+     "img": "tour/moebius/s13.jpg",
+     "folie": 13,
+     "spot": [
+      14.58,
+      70.3,
+      65.8,
+      18.87
+     ],
+     "titel": "So rechnest du beide Index-Renditen",
+     "text": "**Preisgewichtet:** Summe bzw. Durchschnitt der Kurse vergleichen → 9,17 %. **Kapitalisierungsgewichtet:** Marktwerte (Kurs · Anzahl) vergleichen → 126.000 ÷ 110.000 − 1 = **14,54 %**.",
+     "tid": "index"
+    },
+    {
+     "img": "tour/moebius/s18.jpg",
+     "folie": 18,
+     "spot": [
+      14.48,
+      31.5,
+      68.01,
+      55.59
+     ],
+     "titel": "Performance- vs. Kursindex",
+     "text": "Im **Performanceindex** werden Dividenden **reinvestiert** (DAX, MDAX, SDAX). Im **Kursindex** nicht (Dow Jones, Euro Stoxx 50). Achtung: Genau diese Aussage taucht als Wahr/Falsch-Frage in Moodle auf.",
+     "tid": "index"
+    },
+    {
+     "img": "tour/moebius/s23.jpg",
+     "folie": 23,
+     "spot": [
+      15.62,
+      31.48,
+      69.27,
+      50.93
+     ],
+     "titel": "Drei Analysemethoden",
+     "text": "Die **Fundamentalanalyse** bewertet Unternehmen und Wirtschaft, die **quantitative** Analyse rechnet statistisch mit Kursdaten, die **technische** Analyse liest Charts. Für die Klausur zählt vor allem die Fundamentalanalyse mit DCF, CAPM und KGV.",
+     "tid": "analyse"
+    },
+    {
+     "img": "tour/moebius/s33.jpg",
+     "folie": 33,
+     "spot": [
+      14.43,
+      26.92,
+      71.37,
+      58.92
+     ],
+     "titel": "Die CAPM-Formel",
+     "text": "Die erwartete Rendite = **risikoloser Zins** plus **Risikoprämie**. Die Risikoprämie ist die Marktrisikoprämie (E(r_M) − r_f) mal **Beta**. Beta = 1 heißt: Die Aktie schwankt wie der Markt.",
+     "tid": "capm"
+    },
+    {
+     "img": "tour/moebius/s34.jpg",
+     "folie": 34,
+     "spot": [
+      14.58,
+      27.78,
+      71.88,
+      61.11
+     ],
+     "titel": "Die Wertpapiermarktlinie (SML)",
+     "text": "Die **SML** ist eine Gerade: Schnittpunkt mit der y-Achse = **r_f**, Steigung = **Marktrisikoprämie**. In Moodle-Aufgabe 2 bestimmst du sie aus zwei Aktien: Steigung = (25 % − 15 %) ÷ (1,5 − 0,5) = 10 %, r_f = 10 %.",
+     "tid": "capm"
+    },
+    {
+     "img": "tour/moebius/s36.jpg",
+     "folie": 36,
+     "spot": [
+      14.43,
+      28.03,
+      69.44,
+      29.61
+     ],
+     "titel": "DCF: Wert aus abgezinsten Cashflows",
+     "text": "Der innere Wert ist die Summe der **abgezinsten Cashflows** plus der abgezinste **Fortführungswert** (ewige Rente mit Wachstum: CF ÷ (i − w)). In der Moodle-Lösung: Endwert 160 ÷ (0,09 − 0,02) = 2.285,71 → Wert **2.033,46 Mio. €**.",
+     "tid": "dcf"
+    },
+    {
+     "img": "tour/moebius/s40.jpg",
+     "folie": 40,
+     "spot": [
+      14.43,
+      29.21,
+      71.4,
+      32.67
+     ],
+     "titel": "Das KGV",
+     "text": "Das **KGV** zeigt, wie viele Jahre der aktuelle Gewinn braucht, um den Kaufpreis zurückzuverdienen. KGV = Kurs ÷ Gewinn je Aktie = Marktkapitalisierung ÷ Unternehmensgewinn. Moodle: 9,9 Mrd. ÷ 1,2 Mrd. = **8,25**.",
+     "tid": "kgv"
+    },
+    {
+     "img": "tour/moebius/s45.jpg",
+     "folie": 45,
+     "spot": [
+      14.43,
+      30.25,
+      71.17,
+      44.25
+     ],
+     "titel": "Das PEG relativiert das KGV",
+     "text": "Das **PEG** teilt das KGV durch das Gewinnwachstum in %. **PEG < 1** = günstig, **= 1** = fair, **> 1** = teuer. Sinnvoll vor allem bei Wachstumsunternehmen.",
+     "tid": "kgv"
+    },
+    {
+     "img": "tour/moebius/s50.jpg",
+     "folie": 50,
+     "spot": [
+      14.43,
+      35.59,
+      72.2,
+      29.04
+     ],
+     "titel": "Beta in der Anlagestrategie",
+     "text": "Erwartest du steigende Märkte, nimmst du Aktien mit **β > 1** (überproportionale Chance). Bei fallenden Märkten Aktien mit **β < 1**. Beta beruht aber auf Vergangenheitsdaten.",
+     "tid": "capm"
+    }
+   ]
+  },
+  {
+   "titel": "1.2 Anleihen",
+   "stops": [
+    {
+     "img": "tour/moebius/s55.jpg",
+     "folie": 55,
+     "spot": [
+      14.28,
+      20.34,
+      70.27,
+      66.55
+     ],
+     "titel": "Was eine Anleihe ist",
+     "text": "Eine **Anleihe** verbrieft das Recht auf **Rückzahlung** plus **Verzinsung**. Andere Namen: Renten, Bonds, Schuldverschreibungen, Obligationen.",
+     "tid": "anleihe"
+    },
+    {
+     "img": "tour/moebius/s64.jpg",
+     "folie": 64,
+     "spot": [
+      14.57,
+      28.35,
+      71.17,
+      39.19
+     ],
+     "titel": "Present-Value-Konzept",
+     "text": "Der **Kurs einer Anleihe** ist der Barwert aller künftigen Zahlungen: Kupons und Rückzahlung, abgezinst mit dem **Marktzins**. Genau das macht die Excel-Funktion **NBW()** in Moodle-Aufgabe 2.",
+     "tid": "kurs"
+    },
+    {
+     "img": "tour/moebius/s68.jpg",
+     "folie": 68,
+     "spot": [
+      14.57,
+      47.42,
+      66.13,
+      39.66
+     ],
+     "titel": "Kurs zwischen zwei Zinsterminen",
+     "text": "Kaufst du zwischen zwei Kuponterminen, wird der Barwert zum letzten Kupontermin um **b Jahre aufgezinst**. n = ausstehende Kupons, K = Kupon, N = Nennwert. So rechnet auch die Musterlösung zur Graciano-Gravero-Aufgabe.",
+     "tid": "stueckzinsen"
+    },
+    {
+     "img": "tour/moebius/s70.jpg",
+     "folie": 70,
+     "spot": [
+      14.57,
+      28.35,
+      70.59,
+      53.86
+     ],
+     "titel": "Stückzinsen",
+     "text": "Der Käufer bekommt am nächsten Termin den **vollen Kupon**. Deshalb zahlt er dem Verkäufer den Teil, der auf die vergangene Zeit entfällt: **SZ = b · K**. Moodle: 10 Monate → 5/6 · 6,25 = **5,21 €**.",
+     "tid": "stueckzinsen"
+    },
+    {
+     "img": "tour/moebius/s73.jpg",
+     "folie": 73,
+     "spot": [
+      14.43,
+      34.42,
+      59.7,
+      48.65
+     ],
+     "titel": "Dirty Price und Clean Price",
+     "text": "Der **Dirty Price** enthält die Stückzinsen, der **Clean Price** (Börsenkurs) nicht: **P_CP = P_DP − SZ**. Moodle: 107,46 − 5,21 = **102,25 €**.",
+     "tid": "stueckzinsen"
+    },
+    {
+     "img": "tour/moebius/s77.jpg",
+     "folie": 77,
+     "spot": [
+      14.57,
+      27.96,
+      68.56,
+      59.57
+     ],
+     "titel": "Rendite mit dem Newton-Verfahren",
+     "text": "Die Rendite ist der Zins, bei dem der Barwert genau dem Kurs entspricht. Weil man das nicht direkt auflösen kann, nähert man sich mit **Newton** schrittweise an – oder nutzt in Excel **IKV()**: Moodle 96,50 € → **6,32 %**.",
+     "tid": "rendite"
+    },
+    {
+     "img": "tour/moebius/s84.jpg",
+     "folie": 84,
+     "spot": [
+      14.43,
+      33.36,
+      70.42,
+      46.03
+     ],
+     "titel": "Zwei Zinsänderungsrisiken",
+     "text": "**Kursrisiko:** Steigen die Zinsen, sinkt der Barwert und damit der Kurs. **Wiederanlagerisiko:** Sinken die Zinsen, bringen die wieder angelegten Kupons weniger. Das brauchst du später beim Bund-Future wieder.",
+     "tid": "risiken"
+    },
+    {
+     "img": "tour/moebius/s87.jpg",
+     "folie": 87,
+     "spot": [
+      14.43,
+      31.14,
+      66.4,
+      50.48
+     ],
+     "titel": "Duration und Konvexität",
+     "text": "Die **Duration** schätzt, wie stark der Kurs auf eine Zinsänderung reagiert, und ist der Zeitpunkt, an dem man gegen Zinsänderungen **immun** ist. Die **Konvexität** macht die Schätzung genauer.",
+     "tid": "risiken"
+    }
+   ]
+  },
+  {
+   "titel": "1.3 Fonds",
+   "stops": [
+    {
+     "img": "tour/moebius/s90.jpg",
+     "folie": 90,
+     "spot": [
+      14.45,
+      30.64,
+      70.69,
+      47.12
+     ],
+     "titel": "Investmentfonds und Sondervermögen",
+     "text": "Ein Fonds ist **Sondervermögen**, das die **KAG** treuhänderisch verwaltet. Es ist vom Vermögen der KAG getrennt und liegt auf einem gesperrten Konto. Geht die KAG pleite, verlieren die Anleger **nichts**.",
+     "tid": "fonds"
+    },
+    {
+     "img": "tour/moebius/s94.jpg",
+     "folie": 94,
+     "spot": [
+      14.58,
+      42.76,
+      68.29,
+      30.12
+     ],
+     "titel": "Die 5/10/40-Regel",
+     "text": "Ein Wert darf grundsätzlich höchstens **5 %** ausmachen, ausnahmsweise **10 %** – aber diese Ausnahmen zusammen höchstens **40 %**. Daraus folgt die Mindeststreuung von **16 Wertpapieren**: 4 · 10 % + 12 · 5 %.",
+     "tid": "fonds"
+    },
+    {
+     "img": "tour/moebius/s95.jpg",
+     "folie": 95,
+     "spot": [
+      15.62,
+      29.63,
+      69.79,
+      53.7
+     ],
+     "titel": "Das Investmentdreieck",
+     "text": "Drei Parteien: Der **Anleger** kauft und gibt Anteile zurück. Die **KAG** managt den Fonds. Die **Depotbank** verwahrt das Vermögen, überwacht die KAG und wickelt Ausgabe, Rücknahme und Zahlungen ab.",
+     "tid": "fonds"
+    },
+    {
+     "img": "tour/moebius/s96.jpg",
+     "folie": 96,
+     "spot": [
+      14.57,
+      31.04,
+      69.7,
+      55.59
+     ],
+     "titel": "Wie der Anteilspreis entsteht",
+     "text": "**NIW** = Vermögen + Bankguthaben − Verbindlichkeiten. **Anteilspreis** = NIW ÷ Anteile = **Rücknahmepreis**. **Ausgabepreis** = Rücknahmepreis · (1 + Ausgabeaufschlag).",
+     "tid": "fonds-preis"
+    },
+    {
+     "img": "tour/moebius/s99.jpg",
+     "folie": 99,
+     "spot": [
+      14.57,
+      29.99,
+      42.76,
+      38.92
+     ],
+     "titel": "Beispiel: 126,33 € → 132,65 €",
+     "text": "Der Anteilspreis von 126,33 € ist der Rücknahmepreis. Mit 5 % Ausgabeaufschlag zahlt der Käufer **132,65 €**. Den Aufschlag rechnest du immer **auf** den Rücknahmepreis.",
+     "tid": "fonds-preis"
+    },
+    {
+     "img": "tour/moebius/s102.jpg",
+     "folie": 102,
+     "spot": [
+      16.67,
+      29.63,
+      55.21,
+      56.48
+     ],
+     "titel": "Kosten der Fondsanlage",
+     "text": "Beim **Anleger** fallen Ausgabeaufschlag und Depotentgelt an. Im **Fonds** Verwaltungsgebühr und sonstige Kosten – zusammen die **TER** – plus Transaktionskosten und eventuell eine Performance Fee.",
+     "tid": "fonds-preis"
+    }
+   ]
+  },
+  {
+   "titel": "2.1 Derivate: Grundlagen",
+   "stops": [
+    {
+     "img": "tour/moebius/s108.jpg",
+     "folie": 108,
+     "spot": [
+      14.43,
+      35.69,
+      71.81,
+      45.59
+     ],
+     "titel": "Was ein Derivat ist",
+     "text": "Ein Derivat ist ein **Termingeschäft**, dessen Wert sich vom **Underlying** ableitet. Der Wert hängt von dessen Entwicklung, seiner **Volatilität** und der **Restlaufzeit** ab.",
+     "tid": "derivate"
+    },
+    {
+     "img": "tour/moebius/s109.jpg",
+     "folie": 109,
+     "spot": [
+      15.1,
+      29.63,
+      71.35,
+      52.78
+     ],
+     "titel": "Kassa- vs. Termingeschäft",
+     "text": "Beim **Kassageschäft** fallen Abschluss und Erfüllung zusammen. Beim **Termingeschäft** wird heute abgeschlossen und **später** geliefert und bezahlt.",
+     "tid": "derivate"
+    },
+    {
+     "img": "tour/moebius/s111.jpg",
+     "folie": 111,
+     "spot": [
+      14.43,
+      34.42,
+      73.23,
+      32.25
+     ],
+     "titel": "Vier Motive",
+     "text": "**Hedging** (absichern), **Spekulation** mit Hebel, **Short Selling** (auf fallende Kurse) und **Arbitrage** (sicherer Gewinn aus Preisunterschieden zwischen Kassa- und Terminmarkt).",
+     "tid": "motive"
+    },
+    {
+     "img": "tour/moebius/s117.jpg",
+     "folie": 117,
+     "spot": [
+      14.43,
+      31.99,
+      74.4,
+      52.24
+     ],
+     "titel": "Arbitrage mit Kühen",
+     "text": "Cost of Carry = Zinsen + Futter + Stall − Milch = **30 €**. Arbitragegewinn = Terminpreis − Kassapreis − CoC = 2.100 − 2.000 − 30 = **70 €** je Kuh – ohne eigenes Kapital.",
+     "tid": "motive"
+    },
+    {
+     "img": "tour/moebius/s124.jpg",
+     "folie": 124,
+     "spot": [
+      14.43,
+      30.42,
+      65.02,
+      44.46
+     ],
+     "titel": "Unbedingtes Termingeschäft",
+     "text": "Hier sind **beide Seiten verpflichtet**: Der Käufer muss abnehmen, der Verkäufer muss liefern. Dazu gehören **Forwards, Swaps und Futures**.",
+     "tid": "derivate"
+    },
+    {
+     "img": "tour/moebius/s125.jpg",
+     "folie": 125,
+     "spot": [
+      14.43,
+      30.42,
+      65.02,
+      55.57
+     ],
+     "titel": "Bedingtes Termingeschäft",
+     "text": "Hier ist nur der **Verkäufer (Stillhalter)** verpflichtet. Der **Käufer** hat ein **Recht** und kann ausüben oder verfallen lassen. Das sind die **Optionen**.",
+     "tid": "derivate"
+    }
+   ]
+  },
+  {
+   "titel": "2.2 Forwards und Swaps",
+   "stops": [
+    {
+     "img": "tour/moebius/s135.jpg",
+     "folie": 135,
+     "spot": [
+      14.43,
+      31.79,
+      72.72,
+      50.02
+     ],
+     "titel": "Forward Rate Agreement",
+     "text": "Ein **FRA** sichert heute einen Zins für eine künftige **Referenzperiode**. Fest vereinbart werden die Periode, die **Forward Rate**, die Art des Referenzzinses (nicht seine Höhe) und der Nominalbetrag. Geld fließt nur als Ausgleichszahlung.",
+     "tid": "fra"
+    },
+    {
+     "img": "tour/moebius/s137.jpg",
+     "folie": 137,
+     "spot": [
+      13.98,
+      30.99,
+      71.83,
+      54.37
+     ],
+     "titel": "Die Ausgleichszahlung",
+     "text": "Liegt der Referenzzins über der FR, erhält der **Käufer**, liegt er darunter, erhält der **Verkäufer**: AZ = Zinsdifferenz · Tage/360 · Betrag. Moodle: 0,3 % · 90/360 · 5 Mio. = 3.750 €, abgezinst **3.731,34 €** an den Verkäufer.",
+     "tid": "fra"
+    },
+    {
+     "img": "tour/moebius/s148.jpg",
+     "folie": 148,
+     "spot": [
+      14.43,
+      28.95,
+      72.44,
+      58.91
+     ],
+     "titel": "Zinsswap: Payer und Receiver",
+     "text": "Beim Zinsswap tauschen zwei Parteien **feste gegen variable Zinsen** auf einen fiktiven Nominalbetrag. Wer **fest zahlt**, ist der **Payer** (Swapkäufer), die Gegenseite der **Receiver**.",
+     "tid": "swap"
+    },
+    {
+     "img": "tour/moebius/s156.jpg",
+     "folie": 156,
+     "spot": [
+      13.98,
+      29.69,
+      73.16,
+      59.66
+     ],
+     "titel": "Komparativer Vorteil berechnen",
+     "text": "Differenz am Festzinsmarkt (2 %) minus Differenz am variablen Markt (1 %) = **1 % Gesamtvorteil**. In der Moodle-Aufgabe: 1,5 % − 0,5 % = **1 %**, je 0,5 % für A und B = 750.000 €.",
+     "tid": "swap"
+    },
+    {
+     "img": "tour/moebius/s158.jpg",
+     "folie": 158,
+     "spot": [
+      13.98,
+      27.16,
+      62.98,
+      61.99
+     ],
+     "titel": "Zinskosten mit Swap saldieren",
+     "text": "Für jede Partei addierst du: Zahlung am Kapitalmarkt + Swapzahlung − erhaltene Swapzahlung. Dann vergleichst du mit der Alternative ohne Swap. Die Differenz ist der Zinsvorteil.",
+     "tid": "swap"
+    }
+   ]
+  },
+  {
+   "titel": "2.2 Futures",
+   "stops": [
+    {
+     "img": "tour/moebius/s161.jpg",
+     "folie": 161,
+     "spot": [
+      14.43,
+      25.57,
+      73.17,
+      55.57
+     ],
+     "titel": "Was ein Future ist",
+     "text": "Ein **Future** ist unbedingt und **standardisiert** und wird an der **Terminbörse** gehandelt. Standardisiert sind Underlying, Kontraktgröße, Verfalltermine, Handelszeiten, Tick-Size und Andienung.",
+     "tid": "future"
+    },
+    {
+     "img": "tour/moebius/s165.jpg",
+     "folie": 165,
+     "spot": [
+      14.57,
+      27.69,
+      68.66,
+      37.5
+     ],
+     "titel": "Margin",
+     "text": "**Initial Margin** = Ersteinschuss. **Variation Margin** = tägliche Gewinne und Verluste. Fällt das Konto unter die **Maintenance Margin**, kommt ein **Margin Call** (Nachschusspflicht).",
+     "tid": "future"
+    },
+    {
+     "img": "tour/moebius/s175.jpg",
+     "folie": 175,
+     "spot": [
+      14.43,
+      30.24,
+      65.95,
+      55.57
+     ],
+     "titel": "DAX-Future",
+     "text": "**25 € je DAX-Punkt**, Tick 0,5 Punkte = 12,50 €, Cash-Settlement, Initial Margin 10.250 €. Gewinn = Kursdifferenz · 25 € · Anzahl.",
+     "tid": "future"
+    },
+    {
+     "img": "tour/moebius/s178.jpg",
+     "folie": 178,
+     "spot": [
+      14.41,
+      42.32,
+      56.75,
+      45.61
+     ],
+     "titel": "Der Hebeleffekt",
+     "text": "DAX +0,624 %, Future-Gewinn bezogen auf die Margin +10,24 % → **Hebel 16,41**. Chance und Risiko sind beim Future rund 16-mal so groß wie beim Kassageschäft.",
+     "tid": "future"
+    },
+    {
+     "img": "tour/moebius/s183.jpg",
+     "folie": 183,
+     "spot": [
+      14.43,
+      27.99,
+      72.77,
+      55.59
+     ],
+     "titel": "Euro-Bund-Future",
+     "text": "Underlying ist eine **fiktive Bundesanleihe** mit **6 % Kupon** und 10 Jahren Laufzeit, 100.000 € Nennwert. Lieferbar: echte Bundesanleihen mit 8,5 bis 10,5 Jahren Restlaufzeit und mind. 5 Mrd. € Volumen.",
+     "tid": "bund-future"
+    },
+    {
+     "img": "tour/moebius/s186.jpg",
+     "folie": 186,
+     "spot": [
+      14.43,
+      30.32,
+      72.21,
+      56.05
+     ],
+     "titel": "Der Konvertierungsfaktor",
+     "text": "Die lieferbaren Anleihen haben **niedrigere Kupons** als 6 %. Der **KF** (Barwert mit 6 % ÷ 100) rechnet den Futurepreis in einen fairen Preis für die gelieferte Anleihe um.",
+     "tid": "bund-future"
+    },
+    {
+     "img": "tour/moebius/s187.jpg",
+     "folie": 187,
+     "spot": [
+      14.03,
+      30.32,
+      71.24,
+      58.09
+     ],
+     "titel": "Die CTD-Anleihe",
+     "text": "Umrechnungskurs = Futurekurs · KF. Davon ziehst du den Börsenkurs ab. Die Anleihe mit dem **kleinsten Verlust** ist **Cheapest to Deliver**. Moodle: Anleihe 1 mit −0,16 statt −1,54.",
+     "tid": "bund-future"
+    }
+   ]
+  },
+  {
+   "titel": "2.2 Optionen",
+   "stops": [
+    {
+     "img": "tour/moebius/s193.jpg",
+     "folie": 193,
+     "spot": [
+      14.43,
+      19.08,
+      72.17,
+      64.55
+     ],
+     "titel": "Long Call",
+     "text": "Kauf einer Kaufoption bei erwartet **steigenden** Kursen. **G = max(0; S_T − X) − C**, Verlust höchstens die Prämie, Gewinn unbegrenzt, **Break-even X + C**. Short Call ist das Spiegelbild.",
+     "tid": "optionen"
+    },
+    {
+     "img": "tour/moebius/s196.jpg",
+     "folie": 196,
+     "spot": [
+      14.43,
+      19.08,
+      72.66,
+      64.55
+     ],
+     "titel": "Long Put",
+     "text": "Kauf einer Verkaufsoption bei erwartet **fallenden** Kursen. **G = max(0; X − S_T) − P**, max. Gewinn X − P, **Break-even X − P**. In der Moodle-Aufgabe kommen noch Transaktionskosten dazu (Teiler 1,011).",
+     "tid": "optionen"
+    }
+   ]
+  },
+  {
+   "titel": "3.1 Zertifikate",
+   "stops": [
+    {
+     "img": "tour/moebius/s213.jpg",
+     "folie": 213,
+     "spot": [
+      14.43,
+      30.24,
+      71.76,
+      55.57
+     ],
+     "titel": "Verbriefte vs. unverbriefte Derivate",
+     "text": "Futures und Optionen sind **unverbrieft** und für institutionelle Anleger. **Zertifikate** sind **verbriefte** Derivate, also **Schuldverschreibungen** einer Bank – mit **Totalverlustrisiko**, wenn der Emittent insolvent wird.",
+     "tid": "zertifikate"
+    },
+    {
+     "img": "tour/moebius/s214.jpg",
+     "folie": 214,
+     "spot": [
+      14.58,
+      28.99,
+      71.61,
+      18.9
+     ],
+     "titel": "Strukturierte Produkte",
+     "text": "Ein strukturiertes Produkt verbindet einen **Basiswert** mit einer **derivativen Komponente** (Financial Engineering). So entsteht ein Produkt für eine ganz bestimmte Markterwartung.",
+     "tid": "zertifikate"
+    },
+    {
+     "img": "tour/moebius/s220.jpg",
+     "folie": 220,
+     "spot": [
+      14.57,
+      30.91,
+      70.58,
+      51.64
+     ],
+     "titel": "Garantie-Zertifikat",
+     "text": "**Zero-Bond + Long Call**. Der Zero-Bond sichert das Kapital, der Call bringt die (unterproportionale) Teilnahme an Kurssteigerungen.",
+     "tid": "zertifikate"
+    },
+    {
+     "img": "tour/moebius/s221.jpg",
+     "folie": 221,
+     "spot": [
+      14.57,
+      20.59,
+      66.5,
+      51.98
+     ],
+     "titel": "Discount-Zertifikat",
+     "text": "Einstieg in den Basiswert mit **Abschlag**. Der Discount ist ein Puffer gegen Kursrückgänge, dafür ist der Gewinn durch den **Cap** begrenzt. Moodle: Discount 7,63 €, max. Rendite 19,6 %.",
+     "tid": "discount"
+    },
+    {
+     "img": "tour/moebius/s226.jpg",
+     "folie": 226,
+     "spot": [
+      14.57,
+      20.74,
+      72.39,
+      54.02
+     ],
+     "titel": "Konstruktion Discount-Zertifikat",
+     "text": "**Zero-Strike-Call minus Short Call** mit Strike = Cap. Die Prämie, die der Emittent für den Short Call bekommt, gibt er als Discount weiter.",
+     "tid": "discount"
+    },
+    {
+     "img": "tour/moebius/s227.jpg",
+     "folie": 227,
+     "spot": [
+      14.57,
+      27.16,
+      74.59,
+      58.91
+     ],
+     "titel": "Bonus-Zertifikat",
+     "text": "Mindestens der **Bonuslevel**, solange die **Sicherheitsschwelle nie berührt** wird. Sonst wird es zum normalen Partizipations-Zertifikat. Moodle: Bonusrendite (93 − 76,99) ÷ 76,99 = **20,79 %**.",
+     "tid": "bonus"
+    },
+    {
+     "img": "tour/moebius/s233.jpg",
+     "folie": 233,
+     "spot": [
+      8.33,
+      27.78,
+      84.38,
+      64.81
+     ],
+     "titel": "Konstruktion Bonus-Zertifikat",
+     "text": "**Zero-Strike-Call + Long Down-and-out-Put** (Strike = Bonuslevel, Knock-out = Schwelle). Finanziert wird der Put durch den Verzicht auf die **Dividende**.",
+     "tid": "bonus"
+    },
+    {
+     "img": "tour/moebius/s237.jpg",
+     "folie": 237,
+     "spot": [
+      14.43,
+      31.04,
+      71.1,
+      58.88
+     ],
+     "titel": "Knock-out-Zertifikate",
+     "text": "Der Emittent finanziert den **Basispreis**, du zahlst nur die Differenz → **Hebel**. Wird die Barriere (= Basispreis) berührt, verfällt das Zertifikat fast wertlos.",
+     "tid": "knockout"
+    },
+    {
+     "img": "tour/moebius/s239.jpg",
+     "folie": 239,
+     "spot": [
+      14.31,
+      28.41,
+      71.48,
+      58.1
+     ],
+     "titel": "Rechenbeispiel Bull-Knock-out",
+     "text": "Index 1.000, Basispreis 700, Verhältnis 100:1: 10 € − 7 € + 0,28 € Zinsen = **3,28 €**. Hebel = 10 ÷ 3,28 = **3,05**.",
+     "tid": "knockout"
+    }
+   ]
+  },
+  {
+   "titel": "3.2 Indexpolicen",
+   "stops": [
+    {
+     "img": "tour/moebius/s244.jpg",
+     "folie": 244,
+     "spot": [
+      15.62,
+      25.93,
+      76.04,
+      62.96
+     ],
+     "titel": "Funktionsweise einer Indexpolice",
+     "text": "Der Sparbeitrag fließt ins **Sicherungsvermögen** des Lebensversicherers. Jedes Jahr wählt der Kunde neu: **sichere Verzinsung** oder **Indexpartizipation** mit den laufenden Überschüssen.",
+     "tid": "indexpolice"
+    },
+    {
+     "img": "tour/moebius/s248.jpg",
+     "folie": 248,
+     "spot": [
+      15.36,
+      28.95,
+      68.71,
+      52.24
+     ],
+     "titel": "Indexpartizipation mit Cap",
+     "text": "Monatsrenditen werden addiert: **positive bis zum Cap**, **negative voll**. Das Jahresergebnis ist mindestens **0 %** (Lock-in). Moodle mit Cap 3,2 %: **7,92 %**.",
+     "tid": "indexpolice"
+    },
+    {
+     "img": "tour/moebius/s251.jpg",
+     "folie": 251,
+     "spot": [
+      15.36,
+      31.06,
+      63.86,
+      38.92
+     ],
+     "titel": "Wovon der Cap abhängt",
+     "text": "Der Cap sinkt, wenn die Überschussverzinsung sinkt, die **Volatilität steigt**, die Dividenden steigen oder das Marktzinsniveau steigt. Er wird jedes Jahr neu festgelegt.",
+     "tid": "indexpolice"
+    },
+    {
+     "img": "tour/moebius/s253.jpg",
+     "folie": 253,
+     "spot": [
+      12.5,
+      26.85,
+      79.17,
+      64.81
+     ],
+     "titel": "Konstruktion",
+     "text": "**Sicherungsvermögen + strukturiertes Finanzprodukt = Indexpolice.** Die Indexbeteiligung wird durch **Verzicht auf die Gesamtverzinsung** finanziert – das Kapital bleibt sicher.",
+     "tid": "indexpolice"
+    }
+   ]
+  }
+ ]
+}

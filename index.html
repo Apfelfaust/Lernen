@@ -67,6 +67,12 @@ td:first-child{font-weight:600;width:34%}
  td{border:none;padding:0}
  td:first-child{width:auto;color:var(--blue-d);font-size:13.5px;margin-bottom:2px}
 }
+.mxw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -2px}
+table.mx{display:table!important;width:auto;min-width:100%;font-size:13px}
+.mx tbody{display:table-row-group!important}.mx tr{display:table-row!important;padding:0!important;border:none!important}
+.mx td,.mx th{display:table-cell!important;width:auto!important;padding:7px 10px 7px 0!important;border-top:1px solid var(--line)!important;min-width:84px;font-size:13px!important;margin:0!important;color:var(--ink)}
+.mx th{color:var(--blue)!important;border-top:none!important;display:table-cell!important}
+.mx td:first-child{font-weight:600;color:var(--blue-d);position:sticky;left:0;background:#fff;min-width:110px}
 .fall-link{color:var(--blue);font-weight:600;cursor:pointer;display:inline-flex;gap:4px;align-items:center;margin-top:4px;min-height:32px;border:none;background:none;padding:0;font-size:14px}
 .txt{font-size:15px;line-height:1.5;margin:0;white-space:pre-line}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -91,6 +97,12 @@ td:first-child{font-weight:600;width:34%}
 .gap.bad{background:var(--red-l);border-color:var(--red);color:var(--red-d)}
 .cloze{font-size:16px;line-height:2.2}
 .fb{border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.45}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;font-weight:400;color:var(--ink,#1d2433);padding:12px 14px;border-radius:14px;background:var(--card,#fff);border:1px solid var(--line);font-size:14.5px;line-height:1.4;width:100%}
+.opt .optl{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blue-xl);color:var(--blue-d);font-weight:700;font-size:12.5px}
+.opt:disabled{opacity:1;cursor:default}
+.opt.opt-ok{background:var(--blue-xl);border-color:#9DB9E6}
+.opt.opt-ok .optl{background:var(--blue-d);color:#fff}
+.opt.opt-bad{background:var(--red-l);border-color:var(--red-b)}
 .fb.ok{background:var(--blue-xl);color:var(--blue-d);border:1px solid #BCD0EE}
 .fb.bad{background:var(--red-l);color:#5A1C15;border:1px solid var(--red-b)}
 textarea{width:100%;min-height:110px;border:1px solid #D5DAE1;border-radius:12px;padding:10px;font-size:15px;line-height:1.45;font-family:inherit;color:var(--ink);resize:vertical}
@@ -460,9 +472,11 @@ function ansehenHTML(t,fid){
     if(b.typ==="achtung")return `<div class="acht"><div class="bh">${rt(b.titel||"Achtung")}</div><p class="txt">${rt(b.inhalt)}</p>${b.falsch?`<div class="fr2"><div><b>falsch</b>${rt(b.falsch)}</div><div><b>richtig</b>${rt(b.richtig)}</div></div>`:""}${b.hinweis?`<div class="ah">${rt(b.hinweis)}</div>`:""}</div>`;
     if(b.typ==="merke")return `<div class="merk">${rt(b.inhalt)}</div>`;
     if(b.typ==="bild")return `<figure style="margin:0"><img src="content/${esc(b.src)}" alt="${esc(b.alt||"")}" style="width:100%;height:auto;display:block">${b.alt?`<figcaption class="muted" style="margin-top:4px">${esc(b.alt)}</figcaption>`:""}</figure>`;
+    if(b.typ==="tabelle"&&((b.kopf&&b.kopf.length>2)||b.zeilen.some(r=>r.length>2&&!String(r[2]).startsWith("fall:"))))
+      return `<div class="mxw"><table class="mx">${b.kopf?`<tr>${b.kopf.map(k=>`<th>${rt(k)}</th>`).join("")}</tr>`:""}${b.zeilen.map(r=>`<tr>${r.map(c=>`<td>${rt(c)}</td>`).join("")}</tr>`).join("")}</table></div>`;
     if(b.typ==="tabelle")return `<table>${b.kopf?`<tr>${b.kopf.map(k=>`<th>${esc(k)}</th>`).join("")}</tr>`:""}${b.zeilen.map(r=>{
       const link=r[2]&&String(r[2]).startsWith("fall:")?String(r[2]).slice(5):null;
-      return `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}${link?`<br><button class="fall-link" data-act="openfall" data-fid="${esc(fid)}" data-tid="${esc(t.id)}" data-cid="${esc(link)}">Fall ganz lesen ›</button>`:""}</td></tr>`}).join("")}</table>`;
+      return `<tr><td>${rt(r[0])}</td><td>${rt(r[1])}${link?`<br><button class="fall-link" data-act="openfall" data-fid="${esc(fid)}" data-tid="${esc(t.id)}" data-cid="${esc(link)}">Fall ganz lesen ›</button>`:""}</td></tr>`}).join("")}</table>`;
     return "";
   }).join("");
 }
@@ -845,8 +859,24 @@ function parseNum(s){
   else{out.push(parseFloat(s));out.push(parseFloat(s.replace(/\./g,"")))}
   return out.filter(x=>!isNaN(x));
 }
+function renderWahl(it,f){
+  const a=it.a,u=S.ui;
+  let h=`<div class="head">${sessHead(f.name,"Ankreuzen")}<!--T--></div>`;
+  h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px"><span class="badge grey" style="align-self:flex-start">Single Choice · genau eine Antwort ist richtig</span><p class="txt">${esc(a.text)}</p></div>`;
+  h+=`<div style="display:flex;flex-direction:column;gap:8px">`+a.optionen.map((o,i)=>{
+    let cls="opt";
+    if(u.checked){if(i===a.richtig)cls+=" opt-ok";else if(i===u.o)cls+=" opt-bad";}
+    return `<button class="${cls}" data-act="checka" data-o="${i}" ${u.checked?"disabled":""}><span class="optl">${"ABCDEFG"[i]}</span><span>${esc(o)}</span></button>`}).join("")+`</div>`;
+  if(!u.checked)h+=`<button data-act="checka" data-skip="1">Lösung zeigen</button>`;
+  else{
+    h+=`<div class="fb ${u.ok?"ok":"bad"}">${u.ok?"Richtig.":u.skip?"Lösung: ":"Nicht ganz. Richtig ist "}${u.ok?"":`<b>${"ABCDEFG"[a.richtig]}</b>`}</div>
+    <div class="card"><b style="font-size:14px">Begründung</b><ol class="steps">${a.weg.map(s=>`<li>${esc(s)}</li>`).join("")}</ol></div>`+rateBar(u.ok?"good":"again");
+  }
+  app.innerHTML=inject(h,bh(a.titel,""));
+}
 function renderAufgabe(it,f){
   const a=it.a,u=S.ui;
+  if(a.optionen)return renderWahl(it,f);
   let h=`<div class="head">${sessHead(f.name,"Rechnen")}<!--T--></div>`;
   h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px"><p class="txt">${esc(a.text)}</p>
   ${a.anlage?`<details><summary>Anlage (wie in der Klausur)</summary><p class="txt muted" style="font-size:13px">${esc(a.anlage)}</p></details>`:""}
@@ -996,6 +1026,9 @@ function act(e,b){
     u.res=sols.map((alts,i)=>a==="check3"&&norm(u.vals[i]||"")!==""&&alts.some(x=>norm(x)===norm(u.vals[i]||"")));
     u.checked=true;render();return}
   if(a==="reveal4"){u.ans=$("#ans").value;u.revealed=true;u.kp=[];render();return}
+  if(a==="checka"&&it.a&&it.a.optionen){
+    u.skip=!!d.skip; u.o=d.o!==undefined?+d.o:-1; u.ok=!u.skip&&u.o===it.a.richtig;
+    u.checked=true;render();return}
   if(a==="checka"){
     u.val=$("#num").value; u.skip=!!d.skip;
     u.ok=!u.skip&&parseNum(u.val).some(x=>Math.abs(x-it.a.antwort)<=(it.a.toleranz??0.01));
