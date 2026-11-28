@@ -18,13 +18,15 @@
    "id": "finanzprodukte",
    "name": "Finanzprodukte · Möbius",
    "klausur": "2026-12-16",
-   "datei": "finanzprodukte.json"
+   "datei": "finanzprodukte.json",
+   "tour": "tour_moebius.json"
   },
   {
    "id": "personenversicherung",
-   "name": "Personenversicherung",
+   "name": "Personenversicherung · Ritter",
    "klausur": "2026-12-16",
-   "datei": null
+   "datei": "personenversicherung.json",
+   "tour": "tour_ritter.json"
   },
   {
    "id": "vt-gent-emmert",
@@ -36,7 +38,8 @@
    "id": "vt-becker",
    "name": "Versicherungstheorie · Becker",
    "klausur": "2026-12-18",
-   "datei": "becker.json"
+   "datei": "becker.json",
+   "tour": "tour_becker.json"
   },
   {
    "id": "vt-kaeseborn",

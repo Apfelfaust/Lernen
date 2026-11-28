@@ -1,0 +1,3354 @@
+{
+ "format": 2,
+ "fach": "personenversicherung",
+ "name": "Personenversicherung · Ritter",
+ "stand": "2026-11-28",
+ "hinweis": "Teilklausur 30 Min. / 30 Punkte: 15 P Pflege (inkl. Krankenversicherung), 15 P Unfall. Deine Notizen: Wiederholungsfragen, Pflege vs. andere Risiken, Grundverständnis KV, Zahnersatz/Knochenaufbau, Zusatzversicherungen; Unfall: privat vs. gesetzlich, wann zahlt wer, wann Unfall-Rente. ★ = Klausurschwerpunkt.",
+ "themen": [
+  {
+   "id": "spv-grundlagen",
+   "ast": "Pflege: Die Soziale Pflegeversicherung",
+   "titel": "Warum gibt es die Soziale Pflegeversicherung?",
+   "folien": "Pflege-Skript 17–19",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist die Soziale Pflegeversicherung?",
+     "inhalt": "Die **Soziale Pflegeversicherung (SPV)** ist der gesetzliche Schutz für den Fall, dass ein Mensch dauerhaft Hilfe im Alltag braucht. Sie wurde **1995** als fünfte Säule in das deutsche Sozialsystem eingeführt."
+    },
+    {
+     "typ": "frage",
+     "titel": "Warum wurde die SPV 1995 eingeführt?",
+     "inhalt": "Die SPV war eine **Reaktion auf die steigende Sozialhilfebedürftigkeit**. Viele Pflegebedürftige konnten das Pflegeheim nicht selbst bezahlen und waren deshalb auf Sozialhilfe angewiesen."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was bedeutet „Teilkasko-Charakter“?",
+     "inhalt": "Schon bei der Einführung wurde gesagt, dass die SPV nur einen **Teil der Pflegekosten** übernimmt, ähnlich wie eine Teilkasko beim Auto. Den Rest muss der Pflegebedürftige selbst zahlen, deshalb gibt es private Pflegevorsorge."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was heißt „ambulant vor stationär“?",
+     "inhalt": "Der Gesetzgeber will, dass Menschen möglichst **zu Hause** gepflegt werden. **Ambulant** heißt häuslich, also zu Hause. **Stationär** heißt vollstationäre Pflege im Pflegeheim."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wer muss in die Pflegeversicherung?",
+     "inhalt": "Die Pflegeversicherung ist eine **Pflichtversicherung**. Das gilt auch für **Beamte** (trotz Beihilfe oder Heilfürsorge) und für **privat versicherte Unternehmer**: Sie brauchen eine **Private Pflegepflicht-Versicherung**. Deren Leistung ist aber nur so hoch wie die der SPV."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Beamte unterschätzen das Pflegerisiko",
+     "inhalt": "Viele Beamte glauben, der Beamtenstatus schütze sie umfassend. Auch für sie gilt aber nur die Leistungshöhe der SPV, also ebenfalls nur Teilkasko."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist der Pflegebericht?",
+     "inhalt": "Nach **§ 10 SGB XI** muss die Bundesregierung **alle vier Jahre** einen Pflegebericht vorlegen. Er beschreibt die historische Entwicklung, die Versorgungssituation, die Herausforderungen, die umgesetzten und geplanten Gesetze und die Maßnahmen zur Pflegesituation."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** SPV seit 1995 wegen steigender Sozialhilfebedürftigkeit, nur Teilkasko, Grundsatz „ambulant vor stationär“, Pflicht für alle – auch Beamte und Privatversicherte."
+    }
+   ],
+   "puzzle": [
+    "1995: Reaktion auf steigende Sozialhilfebedürftigkeit",
+    "Teilkasko: SPV zahlt nur einen Teil",
+    "ambulant vor stationär"
+   ],
+   "karten": [
+    {
+     "id": "spv-grundlagen-1",
+     "titel": "Einführung der SPV",
+     "frage": "Was war der Grund für die Einführung der SPV im Jahr 1995?",
+     "kernpunkte": [
+      "Die SPV wurde 1995 eingeführt.",
+      "Grund: Reaktion auf die steigende Sozialhilfebedürftigkeit.",
+      "Sie hat nur Teilkasko-Charakter, deckt also nur einen Teil der Kosten.",
+      "Grundsatz: ambulant vor stationär – Pflege möglichst zu Hause."
+     ],
+     "zuordnen": [
+      [
+       "Teilkasko-Charakter",
+       "Die SPV übernimmt nur einen Teil der Pflegekosten, den Rest zahlt der Pflegebedürftige selbst"
+      ],
+      [
+       "ambulant",
+       "Pflege zu Hause, also häuslich"
+      ],
+      [
+       "stationär",
+       "Vollstationäre Pflege im Pflegeheim"
+      ],
+      [
+       "Pflegebericht",
+       "Bericht der Bundesregierung nach § 10 SGB XI alle vier Jahre"
+      ]
+     ],
+     "luecken": [
+      "Die SPV wurde im Jahr {{1995}} eingeführt.",
+      "Sie war eine Reaktion auf die steigende {{Sozialhilfebedürftigkeit}}.",
+      "Der Gesetzgeber folgt dem Grundsatz „{{ambulant}} vor stationär“.",
+      "Der Pflegebericht erscheint alle {{vier|4}} Jahre."
+     ]
+    },
+    {
+     "id": "spv-grundlagen-2",
+     "titel": "Pflicht für Beamte und Privatversicherte",
+     "frage": "Müssen Beamte und privat versicherte Unternehmer eine Pflegeversicherung haben, und wie hoch ist die Leistung?",
+     "kernpunkte": [
+      "Ja, die Pflegeversicherung ist eine Pflichtversicherung.",
+      "Beamte brauchen trotz Beihilfe eine Private Pflegepflicht-Versicherung.",
+      "Privat versicherte Unternehmer ebenfalls.",
+      "Die Leistung ist nur so hoch wie die der SPV."
+     ],
+     "luecken": [
+      "Beamte brauchen eine Private {{Pflegepflicht-Versicherung|Pflegepflichtversicherung}}.",
+      "Die Leistung ist nur so hoch wie die der {{SPV}}."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spv-beitrag",
+   "ast": "Pflege: Die Soziale Pflegeversicherung",
+   "titel": "Wie hoch ist der Beitrag zur Pflegeversicherung?",
+   "folien": "Pflege-Skript 20",
+   "art": "rechnen",
+   "relevanz": "mittel",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was regelt den Beitrag?",
+     "inhalt": "Die Beiträge zur SPV legt der Gesetzgeber in **§ 55 SGB XI** fest. Berechnet werden sie vom Bruttolohn, aber höchstens bis zur **Beitragsbemessungsgrenze (BBG)** von **5.812,50 € im Monat (2026)**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie teilen sich Arbeitgeber und Arbeitnehmer den Beitrag?",
+     "inhalt": "Mit mindestens einem Kind beträgt der Gesamtbeitrag **3,6 %**: Arbeitgeber (AG) und Arbeitnehmer (AN) zahlen je **1,8 %**. **Kinderlose** zahlen zusätzlich einen **Zuschlag von 0,6 %** allein. Ihr Gesamtbeitrag liegt deshalb bei **4,2 %**."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Mit mindestens einem Kind",
+       "Gesamt 3,6 % · AG 1,8 % · AN 1,8 %"
+      ],
+      [
+       "Ohne Kind",
+       "Gesamt 4,2 % · AG 1,8 % · AN 1,8 % + 0,6 % Zuschlag"
+      ],
+      [
+       "Ab 2 Kindern unter 25 Jahren",
+       "Abschlag 0,25 % je Kind vom 2. bis 5. Kind (für den AN)"
+      ]
+     ],
+     "kopf": [
+      "Situation",
+      "Beitragssatz"
+     ]
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "PV-Beitrag AN",
+       "Anteil des Arbeitnehmers"
+      ],
+      " = ",
+      [
+       "Brutto",
+       "bis höchstens zur BBG"
+      ],
+      " · (1,8 % + ",
+      [
+       "Zuschlag",
+       "0,6 % bei Kinderlosen"
+      ],
+      ")"
+     ],
+     "inhalt": "PV-Beitrag AN = Brutto · (1,8 % + Zuschlag)"
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Beispiel: kinderloser Arbeitnehmer",
+     "gegeben": [
+      [
+       "Bruttogehalt 4.000 € im Monat",
+       "unter der BBG"
+      ],
+      [
+       "kinderlos",
+       "Zuschlag 0,6 %"
+      ]
+     ],
+     "rechnung": [
+      "AN-Anteil = 4.000 € · (1,8 % + 0,6 %)",
+      "= 4.000 € · 2,4 % = **96 €**"
+     ],
+     "fazit": "Der Arbeitgeber zahlt zusätzlich 1,8 % = 72 €."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: BBG beachten",
+     "inhalt": "Wer mehr verdient als die BBG, zahlt nur auf 5.812,50 €. Der Teil darüber ist beitragsfrei.",
+     "falsch": "7.000 € · 2,4 % = 168,00 €",
+     "richtig": "5.812,50 € · 2,4 % = 139,50 €",
+     "hinweis": "Kinderloser AN mit 7.000 € brutto"
+    }
+   ],
+   "puzzle": [
+    "3,6 % mit Kind, 4,2 % ohne Kind",
+    "BBG 5.812,50 € im Monat"
+   ],
+   "karten": [
+    {
+     "id": "spv-beitrag-1",
+     "titel": "PV-Beitragssätze",
+     "frage": "Wie hoch ist der Beitrag zur Pflegeversicherung mit und ohne Kind, und wer zahlt was?",
+     "kernpunkte": [
+      "Rechtsgrundlage: § 55 SGB XI.",
+      "Mit Kind: 3,6 % gesamt, AG und AN je 1,8 %.",
+      "Ohne Kind: 4,2 %, weil der AN 0,6 % Zuschlag allein zahlt.",
+      "Ab dem 2. Kind unter 25 Jahren: 0,25 % Abschlag je Kind bis zum 5. Kind.",
+      "Höchstens bis zur BBG von 5.812,50 € im Monat (2026)."
+     ],
+     "zuordnen": [
+      [
+       "Zuschlag",
+       "0,6 %, die der kinderlose Arbeitnehmer allein zahlt"
+      ],
+      [
+       "Beitragsbemessungsgrenze",
+       "Einkommen, bis zu dem höchstens Beiträge gezahlt werden: 5.812,50 € im Monat"
+      ],
+      [
+       "§ 55 SGB XI",
+       "Rechtsgrundlage für die Beiträge zur SPV"
+      ]
+     ],
+     "luecken": [
+      "Mit Kind beträgt der Gesamtbeitrag {{3,6 %|3,6}}.",
+      "Kinderlose zahlen einen Zuschlag von {{0,6 %|0,6}}.",
+      "Die BBG liegt 2026 bei {{5.812,50 €|5.812,50|5812,50|5812,5}} im Monat."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pflegerisiko",
+   "ast": "Pflege: Die Soziale Pflegeversicherung",
+   "titel": "Warum ist Pflege ein besonderes Risiko?",
+   "folien": "Pflege-Skript 39–41 ★",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist ein Versicherungsrisiko?",
+     "inhalt": "Ein **Versicherungsrisiko** hat nach Braess (1960) zwei Eigenschaften:\n**1.** Die **Eintrittswahrscheinlichkeit ist berechenbar**, ob das Risiko eintritt, ist aber ungewiss.\n**2.** Das **genaue Schadenausmaß** ist vorab **nicht bestimmbar**.\nDamit wird unterstellt, dass der Mensch die Höhe des Schadens **nicht beeinflussen** kann."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was macht das Pflegerisiko so schwer berechenbar?",
+     "inhalt": "Beim Pflegerisiko kommen vier Besonderheiten zusammen:\n**1.** Jeder **Pflegegrad** hat eine eigene Eintrittswahrscheinlichkeit.\n**2.** Es gibt **Übergangswahrscheinlichkeiten** zwischen den Pflegegraden, der Zustand kann sich also verschlechtern.\n**3.** Die **Dauer der Pflege** bestimmt die Schadenhöhe entscheidend.\n**4.** Der Kunde kann zwischen **zwei Versorgungsarten** (ambulant oder stationär) wählen und steuert damit selbst das Schadenausmaß."
+    },
+    {
+     "typ": "frage",
+     "titel": "Warum widerspricht das der Definition eines Versicherungsrisikos?",
+     "inhalt": "Nach **§ 75 SGB XI** darf der Pflegebedürftige seinen **Hilfebedarf selbst wählen**, den die Pflegeeinrichtung dann erbringt. Er hat also **Einfluss** auf die Schadenhöhe. Genau das soll es bei einem klassischen Versicherungsrisiko nicht geben."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie unterscheidet sich Pflege von anderen Risiken?",
+     "inhalt": "Pflege ist als Risiko **lange nicht so berechenbar** wie eine **Berufsunfähigkeit**, der **Totalschaden beim Haus** oder ein **Autounfall**. Dort steht der Schaden fest, sobald er eintritt. Pflege ist dagegen ein **mehrdimensionales Problem**, das Kunden auch so wahrnehmen."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Zielkonflikt beim Produkt",
+     "inhalt": "Vertrieb und Kunden wünschen sich ein möglichst **einfaches** Pflegeprodukt. Das Risiko selbst ist aber komplex und mehrdimensional – das passt nicht zusammen."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Klassisches Risiko (z. B. Autounfall)",
+       "Wahrscheinlichkeit berechenbar, Schadenhöhe nicht beeinflussbar, Schaden steht beim Eintritt fest"
+      ],
+      [
+       "Pflegerisiko",
+       "Wahrscheinlichkeit je Pflegegrad, Übergänge zwischen Graden, Dauer offen, Versorgungsart und Hilfebedarf frei wählbar → Kunde beeinflusst die Schadenhöhe"
+      ]
+     ],
+     "kopf": [
+      "Risiko",
+      "Eigenschaften"
+     ]
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Pflege ist kein „sauberes“ Versicherungsrisiko: Pflegegrade, Übergänge, Dauer und die freie Wahl der Versorgung (§ 75 SGB XI) machen die Schadenhöhe unberechenbar und beeinflussbar."
+    }
+   ],
+   "puzzle": [
+    "Versicherungsrisiko: berechenbar, Höhe nicht beeinflussbar",
+    "Pflege: Grade, Übergänge, Dauer, Versorgungsart",
+    "§ 75 SGB XI: Hilfebedarf selbst wählen"
+   ],
+   "karten": [
+    {
+     "id": "pflegerisiko-1",
+     "titel": "Pflege im Vergleich zu anderen Risiken",
+     "frage": "Wie bewerten Sie das Pflegerisiko im Hinblick auf andere versicherungstechnische Risiken?",
+     "kernpunkte": [
+      "Versicherungsrisiko: Eintrittswahrscheinlichkeit berechenbar, Eintritt ungewiss, Schadenausmaß vorab nicht bestimmbar und nicht beeinflussbar.",
+      "Pflege: jeder Pflegegrad hat eigene Eintrittswahrscheinlichkeiten.",
+      "Es gibt Übergangswahrscheinlichkeiten zwischen den Pflegegraden.",
+      "Die Dauer der Pflege bestimmt die Schadenhöhe.",
+      "Der Kunde wählt die Versorgungsart und nach § 75 SGB XI seinen Hilfebedarf – er beeinflusst den Schaden.",
+      "Fazit: Pflege ist weniger berechenbar als Berufsunfähigkeit, Totalschaden am Haus oder Autounfall."
+     ],
+     "zuordnen": [
+      [
+       "Eintrittswahrscheinlichkeit",
+       "Ist bei einem Versicherungsrisiko berechenbar, der Eintritt selbst aber ungewiss"
+      ],
+      [
+       "Übergangswahrscheinlichkeiten",
+       "Wahrscheinlichkeit, von einem Pflegegrad in einen anderen zu wechseln"
+      ],
+      [
+       "§ 75 SGB XI",
+       "Der Pflegebedürftige darf seinen Hilfebedarf selbst wählen"
+      ],
+      [
+       "mehrdimensionales Problem",
+       "So wird das Pflegerisiko wegen seiner vielen Eigenschaften gesehen"
+      ]
+     ],
+     "luecken": [
+      "Beim Versicherungsrisiko ist das {{Schadenausmaß}} vorab nicht bestimmbar.",
+      "Die {{Dauer}} der Pflege ist elementar für die Schadenhöhe.",
+      "Nach § {{75}} SGB XI darf der Pflegebedürftige seinen Hilfebedarf selbst wählen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pflegegrade",
+   "ast": "Pflege: Die Soziale Pflegeversicherung",
+   "titel": "Wie wird der Pflegebedarf festgestellt?",
+   "folien": "Pflege-Skript 42–45, 49",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist ein Pflegegrad?",
+     "inhalt": "Ein **Pflegegrad** zeigt, wie stark ein Mensch in seiner **Selbstständigkeit** eingeschränkt ist. Es gibt **fünf Pflegegrade (PG 1 bis 5)**. Von ihm hängt ab, wie viel Geld die Pflegekasse zahlt."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie wurde der Bedarf bis 2016 gemessen?",
+     "inhalt": "Bis zum 31.12.2016 gab es **drei Pflegestufen**. Maßstab war der **Zeitaufwand in Minuten** für Grundpflege und hauswirtschaftliche Versorgung. Eingestuft wurden nur **körperliche** Beeinträchtigungen."
+    },
+    {
+     "typ": "frage",
+     "titel": "Warum war der Zeitaufwand ein schlechter Maßstab?",
+     "inhalt": "Zeit ist wissenschaftlich ein **ungeeignetes Maß**, um den Bedarf einheitlich zu erfassen. Wann ist eine Tätigkeit „ausreichend“? Ist Duschen nach 5 oder nach 15 Minuten erledigt? Viele Beeinträchtigungen hängen gar nicht mit der Zeit zusammen. Die starke Kritik führte **2017** zur Reform."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie wird der Bedarf seit 2017 gemessen?",
+     "inhalt": "Seit dem **1.1.2017** gilt das **neue Begutachtungsinstrument**. Gemessen wird der **Grad der Selbstständigkeit und der Fähigkeiten**, und zwar **körperlich, kognitiv und psychisch**. Die Prüfung macht der **Medizinische Dienst der Krankenkassen (MDK)**."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Mobilität",
+       "10 %"
+      ],
+      [
+       "Kognitive und kommunikative Fähigkeiten / Verhaltensweisen und psychische Problemlagen",
+       "zusammen 15 %"
+      ],
+      [
+       "Selbstversorgung",
+       "40 %"
+      ],
+      [
+       "Umgang mit krankheits- und therapiebedingten Belastungen",
+       "20 %"
+      ],
+      [
+       "Gestaltung des Alltags und soziale Kontakte",
+       "15 %"
+      ]
+     ],
+     "kopf": [
+      "Modul des Begutachtungsinstruments",
+      "Gewicht"
+     ]
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "PG 1",
+       "12,5 bis unter 27 Punkte – geringe Beeinträchtigung"
+      ],
+      [
+       "PG 2",
+       "27 bis unter 47,5 – erhebliche Beeinträchtigung"
+      ],
+      [
+       "PG 3",
+       "47,5 bis unter 70 – schwere Beeinträchtigung"
+      ],
+      [
+       "PG 4",
+       "70 bis unter 90 – schwerste Beeinträchtigung"
+      ],
+      [
+       "PG 5",
+       "90 bis 100 – schwerste Beeinträchtigung mit besonderen Anforderungen an die Versorgung"
+      ]
+     ],
+     "kopf": [
+      "Pflegegrad",
+      "Punkte"
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist der einrichtungseinheitliche Eigenanteil (EEE)?",
+     "inhalt": "Früher stieg der Eigenanteil im Heim mit der Pflegestufe. Seit 2017 zahlen Heimbewohner in **PG 2 bis 5 denselben pflegebedingten Eigenanteil** innerhalb eines Heims. Das ist der **einrichtungseinheitliche Eigenanteil (EEE)**."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Bis 2016 Pflegestufen nach **Zeitaufwand** (nur körperlich). Seit 2017 Pflegegrade nach **Selbstständigkeit** (körperlich, kognitiv, psychisch). Größtes Modul: Selbstversorgung mit 40 %."
+    }
+   ],
+   "puzzle": [
+    "bis 2016: Pflegestufen nach Zeitaufwand",
+    "seit 2017: Pflegegrade nach Selbstständigkeit",
+    "Selbstversorgung zählt 40 %"
+   ],
+   "karten": [
+    {
+     "id": "pflegegrade-1",
+     "titel": "Pflegestufen vs. Pflegegrade",
+     "frage": "Bis 2017 führte das Gutachten zu Pflegestufen mit Fokus Zeitaufwand. Worauf liegt der Fokus bei den heutigen Pflegegraden?",
+     "kernpunkte": [
+      "Heute zählt der Grad der Selbstständigkeit und der Fähigkeiten.",
+      "Erfasst werden körperliche, kognitive und psychische Beeinträchtigungen.",
+      "Fünf Pflegegrade statt drei Pflegestufen.",
+      "Zeit war ungeeignet, weil unklar ist, wann eine Tätigkeit „ausreichend“ ist.",
+      "Begutachtung durch den MDK, größtes Modul Selbstversorgung (40 %)."
+     ],
+     "zuordnen": [
+      [
+       "Pflegestufe",
+       "Alte Einstufung bis 2016 nach dem Zeitaufwand in Minuten"
+      ],
+      [
+       "Pflegegrad",
+       "Einstufung seit 2017 nach dem Grad der Selbstständigkeit"
+      ],
+      [
+       "MDK",
+       "Medizinischer Dienst der Krankenkassen, der die Prüfung macht"
+      ],
+      [
+       "EEE",
+       "Gleicher pflegebedingter Eigenanteil im Heim für PG 2 bis 5"
+      ]
+     ],
+     "luecken": [
+      "Bis 2016 war der {{Zeitaufwand}} der Maßstab.",
+      "Heute zählt der Grad der {{Selbstständigkeit}}.",
+      "Es gibt {{fünf|5}} Pflegegrade.",
+      "Das Modul {{Selbstversorgung}} zählt 40 %."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spv-leistungen",
+   "ast": "Pflege: Die Soziale Pflegeversicherung",
+   "titel": "Welche Leistungen zahlt die Pflegeversicherung?",
+   "folien": "Pflege-Skript 23–24, 46–47, 59",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Welche Leistungsarten gibt es?",
+     "inhalt": "Die SPV kennt vier Leistungsarten. Welche passt, hängt davon ab, **wer pflegt** und **wo** gepflegt wird."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Pflegegeld",
+       "Angehörige pflegen. Geldleistung, monatlich ausgezahlt, ohne Kostennachweis."
+      ],
+      [
+       "Pflegesachleistung",
+       "Ein ambulanter Pflegedienst übernimmt Grundpflege und Versorgung. Die Pflegekasse rechnet direkt mit dem Dienst ab."
+      ],
+      [
+       "Vollstationäre Pflege",
+       "Die Pflegekasse rechnet direkt mit dem Heim ab. Der Bewohner zahlt den EEE, Verpflegung und Investitionskosten selbst."
+      ],
+      [
+       "Kombination",
+       "Pflegegeld und Sachleistung zusammen, z. B. Angehörige machen den Haushalt, der Pflegedienst die Grundpflege."
+      ]
+     ],
+     "kopf": [
+      "Leistungsart",
+      "Wie funktioniert sie?"
+     ]
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Sachleistung (ambulant)",
+       "–",
+       "796 €",
+       "1.497 €",
+       "1.859 €",
+       "2.299 €"
+      ],
+      [
+       "Vollstationäre Pflege",
+       "131 €",
+       "805 €",
+       "1.319 €",
+       "1.855 €",
+       "2.096 €"
+      ]
+     ],
+     "kopf": [
+      "Monatlich",
+      "PG 1",
+      "PG 2",
+      "PG 3",
+      "PG 4",
+      "PG 5"
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie hoch ist der Eigenanteil im Heim?",
+     "inhalt": "Der durchschnittliche Eigenanteil für einen Heimplatz liegt im **ersten Jahr** seit dem 1.7.2025 bei rund **3.108 € im Monat**. Je nach Bundesland reicht er von etwa **2.600 € bis über 3.700 €**. Hier zeigt sich der **Teilkasko-Charakter** der SPV."
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Beispiel Karlsruhe (Matthias-Claudius-Haus, Stand 2024)",
+     "gegeben": [
+      [
+       "Gesamtheimentgelt PG 3: 4.245,42 € im Monat",
+       "inklusive Investitionskosten"
+      ],
+      [
+       "Anteil der Pflegekasse PG 3: 1.262,00 €",
+       "vollstationäre Leistung"
+      ]
+     ],
+     "rechnung": [
+      "Eigenanteil = 4.245,42 € − 1.262,00 €",
+      "= **2.983,42 € im Monat**"
+     ],
+     "fazit": "Der Eigenanteil ist in PG 2 bis 5 fast gleich hoch, weil der EEE einheitlich ist."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Heim heißt nicht „Kasse zahlt alles“",
+     "inhalt": "Auch im Heim bleibt ein hoher Eigenanteil: der EEE, Unterkunft und Verpflegung sowie die Investitionskosten. Das sind schnell rund 3.000 € im Monat."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Pflegegeld = Angehörige, Sachleistung = Pflegedienst, vollstationär = Heim, Kombination = beides. Im Heim bleibt ein Eigenanteil von rund 3.000 € im Monat."
+    }
+   ],
+   "puzzle": [
+    "Pflegegeld: Angehörige, ohne Kostennachweis",
+    "Sachleistung: Pflegedienst",
+    "Eigenanteil im Heim rund 3.108 €"
+   ],
+   "karten": [
+    {
+     "id": "spv-leistungen-1",
+     "titel": "Leistungsarten der SPV",
+     "frage": "Welche Leistungsarten zahlt die SPV und wie unterscheiden sie sich?",
+     "kernpunkte": [
+      "Pflegegeld: Angehörige pflegen, monatliche Geldleistung ohne Kostennachweis.",
+      "Pflegesachleistung: ambulanter Pflegedienst, Kasse rechnet direkt ab.",
+      "Vollstationäre Pflege: Kasse zahlt ans Heim, Bewohner trägt EEE, Verpflegung und Investitionskosten.",
+      "Kombination aus Pflegegeld und Sachleistung."
+     ],
+     "zuordnen": [
+      [
+       "Pflegegeld",
+       "Geldleistung, wenn Angehörige pflegen – ohne Kostennachweis"
+      ],
+      [
+       "Pflegesachleistung",
+       "Ein ambulanter Pflegedienst pflegt, die Pflegekasse rechnet direkt ab"
+      ],
+      [
+       "Vollstationäre Pflege",
+       "Die Pflegekasse rechnet direkt mit dem Pflegeheim ab"
+      ],
+      [
+       "Kombination",
+       "Pflegegeld und Pflegesachleistung zusammen"
+      ]
+     ],
+     "luecken": [
+      "Beim {{Pflegegeld}} ist kein Kostennachweis nötig.",
+      "Der Eigenanteil im Heim liegt im ersten Jahr bei rund {{3.108 €|3.108|3108|3108 €}} im Monat."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pflege-zahlen",
+   "ast": "Pflege: Die Soziale Pflegeversicherung",
+   "titel": "Wie groß ist das Pflegeproblem in Deutschland?",
+   "folien": "Pflege-Skript 29, 50–54",
+   "art": "wissen",
+   "relevanz": "mittel",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Wie viele Menschen sind pflegebedürftig?",
+     "inhalt": "Die Zahl der Pflegebedürftigen ist von rund **2 Millionen (1999)** auf rund **5,7 Millionen (2023)** gestiegen. Darunter sind etwa **164.000 Kinder**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wo werden Pflegebedürftige versorgt?",
+     "inhalt": "2021 wurden **63 %** zu Hause **überwiegend durch Angehörige** versorgt, **21 %** zu Hause durch ambulante Dienste und nur **16 %** im Heim. Ritter nennt die 63 % „das Problem“: Die Pflege lastet vor allem auf den Familien."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie wahrscheinlich ist Pflege für den Einzelnen?",
+     "inhalt": "**3 von 4 Frauen** und **2 von 4 Männern** sterben als Pflegefall. Jede 8. pflegebedürftige Frau wird länger als 10 Jahre gepflegt. Die **durchschnittliche Pflegedauer** liegt bei **6 bis 8 Jahren**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie steht es um die Finanzen der SPV?",
+     "inhalt": "Der Bund stützt die SPV derzeit mit einem **Notdarlehen von 3,2 Milliarden €**. Trotzdem bleibt für **2026** voraussichtlich ein Loch von **1 bis 1,2 Milliarden €**. Bisher wurden immer wieder die Beitragssätze erhöht."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Rund 5,7 Mio. Pflegebedürftige, 63 % werden von Angehörigen gepflegt, 3 von 4 Frauen und 2 von 4 Männern sterben als Pflegefall, Pflegedauer im Schnitt 6 bis 8 Jahre."
+    }
+   ],
+   "puzzle": [
+    "5,7 Mio. Pflegebedürftige (2023)",
+    "63 % durch Angehörige",
+    "3 von 4 Frauen, 2 von 4 Männern"
+   ],
+   "karten": [
+    {
+     "id": "pflege-zahlen-1",
+     "titel": "Pflege in Zahlen",
+     "frage": "Wie wahrscheinlich ist es, ein Pflegefall zu werden, und wo werden Pflegebedürftige versorgt?",
+     "kernpunkte": [
+      "3 von 4 Frauen und 2 von 4 Männern sterben als Pflegefall.",
+      "Durchschnittliche Pflegedauer 6 bis 8 Jahre.",
+      "63 % zu Hause durch Angehörige, 21 % durch ambulante Dienste, 16 % im Heim.",
+      "Rund 5,7 Millionen Pflegebedürftige (2023)."
+     ],
+     "luecken": [
+      "{{3}} von 4 Frauen sterben als Pflegefall.",
+      "Die durchschnittliche Pflegedauer liegt bei {{6 bis 8|6-8}} Jahren.",
+      "{{63 %|63}} werden zu Hause überwiegend durch Angehörige versorgt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pflege-konsequenzen",
+   "ast": "Pflege: Private Vorsorge",
+   "titel": "Was passiert ohne ausreichende Pflegevorsorge?",
+   "folien": "Pflege-Skript 22, 62–65 ★",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Worum geht es?",
+     "inhalt": "Weil die SPV nur Teilkasko ist, bleibt im Pflegefall eine große **Versorgungslücke**. Wer nicht privat vorsorgt, muss sie selbst schließen. Ritter nennt **drei Konsequenzen** – das ist eine typische Klausurfrage."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "1. Vermögensverlust",
+       "Der Eigenanteil wird aus dem Ersparten bezahlt, bis das Vermögen aufgebraucht ist."
+      ],
+      [
+       "2. Sozialhilfe",
+       "Ist das Vermögen weg, springt die Sozialhilfe ein."
+      ],
+      [
+       "3. Familiäre Belastung",
+       "Kinder haften für die Pflegekosten der Eltern, sobald ihr Einkommen über 100.000 € im Jahr liegt (Einzelfallprüfung)."
+      ]
+     ],
+     "kopf": [
+      "Konsequenz",
+      "Was passiert?"
+     ]
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Beispiel Vermögensverlust",
+     "gegeben": [
+      [
+       "Vermögen 100.000 €",
+       "Erspartes zu Pflegebeginn"
+      ],
+      [
+       "Zins 4 % im Jahr",
+       "Verzinsung des Restvermögens"
+      ],
+      [
+       "Entnahme 2.000 € im Monat",
+       "für den Eigenanteil"
+      ]
+     ],
+     "rechnung": [
+      "nach 1 Jahr: 79.480 €",
+      "nach 2 Jahren: 58.139 €",
+      "nach 3 Jahren: 35.944 €",
+      "nach 4 Jahren: 12.862 €",
+      "im 5. Jahr: **aufgebraucht**"
+     ],
+     "fazit": "Selbst 100.000 € reichen bei einer Pflegedauer von 6 bis 8 Jahren nicht."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist das zentrale Kaufmotiv?",
+     "inhalt": "Der **Vermögensschutz** ist das zentrale Kaufmotiv für private Pflegevorsorge. Dazu kommt: Wer früh abschließt, sichert sich durch das niedrige **Eintrittsalter langfristig günstige Beiträge**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie begegnet man dem Einwand „Ich spare lieber selbst“?",
+     "inhalt": "Beim Sparen wächst das Geld nur langsam an. Der **Pflegefall kann aber jederzeit eintreten**, auch kurz nach Beginn. Dann reicht das Ersparte nicht. Die Versicherung leistet dagegen **ab Vertragsbeginn** die volle vereinbarte Summe. Das ist das **Wesen einer Versicherung**."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Ohne Vorsorge drohen 1. Vermögensverlust, 2. Sozialhilfe, 3. familiäre Belastung (Kinder haften ab 100.000 € Einkommen). Zentrales Kaufmotiv: Vermögensschutz."
+    }
+   ],
+   "puzzle": [
+    "1. Vermögensverlust",
+    "2. Sozialhilfe",
+    "3. Familiäre Belastung"
+   ],
+   "karten": [
+    {
+     "id": "pflege-konsequenzen-1",
+     "titel": "Konsequenzen fehlender Vorsorge",
+     "frage": "Welche Konsequenzen hat eine nicht ausreichende Pflegevorsorge?",
+     "kernpunkte": [
+      "1. Vermögensverlust: Der Eigenanteil zehrt das Ersparte auf.",
+      "2. Sozialhilfe: Ist das Vermögen weg, muss der Staat einspringen.",
+      "3. Familiäre Belastung: Kinder haften, sobald ihr Einkommen über 100.000 € im Jahr liegt (Einzelfallprüfung).",
+      "Beispiel: 100.000 € sind bei 2.000 € Entnahme im Monat im 5. Jahr aufgebraucht."
+     ],
+     "zuordnen": [
+      [
+       "Vermögensverlust",
+       "Der Eigenanteil wird aus dem Ersparten bezahlt, bis es aufgebraucht ist"
+      ],
+      [
+       "Sozialhilfe",
+       "Springt ein, wenn das eigene Vermögen nicht mehr reicht"
+      ],
+      [
+       "Familiäre Belastung",
+       "Kinder haften ab einem Einkommen über 100.000 € im Jahr"
+      ],
+      [
+       "Vermögensschutz",
+       "Zentrales Kaufmotiv für private Pflegevorsorge"
+      ]
+     ],
+     "luecken": [
+      "Kinder haften, sobald ihr Einkommen über {{100.000 €|100.000|100000|100000 €}} im Jahr liegt.",
+      "Das zentrale Kaufmotiv ist der {{Vermögensschutz}}."
+     ]
+    },
+    {
+     "id": "pflege-konsequenzen-2",
+     "titel": "Einwand „lieber sparen“",
+     "frage": "Ein Kunde sagt: „Ich lege das Geld lieber zur Seite und spare.“ Was entgegnen Sie?",
+     "kernpunkte": [
+      "Beim Sparen wächst das Geld nur langsam.",
+      "Der Pflegefall kann jederzeit eintreten, auch früh.",
+      "Dann reicht das Ersparte nicht.",
+      "Die Versicherung leistet ab Beginn die volle vereinbarte Summe.",
+      "Frühes Eintrittsalter sichert günstige Beiträge."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pflege-varianten",
+   "ast": "Pflege: Private Vorsorge",
+   "titel": "Welche privaten Pflegezusatzversicherungen gibt es?",
+   "folien": "Pflege-Skript 60–61 ★",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist eine Pflegezusatzversicherung?",
+     "inhalt": "Eine **Pflegezusatzversicherung** ist ein privater Vertrag, der die Lücke zwischen den Pflegekosten und der Leistung der SPV schließt. Es gibt **vier Varianten**, die sich in der Art der Leistung unterscheiden."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Pflege-Tagegeld",
+       "Ein Tagessatz wird vereinbart und für den Monat gezahlt (30-Tage-Regel)."
+      ],
+      [
+       "Pflege-Bahr",
+       "Staatlich geförderte Variante mit fester Monatsleistung, abhängig vom Eintrittsalter."
+      ],
+      [
+       "Pflege-Rente",
+       "Eine monatliche Rente wird vereinbart."
+      ],
+      [
+       "Pflege-Kosten",
+       "Übernimmt die verbleibenden Restkosten gegen Nachweis."
+      ]
+     ],
+     "kopf": [
+      "Variante",
+      "Leistung"
+     ]
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Risikoprüfung",
+       "Ja",
+       "Nein (nur: noch kein Pflegegrad)",
+       "Ja",
+       "Ja"
+      ],
+      [
+       "Wartezeit",
+       "Nein",
+       "Ja, 5 Jahre (entfällt bei Unfall)",
+       "Nein",
+       "Nein"
+      ],
+      [
+       "Kostennachweis",
+       "Nein",
+       "Nein",
+       "Nein",
+       "Ja"
+      ],
+      [
+       "Staatliche Förderung",
+       "Nein",
+       "Ja, 5 € im Monat",
+       "Nein",
+       "Nein"
+      ],
+      [
+       "Limit in der Leistung",
+       "Nein",
+       "Ja, mind. 600 € im Monat (PG 5)",
+       "Nein",
+       "Ja"
+      ],
+      [
+       "Höhe frei wählbar",
+       "Ja",
+       "Nein (nach Eintrittsalter)",
+       "Ja",
+       "Ja"
+      ],
+      [
+       "Versicherbar",
+       "Alle (i. d. R. bis 70 J.)",
+       "ab 18 Jahren",
+       "Alle (i. d. R. bis 70 J.)",
+       "Alle (i. d. R. bis 70 J.)"
+      ]
+     ],
+     "kopf": [
+      "Vergleich",
+      "Tagegeld",
+      "Pflege-Bahr",
+      "Rente",
+      "Kosten"
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist das Besondere am Pflege-Bahr (FörderBahr)?",
+     "inhalt": "Der **Pflege-Bahr** wird vom Staat mit **5 € im Monat** gefördert. Dafür gibt es **keine Risikoprüfung** – Voraussetzung ist nur, dass man noch **keinen Pflegegrad** hat. Im Gegenzug gilt eine **Wartezeit von 5 Jahren** (entfällt bei Unfall). Die Leistung beträgt **mindestens 600 € im Monat** in PG 5 und ist nicht frei wählbar."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Kostenversicherung braucht Nachweis",
+     "inhalt": "Nur die **Pflege-Kosten-Versicherung** verlangt einen **Kostennachweis** und ist in der Leistung begrenzt. Tagegeld und Rente zahlen den vereinbarten Betrag ohne Nachweis."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Vier Varianten: Tagegeld, Pflege-Bahr, Rente, Kosten. Pflege-Bahr: 5 € Förderung, keine Risikoprüfung, 5 Jahre Wartezeit, mindestens 600 € in PG 5."
+    }
+   ],
+   "puzzle": [
+    "Tagegeld, Bahr, Rente, Kosten",
+    "Pflege-Bahr: 5 € Förderung, keine Risikoprüfung",
+    "Pflege-Bahr: 5 Jahre Wartezeit"
+   ],
+   "karten": [
+    {
+     "id": "pflege-varianten-1",
+     "titel": "Vier private Varianten",
+     "frage": "Welche Varianten der privaten Pflegezusatzversicherung gibt es und worin unterscheiden sie sich?",
+     "kernpunkte": [
+      "Pflege-Tagegeld: vereinbarter Tagessatz, ohne Kostennachweis, Höhe frei wählbar.",
+      "Pflege-Bahr: staatlich gefördert, feste Leistung nach Eintrittsalter.",
+      "Pflege-Rente: vereinbarte monatliche Rente.",
+      "Pflege-Kosten: übernimmt Restkosten, nur mit Kostennachweis."
+     ],
+     "zuordnen": [
+      [
+       "Pflege-Tagegeld",
+       "Ein vereinbarter Tagessatz wird gezahlt, ohne Kostennachweis"
+      ],
+      [
+       "Pflege-Bahr",
+       "Staatlich geförderte Variante mit 5 € im Monat"
+      ],
+      [
+       "Pflege-Rente",
+       "Eine vereinbarte monatliche Rente wird gezahlt"
+      ],
+      [
+       "Pflege-Kosten",
+       "Übernimmt die verbleibenden Restkosten gegen Nachweis"
+      ]
+     ],
+     "luecken": [
+      "Nur die Pflege-Kosten-Versicherung verlangt einen {{Kostennachweis}}."
+     ]
+    },
+    {
+     "id": "pflege-varianten-2",
+     "titel": "Merkmale des Pflege-Bahr",
+     "frage": "Nennen Sie zwei Merkmale der Pflegezusatzvorsorge „FörderBahr“.",
+     "kernpunkte": [
+      "Staatliche Förderung von 5 € im Monat.",
+      "Keine Risikoprüfung – Voraussetzung nur: noch kein Pflegegrad.",
+      "Wartezeit 5 Jahre, entfällt bei Unfall.",
+      "Leistung mindestens 600 € im Monat in PG 5, Höhe nicht frei wählbar.",
+      "Versicherbar ab 18 Jahren."
+     ],
+     "luecken": [
+      "Der Pflege-Bahr wird mit {{5 €|5|5 Euro}} im Monat gefördert.",
+      "Beim Pflege-Bahr gilt eine Wartezeit von {{5|fünf}} Jahren.",
+      "Die Leistung beträgt mindestens {{600 €|600|600 Euro}} im Monat."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pflege-kaufverhalten",
+   "ast": "Pflege: Private Vorsorge",
+   "titel": "Warum sorgen so wenige privat für die Pflege vor?",
+   "folien": "Pflege-Skript 32–34, 66–68",
+   "art": "wissen",
+   "relevanz": "mittel",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Wie hat sich die Nachfrage entwickelt?",
+     "inhalt": "Die Nachfrage nach privater Pflegezusatzversicherung wächst nur langsam. Einen Sprung gab es 2013, als der geförderte **Pflege-Bahr** eingeführt wurde (+55,3 % zum Vorjahr). Danach ging das Wachstum wieder deutlich zurück."
+    },
+    {
+     "typ": "frage",
+     "titel": "Welche Ursachen gibt es für das fehlende Kaufverhalten?",
+     "inhalt": "Ritter nennt viele denkbare Ursachen: **Begrifflichkeit, Preis, Darbietung, Schadeneinfluss, Risikowahrnehmung, Emotionen, Informationsdefizit, Referenzpunkt, Assistance-Leistung, Kundenansprache und Risikovermeidung**. Viele Menschen verdrängen das Thema Pflege einfach."
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Beispiel: Wann lohnt sich ein früher Abschluss? (R+V, 1.000 € Monatsgeld)",
+     "gegeben": [
+      [
+       "Tod mit 84 Jahren angenommen",
+       "Durchschnittsalter"
+      ]
+     ],
+     "rechnung": [
+      "Eintritt mit 20: 13,90 € im Monat · 64 Jahre = **10.675,20 €** gesamt",
+      "Eintritt mit 40: 30,00 € im Monat · 44 Jahre = **15.840,00 €** gesamt",
+      "Eintritt mit 60: 77,10 € im Monat · 24 Jahre = **22.204,80 €** gesamt"
+     ],
+     "fazit": "Wer früh abschließt, zahlt insgesamt am wenigsten – obwohl er am längsten zahlt."
+    },
+    {
+     "typ": "frage",
+     "titel": "Welche Vorsorge-Verfügungen sollte man kennen?",
+     "inhalt": "Neben dem Geld gehört zur Vorsorge auch, wer im Ernstfall entscheidet: **A) Vorsorgevollmacht**, **B) Patientenverfügung** und **C) Testament**. Ohne sie müssen Angehörige im Ernstfall entscheiden, ohne zu wissen, was man selbst gewollt hätte."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Viele verdrängen das Pflegerisiko. Früh abschließen lohnt sich: Mit 20 Jahren zahlt man insgesamt rund 10.700 €, mit 60 Jahren rund 22.200 € für dieselbe Leistung."
+    }
+   ],
+   "puzzle": [
+    "Ursachen: Preis, Risikowahrnehmung, Informationsdefizit …",
+    "Früh abschließen = insgesamt günstiger",
+    "Vorsorgevollmacht, Patientenverfügung, Testament"
+   ],
+   "karten": [
+    {
+     "id": "pflege-kaufverhalten-1",
+     "titel": "Warum so wenige vorsorgen",
+     "frage": "Nennen Sie denkbare Ursachen, warum so wenige Menschen eine Pflegezusatzversicherung abschließen.",
+     "kernpunkte": [
+      "Begrifflichkeit und Darbietung des Produkts.",
+      "Preis.",
+      "Risikowahrnehmung und Emotionen – das Thema wird verdrängt.",
+      "Informationsdefizit und fehlende Kundenansprache.",
+      "Referenzpunkt, Schadeneinfluss, Assistance-Leistung, Risikovermeidung."
+     ],
+     "zuordnen": [
+      [
+       "Vorsorgevollmacht",
+       "Legt fest, wer im Ernstfall für einen entscheidet"
+      ],
+      [
+       "Patientenverfügung",
+       "Legt fest, welche medizinischen Maßnahmen man will oder nicht will"
+      ],
+      [
+       "Testament",
+       "Regelt, wer das Vermögen erbt"
+      ]
+     ],
+     "luecken": [
+      "Mit 40 Jahren kostet das Beispiel {{30,00 €|30|30 €|30,00}} im Monat."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gkv-grundlagen",
+   "ast": "Krankenversicherung: GKV",
+   "titel": "Wie funktioniert die gesetzliche Krankenversicherung?",
+   "folien": "Pflege-Skript 74–75, 80, 84–85",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist die gesetzliche Krankenversicherung?",
+     "inhalt": "Die **gesetzliche Krankenversicherung (GKV)** ist Teil der Sozialversicherung. Sie ist eine **Pflichtversicherung** für alle, die nicht versicherungsfrei sind. Man kann ihr aber auch **freiwillig** beitreten, zum Beispiel als Selbstständiger: Selbstständige können frei zwischen GKV und PKV wählen."
+    },
+    {
+     "typ": "frage",
+     "titel": "Woher kommt die GKV?",
+     "inhalt": "**1884** wurde das Gesetz über die Krankenversicherung der Arbeiter eingeführt. Es brachte Krankengeld ab dem 3. Krankheitstag, die Übernahme von Arzt-, Arznei- und Hilfsmittelkosten, Sterbegeld und Mutterschaftshilfe. Träger sind z. B. **Ortskrankenkassen (AOK), Innungskrankenkassen (IKK), Betriebskrankenkassen (BKK)**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Nach welchen Prinzipien arbeitet die GKV?",
+     "inhalt": "Die GKV folgt dem **Solidaritätsprinzip**: Der Beitrag richtet sich nach dem Einkommen, nicht nach dem persönlichen Risiko. Die Leistungen sind in **§ 2 SGB V** gesetzlich festgelegt. Es gilt das **Sachleistungsprinzip**: Versicherte bekommen die Behandlung als Sachleistung, ohne selbst Geld vorzustrecken."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie kann man die Krankenkasse kündigen?",
+     "inhalt": "Laut Skript frühestens nach **18 Monaten** Mitgliedschaft, mit einer Frist von **zwei Monaten zum Monatsende**. Erhebt oder erhöht die Kasse ihren **Zusatzbeitrag**, gibt es ein **Sonderkündigungsrecht**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wo ist das Kind versichert?",
+     "inhalt": "Sind **beide Eltern in der GKV**, ist das Kind dort familienversichert. Sind **beide in der PKV**, ist das Kind privat versichert. Ist ein Elternteil **gesetzlich pflichtversichert** und der andere **privat versichert**, ist das Kind **nicht automatisch beitragsfrei**: Laut Ritter ist es dann **beitragspflichtig in der GKV**."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Kind nicht automatisch beitragsfrei",
+     "inhalt": "Familienversicherung heißt nicht immer „kostenlos“. Ist ein Elternteil privat versichert, kann das Kind beitragspflichtig sein."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** GKV = Solidaritätsprinzip + Sachleistungsprinzip (§ 2 SGB V). Pflicht für alle, die nicht versicherungsfrei sind; Selbstständige können wählen."
+    }
+   ],
+   "puzzle": [
+    "Solidaritätsprinzip",
+    "Sachleistungsprinzip (§ 2 SGB V)",
+    "1884: KV der Arbeiter"
+   ],
+   "karten": [
+    {
+     "id": "gkv-grundlagen-1",
+     "titel": "Prinzipien der GKV",
+     "frage": "Nach welchen Prinzipien arbeitet die GKV, und für wen gilt sie?",
+     "kernpunkte": [
+      "Pflichtversicherung für alle, die nicht versicherungsfrei sind; freiwillige Mitgliedschaft möglich.",
+      "Solidaritätsprinzip: Beitrag nach Einkommen, nicht nach Risiko.",
+      "Sachleistungsprinzip nach § 2 SGB V: Behandlung ohne Vorleistung.",
+      "Selbstständige können zwischen GKV und PKV wählen."
+     ],
+     "zuordnen": [
+      [
+       "Solidaritätsprinzip",
+       "Der Beitrag richtet sich nach dem Einkommen, nicht nach dem persönlichen Risiko"
+      ],
+      [
+       "Sachleistungsprinzip",
+       "Versicherte erhalten die Behandlung, ohne selbst Geld vorzustrecken"
+      ],
+      [
+       "Sonderkündigungsrecht",
+       "Besteht, wenn die Kasse ihren Zusatzbeitrag erhebt oder erhöht"
+      ],
+      [
+       "Familienversicherung",
+       "Beitragsfreie Mitversicherung von Kindern in der GKV, wenn beide Eltern gesetzlich versichert sind"
+      ]
+     ],
+     "luecken": [
+      "Die GKV arbeitet nach dem {{Sachleistungsprinzip}}.",
+      "Die Leistung ist in § {{2}} SGB V festgelegt.",
+      "Das Gesetz zur Krankenversicherung der Arbeiter stammt von {{1884}}."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gkv-beitrag",
+   "ast": "Krankenversicherung: GKV",
+   "titel": "Wie berechnet sich der Beitrag zur GKV?",
+   "folien": "Pflege-Skript 76–79",
+   "art": "rechnen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Wie hoch ist der Beitragssatz?",
+     "inhalt": "Der **allgemeine Beitragssatz** beträgt **14,6 %** – mit Anspruch auf Krankengeld ab dem 43. Tag. Ein **ermäßigter Beitragssatz** von **14,0 %** gilt ohne Krankengeld. Dazu kommt der **Zusatzbeitrag** der jeweiligen Kasse, im Schnitt **2,9 %**. Seit 2019 zahlen Arbeitnehmer und Arbeitgeber **alles je zur Hälfte**."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "KV-Beitrag",
+       "gesamt im Monat"
+      ],
+      " = ",
+      [
+       "Brutto",
+       "bis höchstens zur BBG"
+      ],
+      " · (14,6 % + ",
+      [
+       "Zusatzbeitrag",
+       "im Schnitt 2,9 %"
+      ],
+      ")"
+     ],
+     "inhalt": "KV-Beitrag = Brutto · (14,6 % + Zusatzbeitrag)"
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist die Beitragsbemessungsgrenze?",
+     "inhalt": "Die **Beitragsbemessungsgrenze (BBG)** legt fest, bis zu welchem Einkommen höchstens Beiträge gezahlt werden. 2026 liegt sie bei **5.812,50 € im Monat** (69.750 € im Jahr). Was jemand darüber verdient, ist beitragsfrei."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist die Jahresarbeitsentgeltgrenze?",
+     "inhalt": "Die **Jahresarbeitsentgeltgrenze (JAEG)**, auch Versicherungspflichtgrenze genannt, liegt 2026 bei **77.400 € im Jahr** (6.450 € im Monat). Wer mehr verdient, kann sich von der **GKV-Pflicht befreien** und als Angestellter in die **PKV wechseln**. Die Versicherungspflicht an sich bleibt bestehen."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: BBG und JAEG nicht verwechseln",
+     "inhalt": "Die **BBG** begrenzt die **Beitragshöhe**. Die **JAEG** entscheidet, ob man in die **PKV wechseln** darf. Die JAEG liegt höher als die BBG.",
+     "falsch": "Über der BBG darf man in die PKV.",
+     "richtig": "Über der JAEG darf man in die PKV; über der BBG zahlt man nur den Höchstbeitrag."
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Beispiel: Was zahlt ein Topverdiener (alleinstehend, ohne Kinder)? (Folie 79)",
+     "gegeben": [
+      [
+       "Einkommen über der BBG",
+       "Beitrag nur auf 5.812,50 €"
+      ]
+     ],
+     "rechnung": [
+      "14,6 % Beitragssatz = 848,63 €",
+      "Ø 2,9 % Zusatzbeitrag = 168,56 €",
+      "Pflege (laut Folie 4,0 % inkl. Kinderlosenzuschlag) = 232,50 €",
+      "Gesamt = **1.249,69 € im Monat** (AN und AG zusammen; Selbstständige zahlen alles selbst)"
+     ],
+     "fazit": "Ohne Zusatzversicherungen und ohne Eigenleistungen. Hinweis: Mit den 4,2 % von Folie 20 wären es bei der Pflege 244,13 €."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** 14,6 % + Ø 2,9 % Zusatzbeitrag, je zur Hälfte AN und AG, höchstens bis zur BBG (5.812,50 € im Monat). Über der JAEG (77.400 € im Jahr) ist ein Wechsel in die PKV möglich."
+    }
+   ],
+   "puzzle": [
+    "14,6 % + Ø 2,9 % Zusatzbeitrag",
+    "BBG = Grenze für die Beitragshöhe",
+    "JAEG = Grenze für den PKV-Wechsel"
+   ],
+   "karten": [
+    {
+     "id": "gkv-beitrag-1",
+     "titel": "BBG und JAEG",
+     "frage": "Was ist der Unterschied zwischen Beitragsbemessungsgrenze und Jahresarbeitsentgeltgrenze?",
+     "kernpunkte": [
+      "BBG: bis zu diesem Einkommen werden höchstens Beiträge gezahlt – 5.812,50 € im Monat (2026).",
+      "JAEG (Versicherungspflichtgrenze): wer darüber verdient, kann sich von der GKV-Pflicht befreien und in die PKV wechseln – 77.400 € im Jahr (2026).",
+      "Die JAEG liegt über der BBG.",
+      "Beitrag: 14,6 % + Ø 2,9 % Zusatzbeitrag, je zur Hälfte AN und AG."
+     ],
+     "zuordnen": [
+      [
+       "Beitragsbemessungsgrenze",
+       "Einkommen, bis zu dem höchstens Beiträge gezahlt werden"
+      ],
+      [
+       "Jahresarbeitsentgeltgrenze",
+       "Ab dieser Grenze kann sich ein Angestellter von der GKV-Pflicht befreien"
+      ],
+      [
+       "Zusatzbeitrag",
+       "Eigener Beitrag jeder Kasse, im Schnitt 2,9 %"
+      ],
+      [
+       "ermäßigter Beitragssatz",
+       "14,0 % ohne Anspruch auf Krankengeld"
+      ]
+     ],
+     "luecken": [
+      "Der allgemeine Beitragssatz beträgt {{14,6 %|14,6}}.",
+      "Der Zusatzbeitrag liegt im Schnitt bei {{2,9 %|2,9}}.",
+      "Die JAEG liegt 2026 bei {{77.400 €|77.400|77400|77400 €}} im Jahr."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gkv-leistungen",
+   "ast": "Krankenversicherung: GKV",
+   "titel": "Was zahlt die GKV – und was nicht?",
+   "folien": "Pflege-Skript 81–83",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was zahlt die GKV grundsätzlich?",
+     "inhalt": "Die GKV zahlt die **medizinisch notwendige Versorgung** nach § 2 SGB V. Bei vielen Leistungen gibt es aber **Zuzahlungen** oder **Grenzen**. Genau dort setzen private Zusatzversicherungen an."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Vorsorge und Impfungen",
+       "Kontrolluntersuchungen, U-Untersuchungen für Kinder, Standardimpfungen"
+      ],
+      [
+       "Haus- und Facharzt",
+       "Freie Arztwahl, wenn der Arzt mit der GKV kooperiert (Kassenarzt)"
+      ],
+      [
+       "Krankenhaus",
+       "Keine freie Krankenhauswahl, Mehrbettzimmer; 10 € Eigenanteil pro Tag, höchstens 28 Tage im Jahr (unter 18 Jahren frei)"
+      ],
+      [
+       "Medikamente und Heilmittel",
+       "Zuzahlung 10 %, mindestens 5 €, höchstens 10 €"
+      ],
+      [
+       "Hilfsmittel",
+       "Mit ärztlicher Verordnung, z. B. Rollstuhl, Prothese, Hörgerät"
+      ],
+      [
+       "Krankengeld",
+       "Ab der 7. Woche: 70 % vom Brutto, höchstens 90 % vom Netto, maximal 72 Wochen"
+      ],
+      [
+       "Kinderkrankengeld",
+       "Bis zu 30 Arbeitstage für ein krankes Kind unter 12 Jahren – nur wenn Kind und Elternteil GKV-versichert sind"
+      ],
+      [
+       "Zahnersatz",
+       "Nur Festzuschuss, i. d. R. 50 % der Regelversorgung, **keine Implantate**"
+      ],
+      [
+       "Alternative Methoden",
+       "Grundsätzlich nicht, auch nicht der Heilpraktiker"
+      ],
+      [
+       "Ausland",
+       "In der EU nur bis zu den GKV-Sätzen, **kein Rücktransport**"
+      ]
+     ],
+     "kopf": [
+      "Bereich",
+      "Leistung der GKV"
+     ]
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Zahnersatz und Ausland",
+     "inhalt": "Bei **Implantaten** zahlt die GKV **nichts**, beim übrigen Zahnersatz nur einen Festzuschuss. Ein **Rücktransport aus dem Ausland** wird nie übernommen. Beides sind typische Lücken für Zusatzversicherungen."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Lücken der GKV: Zuzahlungen im Krankenhaus und für Medikamente, Krankengeld nur bis 90 % netto, Zahnersatz nur Festzuschuss ohne Implantate, kein Rücktransport aus dem Ausland, keine Heilpraktiker."
+    }
+   ],
+   "puzzle": [
+    "Krankengeld: 70 % brutto, max. 90 % netto, 72 Wochen",
+    "Zahnersatz: Festzuschuss, keine Implantate",
+    "Ausland: kein Rücktransport"
+   ],
+   "karten": [
+    {
+     "id": "gkv-leistungen-1",
+     "titel": "Leistungen und Lücken der GKV",
+     "frage": "Was wird von der GKV erstattet und wo hat sie Lücken?",
+     "kernpunkte": [
+      "Vorsorge, Impfungen, Kassenarzt mit freier Arztwahl.",
+      "Krankenhaus: keine freie Wahl, Mehrbettzimmer, 10 € pro Tag für höchstens 28 Tage.",
+      "Medikamente: 10 % Zuzahlung, mindestens 5 €, höchstens 10 €.",
+      "Krankengeld ab der 7. Woche: 70 % brutto, höchstens 90 % netto, maximal 72 Wochen.",
+      "Zahnersatz: nur Festzuschuss, keine Implantate.",
+      "Ausland: nur bis GKV-Sätze, kein Rücktransport; keine Heilpraktiker."
+     ],
+     "zuordnen": [
+      [
+       "Krankengeld",
+       "Ab der 7. Woche 70 % vom Brutto, höchstens 90 % vom Netto"
+      ],
+      [
+       "Festzuschuss",
+       "Leistung der GKV beim Zahnersatz, i. d. R. 50 % der Regelversorgung"
+      ],
+      [
+       "Kinderkrankengeld",
+       "Bis zu 30 Arbeitstage für ein krankes Kind unter 12 Jahren"
+      ],
+      [
+       "Krankenhaus",
+       "10 € Eigenanteil pro Tag, höchstens für 28 Tage im Jahr"
+      ]
+     ],
+     "luecken": [
+      "Krankengeld gibt es höchstens {{72}} Wochen.",
+      "Im Krankenhaus zahlt man {{10 €|10|10 Euro}} pro Tag.",
+      "Für {{Implantate|Implantat}} zahlt die GKV nichts."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pkv",
+   "ast": "Krankenversicherung: PKV, Beamte und Zusatz",
+   "titel": "Wie funktioniert die private Krankenversicherung?",
+   "folien": "Pflege-Skript 87–95",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist die private Krankenversicherung?",
+     "inhalt": "Die **private Krankenversicherung (PKV)** ist das Gegenstück zur GKV. Sie arbeitet nach dem **Individualprinzip**: Der Beitrag richtet sich nach dem persönlichen Risiko. Versichern können sich **Selbstständige**, **Angestellte über der JAEG** und **Beamte** (als Teilversicherung)."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist der Unterschied zwischen Voll- und Teilversicherung?",
+     "inhalt": "Die **Vollversicherung** sichert die **gesamten** Krankheitskosten ab, z. B. bei einem Selbstständigen. Die **Teilversicherung** sichert nur einen **Anteil** ab, z. B. beim Beamten, der den Rest über die Beihilfe bekommt."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wonach richtet sich der Beitrag?",
+     "inhalt": "Die PKV ist ein privater Vertrag. Der Beitrag hängt ab von **1. Eintrittsalter, 2. Gesundheitszustand, 3. Berufsgruppe, 4. Tarifvariante** (Standard oder Premium). Ein schlechter Gesundheitszustand führt nach Prüfung zu einem **Beitragszuschlag** oder zur **Ablehnung** – dann bleibt nur die GKV."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist eine Anwartschaft?",
+     "inhalt": "Mit einer **kleinen Anwartschaft** sichert man sich den heutigen **Gesundheitszustand**, auch wenn man noch nicht in die PKV wechselt. Tritt man später ein, wird man so eingestuft, als wäre man noch so gesund wie beim Abschluss."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist die Altersrückstellung?",
+     "inhalt": "In jungen Jahren zahlt man in der PKV einen **Mehrbeitrag**, der **verzinslich angelegt** wird. Im Alter, wenn die Krankheitskosten steigen, wird diese **Altersrückstellung** verbraucht. So bleibt der Beitrag im Alter bezahlbar."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Vertragsfreiheit",
+       "Versicherte bestimmen ihren Leistungsumfang selbst"
+      ],
+      [
+       "Therapiefreiheit",
+       "Ärzte dürfen auch innovative Verfahren und Arzneimittel einsetzen"
+      ],
+      [
+       "Freie Arzt- und Krankenhauswahl",
+       "Alle öffentlichen und privaten Krankenhäuser, Kassen- und Privatpraxen"
+      ],
+      [
+       "Weitere Vorteile",
+       "Mehr Zeit beim Arzt, kein Verschieben ins nächste Quartal, Original-Präparate, Erstattung über den GOÄ/GOZ-Satz, Beitragsrückerstattung"
+      ]
+     ],
+     "kopf": [
+      "Prinzip der PKV",
+      "Bedeutung"
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Kann man von der PKV zurück in die GKV?",
+     "inhalt": "Nur unter Bedingungen: wenn man wieder **versicherungspflichtig** wird (z. B. Gehalt unter der JAEG, Arbeitslosengeld I) oder eine **Familienversicherung** möglich ist – und man **unter 55 Jahre** alt ist. Ab 55 ist die Rückkehr in der Regel ausgeschlossen, wenn man in den letzten 5 Jahren nicht gesetzlich versichert war."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** PKV = Individualprinzip, Beitrag nach Eintrittsalter, Gesundheit, Beruf und Tarif. Altersrückstellung gleicht steigende Kosten im Alter aus. Rückkehr in die GKV nur bei Versicherungspflicht und unter 55."
+    }
+   ],
+   "puzzle": [
+    "Individualprinzip",
+    "Beitrag: Alter, Gesundheit, Beruf, Tarif",
+    "Altersrückstellung"
+   ],
+   "karten": [
+    {
+     "id": "pkv-1",
+     "titel": "Beitrag und Prinzip der PKV",
+     "frage": "Wonach berechnet sich der Beitrag in der PKV, und was passiert bei schlechter Gesundheit?",
+     "kernpunkte": [
+      "Individualprinzip: Beitrag nach persönlichem Risiko.",
+      "Faktoren: Eintrittsalter, Gesundheitszustand, Berufsgruppe, Tarifvariante.",
+      "Schlechte Gesundheit: Beitragszuschlag oder Ablehnung.",
+      "Tipp: kleine Anwartschaft sichert den Gesundheitszustand.",
+      "Altersrückstellung: Mehrbeitrag in jungen Jahren wird verzinslich angelegt und im Alter verbraucht."
+     ],
+     "zuordnen": [
+      [
+       "Individualprinzip",
+       "Der Beitrag richtet sich nach dem persönlichen Risiko"
+      ],
+      [
+       "Altersrückstellung",
+       "Verzinslich angelegter Mehrbeitrag aus jungen Jahren, der im Alter verbraucht wird"
+      ],
+      [
+       "Anwartschaft",
+       "Sichert den heutigen Gesundheitszustand für einen späteren Eintritt"
+      ],
+      [
+       "Teilversicherung",
+       "Sichert nur einen Anteil der Kosten ab, z. B. beim Beamten"
+      ]
+     ],
+     "luecken": [
+      "Die PKV arbeitet nach dem {{Individualprinzip}}.",
+      "Eine kleine {{Anwartschaft}} sichert den Gesundheitszustand.",
+      "Eine Rückkehr in die GKV ist in der Regel nur unter {{55}} Jahren möglich."
+     ]
+    },
+    {
+     "id": "pkv-2",
+     "titel": "Leistungsvorteile der PKV",
+     "frage": "Welche Leistungsvorteile hat die PKV gegenüber der GKV?",
+     "kernpunkte": [
+      "Prinzip der Vertragsfreiheit: Leistungsumfang selbst bestimmen.",
+      "Prinzip der Therapiefreiheit: auch innovative Verfahren und Arzneimittel.",
+      "Freie Arzt- und Krankenhauswahl.",
+      "Mehr Zeit beim Arzt, kein Verschieben ins nächste Quartal, Original-Präparate.",
+      "Erstattung über den GOÄ/GOZ-Satz, Beitragsrückerstattung."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beamte",
+   "ast": "Krankenversicherung: PKV, Beamte und Zusatz",
+   "titel": "Wie sind Beamte krankenversichert?",
+   "folien": "Pflege-Skript 96–97",
+   "art": "wissen",
+   "relevanz": "mittel",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist die Beihilfe?",
+     "inhalt": "Die **Beihilfe** ist die Erstattung von Gesundheitskosten durch den **Dienstherrn**. In der Verwaltung übernimmt er laut Skript **50 %** der Kosten. Den Rest sichert der Beamte über eine **Restkostenversicherung** bei einer PKV ab, zur Orientierung rund 200 € im Monat."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist die Heilfürsorge?",
+     "inhalt": "Bei der **Heilfürsorge** übernimmt der Dienstherr **100 %** der Kosten, meist bei **Berufsfeuerwehr und Polizei**. Aber Vorsicht: Mit der **Pension** wird auf **Beihilfe umgestellt**. Deshalb lohnt sich schon heute eine **große Anwartschaft** für die Zeit in Pension."
+    },
+    {
+     "typ": "frage",
+     "titel": "Können Beamte in die GKV?",
+     "inhalt": "Das ist **nicht empfehlenswert**: In der GKV gibt es **keine Beihilfe**, der Beamte zahlt den vollen einkommensabhängigen Beitrag allein. Ausnahmen gibt es in **Hamburg und Baden-Württemberg**."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "1. Universität",
+       "Schutz über die GKV der Eltern"
+      ],
+      [
+       "2. Referendariat",
+       "Beihilfe 50 % + Restkostenversicherung in der PKV + Pflegepflichtversicherung"
+      ],
+      [
+       "3. Beamter auf Lebenszeit / Widerruf",
+       "Beihilfe 50 % + Restkosten-PKV + Pflegepflicht + Altersrückstellungen für die Pension"
+      ]
+     ],
+     "kopf": [
+      "Station (Lehramt)",
+      "Krankenversicherung"
+     ]
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Beihilfe = 50 % vom Dienstherrn + Restkosten-PKV. Heilfürsorge = 100 %, aber in der Pension Wechsel in die Beihilfe → große Anwartschaft. Beamte in der GKV bekommen keine Beihilfe."
+    }
+   ],
+   "puzzle": [
+    "Beihilfe 50 % + Restkostenversicherung",
+    "Heilfürsorge 100 % (Polizei, Feuerwehr)",
+    "Pension: Umstellung auf Beihilfe"
+   ],
+   "karten": [
+    {
+     "id": "beamte-1",
+     "titel": "Beihilfe und Heilfürsorge",
+     "frage": "Wie sind Beamte krankenversichert, und was ist bei der Heilfürsorge zu beachten?",
+     "kernpunkte": [
+      "Beihilfe: Dienstherr zahlt 50 %, Rest über Restkostenversicherung in der PKV.",
+      "Heilfürsorge: 100 % durch den Dienstherrn, z. B. Polizei und Berufsfeuerwehr.",
+      "Bei Pension Umstellung auf Beihilfe → große Anwartschaft abschließen.",
+      "In der GKV gibt es keine Beihilfe (Ausnahme Hamburg, Baden-Württemberg).",
+      "Auch Beamte brauchen eine Pflegepflichtversicherung."
+     ],
+     "zuordnen": [
+      [
+       "Beihilfe",
+       "Der Dienstherr erstattet 50 % der Gesundheitskosten"
+      ],
+      [
+       "Heilfürsorge",
+       "Der Dienstherr übernimmt 100 % der Gesundheitskosten"
+      ],
+      [
+       "Restkostenversicherung",
+       "Private Krankenversicherung für den Teil, den die Beihilfe nicht zahlt"
+      ],
+      [
+       "große Anwartschaft",
+       "Sichert Heilfürsorge-Beamten den Gesundheitszustand für die Pension"
+      ]
+     ],
+     "luecken": [
+      "Bei der Beihilfe zahlt der Dienstherr {{50 %|50}} der Kosten.",
+      "Bei der {{Heilfürsorge}} übernimmt der Dienstherr 100 %."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kv-zusatz",
+   "ast": "Krankenversicherung: PKV, Beamte und Zusatz",
+   "titel": "Welche privaten Krankenzusatzversicherungen gibt es?",
+   "folien": "Pflege-Skript 99–100 ★",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist eine Krankenzusatzversicherung?",
+     "inhalt": "Eine **Krankenzusatzversicherung** ist ein privater Baustein, den gesetzlich Versicherte zusätzlich abschließen. Sie schließt die **Lücken der GKV**, z. B. beim Zahnersatz, im Krankenhaus oder im Ausland."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Krankentagegeld",
+       "Leistung nach dem Ende der Lohnfortzahlung. Schließt die Lücke zwischen Nettoverdienst und Krankengeld."
+      ],
+      [
+       "Auslandsschutz",
+       "Medizinisch notwendiger Rücktransport, Bergungskosten, 100 % der Krankheitskosten im Ausland – unabhängig von der GKV."
+      ],
+      [
+       "Pflegevorsorge",
+       "Siehe Teil 1 (Pflegezusatzversicherung)."
+      ],
+      [
+       "Zahn",
+       "Übernahme vom Rechnungsbetrag beim Zahnersatz (Implantate möglich) und professionelle Zahnreinigung."
+      ],
+      [
+       "Krankenhaus",
+       "Krankenhaustagegeld in Wunschhöhe oder Krankenhauszusatz: Chefarzt, freie Krankenhauswahl, Einbettzimmer."
+      ],
+      [
+       "Brille",
+       "Kostenübernahme für Sehhilfen."
+      ],
+      [
+       "Vorsorgeuntersuchungen",
+       "Kostenübernahme, wenn die GKV nicht leistet."
+      ]
+     ],
+     "kopf": [
+      "Zusatzversicherung",
+      "Was sie leistet"
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist ein Beitragsentlastungstarif?",
+     "inhalt": "Für **Privatversicherte** gibt es den Zusatzbaustein **Beitragsentlastung**. Er wird zusätzlich zur Altersrückstellung **verzinslich angespart** und **senkt den Beitrag im Alter** um einen vereinbarten festen Betrag."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Krankentagegeld ≠ Krankengeld",
+     "inhalt": "Das **Krankengeld** zahlt die GKV. Das **Krankentagegeld** ist eine private Zusatzversicherung, die die Lücke zwischen Netto und Krankengeld schließt."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Zusatzversicherungen schließen GKV-Lücken: Krankentagegeld, Ausland (Rücktransport!), Pflege, Zahn (Implantate!), Krankenhaus (Chefarzt, Einbettzimmer), Brille, Vorsorge."
+    }
+   ],
+   "puzzle": [
+    "Krankentagegeld: Lücke Netto ↔ Krankengeld",
+    "Ausland: Rücktransport",
+    "Zahn: Implantate, Zahnreinigung"
+   ],
+   "karten": [
+    {
+     "id": "kv-zusatz-1",
+     "titel": "Zusatzversicherungen im Überblick",
+     "frage": "Welche privaten Krankenzusatzversicherungen gibt es, und welche GKV-Lücke schließen sie?",
+     "kernpunkte": [
+      "Krankentagegeld: Lücke zwischen Netto und Krankengeld nach der Lohnfortzahlung.",
+      "Auslandsschutz: Rücktransport, Bergung, 100 % der Kosten im Ausland.",
+      "Pflegezusatz.",
+      "Zahn: Zahnersatz inkl. Implantate, professionelle Zahnreinigung.",
+      "Krankenhaus: Tagegeld oder Chefarzt, freie Wahl, Einbettzimmer.",
+      "Brille und Vorsorgeuntersuchungen.",
+      "Für PKV-Versicherte: Beitragsentlastung im Alter."
+     ],
+     "zuordnen": [
+      [
+       "Krankentagegeld",
+       "Schließt nach der Lohnfortzahlung die Lücke zwischen Netto und Krankengeld"
+      ],
+      [
+       "Auslandsschutz",
+       "Zahlt auch den Rücktransport aus dem Ausland"
+      ],
+      [
+       "Krankenhauszusatz",
+       "Chefarzt, freie Krankenhauswahl, Einbettzimmer"
+      ],
+      [
+       "Beitragsentlastung",
+       "Senkt bei der PKV den Beitrag im Alter um einen festen Betrag"
+      ]
+     ],
+     "luecken": [
+      "Das {{Krankentagegeld}} schließt die Lücke zwischen Netto und Krankengeld.",
+      "Der Auslandsschutz zahlt auch den {{Rücktransport}}."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zahnersatz",
+   "ast": "Krankenversicherung: PKV, Beamte und Zusatz",
+   "titel": "Was bedeutet „Wir zahlen 100 %“ beim Zahnersatz?",
+   "folien": "Pflege-Skript 101–105 ★",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Worum geht es?",
+     "inhalt": "Viele Zahnzusatzversicherungen werben mit „**Wir leisten 100 %!**“. Die entscheidende Frage ist: **100 % von was?** Vom **Rechnungsbetrag**, vom **Restbetrag** nach der GKV oder vom **Festzuschuss** der GKV?"
+    },
+    {
+     "typ": "frage",
+     "titel": "Was steckt oft hinter „100 %“?",
+     "inhalt": "Bei vielen – gerade **alten** – Tarifen bedeutet es: Die Versicherung zahlt **noch einmal dieselbe Leistung wie die GKV**, also 100 % des GKV-Festzuschusses. Sie **verdoppelt** nur den Zuschuss der Kasse."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: 100 % von 0 € sind 0 €",
+     "inhalt": "Für **Implantate** zahlt die GKV **nichts**. Ein Tarif, der nur die GKV-Leistung verdoppelt, zahlt dann auch nichts.",
+     "falsch": "„100 %“ = voller Rechnungsbetrag fürs Implantat",
+     "richtig": "100 % der GKV-Leistung = 100 % von 0 € = 0 €"
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist die Gebührenordnung (GOÄ/GOZ)?",
+     "inhalt": "Ärzte rechnen nach der **Gebührenordnung für Ärzte (GOÄ)**, Zahnärzte nach der **Gebührenordnung für Zahnärzte (GOZ)** ab. Je nach Patient wird ein **Steigerungssatz** angesetzt. Je höher der Satz, desto teurer dieselbe Behandlung."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "GKV",
+       "1,0-fach",
+       "z. B. 1.800 €"
+      ],
+      [
+       "PKV",
+       "1,8-fach",
+       ""
+      ],
+      [
+       "PKV + Spezialist",
+       "2,3-fach",
+       "z. B. 3.500 €"
+      ],
+      [
+       "Private Vereinbarung",
+       "3,5-fach",
+       "z. B. 5.000 €"
+      ]
+     ],
+     "kopf": [
+      "Abrechnung",
+      "Steigerungssatz",
+      "Beispielkosten"
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Worauf sollte man beim Zahnersatz noch achten?",
+     "inhalt": "Ritter gibt „von Herzen“ mit: **Gebührenordnung verstehen**, beim Zahnersatz an **Knochenaufbau** und die **Anzahl der Implantate** denken, für **langfristige Einkommenssicherung** sorgen und Freunden (z. B. Lehramtsstudenten) eine **kleine Anwartschaft** empfehlen."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Immer fragen „100 % von was?“. Verdoppelt ein Tarif nur den GKV-Festzuschuss, gibt es für Implantate nichts, weil die GKV dort 0 € zahlt."
+    }
+   ],
+   "puzzle": [
+    "„100 % von was?“",
+    "Alte Tarife verdoppeln nur den Festzuschuss",
+    "Implantate: GKV zahlt 0 €"
+   ],
+   "karten": [
+    {
+     "id": "zahnersatz-1",
+     "titel": "100 % beim Zahnersatz",
+     "frage": "Ein Zahnzusatztarif wirbt mit „Wir zahlen 100 %“. Was kann das bedeuten, und wo ist die Falle?",
+     "kernpunkte": [
+      "100 % können sich auf Rechnungsbetrag, Restbetrag oder Festzuschuss beziehen.",
+      "Oft (gerade bei alten Verträgen) heißt es: dieselbe Leistung wie die GKV, also Verdopplung des Festzuschusses.",
+      "Bei Implantaten zahlt die GKV 0 € – 100 % von 0 € sind 0 €.",
+      "Auf Knochenaufbau und Anzahl der Implantate achten.",
+      "Abrechnung nach GOÄ/GOZ mit Steigerungssätzen von 1,0 (GKV) bis 3,5 (private Vereinbarung)."
+     ],
+     "zuordnen": [
+      [
+       "Festzuschuss",
+       "Feste Leistung der GKV beim Zahnersatz"
+      ],
+      [
+       "GOZ",
+       "Gebührenordnung für Zahnärzte, legt die Abrechnungshöhe fest"
+      ],
+      [
+       "Steigerungssatz",
+       "Faktor auf die Gebühr: 1,0 GKV bis 3,5 private Vereinbarung"
+      ],
+      [
+       "Implantat",
+       "Zahnersatz, für den die GKV nichts zahlt"
+      ]
+     ],
+     "luecken": [
+      "100 % von {{0 €|0|0 Euro|null}} sind 0 €.",
+      "Die GKV rechnet mit dem Steigerungssatz {{1,0|1}} ab.",
+      "Ärzte rechnen nach der {{GOÄ}} ab."
+     ]
+    },
+    {
+     "id": "fall-zahn",
+     "typ": "fall",
+     "titel": "Implantat mit „100 %-Tarif“",
+     "folien": "Pflege-Skript 101–103",
+     "sachverhalt": "Frau K. hat seit 2012 eine Zahnzusatzversicherung, die laut Werbung „100 %“ leistet. Gemeint ist: 100 % der GKV-Leistung. Jetzt braucht sie ein Implantat für 3.000 €.",
+     "frage": "Wie viel zahlt ihre Zusatzversicherung?",
+     "loesung": [
+      [
+       "Leistung der GKV",
+       "Für Implantate zahlt die GKV keinen Festzuschuss, also 0 €."
+      ],
+      [
+       "Tarif",
+       "Der Tarif zahlt 100 % der GKV-Leistung, verdoppelt also nur den Kassenanteil."
+      ],
+      [
+       "Rechnung",
+       "100 % von 0 € = 0 €."
+      ]
+     ],
+     "ergebnis": "Die Zusatzversicherung zahlt nichts. Frau K. trägt die 3.000 € selbst.",
+     "merke": "Bei Zahntarifen immer fragen: 100 % von was?"
+    }
+   ]
+  },
+  {
+   "id": "uv-grundidee",
+   "ast": "Unfall: Grundlagen und gesetzliche Unfallversicherung",
+   "titel": "Wofür ist eine Unfallversicherung da?",
+   "folien": "Unfall-Skript 4–9",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist eine Unfallversicherung?",
+     "inhalt": "Eine **Unfallversicherung** zahlt, wenn ein **Unfall** zu einer **dauerhaften Beeinträchtigung** führt. Merke: Für eine Leistung braucht es einen **Invaliditätsgrad**, der durch einen **Unfall** entstanden ist. Krankheit allein reicht nicht."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wo passieren die meisten Unfälle?",
+     "inhalt": "Die meisten Unfälle passieren in der **Freizeit (30,2 %)** und im **Haushalt (31,3 %)**. Arbeitsunfälle machen 15,6 %, Schulunfälle 17,2 % und Verkehrsunfälle 5,7 % aus."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie viele Unfälle sind gesetzlich abgesichert?",
+     "inhalt": "Nur **25,6 %** der Unfälle sind **gesetzlich** abgesichert (Schule, Arbeit, Arbeitsweg). **74,4 %** passieren dagegen in **Freizeit, Haushalt oder Verkehr** und sind **nicht gesetzlich** abgesichert. Hier hilft nur die private Unfallversicherung."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "Leistung",
+       "Einmalzahlung"
+      ],
+      " = ",
+      [
+       "IG",
+       "Invaliditätsgrad"
+      ],
+      " · ",
+      [
+       "Grundsumme",
+       "vereinbarte Versicherungssumme"
+      ]
+     ],
+     "inhalt": "Leistung = IG · Grundsumme"
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Leistungsbeispiel (vereinfacht): Fußamputation",
+     "gegeben": [
+      [
+       "Grundsumme 100.000 €",
+       "Versicherungssumme"
+      ],
+      [
+       "Fuß amputiert → 40 % Invalidität",
+       "laut Gliedertaxe"
+      ]
+     ],
+     "rechnung": [
+      "Ohne Progression: 40 % · 100.000 € = **40.000 €**",
+      "Mit 400 % Progression (vereinfacht): 40 % · 100.000 € · 4,0 = **160.000 €**"
+     ],
+     "fazit": "Eine Unfall-Rente gibt es hier nicht, weil die Invalidität unter 50 % liegt."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Leistung nur bei Invaliditätsgrad **durch einen Unfall**. 74,4 % der Unfälle sind nicht gesetzlich abgesichert – vor allem Freizeit und Haushalt."
+    }
+   ],
+   "puzzle": [
+    "Leistung = Invaliditätsgrad durch Unfall",
+    "74,4 % nicht gesetzlich abgesichert",
+    "Leistung = IG · Grundsumme"
+   ],
+   "karten": [
+    {
+     "id": "uv-grundidee-1",
+     "titel": "Grundidee der Unfallversicherung",
+     "frage": "Wann leistet eine Unfallversicherung, und warum reicht der gesetzliche Schutz oft nicht?",
+     "kernpunkte": [
+      "Leistung nur bei einem Invaliditätsgrad, der durch einen Unfall entstanden ist.",
+      "74,4 % der Unfälle sind nicht gesetzlich abgesichert (Freizeit, Haushalt, Verkehr).",
+      "Nur 25,6 % sind gesetzlich abgesichert (Schule, Arbeit, Arbeitsweg).",
+      "Leistung = Invaliditätsgrad · Grundsumme, ggf. mit Progression."
+     ],
+     "zuordnen": [
+      [
+       "Invaliditätsgrad",
+       "Maß der dauerhaften Beeinträchtigung in Prozent"
+      ],
+      [
+       "Grundsumme",
+       "Vereinbarte Versicherungssumme, auf die der Invaliditätsgrad angewendet wird"
+      ],
+      [
+       "Freizeit",
+       "Häufiger Unfallort, der nicht gesetzlich abgesichert ist"
+      ]
+     ],
+     "luecken": [
+      "{{74,4 %|74,4}} der Unfälle sind nicht gesetzlich abgesichert.",
+      "Für eine Leistung braucht es einen {{Invaliditätsgrad}}, der durch einen Unfall entstanden ist."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guv-grundlagen",
+   "ast": "Unfall: Grundlagen und gesetzliche Unfallversicherung",
+   "titel": "Wie funktioniert die gesetzliche Unfallversicherung?",
+   "folien": "Unfall-Skript 13–18",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist die gesetzliche Unfallversicherung?",
+     "inhalt": "Die **gesetzliche Unfallversicherung (GUV)** ist Teil der Sozialversicherung und im **Siebten Buch Sozialgesetzbuch (SGB VII)** geregelt. **Jeder**, der in einem **Arbeits- oder Ausbildungsverhältnis** steht, ist automatisch gesetzlich unfallversichert."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist ein Unfall in der GUV?",
+     "inhalt": "Ein **Unfall** ist ein **zeitlich begrenztes, von außen auf den Körper einwirkendes Ereignis**, das zu einem **Gesundheitsschaden oder zum Tod** führt (vgl. **§ 8 SGB VII**)."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wer zahlt und wer leistet?",
+     "inhalt": "Der **Arbeitgeber zahlt den Beitrag** allein an die **Berufsgenossenschaft (BG)**. Die BG ist auch der **Leistungsträger**. Geschützt sind **Arbeitsunfälle, Wegeunfälle und Berufskrankheiten**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist noch versichert?",
+     "inhalt": "Der Schutz gilt auch für Tätigkeiten, die mit der Arbeit zusammenhängen: **Betriebssport, Betriebsausflüge und -feiern**, wenn das Unternehmen sie veranstaltet, und bei Schülern **Klassenfahrten und -feiern** im Verantwortungsbereich der Schule."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist ausgeschlossen?",
+     "inhalt": "Nicht versichert sind Gesundheitsschäden **ohne Einwirkung von außen** oder **ohne Zusammenhang zur Arbeit**, z. B. **Nasenbluten** im Unterricht oder ein **Herzinfarkt** am Schreibtisch. **Sachschäden** werden in der Regel nicht ersetzt – außer Kleidung, die bei der Ersten Hilfe zerrissen wird, oder beschädigte Hilfsmittel wie eine Brille."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Verhütung von Unfällen",
+       "Prävention am Arbeitsplatz"
+      ],
+      [
+       "Leistungsfähigkeit herstellen",
+       "Reha und Wiedereingliederung"
+      ],
+      [
+       "Entschädigung durch Geldleistung",
+       "Verletztengeld, Renten, Sterbegeld"
+      ]
+     ],
+     "kopf": [
+      "Aufgabe der GUV",
+      "Bedeutung"
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Wer ist versichert?",
+     "inhalt": "Versichert sind **Beschäftigte**, **Lernende** in Aus- und Fortbildung, Personen bei vorgeschriebenen **Untersuchungen oder Prüfungen**, die vom Unternehmen oder einer Behörde veranlasst wurden, sowie **Ehrenamtliche** im Gesundheitswesen und in der Wohlfahrtspflege."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** GUV nach SGB VII: Arbeitgeber zahlt an die BG, die BG leistet. Versichert: Arbeitsunfall, Wegeunfall, Berufskrankheit. Kein Schutz ohne äußere Einwirkung (Herzinfarkt am Schreibtisch)."
+    }
+   ],
+   "puzzle": [
+    "SGB VII, Arbeitgeber zahlt an die BG",
+    "Arbeits-, Wegeunfall, Berufskrankheit",
+    "Aufgaben: Verhütung, Reha, Entschädigung"
+   ],
+   "karten": [
+    {
+     "id": "guv-grundlagen-1",
+     "titel": "Grundlagen der GUV",
+     "frage": "Wer ist gesetzlich unfallversichert, wer zahlt, und welche Fälle sind geschützt?",
+     "kernpunkte": [
+      "Jeder in einem Arbeits- oder Ausbildungsverhältnis, Grundlage SGB VII.",
+      "Der Arbeitgeber zahlt den Beitrag allein an die Berufsgenossenschaft.",
+      "Die BG ist Leistungsträger.",
+      "Geschützt: Arbeitsunfälle, Wegeunfälle, Berufskrankheiten – auch Betriebssport und Betriebsfeiern des Unternehmens.",
+      "Ausgeschlossen: Schäden ohne äußere Einwirkung, in der Regel auch Sachschäden."
+     ],
+     "zuordnen": [
+      [
+       "Berufsgenossenschaft",
+       "Träger der gesetzlichen Unfallversicherung, an die der Arbeitgeber zahlt"
+      ],
+      [
+       "SGB VII",
+       "Gesetzliche Grundlage der Unfallversicherung"
+      ],
+      [
+       "Herzinfarkt",
+       "Am Schreibtisch nicht versichert, weil keine Einwirkung von außen"
+      ],
+      [
+       "Brille",
+       "Wird als beschädigtes Hilfsmittel ausnahmsweise ersetzt"
+      ]
+     ],
+     "luecken": [
+      "Den Beitrag zahlt allein der {{Arbeitgeber}}.",
+      "Leistungsträger ist die {{Berufsgenossenschaft|BG}}.",
+      "Die GUV ist im {{SGB VII|Siebten Buch Sozialgesetzbuch}} geregelt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guv-definitionen",
+   "ast": "Unfall: Grundlagen und gesetzliche Unfallversicherung",
+   "titel": "Was sind Arbeitsunfall, Wegeunfall und Berufskrankheit?",
+   "folien": "Unfall-Skript 21, 27–32 ★",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist ein Arbeitsunfall?",
+     "inhalt": "**Arbeitsunfälle** sind Unfälle, die eine Person **infolge der versicherten Tätigkeit** erleidet."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist ein Wegeunfall?",
+     "inhalt": "**Wegeunfälle** passieren auf dem **direkten Weg** zur Arbeit oder von der Arbeit nach Hause. **Umwege** sind nur versichert, wenn **Kinder untergebracht** werden, eine **Fahrgemeinschaft** besteht oder eine **Umleitung** gefahren wird."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist eine Berufskrankheit?",
+     "inhalt": "Eine **Berufskrankheit** liegt vor, wenn jemand durch seine Arbeit einer **besonderen Einwirkung in erheblich höherem Maß** ausgesetzt ist als die übrige Bevölkerung und dadurch erkrankt. Beispiel: **Tinnitus durch Lärm**."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Gerichte schauen genau hin",
+     "inhalt": "Entscheidend ist der **Zusammenhang mit der Arbeit**. Wer vor der Fahrt privat die Straße auf Glatteis prüft, ist noch nicht auf dem Weg zur Arbeit. Und nach dem offiziellen Ende einer Betriebsfeier beginnt die Privatzeit."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Arbeitsunfall = infolge der versicherten Tätigkeit. Wegeunfall = direkter Weg (Umweg nur für Kinder, Fahrgemeinschaft, Umleitung). Berufskrankheit = deutlich höhere Einwirkung als die übrige Bevölkerung."
+    }
+   ],
+   "puzzle": [
+    "Wegeunfall: direkter Weg",
+    "Umweg nur: Kinder, Fahrgemeinschaft, Umleitung",
+    "Berufskrankheit: z. B. Tinnitus durch Lärm"
+   ],
+   "karten": [
+    {
+     "id": "guv-definitionen-1",
+     "titel": "Drei Versicherungsfälle",
+     "frage": "Definieren Sie Arbeitsunfall, Wegeunfall und Berufskrankheit.",
+     "kernpunkte": [
+      "Arbeitsunfall: Unfall infolge der versicherten Tätigkeit.",
+      "Wegeunfall: Unfall auf dem direkten Weg zur oder von der Arbeit.",
+      "Umwege nur bei Unterbringung von Kindern, Fahrgemeinschaft oder Umleitung.",
+      "Berufskrankheit: Erkrankung durch eine Einwirkung, der man beruflich in erheblich höherem Maß ausgesetzt ist als die übrige Bevölkerung (z. B. Tinnitus durch Lärm)."
+     ],
+     "zuordnen": [
+      [
+       "Arbeitsunfall",
+       "Unfall infolge der versicherten Tätigkeit"
+      ],
+      [
+       "Wegeunfall",
+       "Unfall auf dem direkten Weg zur oder von der Arbeit"
+      ],
+      [
+       "Berufskrankheit",
+       "Erkrankung durch eine beruflich deutlich höhere Einwirkung, z. B. Tinnitus durch Lärm"
+      ],
+      [
+       "Umwege",
+       "Nur versichert bei Kinderunterbringung, Fahrgemeinschaft oder Umleitung"
+      ]
+     ],
+     "luecken": [
+      "Umwege sind versichert, wenn eine {{Fahrgemeinschaft}} besteht.",
+      "Ein Beispiel für eine Berufskrankheit ist {{Tinnitus}} durch Lärm."
+     ]
+    },
+    {
+     "id": "fall-uv-einschlafen",
+     "typ": "fall",
+     "titel": "Eingeschlafen vom Stuhl gefallen",
+     "folien": "Unfall-Skript 27–28",
+     "sachverhalt": "Während der Arbeitszeit schläft ein überarbeiteter Student ein, fällt vom Stuhl und bricht sich die Nase.",
+     "frage": "Besteht ein Anspruch auf Prüfung bei der BG?",
+     "loesung": [
+      [
+       "Ort und Zeit",
+       "Der Unfall passiert am Arbeitsplatz während der Arbeitszeit."
+      ],
+      [
+       "Zusammenhang",
+       "Er ist wegen Überarbeitung eingeschlafen – das hängt mit der Arbeit zusammen."
+      ],
+      [
+       "Gericht",
+       "Die BG muss zahlen, wenn der Student wegen Überarbeitung einschläft, sich verletzt und ein Schaden bleibt."
+      ]
+     ],
+     "ergebnis": "Ja, das ist ein Arbeitsunfall. Eigenes Verschulden schließt den Schutz nicht aus.",
+     "merke": "Schuld spielt in der GUV keine Rolle – entscheidend ist der Zusammenhang mit der Arbeit."
+    },
+    {
+     "id": "fall-uv-glatteis",
+     "typ": "fall",
+     "titel": "Straße auf Glatteis geprüft",
+     "folien": "Unfall-Skript 29–30",
+     "sachverhalt": "Besorgt durch die Wettervorhersage prüft ein Arbeitnehmer vor der Fahrt zur Arbeit die Straße auf Glatteis. Auf dem Weg zu seinem Auto stürzt er und verletzt sich.",
+     "frage": "Ist das ein Wegeunfall?",
+     "loesung": [
+      [
+       "Weg zur Arbeit?",
+       "Er war noch nicht auf dem Weg zur Arbeit, sondern hat die Straße geprüft."
+      ],
+      [
+       "Gericht",
+       "Die Prüfung der Straße ist eine private Vorsichtsmaßnahme ohne Zusammenhang mit dem Arbeitsweg."
+      ],
+      [
+       "Wann wäre es einer?",
+       "Erst wenn er schon im Auto gesessen hätte und auf dem Weg zur Arbeit gewesen wäre."
+      ]
+     ],
+     "ergebnis": "Nein, kein Wegeunfall."
+    },
+    {
+     "id": "fall-uv-feier",
+     "typ": "fall",
+     "titel": "Nach der Weihnachtsfeier",
+     "folien": "Unfall-Skript 31–32",
+     "sachverhalt": "Nach der Weihnachtsfeier bleiben ein Angestellter und sein Chef als einzige Gäste übrig und feiern weiter. Auf dem Weg zur Toilette stürzt der Angestellte und verletzt sich.",
+     "frage": "Besteht Schutz durch die BG?",
+     "loesung": [
+      [
+       "Betriebsfeier",
+       "Betriebsfeiern sind grundsätzlich versichert, wenn das Unternehmen sie veranstaltet."
+      ],
+      [
+       "Ende der Veranstaltung",
+       "Die offizielle Feier war aber schon beendet."
+      ],
+      [
+       "Gericht",
+       "Die Zeit danach ist Privatzeit, auch wenn der Chef noch dabei ist."
+      ]
+     ],
+     "ergebnis": "Nein, kein Arbeitsunfall.",
+     "merke": "Versichert ist nur die offizielle Veranstaltung des Unternehmens."
+    }
+   ]
+  },
+  {
+   "id": "guv-beitrag",
+   "ast": "Unfall: Grundlagen und gesetzliche Unfallversicherung",
+   "titel": "Wie wird der Beitrag zur Berufsgenossenschaft berechnet?",
+   "folien": "Unfall-Skript 19–20",
+   "art": "rechnen",
+   "relevanz": "mittel",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Wovon hängt der Beitrag ab?",
+     "inhalt": "Der BG-Beitrag ist **relativ**: Er hängt von der **Lohnsumme** der Mitarbeiter und von der **Ausgabenlast** der BG ab. Die BG hat **keine Gewinnerzielungsabsicht**. Je nach Gefahrklasse zahlen Arbeitgeber zwischen **0,39 € und 2,04 € pro 100 € Entgelt** (BGW, 2023)."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "Beitrag",
+       "an die BG im Jahr"
+      ],
+      " = (",
+      [
+       "Lohnsumme",
+       "Entgelte aller Mitarbeiter"
+      ],
+      " · ",
+      [
+       "Gefahrklasse",
+       "Risiko der Branche"
+      ],
+      " · ",
+      [
+       "Beitragsfuß",
+       "Finanzbedarf der BG"
+      ],
+      ") : 1.000"
+     ],
+     "inhalt": "Beitrag = (Lohnsumme · Gefahrklasse · Beitragsfuß) : 1.000"
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist der Beitragsfuß?",
+     "inhalt": "Der **Beitragsfuß** richtet sich nach dem **Finanzbedarf** der BG im jeweiligen Jahr. Er ist für **alle Unternehmen** dieser BG **gleich**, wird aber **jedes Jahr neu** festgelegt."
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Beispiel Muster GmbH",
+     "gegeben": [
+      [
+       "Lohnsumme 511.654,00 €",
+       "Arbeitsentgelt"
+      ],
+      [
+       "Gefahrklasse 1,73",
+       "Tarifstelle 020000"
+      ],
+      [
+       "Beitragsfuß 4,88",
+       "von der BG festgelegt"
+      ]
+     ],
+     "rechnung": [
+      "Beitrag = 511.654,00 · 1,73 · 4,88 : 1.000",
+      "= **4.319,59 €**"
+     ]
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** BG-Beitrag = (Lohnsumme · Gefahrklasse · Beitragsfuß) : 1.000. Zahlt allein der Arbeitgeber, die BG arbeitet ohne Gewinn."
+    }
+   ],
+   "puzzle": [
+    "(Lohnsumme · Gefahrklasse · Beitragsfuß) : 1.000",
+    "Beitragsfuß: jährlich nach Finanzbedarf"
+   ],
+   "karten": [
+    {
+     "id": "guv-beitrag-1",
+     "titel": "BG-Beitrag",
+     "frage": "Wie wird der Beitrag zur BG berechnet, und wer zahlt ihn?",
+     "kernpunkte": [
+      "Beitrag = (Lohnsumme · Gefahrklasse · Beitragsfuß) : 1.000.",
+      "Gefahrklasse: Risiko der Branche.",
+      "Beitragsfuß: nach Finanzbedarf der BG, für alle Unternehmen gleich, jährlich neu.",
+      "Zahlt allein der Arbeitgeber; die BG hat keine Gewinnabsicht."
+     ],
+     "zuordnen": [
+      [
+       "Gefahrklasse",
+       "Gibt an, wie gefährlich die Branche ist"
+      ],
+      [
+       "Beitragsfuß",
+       "Wird jährlich nach dem Finanzbedarf der BG festgelegt"
+      ],
+      [
+       "Lohnsumme",
+       "Summe der Entgelte aller Mitarbeiter"
+      ]
+     ],
+     "luecken": [
+      "Der Beitrag wird durch {{1.000|1000}} geteilt.",
+      "Der {{Beitragsfuß}} richtet sich nach dem Finanzbedarf der BG."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guv-leistungen",
+   "ast": "Unfall: Grundlagen und gesetzliche Unfallversicherung",
+   "titel": "Was leistet die gesetzliche Unfallversicherung?",
+   "folien": "Unfall-Skript 22–26",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Welche Leistungen gibt es?",
+     "inhalt": "Die GUV leistet **Umbau und Assistenz am Arbeitsplatz, Pflegegeld, Weiterqualifizierung, Sterbegeld, Hinterbliebenenrente, Überführungskosten und Verletztengeld**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie hilft die GUV bei der Rückkehr in den Beruf?",
+     "inhalt": "Bei der **Wiedereingliederung** unterstützt die BG mit **Umbauten** am Arbeitsplatz, **Hilfsmitteln** oder einer **Arbeitsassistenz** sowie mit **Neu- oder Weiterqualifizierung** für einen neuen Beruf."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist das Verletztengeld?",
+     "inhalt": "Wer durch einen Arbeitsunfall oder eine Berufskrankheit **arbeitsunfähig** ist, bekommt nach der Lohnfortzahlung des Arbeitgebers **80 % vom Regelentgelt**, **höchstens 78 Wochen**. Es ersetzt das Krankengeld und wird **nicht zusätzlich** gezahlt."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Pflegegeld",
+       "Bei Hilflosigkeit nach Arbeitsunfall oder Berufskrankheit: Hilfe bei alltäglichen Handlungen, Körperpflege, Mobilität, Hauswirtschaft"
+      ],
+      [
+       "Sterbegeld",
+       "Pauschal 1/7 der Bezugsgröße (rund 5.000 €) an die Hinterbliebenen für die Bestattung"
+      ],
+      [
+       "Überführungskosten",
+       "Überführung bei Unfalltod im Ausland"
+      ],
+      [
+       "Hinterbliebenenrente",
+       "Höchstens 80 % des Jahresarbeitsverdienstes; zusätzlich Witwen-/Witwerrente der Deutschen Rentenversicherung"
+      ]
+     ],
+     "kopf": [
+      "Leistung",
+      "Inhalt"
+     ]
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Wiederheirat",
+     "inhalt": "Heiratet die Witwe oder der Witwer erneut, wird die **Hinterbliebenenrente eingestellt**."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Verletztengeld 80 % vom Regelentgelt, max. 78 Wochen. Sterbegeld 1/7 der Bezugsgröße (~5.000 €). Hinterbliebenenrente max. 80 % des Jahresarbeitsverdienstes, endet bei Wiederheirat."
+    }
+   ],
+   "puzzle": [
+    "Verletztengeld 80 %, max. 78 Wochen",
+    "Sterbegeld ~5.000 €",
+    "Hinterbliebenenrente max. 80 %"
+   ],
+   "karten": [
+    {
+     "id": "guv-leistungen-1",
+     "titel": "Leistungen der GUV",
+     "frage": "Welche Leistungen erbringt die gesetzliche Unfallversicherung nach einem Arbeitsunfall?",
+     "kernpunkte": [
+      "Wiedereingliederung: Umbau, Hilfsmittel, Arbeitsassistenz, Weiterqualifizierung.",
+      "Verletztengeld: 80 % vom Regelentgelt nach der Lohnfortzahlung, max. 78 Wochen.",
+      "Pflegegeld bei Hilflosigkeit.",
+      "Sterbegeld 1/7 der Bezugsgröße (~5.000 €), Überführungskosten.",
+      "Hinterbliebenenrente max. 80 % des Jahresarbeitsverdienstes, endet bei Wiederheirat."
+     ],
+     "zuordnen": [
+      [
+       "Verletztengeld",
+       "80 % vom Regelentgelt bei Arbeitsunfähigkeit, höchstens 78 Wochen"
+      ],
+      [
+       "Sterbegeld",
+       "Pauschal 1/7 der Bezugsgröße für die Bestattung"
+      ],
+      [
+       "Hinterbliebenenrente",
+       "Höchstens 80 % des Jahresarbeitsverdienstes"
+      ],
+      [
+       "Überführungskosten",
+       "Bei Unfalltod im Ausland"
+      ]
+     ],
+     "luecken": [
+      "Das Verletztengeld beträgt {{80 %|80}} vom Regelentgelt.",
+      "Es wird höchstens {{78}} Wochen gezahlt.",
+      "Das Sterbegeld beträgt {{1/7|ein Siebtel}} der Bezugsgröße."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "puv-unfallbegriff",
+   "ast": "Unfall: Private Unfallversicherung",
+   "titel": "Was ist ein Unfall in der privaten Unfallversicherung?",
+   "folien": "Unfall-Skript 37–41",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was regelt § 178 VVG?",
+     "inhalt": "Nach **§ 178 VVG** muss der Versicherer bei einem **Unfall** der versicherten Person oder einem vertraglich **gleichgestellten Ereignis** die vereinbarten Leistungen erbringen. Ein **Unfall** liegt vor, wenn die versicherte Person durch ein **plötzlich von außen auf ihren Körper wirkendes Ereignis unfreiwillig** eine Gesundheitsschädigung erleidet. Die **Unfreiwilligkeit wird vermutet**, bis das Gegenteil bewiesen ist."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie merkt man sich die Definition?",
+     "inhalt": "Mit der Eselsbrücke **PAUKE**: **P**lötzlich und von **A**ußen, **U**nfreiwillig auf den **K**örper einwirkendes **E**reignis."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist der erweiterte Unfallbegriff?",
+     "inhalt": "Die Musterbedingungen (**AUB 2020** des GDV) stellen weitere Ereignisse einem Unfall gleich:"
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Erhöhte Kraftanstrengung",
+       "Gliedmaßen oder Wirbelsäule verrenken sich, oder Muskeln, Sehnen, Bänder oder Kapseln werden verletzt"
+      ],
+      [
+       "Dämpfe und Gase",
+       "Gesundheitsschäden durch ausströmende Gase, denen man unbewusst oder unentrinnbar ausgesetzt war"
+      ],
+      [
+       "Tauchunfälle",
+       "Unfreiwilliges Ersticken, Ertrinken oder tauchtypische Schäden unter Wasser"
+      ],
+      [
+       "Rettungsmaßnahmen",
+       "Schäden, die man bewusst in Kauf nimmt, um Menschen, Tiere oder Sachen zu retten"
+      ]
+     ],
+     "kopf": [
+      "Erweiterung",
+      "Was ist versichert?"
+     ]
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Meniskus und Bandscheibe",
+     "inhalt": "Bei erhöhter Kraftanstrengung sind nur **Muskeln, Sehnen, Bänder und Kapseln** versichert. **Meniskus und Bandscheiben** gehören nicht dazu – hier besteht **kein Schutz**."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Unfall = PAUKE (§ 178 VVG). Erweitert um Kraftanstrengung, Gase, Tauchunfälle und Rettung. Kein Schutz für Meniskus und Bandscheibe."
+    }
+   ],
+   "puzzle": [
+    "PAUKE: plötzlich, außen, unfreiwillig, Körper, Ereignis",
+    "§ 178 VVG",
+    "Meniskus und Bandscheibe nicht versichert"
+   ],
+   "karten": [
+    {
+     "id": "puv-unfallbegriff-1",
+     "titel": "Unfallbegriff",
+     "frage": "Wann liegt in der privaten Unfallversicherung ein Unfall vor, und was umfasst der erweiterte Unfallbegriff?",
+     "kernpunkte": [
+      "§ 178 VVG: plötzlich von außen auf den Körper wirkendes Ereignis, unfreiwillige Gesundheitsschädigung – Eselsbrücke PAUKE.",
+      "Unfreiwilligkeit wird vermutet.",
+      "Erweitert (AUB 2020): erhöhte Kraftanstrengung, Dämpfe und Gase, Tauchunfälle, Rettungsmaßnahmen.",
+      "Meniskus und Bandscheiben sind bei Kraftanstrengung nicht versichert."
+     ],
+     "zuordnen": [
+      [
+       "PAUKE",
+       "Plötzlich, von Außen, Unfreiwillig, auf den Körper einwirkendes Ereignis"
+      ],
+      [
+       "§ 178 VVG",
+       "Gesetzliche Definition des Unfalls in der privaten Unfallversicherung"
+      ],
+      [
+       "erhöhte Kraftanstrengung",
+       "Erweiterung: Verrenkung oder Verletzung von Muskeln, Sehnen, Bändern, Kapseln"
+      ],
+      [
+       "Rettungsmaßnahmen",
+       "Erweiterung: bewusst in Kauf genommene Schäden bei der Rettung von Menschen, Tieren oder Sachen"
+      ]
+     ],
+     "luecken": [
+      "Der Unfall ist in § {{178}} VVG definiert.",
+      "Die {{Unfreiwilligkeit}} wird bis zum Beweis des Gegenteils vermutet.",
+      "Für den {{Meniskus|Bandscheiben|Bandscheibe}} besteht bei Kraftanstrengung kein Schutz."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uv-vergleich",
+   "ast": "Unfall: Private Unfallversicherung",
+   "titel": "Was ist der Unterschied zwischen gesetzlicher und privater Unfallversicherung?",
+   "folien": "Unfall-Skript 39 ★",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Worum geht es?",
+     "inhalt": "Gesetzliche und private Unfallversicherung schützen vor demselben Risiko, aber zu ganz **unterschiedlichen Zeiten und Bedingungen**. Die Frage „**Wann zahlt wer?**“ ist ein Klausurschwerpunkt."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Träger",
+       "Private Versicherer",
+       "Berufsgenossenschaft (BG)"
+      ],
+      [
+       "Beiträge",
+       "Kunde selbst",
+       "Arbeitgeber für den Arbeitnehmer"
+      ],
+      [
+       "Risiko-Grundlage",
+       "2 Gefahrengruppen: Gefahrengruppe A (nicht körperlich tätig, günstiger), Gefahrengruppe B (körperlich tätig, teurer)",
+       "Gefahrklassen, Vorgabe durch die BG"
+      ],
+      [
+       "Definition",
+       "PAUKE",
+       "PAUKE + Folgen durch Berufskrankheit"
+      ],
+      [
+       "Geltungsdauer",
+       "24 Stunden",
+       "Arbeitszeit und Arbeitswege"
+      ],
+      [
+       "Geltungsbereich",
+       "Weltweit",
+       "Deutschland, Auslandsaufenthalt unter Umständen"
+      ],
+      [
+       "Lohnfortzahlung",
+       "Nein",
+       "Ja"
+      ]
+     ],
+     "kopf": [
+      "Merkmal",
+      "Privat",
+      "Gesetzlich"
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Wann zahlt wer?",
+     "inhalt": "Passiert der Unfall **bei der Arbeit, auf dem Arbeitsweg** oder geht es um eine **Berufskrankheit**, zahlt die **BG**. Passiert er in der **Freizeit, im Haushalt oder im Urlaub**, zahlt **nur die private** Unfallversicherung – rund um die Uhr und weltweit."
+    },
+    {
+     "typ": "frage",
+     "titel": "Kann man zwei Unfallversicherungen haben?",
+     "inhalt": "**Ja.** Die private Unfallversicherung ist eine **Summenversicherung**: Sie zahlt den vereinbarten Betrag, egal ob andere Versicherungen auch leisten. Bei einem Arbeitsunfall können deshalb **BG und private Unfallversicherung beide** zahlen."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Privat = 24 h weltweit, Kunde zahlt, 2 Gefahrengruppen. Gesetzlich = nur Arbeitszeit und -wege, Arbeitgeber zahlt an die BG, auch Berufskrankheiten. Beide können nebeneinander zahlen."
+    }
+   ],
+   "puzzle": [
+    "Privat: 24 h, weltweit, Kunde zahlt",
+    "Gesetzlich: Arbeitszeit und -wege, AG zahlt an die BG",
+    "Beide können zahlen"
+   ],
+   "karten": [
+    {
+     "id": "uv-vergleich-1",
+     "titel": "Privat vs. gesetzlich",
+     "frage": "Vergleichen Sie die private und die gesetzliche Unfallversicherung. Wann zahlt wer?",
+     "kernpunkte": [
+      "Träger: privater Versicherer vs. Berufsgenossenschaft.",
+      "Beitrag: Kunde selbst vs. Arbeitgeber.",
+      "Risiko: 2 Gefahrengruppen (A/B) vs. Gefahrklassen der BG.",
+      "Definition: PAUKE vs. PAUKE + Berufskrankheit.",
+      "Geltung: 24 h weltweit vs. nur Arbeitszeit und Arbeitswege in Deutschland.",
+      "Lohnfortzahlung: nein vs. ja.",
+      "Arbeit/Arbeitsweg → BG; Freizeit/Haushalt → nur privat; beide können nebeneinander zahlen."
+     ],
+     "zuordnen": [
+      [
+       "Gefahrengruppe A",
+       "Private UV: nicht körperlich tätig, günstiger"
+      ],
+      [
+       "Gefahrengruppe B",
+       "Private UV: körperlich tätig, teurer"
+      ],
+      [
+       "24 Stunden",
+       "Geltungsdauer der privaten Unfallversicherung"
+      ],
+      [
+       "Arbeitszeit und -wege",
+       "Geltungsdauer der gesetzlichen Unfallversicherung"
+      ]
+     ],
+     "luecken": [
+      "Die private UV gilt {{24|24 Stunden|24 h}} Stunden am Tag.",
+      "Die private UV gilt {{weltweit}}.",
+      "In der gesetzlichen UV zahlt der {{Arbeitgeber}} den Beitrag."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "puv-leistungsarten",
+   "ast": "Unfall: Private Unfallversicherung",
+   "titel": "Welche Leistungen zahlt die private Unfallversicherung?",
+   "folien": "Unfall-Skript 42–43 ★",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Welche Leistungsarten gibt es?",
+     "inhalt": "Die private Unfallversicherung bietet verschiedene Bausteine. Die wichtigste ist die **Invaliditätsleistung als Einmalzahlung**. Die **Unfall-Rente** gibt es erst ab einer schweren Invalidität."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Einmalzahlung (Invaliditätsleistung)",
+       "ab 1 % Invalidität",
+       "Einmalzahlung"
+      ],
+      [
+       "Unfall-Rente",
+       "ab mindestens 50 % Invalidität",
+       "lebenslange Monatsrente"
+      ],
+      [
+       "Übergangsleistung",
+       "bis die Invalidität feststeht",
+       "vereinbarte Übergangszahlung"
+      ],
+      [
+       "Tagegeld",
+       "bei Krankschreibung",
+       "€ pro Tag, i. d. R. max. 1 Jahr"
+      ],
+      [
+       "Krankenhaus-Tagegeld",
+       "bei stationärem Aufenthalt",
+       "€ pro Tag"
+      ],
+      [
+       "Todesfall-Leistung",
+       "bei Tod",
+       "vereinbarte Summe"
+      ],
+      [
+       "Kosmetische Operationen",
+       "OP nach einem Unfall",
+       "Korrektur von Narben u. Ä."
+      ],
+      [
+       "Such- und Bergungskosten",
+       "z. B. nach Wander- oder Skiunfall",
+       "vereinbarte Versicherungssumme"
+      ]
+     ],
+     "kopf": [
+      "Leistungsart",
+      "Besonderheit",
+      "Leistung in Form von"
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Wann bekommt man eine Unfall-Rente?",
+     "inhalt": "Eine **Unfall-Rente** gibt es erst ab einem **Invaliditätsgrad von mindestens 50 %**. Dann wird **lebenslang** eine monatliche Rente gezahlt. Darunter gibt es nur die **Einmalzahlung**."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: 40 % Invalidität = keine Rente",
+     "inhalt": "Bei der Fußamputation (40 %) gibt es eine Einmalzahlung, aber **keine Unfall-Rente**, weil die 50 % nicht erreicht sind.",
+     "falsch": "40 % Invalidität → Einmalzahlung + Unfall-Rente",
+     "richtig": "40 % Invalidität → nur Einmalzahlung"
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Einmalzahlung ab 1 % Invalidität, Unfall-Rente erst ab 50 % (lebenslang monatlich). Dazu Übergangsleistung, Tagegeld, Krankenhaus-Tagegeld, Todesfall, kosmetische OP, Bergungskosten."
+    }
+   ],
+   "puzzle": [
+    "Einmalzahlung ab 1 %",
+    "Unfall-Rente ab 50 %, lebenslang",
+    "Tagegeld max. 1 Jahr"
+   ],
+   "karten": [
+    {
+     "id": "puv-leistungsarten-1",
+     "titel": "Wann gibt es eine Unfall-Rente?",
+     "frage": "Welche Leistungsarten hat die private Unfallversicherung, und wann bekommt man eine Unfall-Rente?",
+     "kernpunkte": [
+      "Einmalzahlung ab 1 % Invalidität.",
+      "Unfall-Rente ab mindestens 50 % Invalidität, lebenslang monatlich.",
+      "Übergangsleistung, bis die Invalidität feststeht.",
+      "Tagegeld (i. d. R. max. 1 Jahr) und Krankenhaus-Tagegeld.",
+      "Todesfall-Leistung, kosmetische Operationen, Such- und Bergungskosten."
+     ],
+     "zuordnen": [
+      [
+       "Einmalzahlung",
+       "Leistung ab 1 % Invalidität"
+      ],
+      [
+       "Unfall-Rente",
+       "Lebenslange Monatsrente ab mindestens 50 % Invalidität"
+      ],
+      [
+       "Übergangsleistung",
+       "Zahlung, bis die Invalidität feststeht"
+      ],
+      [
+       "Tagegeld",
+       "Betrag pro Tag bei Krankschreibung, in der Regel höchstens 1 Jahr"
+      ]
+     ],
+     "luecken": [
+      "Die Unfall-Rente gibt es ab {{50 %|50}} Invalidität.",
+      "Die Einmalzahlung gibt es ab {{1 %|1}} Invalidität.",
+      "Tagegeld wird in der Regel höchstens {{1 Jahr|ein Jahr|1}} gezahlt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gliedertaxe",
+   "ast": "Unfall: Private Unfallversicherung",
+   "titel": "Wie wird der Invaliditätsgrad bemessen?",
+   "folien": "Unfall-Skript 5, 44–46",
+   "art": "rechnen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist Invalidität?",
+     "inhalt": "**Invalidität** liegt vor, wenn unfallbedingt die **körperliche oder geistige Leistungsfähigkeit dauerhaft beeinträchtigt** ist. **Dauerhaft** heißt: länger als **3 Jahre** und **keine Besserung** mehr zu erwarten."
+    },
+    {
+     "typ": "frage",
+     "titel": "Welche Fristen gelten?",
+     "inhalt": "Die Invalidität muss **innerhalb von 15 Monaten** nach dem Unfall **eingetreten** und von einem **Arzt schriftlich festgestellt** worden sein. Sonst gibt es **keinen Anspruch**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist die Gliedertaxe?",
+     "inhalt": "Die **Gliedertaxe** legt für den Verlust oder die völlige Funktionsunfähigkeit von Körperteilen und Sinnesorganen **feste Invaliditätsgrade** fest (nach den AUB des GDV)."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Arm",
+       "70 %"
+      ],
+      [
+       "Arm unterhalb des Ellenbogengelenks",
+       "60 %"
+      ],
+      [
+       "Hand",
+       "55 %"
+      ],
+      [
+       "Daumen",
+       "20 %"
+      ],
+      [
+       "Zeigefinger",
+       "10 %"
+      ],
+      [
+       "anderer Finger",
+       "5 %"
+      ],
+      [
+       "Bein über der Mitte des Oberschenkels",
+       "70 %"
+      ],
+      [
+       "Bein bis unterhalb des Knies",
+       "50 %"
+      ],
+      [
+       "Fuß",
+       "40 %"
+      ],
+      [
+       "große Zehe / andere Zehe",
+       "5 % / 2 %"
+      ],
+      [
+       "Auge",
+       "50 %"
+      ],
+      [
+       "Gehör auf einem Ohr",
+       "30 %"
+      ],
+      [
+       "Geruchssinn / Geschmackssinn",
+       "10 % / 5 %"
+      ]
+     ],
+     "kopf": [
+      "Körperteil",
+      "Invaliditätsgrad"
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Was gilt bei Teilverlust?",
+     "inhalt": "Bei **Teilverlust** oder **teilweiser** Funktionsbeeinträchtigung gilt der **entsprechende Teil** des Invaliditätsgrades."
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Beispiel Teilverlust",
+     "gegeben": [
+      [
+       "Arm um ein Zehntel funktionsbeeinträchtigt",
+       "Arm = 70 %"
+      ],
+      [
+       "Grundsumme 100.000 €",
+       ""
+      ]
+     ],
+     "rechnung": [
+      "IG = 1/10 · 70 % = **7 %**",
+      "Leistung = 7 % · 100.000 € = **7.000 €**"
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist die verbesserte Gliedertaxe?",
+     "inhalt": "Viele Versicherer bieten eine **verbesserte Gliedertaxe** mit höheren Prozentsätzen an, z. B. Hand 70 % statt 55 %. Sie ist **nicht einheitlich**, jeder Anbieter legt sie selbst fest."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Invalidität = dauerhaft (> 3 Jahre). Innerhalb von 15 Monaten eingetreten und ärztlich schriftlich festgestellt. Gliedertaxe: Arm 70 %, Hand 55 %, Fuß 40 %, Auge 50 %."
+    }
+   ],
+   "puzzle": [
+    "dauerhaft = länger als 3 Jahre",
+    "15 Monate: eingetreten + ärztlich festgestellt",
+    "Arm 70 %, Hand 55 %, Fuß 40 %, Auge 50 %"
+   ],
+   "karten": [
+    {
+     "id": "gliedertaxe-1",
+     "titel": "Invalidität und Fristen",
+     "frage": "Wann liegt Invalidität vor, und welche Fristen müssen erfüllt sein?",
+     "kernpunkte": [
+      "Körperliche oder geistige Leistungsfähigkeit unfallbedingt dauerhaft beeinträchtigt.",
+      "Dauerhaft: länger als 3 Jahre, keine Veränderung mehr zu erwarten.",
+      "Innerhalb von 15 Monaten nach dem Unfall eingetreten.",
+      "Innerhalb von 15 Monaten von einem Arzt schriftlich festgestellt.",
+      "Sonst kein Anspruch."
+     ],
+     "zuordnen": [
+      [
+       "Gliedertaxe",
+       "Feste Invaliditätsgrade für den Verlust von Körperteilen und Sinnesorganen"
+      ],
+      [
+       "dauerhaft",
+       "Beeinträchtigung länger als 3 Jahre ohne zu erwartende Veränderung"
+      ],
+      [
+       "15 Monate",
+       "Frist, in der die Invalidität eintreten und ärztlich festgestellt sein muss"
+      ],
+      [
+       "verbesserte Gliedertaxe",
+       "Höhere Sätze, die jeder Anbieter selbst festlegt"
+      ]
+     ],
+     "luecken": [
+      "Dauerhaft heißt länger als {{3|drei}} Jahre.",
+      "Die Invalidität muss innerhalb von {{15}} Monaten festgestellt sein.",
+      "Für den Verlust eines Fußes gelten {{40 %|40}}.",
+      "Für eine Hand gelten {{55 %|55}}."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "progression",
+   "ast": "Unfall: Private Unfallversicherung",
+   "titel": "Wie funktionieren Progression und Mehrleistung?",
+   "folien": "Unfall-Skript 7, 47–51",
+   "art": "rechnen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist eine Progression?",
+     "inhalt": "Bei einer **Progression** steigt die Leistung **überproportional** mit dem Invaliditätsgrad. Je höher der Invaliditätsgrad (IG), desto stärker der Anstieg. Oft greift die Progression erst **ab 25 %** Invalidität. Eine Progression von z. B. 225 %, 350 % oder 500 % heißt: Bei **100 % Invalidität** gibt es das **2,25-, 3,5- oder 5-Fache** der Grundsumme."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie rechnet man mit Progression 300?",
+     "inhalt": "Im Beispiel des Skripts wird der Invaliditätsgrad in **Stufen** aufgeteilt, jede Stufe mit eigenem Faktor:"
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "bis 25 % Invalidität",
+       "Faktor 1"
+      ],
+      [
+       "26 % bis 50 %",
+       "Faktor 3"
+      ],
+      [
+       "51 % und mehr",
+       "Faktor 4"
+      ]
+     ],
+     "kopf": [
+      "Stufe",
+      "Faktor (Progression 300)"
+     ]
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Beispiel Progression 300",
+     "gegeben": [
+      [
+       "Grundsumme 100.000 €",
+       "Versicherungssumme"
+      ],
+      [
+       "Invaliditätsgrad 75 %",
+       "in Summe"
+      ]
+     ],
+     "rechnung": [
+      "Ohne Progression: 75 % · 100.000 € = 75.000 €",
+      "Stufe bis 25 %: 25 % · 100.000 € · 1 = 25.000 €",
+      "Stufe 26–50 %: 25 % · 100.000 € · 3 = 75.000 €",
+      "Stufe 51–75 %: 25 % · 100.000 € · 4 = 100.000 €",
+      "Summe = **200.000 €**"
+     ],
+     "fazit": "Die Progression verdoppelt hier fast die Leistung."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist eine Mehrleistung?",
+     "inhalt": "Bei der **Mehrleistung** gibt es **zusätzlich X % der Versicherungssumme**, sobald ein bestimmter Invaliditätsgrad erreicht ist."
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Mehrleistung 100",
+       "+100 % der Versicherungssumme ab 70 % IG"
+      ],
+      [
+       "Mehrleistung 300",
+       "+100 % ab 50 % IG, +200 % ab 70 % IG, +300 % ab 90 % IG"
+      ]
+     ],
+     "kopf": [
+      "Modell",
+      "Zusätzliche Leistung"
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie hoch sollte die Grundsumme sein?",
+     "inhalt": "Empfehlung für die Leistung bei **Vollinvalidität**: mit 30 Jahren rund das **6-Fache**, mit 40 das **5-Fache**, mit 50 das **4-Fache des Jahresbruttos**. In der Praxis beginnt eine ordentliche Grundsumme bei **100.000 €**."
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Beispiel: 30-Jähriger mit 60.000 € brutto",
+     "gegeben": [
+      [
+       "Ziel: 6 · 60.000 € = 360.000 €",
+       "bei Vollinvalidität"
+      ]
+     ],
+     "rechnung": [
+      "Möglichkeit 1: 100.000 € Grundsumme · 400 % = 400.000 €",
+      "Möglichkeit 2: 80.000 € · 500 % = 400.000 €",
+      "Möglichkeit 3: 40.000 € · 1.000 % = 400.000 €"
+     ],
+     "fazit": "Am besten ist **Möglichkeit 1**: Die meisten Unfälle liegen unter 50 % Invalidität. Dort greift die Progression kaum, und es zählt vor allem die **hohe Grundsumme**."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: hohe Progression, kleine Grundsumme",
+     "inhalt": "Eine Progression von 1.000 % klingt gut, hilft aber nur bei sehr schweren Unfällen. Bei den häufigen leichten Unfällen zählt die Grundsumme.",
+     "falsch": "40.000 € · 1.000 % → bei 20 % IG nur 8.000 €",
+     "richtig": "100.000 € · 400 % → bei 20 % IG 20.000 €",
+     "hinweis": "Progression greift erst ab 25 % IG"
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Progression = überproportionaler Anstieg, meist ab 25 % IG. Lieber hohe Grundsumme mit 350–500 % Progression als kleine Grundsumme mit 1.000 %."
+    }
+   ],
+   "puzzle": [
+    "Progression: überproportional, oft ab 25 %",
+    "Mehrleistung: + X % ab Y % IG",
+    "lieber hohe Grundsumme"
+   ],
+   "karten": [
+    {
+     "id": "progression-1",
+     "titel": "Progression und Mehrleistung",
+     "frage": "Erklären Sie Progression und Mehrleistung und warum eine hohe Grundsumme wichtiger ist als eine hohe Progression.",
+     "kernpunkte": [
+      "Progression: Leistung steigt überproportional zum Invaliditätsgrad, oft erst ab 25 %.",
+      "Beispiel Progression 300: Faktor 1 bis 25 %, 3 von 26–50 %, 4 ab 51 %.",
+      "Mehrleistung: zusätzlich X % der Versicherungssumme ab Y % Invalidität.",
+      "Die meisten Unfälle liegen unter 50 % Invalidität.",
+      "Deshalb lieber hohe Grundsumme mit 350–500 % Progression als kleine Grundsumme mit 1.000 %.",
+      "Grundsumme: 30 J. ca. 6-, 40 J. 5-, 50 J. 4-faches Jahresbrutto bei Vollinvalidität."
+     ],
+     "zuordnen": [
+      [
+       "Progression",
+       "Überproportionaler Anstieg der Leistung mit dem Invaliditätsgrad"
+      ],
+      [
+       "Mehrleistung",
+       "Zusätzlich X % der Versicherungssumme ab einem bestimmten Invaliditätsgrad"
+      ],
+      [
+       "Grundsumme",
+       "Vereinbarte Versicherungssumme ohne Progression"
+      ],
+      [
+       "Vollinvalidität",
+       "100 % Invaliditätsgrad"
+      ]
+     ],
+     "luecken": [
+      "Die Progression greift oft erst ab {{25 %|25}}.",
+      "Mit 30 Jahren empfiehlt man das {{6|sechs}}-Fache des Jahresbruttos.",
+      "Eine ordentliche Grundsumme beginnt bei {{100.000 €|100.000|100000|100000 €}}."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buv",
+   "ast": "Unfall: Private Unfallversicherung",
+   "titel": "Was ist eine betriebliche Unfallversicherung?",
+   "folien": "Unfall-Skript 53–56",
+   "art": "wissen",
+   "relevanz": "mittel",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist eine betriebliche Unfallversicherung?",
+     "inhalt": "Bei der **betrieblichen Unfallversicherung** bietet der **Arbeitgeber** seinen Mitarbeitenden einen privaten Unfallschutz an. Er **ergänzt die BG-Leistung** und schließt die **Lücke in der Freizeit**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was hat der Arbeitgeber davon?",
+     "inhalt": "Der Arbeitgeber **erhöht seine Sozialleistungen** – ein gutes **Personalinstrument**. Die Beiträge sind für ihn eine **Betriebsausgabe**. Es gibt **standardisierte Versicherungssummen**, die Lösung ist **kostengünstig** und besonders wertvoll im **Handwerk**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Gibt es eine Doppelversicherung mit der BG?",
+     "inhalt": "**Nein.** Die Leistung kommt **immer zusätzlich („on top“)** zur BG-Leistung."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Leistung muss versteuert werden",
+     "inhalt": "Zahlt die betriebliche Unfallversicherung an den Arbeitnehmer, ist das ein **geldwerter Vorteil**. Der Arbeitnehmer muss die Leistung **versteuern**."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke:** Betriebliche UV = Arbeitgeber versichert Mitarbeitende privat, auch in der Freizeit. Für den AG Betriebsausgabe, Leistung on top zur BG, für den AN geldwerter Vorteil."
+    }
+   ],
+   "puzzle": [
+    "AG versichert Mitarbeitende privat",
+    "Betriebsausgabe, Personalinstrument",
+    "Leistung = geldwerter Vorteil"
+   ],
+   "karten": [
+    {
+     "id": "buv-1",
+     "titel": "Betriebliche Unfallversicherung",
+     "frage": "Was ist eine betriebliche Unfallversicherung, und was ist steuerlich zu beachten?",
+     "kernpunkte": [
+      "Der Arbeitgeber bietet seinen Mitarbeitenden privaten Unfallschutz an.",
+      "Ergänzt die BG und schließt die Lücke in der Freizeit.",
+      "Für den Arbeitgeber Betriebsausgabe und Personalinstrument.",
+      "Keine Doppelversicherung – Leistung immer on top zur BG.",
+      "Die Leistung ist für den Arbeitnehmer ein geldwerter Vorteil und muss versteuert werden."
+     ],
+     "zuordnen": [
+      [
+       "Betriebsausgabe",
+       "Die Beiträge mindern den Gewinn des Arbeitgebers"
+      ],
+      [
+       "geldwerter Vorteil",
+       "Die Leistung an den Arbeitnehmer muss versteuert werden"
+      ],
+      [
+       "on top",
+       "Die Leistung kommt zusätzlich zur BG-Leistung"
+      ]
+     ],
+     "luecken": [
+      "Für den Arbeitgeber sind die Beiträge eine {{Betriebsausgabe}}.",
+      "Die Leistung ist ein {{geldwerter Vorteil|geldwerter Vorteil}} für den Arbeitnehmer."
+     ]
+    }
+   ]
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "pv-an-kinderlos",
+   "thema": "spv-beitrag",
+   "titel": "PV-Beitrag kinderlos",
+   "text": "Ein kinderloser Arbeitnehmer verdient 4.000 € brutto im Monat. Wie hoch ist sein eigener Anteil zur Pflegeversicherung?",
+   "antwort": 96,
+   "toleranz": 0.5,
+   "einheit": "€",
+   "weg": [
+    "Unter der BBG → Beitrag auf das volle Brutto",
+    "AN-Satz kinderlos = 1,8 % + 0,6 % = 2,4 %",
+    "4.000 € · 2,4 % = 96 €"
+   ]
+  },
+  {
+   "id": "pv-an-bbg",
+   "thema": "spv-beitrag",
+   "titel": "PV-Beitrag über der BBG",
+   "text": "Ein kinderloser Arbeitnehmer verdient 7.000 € brutto im Monat. Wie hoch ist sein eigener Anteil zur Pflegeversicherung (BBG 5.812,50 €)?",
+   "antwort": 139.5,
+   "toleranz": 0.1,
+   "einheit": "€",
+   "weg": [
+    "Über der BBG → Beitrag nur auf 5.812,50 €",
+    "AN-Satz kinderlos = 2,4 %",
+    "5.812,50 € · 2,4 % = 139,50 €"
+   ]
+  },
+  {
+   "id": "gkv-an",
+   "thema": "gkv-beitrag",
+   "titel": "GKV-Anteil des Arbeitnehmers",
+   "text": "Eine Arbeitnehmerin verdient 3.000 € brutto im Monat. Ihre Kasse erhebt 2,9 % Zusatzbeitrag. Wie hoch ist ihr eigener Anteil zur Krankenversicherung?",
+   "antwort": 262.5,
+   "toleranz": 0.1,
+   "einheit": "€",
+   "weg": [
+    "Gesamt = 14,6 % + 2,9 % = 17,5 %, je zur Hälfte",
+    "AN-Anteil = 8,75 %",
+    "3.000 € · 8,75 % = 262,50 €"
+   ]
+  },
+  {
+   "id": "gkv-top",
+   "thema": "gkv-beitrag",
+   "titel": "KV-Höchstbeitrag",
+   "text": "Wie hoch ist der gesamte Krankenversicherungsbeitrag (AN und AG, ohne Pflege) für einen Topverdiener bei 14,6 % + 2,9 % Zusatzbeitrag (BBG 5.812,50 €)?",
+   "antwort": 1017.19,
+   "toleranz": 0.1,
+   "einheit": "€",
+   "weg": [
+    "14,6 % · 5.812,50 € = 848,63 €",
+    "2,9 % · 5.812,50 € = 168,56 €",
+    "Summe = 1.017,19 €"
+   ]
+  },
+  {
+   "id": "eigenanteil-heim",
+   "thema": "spv-leistungen",
+   "titel": "Eigenanteil im Heim",
+   "text": "Das Gesamtheimentgelt in PG 4 beträgt 4.758,30 € im Monat. Die Pflegekasse zahlt 1.775 €. Wie hoch ist der Eigenanteil?",
+   "antwort": 2983.3,
+   "toleranz": 0.1,
+   "einheit": "€",
+   "weg": [
+    "Eigenanteil = Gesamtheimentgelt − Anteil der Pflegekasse",
+    "4.758,30 € − 1.775,00 € = 2.983,30 €"
+   ]
+  },
+  {
+   "id": "pflege-summe40",
+   "thema": "pflege-kaufverhalten",
+   "titel": "Gezahlte Beiträge bei Eintritt mit 40",
+   "text": "Jemand schließt mit 40 Jahren eine Pflegezusatz für 30 € im Monat ab und zahlt bis zum Tod mit 84 Jahren. Wie viel zahlt er insgesamt ein?",
+   "antwort": 15840,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Laufzeit = 84 − 40 = 44 Jahre",
+    "44 · 12 · 30 € = 15.840 €"
+   ]
+  },
+  {
+   "id": "bg-muster",
+   "thema": "guv-beitrag",
+   "titel": "BG-Beitrag Muster GmbH",
+   "text": "Lohnsumme 511.654 €, Gefahrklasse 1,73, Beitragsfuß 4,88. Wie hoch ist der Beitrag zur BG?",
+   "antwort": 4319.59,
+   "toleranz": 0.5,
+   "einheit": "€",
+   "weg": [
+    "Beitrag = (Lohnsumme · Gefahrklasse · Beitragsfuß) : 1.000",
+    "511.654 · 1,73 · 4,88 : 1.000 = 4.319,59 €"
+   ]
+  },
+  {
+   "id": "bg-2",
+   "thema": "guv-beitrag",
+   "titel": "BG-Beitrag Handwerksbetrieb",
+   "text": "Ein Betrieb hat eine Lohnsumme von 800.000 €, Gefahrklasse 3,21, Beitragsfuß 5,00. Wie hoch ist der BG-Beitrag?",
+   "antwort": 12840,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "800.000 · 3,21 · 5,00 : 1.000",
+    "= 12.840 €"
+   ]
+  },
+  {
+   "id": "uv-fuss",
+   "thema": "gliedertaxe",
+   "titel": "Fuß verloren",
+   "text": "Nach einem Freizeitunfall verliert eine Kundin einen Fuß. Grundsumme 100.000 €, keine Progression. Wie hoch ist die Invaliditätsleistung?",
+   "antwort": 40000,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Gliedertaxe: Fuß = 40 %",
+    "40 % · 100.000 € = 40.000 €",
+    "Keine Unfall-Rente, da unter 50 %"
+   ]
+  },
+  {
+   "id": "uv-arm-teil",
+   "thema": "gliedertaxe",
+   "titel": "Arm teilweise beeinträchtigt",
+   "text": "Ein Arm ist nach einem Unfall dauerhaft zu einem Fünftel funktionsunfähig. Grundsumme 150.000 €, keine Progression. Wie hoch ist die Leistung?",
+   "antwort": 21000,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Arm = 70 % → ein Fünftel = 14 %",
+    "14 % · 150.000 € = 21.000 €"
+   ]
+  },
+  {
+   "id": "uv-hand",
+   "thema": "gliedertaxe",
+   "titel": "Hand und Daumen",
+   "text": "Ein Kunde verliert bei einem Unfall einen Daumen und einen Zeigefinger. Grundsumme 200.000 €, keine Progression. Wie hoch ist die Leistung?",
+   "antwort": 60000,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Daumen 20 % + Zeigefinger 10 % = 30 %",
+    "30 % · 200.000 € = 60.000 €"
+   ]
+  },
+  {
+   "id": "uv-prog75",
+   "thema": "progression",
+   "titel": "Progression 300 bei 75 %",
+   "text": "Grundsumme 100.000 €, Invaliditätsgrad 75 %, Progression 300 (bis 25 % Faktor 1, 26–50 % Faktor 3, ab 51 % Faktor 4). Wie hoch ist die Leistung?",
+   "antwort": 200000,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "25 % · 100.000 € · 1 = 25.000 €",
+    "25 % · 100.000 € · 3 = 75.000 €",
+    "25 % · 100.000 € · 4 = 100.000 €",
+    "Summe = 200.000 €"
+   ]
+  },
+  {
+   "id": "uv-prog40",
+   "thema": "progression",
+   "titel": "Progression 300 bei 40 %",
+   "text": "Grundsumme 100.000 €, Invaliditätsgrad 40 %, Progression 300 (bis 25 % Faktor 1, 26–50 % Faktor 3, ab 51 % Faktor 4). Wie hoch ist die Leistung?",
+   "antwort": 70000,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "25 % · 100.000 € · 1 = 25.000 €",
+    "15 % · 100.000 € · 3 = 45.000 €",
+    "Summe = 70.000 €"
+   ]
+  },
+  {
+   "id": "uv-prog-hand",
+   "thema": "progression",
+   "titel": "Hand mit Progression 300",
+   "text": "Eine Kundin verliert eine Hand (Gliedertaxe 55 %). Grundsumme 80.000 €, Progression 300 (bis 25 % Faktor 1, 26–50 % Faktor 3, ab 51 % Faktor 4). Wie hoch ist die Leistung?",
+   "antwort": 96000,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Hand = 55 %",
+    "25 % · 80.000 € · 1 = 20.000 €",
+    "25 % · 80.000 € · 3 = 60.000 €",
+    "5 % · 80.000 € · 4 = 16.000 €",
+    "Summe = 96.000 € – und ab 50 % auch Anspruch auf Unfall-Rente, falls versichert"
+   ]
+  },
+  {
+   "id": "uv-prog-einfach",
+   "thema": "uv-grundidee",
+   "titel": "Vereinfachte Progression (Folie 7)",
+   "text": "Vereinfachte Rechnung wie im Skript: Fuß amputiert (40 %), Grundsumme 100.000 €, Progression 400 % als Faktor 4,0 auf alles. Wie hoch ist die Leistung?",
+   "antwort": 160000,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "40 % · 100.000 € = 40.000 €",
+    "· 4,0 = 160.000 €"
+   ]
+  },
+  {
+   "id": "uv-grundsumme",
+   "thema": "progression",
+   "titel": "Empfohlene Leistung bei Vollinvalidität",
+   "text": "Ein 40-Jähriger verdient 55.000 € brutto im Jahr. Welche Leistung bei Vollinvalidität wird nach der Faustregel empfohlen?",
+   "antwort": 275000,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Mit 40 Jahren: 5-faches Jahresbrutto",
+    "5 · 55.000 € = 275.000 €"
+   ]
+  }
+ ]
+}

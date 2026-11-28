@@ -1,0 +1,636 @@
+{
+ "titel": "Folien-Tour Versicherungsökonomik",
+ "modus": "einfuehrung",
+ "w": 780.0,
+ "h": 540.0,
+ "kapitel": [
+  {
+   "titel": "Kapitel 1: Das Versicherungsmodell",
+   "stops": [
+    {
+     "img": "tour/becker/b8.jpg",
+     "folie": 8,
+     "spot": [
+      7.69,
+      36.11,
+      83.33,
+      42.59
+     ],
+     "titel": "Worum geht es?",
+     "text": "Normalerweise rechnet die Mikroökonomik mit **Sicherheit** – dann braucht niemand eine Versicherung. Kapitel 1 lässt diese Annahme fallen: Es geht um **Entscheidungen unter Unsicherheit** und darum, wie man diese Unsicherheit **versichern** kann.",
+     "tid": "modell"
+    },
+    {
+     "img": "tour/becker/b9.jpg",
+     "folie": 9,
+     "spot": [
+      4.49,
+      25.0,
+      88.46,
+      60.56
+     ],
+     "titel": "Die Zutaten des Modells",
+     "text": "Es gibt **heute** und **morgen**. Morgen ist man mit Wahrscheinlichkeit **k krank** (Verlust **L**) oder mit **1 − k gesund**. Die Versicherung zahlt im Krankheitsfall den Schadensersatz **S** und verlangt dafür die Prämie **p · S**.",
+     "tid": "modell"
+    },
+    {
+     "img": "tour/becker/b11.jpg",
+     "folie": 11,
+     "spot": [
+      5.13,
+      25.93,
+      89.74,
+      70.37
+     ],
+     "titel": "Die Anfangsausstattung",
+     "text": "Ohne Versicherung liegt man im Punkt **W⁰**: gesund **W_g = W**, krank **W_k = W − L**. Achtung: Dieser Punkt beschreibt eine **unsichere** Zukunft – man weiß nicht, welcher der beiden Werte eintritt.",
+     "tid": "modell"
+    },
+    {
+     "img": "tour/becker/b12.jpg",
+     "folie": 12,
+     "spot": [
+      4.49,
+      49.63,
+      87.18,
+      41.48
+     ],
+     "titel": "Die Versicherungsgerade (VG)",
+     "text": "Mit Versicherung gilt **W_g = W − pS** und **W_k = W − L − pS + S**. Nach S aufgelöst ergibt sich die **Versicherungsgerade**: **W_k = W/p − L − (1 − p)/p · W_g**. Auf ihr kann der VN jeden Versicherungsumfang wählen.",
+     "tid": "modell"
+    },
+    {
+     "img": "tour/becker/b16.jpg",
+     "folie": 16,
+     "spot": [
+      5.13,
+      24.07,
+      84.62,
+      72.22
+     ],
+     "titel": "Sicherheitslinie und Erwartungswertgerade",
+     "text": "Die **Sicherheitslinie (SL)** ist die **45-Grad-Linie**: Dort ist W_g = W_k, also **kein Risiko**. Die **Erwartungswertgerade (EWG)** verbindet alle Punkte mit **demselben Erwartungswert** wie die Anfangsausstattung.",
+     "tid": "modell"
+    },
+    {
+     "img": "tour/becker/b17.jpg",
+     "folie": 17,
+     "spot": [
+      4.49,
+      53.33,
+      80.77,
+      31.85
+     ],
+     "titel": "Faire Prämie: p = k",
+     "text": "Bei **vollständiger Konkurrenz** macht die Versicherung **keinen Gewinn**: Π = pS − kS = 0. Daraus folgt **p = k** – die **faire Prämie**. Dann liegt die **Versicherungsgerade genau auf der EWG**.",
+     "tid": "modell"
+    }
+   ]
+  },
+  {
+   "titel": "Kapitel 1: Nutzen und Risikoeinstellung",
+   "stops": [
+    {
+     "img": "tour/becker/b20.jpg",
+     "folie": 20,
+     "spot": [
+      4.49,
+      48.52,
+      87.82,
+      41.3
+     ],
+     "titel": "Der Erwartungsnutzen",
+     "text": "Weil das Individuum nicht weiß, was eintritt, bewertet es seine Lage mit dem **Erwartungsnutzen**: **EU = k · u(W_k) + (1 − k) · u(W_g)** – die **von-Neumann-Morgenstern-Nutzenfunktion**. In der Klausur heißt „Wie hoch ist der Nutzen?“: genau das ausrechnen.",
+     "tid": "eu-sae"
+    },
+    {
+     "img": "tour/becker/b25.jpg",
+     "folie": 25,
+     "spot": [
+      5.13,
+      24.07,
+      84.62,
+      72.22
+     ],
+     "titel": "Die Indifferenzkurve",
+     "text": "Eine **Indifferenzkurve (IK)** verbindet alle Vermögenspositionen mit **demselben Erwartungsnutzen**. Bei Risikoaversion ist sie **konvex** gekrümmt.",
+     "tid": "eu-sae"
+    },
+    {
+     "img": "tour/becker/b26.jpg",
+     "folie": 26,
+     "spot": [
+      4.49,
+      48.52,
+      82.69,
+      14.81
+     ],
+     "titel": "Das Sicherheitsäquivalent (SÄ)",
+     "text": "Das **SÄ** ist die **sichere** Vermögensposition (W_g = W_k), die **denselben Nutzen** bringt wie die unsichere Ausgangslage.",
+     "tid": "eu-sae"
+    },
+    {
+     "img": "tour/becker/b27.jpg",
+     "folie": 27,
+     "spot": [
+      5.13,
+      24.07,
+      89.74,
+      72.22
+     ],
+     "titel": "Das SÄ in der Grafik",
+     "text": "Das SÄ findest du dort, wo die **Indifferenzkurve durch W⁰** die **Sicherheitslinie schneidet**. Liegt es **unter der EWG**, ist die Person risikoavers.",
+     "tid": "eu-sae"
+    },
+    {
+     "img": "tour/becker/b28.jpg",
+     "folie": 28,
+     "spot": [
+      4.49,
+      31.11,
+      90.38,
+      45.19
+     ],
+     "titel": "Risikoaversion",
+     "text": "Wer **risikoavers** ist, gibt Erwartungswert auf, um Sicherheit zu bekommen – das SÄ liegt **unter der EWG**. Je größer die Risikoaversion, desto **niedriger das SÄ** und desto **stärker gekrümmt** die Indifferenzkurve.",
+     "tid": "risikoeinstellung"
+    },
+    {
+     "img": "tour/becker/b31.jpg",
+     "folie": 31,
+     "spot": [
+      5.13,
+      24.07,
+      84.62,
+      72.22
+     ],
+     "titel": "Drei Risikoeinstellungen",
+     "text": "**Rot: risikoavers** (übliche Annahme für Menschen). **Gerade: risikoneutral** (übliche Annahme für Firmen, SÄ = EWG). **Blau: risikofreudig** – nötig, um Casino oder Bungee-Sprung zu erklären. Denk an die Roulette-Aufgabe der Probeklausur 2!",
+     "tid": "risikoeinstellung"
+    }
+   ]
+  },
+  {
+   "titel": "Kapitel 1: Versicherungsnachfrage",
+   "stops": [
+    {
+     "img": "tour/becker/b33.jpg",
+     "folie": 33,
+     "spot": [
+      5.13,
+      24.07,
+      89.74,
+      72.22
+     ],
+     "titel": "Faire Prämie → Vollversicherung",
+     "text": "Bei fairer Prämie liegt die VG auf der EWG. Die **höchste Indifferenzkurve (IK₂)** berührt sie genau **auf der Sicherheitslinie**.",
+     "tid": "nachfrage"
+    },
+    {
+     "img": "tour/becker/b34.jpg",
+     "folie": 34,
+     "spot": [
+      4.49,
+      26.85,
+      91.03,
+      36.11
+     ],
+     "titel": "Warum Vollversicherung?",
+     "text": "Auf der SL gilt **W_g = W_k**, also W − pS = W − L − pS + S. Daraus folgt **S = L**: Der VN wählt die **Vollversicherung**, es bleibt kein Risiko bei ihm.",
+     "tid": "nachfrage"
+    },
+    {
+     "img": "tour/becker/b36.jpg",
+     "folie": 36,
+     "spot": [
+      0.38,
+      24.07,
+      97.05,
+      72.22
+     ],
+     "titel": "Unfaire Prämie (p > k)",
+     "text": "Mit Verwaltungskosten oder im Oligopol verlangt das VU **p > k**. Die **VG verläuft flacher als die EWG**, und die Tangente mit der höchsten IK liegt **links der Sicherheitslinie**.",
+     "tid": "nachfrage"
+    },
+    {
+     "img": "tour/becker/b37.jpg",
+     "folie": 37,
+     "spot": [
+      4.49,
+      26.85,
+      89.74,
+      22.78
+     ],
+     "titel": "Teilversicherung",
+     "text": "Am Tangentialpunkt gilt **W_k < W_g**, also **S < L**: Der VN wählt eine **Teilversicherung** und behält ein Restrisiko. Das ist die Antwort auf „Welchen Umfang sollte er wählen?“ in Probeklausur 1.",
+     "tid": "nachfrage"
+    }
+   ]
+  },
+  {
+   "titel": "Kapitel 2: Marktversagen bei asymmetrischer Information",
+   "stops": [
+    {
+     "img": "tour/becker/b41.jpg",
+     "folie": 41,
+     "spot": [
+      7.69,
+      51.85,
+      85.26,
+      33.33
+     ],
+     "titel": "Asymmetrische Information",
+     "text": "Asymmetrische Information heißt: Zwei Parteien schließen einen Vertrag, verfügen aber über die **relevanten Informationen in unterschiedlichem Maße**. Das gibt es nur bei **Arbeitsteilung**.",
+     "tid": "asym-info"
+    },
+    {
+     "img": "tour/becker/b42.jpg",
+     "folie": 42,
+     "spot": [
+      7.69,
+      60.19,
+      65.38,
+      17.22
+     ],
+     "titel": "Prinzipal und Agent",
+     "text": "Der **Prinzipal** ist der **schlechter** informierte Partner, der **Agent** der **besser** informierte. Bei der Versicherung ist das VU der Prinzipal, der VN der Agent.",
+     "tid": "asym-info"
+    },
+    {
+     "img": "tour/becker/b48.jpg",
+     "folie": 48,
+     "spot": [
+      5.38,
+      27.78,
+      90.77,
+      61.11
+     ],
+     "titel": "Drei Agenturprobleme",
+     "text": "**Vor** Vertragsschluss: **Hidden Characteristics** → Gefahr der **Adverse Selection**. **Nach** Vertragsschluss: **Hidden Action** und **Hidden Information** → Gefahr von **Moral Hazard**.",
+     "tid": "asym-info"
+    },
+    {
+     "img": "tour/becker/b47.jpg",
+     "folie": 47,
+     "spot": [
+      7.44,
+      47.78,
+      83.85,
+      40.19
+     ],
+     "titel": "Akerlof: die vier Fragen",
+     "text": "Diese vier Fragen kamen fast wörtlich in **Probeklausur 2** (20 Punkte): Warum werden Lemons nicht billiger gehandelt? Welches Marktversagen? Was beobachtet Akerlof bei Versicherungen und auf dem Arbeitsmarkt für Minderheiten? Welche Gegenmaßnahmen?",
+     "tid": "akerlof"
+    },
+    {
+     "img": "tour/becker/b49.jpg",
+     "folie": 49,
+     "spot": [
+      4.49,
+      20.37,
+      92.95,
+      76.85
+     ],
+     "titel": "Der Markt für Lemons",
+     "text": "Käufer können die Qualität nicht erkennen und zahlen nur einen **Durchschnittspreis**. Für gute Autos ist der zu niedrig – sie **verschwinden vom Markt**, bis nur noch Lemons übrig sind: **Adverse Selection**.",
+     "tid": "akerlof"
+    },
+    {
+     "img": "tour/becker/b53.jpg",
+     "folie": 53,
+     "spot": [
+      3.21,
+      20.0,
+      77.56,
+      72.22
+     ],
+     "titel": "Drei Lösungsansätze",
+     "text": "**1. Screening**: Der schlechter Informierte beschafft sich Informationen. **2. Signaling**: Der besser Informierte gibt glaubwürdig Informationen weiter. **3. Anreizkompatible Verträge**: Belohnung und Bestrafung im Vertrag.",
+     "tid": "loesungen-agentur"
+    },
+    {
+     "img": "tour/becker/b54.jpg",
+     "folie": 54,
+     "spot": [
+      4.1,
+      20.74,
+      91.79,
+      70.93
+     ],
+     "titel": "Screening",
+     "text": "Beispiel: Das VU prüft die **Gesundheitsgeschichte**. Aber: Vollständige Information ist unmöglich – Informationen lohnen nur, solange der **Grenznutzen größer als die Grenzkosten** ist.",
+     "tid": "loesungen-agentur"
+    },
+    {
+     "img": "tour/becker/b55.jpg",
+     "folie": 55,
+     "spot": [
+      3.85,
+      26.85,
+      93.59,
+      60.19
+     ],
+     "titel": "Signaling",
+     "text": "Beispiel: Der VN gibt Auskunft über seine Gesundheit oder wählt einen **Selbstbehalt**. Ein Signal ist nur **glaubwürdig**, wenn ein **falsches Signal mehr kostet**, als es bringt.",
+     "tid": "loesungen-agentur"
+    },
+    {
+     "img": "tour/becker/b60.jpg",
+     "folie": 60,
+     "spot": [
+      4.1,
+      37.04,
+      93.97,
+      51.85
+     ],
+     "titel": "Fester Lohn: kein Anreiz",
+     "text": "Bei festem Lohn von 500 € verdient der Mitarbeiter bei **geringem Einsatz mehr** (500 statt 100, weil hoher Einsatz 400 kostet). Er wählt also geringen Einsatz – schlecht für beide.",
+     "tid": "anreizvertrag"
+    },
+    {
+     "img": "tour/becker/b62.jpg",
+     "folie": 62,
+     "spot": [
+      3.85,
+      17.59,
+      91.03,
+      67.59
+     ],
+     "titel": "Profit Sharing löst das Problem",
+     "text": "Mit **L = Erlös − 7.200** bekommt der Mitarbeiter bei hohem Einsatz **7.400** statt 300. Jetzt lohnt sich **hoher Einsatz** – die Ziele von Prinzipal und Agent sind gleich.",
+     "tid": "anreizvertrag"
+    },
+    {
+     "img": "tour/becker/b64.jpg",
+     "folie": 64,
+     "spot": [
+      4.1,
+      24.81,
+      93.72,
+      59.44
+     ],
+     "titel": "Commitment",
+     "text": "Der Agent bindet sich durch **transaktionsspezifische Investitionen**, die woanders wertlos sind, z. B. eine Spezialmaschine beim Zulieferer.",
+     "tid": "loesungen-agentur"
+    },
+    {
+     "img": "tour/becker/b65.jpg",
+     "folie": 65,
+     "spot": [
+      4.1,
+      23.89,
+      93.72,
+      50.56
+     ],
+     "titel": "Bonding",
+     "text": "Der Agent gibt freiwillig ein **Pfand** ab, das bei Fehlverhalten verfällt – z. B. **Mietkaution** oder **Geld-zurück-Garantie**.",
+     "tid": "loesungen-agentur"
+    },
+    {
+     "img": "tour/becker/b66.jpg",
+     "folie": 66,
+     "spot": [
+      4.1,
+      23.15,
+      93.72,
+      68.33
+     ],
+     "titel": "Fazit: Institutionen",
+     "text": "Meist löst der **Markt** Informationsprobleme selbst durch Institutionen wie Reputation oder Verträge. Der Staat hilft mit Informationspflichten, Mindeststandards und **Pflichtversicherungen**.",
+     "tid": "loesungen-agentur"
+    }
+   ]
+  },
+  {
+   "titel": "Kapitel 3.1: Adverse Selection",
+   "stops": [
+    {
+     "img": "tour/becker/b69.jpg",
+     "folie": 75,
+     "spot": [
+      4.49,
+      52.96,
+      90.0,
+      23.89
+     ],
+     "titel": "Gute und schlechte Risiken",
+     "text": "Es gibt VN mit **niedriger (k_g)** und **hoher (k_h)** Erkrankungswahrscheinlichkeit, k_g < k_h. Das Modell prüft in Schritten, wann der Markt versagt.",
+     "tid": "adverse-selection"
+    },
+    {
+     "img": "tour/becker/b71.jpg",
+     "folie": 77,
+     "spot": [
+      4.49,
+      51.3,
+      86.79,
+      45.37
+     ],
+     "titel": "Schritt 1: symmetrische Information",
+     "text": "Kennen VN **und** VU die Risiken, bekommt jede Gruppe ihren **fairen Vertrag** (p_g = k_g, p_h = k_h). Das ist das **Separationsgleichgewicht** – und es ist **effizient**.",
+     "tid": "adverse-selection"
+    },
+    {
+     "img": "tour/becker/b72.jpg",
+     "folie": 78,
+     "spot": [
+      3.85,
+      24.07,
+      91.03,
+      72.22
+     ],
+     "titel": "Separations-GG in der Grafik",
+     "text": "Jede Gruppe hat ihre eigene **VG = EWG** und versichert sich **voll** auf der Sicherheitslinie – g-Typen zu günstiger, h-Typen zu teurer Prämie.",
+     "tid": "adverse-selection"
+    },
+    {
+     "img": "tour/becker/b73.jpg",
+     "folie": 79,
+     "spot": [
+      4.49,
+      46.85,
+      90.38,
+      37.41
+     ],
+     "titel": "Schritt 2: niemand kennt das Risiko",
+     "text": "Weiß **keiner**, wer welches Risiko hat, rechnet das VU mit einer **Durchschnittsprämie**: **p = λ · k_h + (1 − λ) · k_g** (λ = Anteil der h-Typen).",
+     "tid": "adverse-selection"
+    },
+    {
+     "img": "tour/becker/b81.jpg",
+     "folie": 81,
+     "spot": [
+      3.85,
+      22.22,
+      94.87,
+      70.37
+     ],
+     "titel": "Schritt 3: das Separations-GG scheitert",
+     "text": "Kennt nur der VN sein Risiko, würden **auch h-Typen den g-Vertrag** wählen – das VU macht Verlust. Bietet es allen nur den h-Vertrag an, haben die **g-Typen nichts davon**.",
+     "tid": "adverse-selection"
+    },
+    {
+     "img": "tour/becker/b82.jpg",
+     "folie": 88,
+     "spot": [
+      4.49,
+      33.52,
+      88.85,
+      36.85
+     ],
+     "titel": "Zwischenfazit: Marktversagen",
+     "text": "Das effiziente Separations-GG kommt nicht zustande. Die g-Typen versichern sich **gar nicht oder zu teuer** – beides ineffizient.",
+     "tid": "adverse-selection"
+    },
+    {
+     "img": "tour/becker/b86.jpg",
+     "folie": 92,
+     "spot": [
+      4.49,
+      24.07,
+      86.54,
+      72.22
+     ],
+     "titel": "Pool-GG: h-Typen überversichern",
+     "text": "Zur Durchschnittsprämie ist Versicherung für h-Typen **billig**. Sie wählen eine **Überversicherung (S > L)**, g-Typen eine Unterversicherung.",
+     "tid": "adverse-selection"
+    },
+    {
+     "img": "tour/becker/b87.jpg",
+     "folie": 93,
+     "spot": [
+      4.49,
+      29.07,
+      87.95,
+      55.19
+     ],
+     "titel": "Pool bei freier Deckung: Verlust",
+     "text": "Weil die h-Typen viel Deckung kaufen, macht das VU **Verlust** (Π < 0). Es bietet den Pool bei frei wählbarer Deckung **nicht an** – Marktversagen durch Adverse Selection.",
+     "tid": "adverse-selection"
+    },
+    {
+     "img": "tour/becker/b92.jpg",
+     "folie": 98,
+     "spot": [
+      4.49,
+      27.22,
+      86.79,
+      64.63
+     ],
+     "titel": "Pool bei fester Deckung: g wandern ab",
+     "text": "Andere VU locken die **g-Typen mit besseren Verträgen** weg. Dadurch ändert sich λ, die **Nullgewinnbedingung** bricht – auch dieser Pool ist **nicht stabil**.",
+     "tid": "adverse-selection"
+    },
+    {
+     "img": "tour/becker/b97.jpg",
+     "folie": 103,
+     "spot": [
+      3.85,
+      24.07,
+      95.77,
+      72.22
+     ],
+     "titel": "Die Lösung: ineffizientes Separations-GG",
+     "text": "h-Typen bekommen eine **Vollversicherung zu p_h**, g-Typen nur eine **Teilversicherung zu p_g**. Die Teilversicherung ist für h-Typen unattraktiv – so wählt jeder freiwillig „seinen“ Vertrag (**anreizkompatibel**).",
+     "tid": "adverse-selection"
+    },
+    {
+     "img": "tour/becker/b101.jpg",
+     "folie": 108,
+     "spot": [
+      4.49,
+      23.7,
+      85.51,
+      63.33
+     ],
+     "titel": "Beurteilung Adverse Selection",
+     "text": "Effizientes Separations-GG: kommt nicht zustande. Pool-GG: nicht stabil. Bestenfalls ein **ineffizientes Separations-GG** mit Teilversicherung für g – bei vielen g-Typen nicht einmal das. **→ Marktversagen.**",
+     "tid": "adverse-selection"
+    },
+    {
+     "img": "tour/becker/b102.jpg",
+     "folie": 109,
+     "spot": [
+      4.49,
+      23.7,
+      89.36,
+      58.89
+     ],
+     "titel": "Warum gibt es trotzdem Versicherungen?",
+     "text": "Auf der Folie sind die Antworten verdeckt – Becker deckt sie in der Vorlesung auf: Weil VU **Gegenmaßnahmen** ergreifen (Gesundheitsfragen, Vorversicherer-Anfragen) und weil **andere Marktimperfektionen** (z. B. Oligopol) Gewinne erlauben, mit denen „ein paar“ h-Typen im g-Vertrag finanziert werden.",
+     "tid": "adverse-selection"
+    }
+   ]
+  },
+  {
+   "titel": "Kapitel 3.2: Moral Hazard und Klausur",
+   "stops": [
+    {
+     "img": "tour/becker/b105.jpg",
+     "folie": 112,
+     "spot": [
+      4.49,
+      23.7,
+      89.74,
+      55.0
+     ],
+     "titel": "Moral Hazard: das Modell",
+     "text": "Alle VN haben zunächst das hohe Risiko k_h. Mit **Vorsorge (Kosten V)** – Sport, Vorsorgeuntersuchung, Nichtrauchen – können sie es auf **k_g senken**. Das lohnt sich gesamtwirtschaftlich.",
+     "tid": "moral-hazard"
+    },
+    {
+     "img": "tour/becker/b106.jpg",
+     "folie": 113,
+     "spot": [
+      0.38,
+      19.44,
+      94.49,
+      76.85
+     ],
+     "titel": "Moral Hazard in der Grafik",
+     "text": "Die Vorsorgekosten **V verschieben den Ausgangspunkt** nach links unten (−V). Dafür gilt danach die **steilere EWG_g** mit dem niedrigeren Risiko.",
+     "tid": "moral-hazard"
+    },
+    {
+     "img": "tour/becker/b109.jpg",
+     "folie": 116,
+     "spot": [
+      4.49,
+      19.26,
+      91.03,
+      68.33
+     ],
+     "titel": "Schritt 2: versprechen, aber nicht tun",
+     "text": "Bei asymmetrischer Information **versprechen** VN Vorsorge, um den günstigen g-Vertrag zu bekommen – und lassen sie dann weg. Das VU macht **Verlust** und stellt das Angebot ein: **Marktversagen**.",
+     "tid": "moral-hazard"
+    },
+    {
+     "img": "tour/becker/b119.jpg",
+     "folie": 126,
+     "spot": [
+      4.49,
+      23.7,
+      91.54,
+      67.78
+     ],
+     "titel": "Beurteilung Moral Hazard",
+     "text": "Ein effizientes GG mit freiwilliger Vorsorge entsteht nicht. Einheitliche h-Verträge bieten **keinen Vorsorgeanreiz**, Teilversicherung lässt **Risiko beim risikoaversen VN**. **→ Bei Moral Hazard immer Marktversagen oder Ineffizienz.**",
+     "tid": "moral-hazard"
+    },
+    {
+     "img": "tour/becker/b123.jpg",
+     "folie": 136,
+     "spot": [
+      7.95,
+      36.11,
+      82.44,
+      55.56
+     ],
+     "titel": "Ein Wort zur Klausur",
+     "text": "Becker sagt selbst: **Literatur lesen**, Aufgabenstellung genau beachten („Wie hoch ist der Nutzen?“ = **rechnen**), **keine Skizze, sondern eine Zeichnung** mit echten Werten und **farbigen Stiften**, einfache Funktionen bilden und umformen.",
+     "tid": "musterfaelle"
+    }
+   ]
+  }
+ ]
+}

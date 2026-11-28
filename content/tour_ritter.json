@@ -1,0 +1,740 @@
+{
+ "titel": "Folien-Tour Personenversicherung",
+ "modus": "einfuehrung",
+ "w": 960.0,
+ "h": 540.0,
+ "kapitel": [
+  {
+   "titel": "Pflege: Die Soziale Pflegeversicherung",
+   "stops": [
+    {
+     "img": "tour/ritter/k17.jpg",
+     "folie": 17,
+     "spot": [
+      28.93,
+      15.74,
+      61.13,
+      62.63
+     ],
+     "titel": "Warum gibt es die SPV?",
+     "text": "Die **Soziale Pflegeversicherung (SPV)** kam **1995** als Reaktion auf die **steigende Sozialhilfebedürftigkeit**. Sie war von Anfang an nur **Teilkasko**. Der Gesetzgeber will, dass Menschen möglichst **zu Hause** gepflegt werden: **ambulant vor stationär**.",
+     "tid": "spv-grundlagen"
+    },
+    {
+     "img": "tour/ritter/k18.jpg",
+     "folie": 18,
+     "spot": [
+      28.93,
+      15.73,
+      60.78,
+      65.56
+     ],
+     "titel": "Pflicht für alle – auch für Beamte",
+     "text": "Die Pflegeversicherung ist **Pflicht**. Auch **Beamte** und **privat versicherte Unternehmer** brauchen eine **Private Pflegepflicht-Versicherung**. Deren Leistung ist aber nur so hoch wie die der SPV.",
+     "tid": "spv-grundlagen"
+    },
+    {
+     "img": "tour/ritter/k20.jpg",
+     "folie": 20,
+     "spot": [
+      32.81,
+      33.33,
+      66.67,
+      36.67
+     ],
+     "titel": "Der Beitrag zur Pflegeversicherung",
+     "text": "**Ohne Kind** (links) zahlt man **4,2 %**, weil der Arbeitnehmer **0,6 % Zuschlag** allein trägt. **Mit Kind** (rechts) sind es **3,6 %**, AG und AN je 1,8 %. Gerechnet wird höchstens bis zur **BBG von 5.812,50 €** im Monat.",
+     "tid": "spv-beitrag"
+    },
+    {
+     "img": "tour/ritter/k39.jpg",
+     "folie": 39,
+     "spot": [
+      29.57,
+      31.33,
+      58.16,
+      33.95
+     ],
+     "titel": "Was ist ein Versicherungsrisiko?",
+     "text": "Ein Versicherungsrisiko hat zwei Eigenschaften: Die **Eintrittswahrscheinlichkeit ist berechenbar** und das **Schadenausmaß vorab nicht bestimmbar**. Dahinter steckt die Annahme, dass der Mensch die **Höhe des Schadens nicht beeinflussen** kann.",
+     "tid": "pflegerisiko"
+    },
+    {
+     "img": "tour/ritter/k40.jpg",
+     "folie": 40,
+     "spot": [
+      29.57,
+      27.03,
+      62.84,
+      32.09
+     ],
+     "titel": "Was macht Pflege anders?",
+     "text": "Bei der Pflege kommen vier Dinge zusammen: eigene Wahrscheinlichkeiten **je Pflegegrad**, **Übergänge** zwischen den Graden, die **Dauer** und die freie Wahl der **Versorgungsart**. Mit Punkt 4 steuert der Kunde das Schadenausmaß selbst.",
+     "tid": "pflegerisiko"
+    },
+    {
+     "img": "tour/ritter/k40.jpg",
+     "folie": 40,
+     "spot": [
+      29.57,
+      68.32,
+      55.49,
+      10.52
+     ],
+     "titel": "Fazit: Pflege ist kein normales Risiko",
+     "text": "Pflege ist **nicht so berechenbar** wie Berufsunfähigkeit, Totalschaden am Haus oder Autounfall. Das ist die Antwort auf die Klausurfrage „Pflege im Vergleich zu anderen Risiken“.",
+     "tid": "pflegerisiko"
+    },
+    {
+     "img": "tour/ritter/k43.jpg",
+     "folie": 43,
+     "spot": [
+      29.13,
+      15.73,
+      60.41,
+      34.58
+     ],
+     "titel": "Pflegestufen: Zeit als Maßstab",
+     "text": "Bis 2016 zählte der **Zeitaufwand** in Minuten. Das Problem: Wann ist Duschen „ausreichend“ – nach 5 oder 15 Minuten? Zeit ist kein einheitlicher Maßstab, deshalb kam **2017** die Reform.",
+     "tid": "pflegegrade"
+    },
+    {
+     "img": "tour/ritter/k44.jpg",
+     "folie": 44,
+     "spot": [
+      72.08,
+      13.33,
+      18.75,
+      69.07
+     ],
+     "titel": "Seit 2017: fünf Pflegegrade",
+     "text": "Heute misst der **MDK** den **Grad der Selbstständigkeit** – körperlich, kognitiv und psychisch – in Punkten. Je mehr Punkte, desto höher der Pflegegrad: PG 1 ab 12,5, PG 5 ab 90 Punkten.",
+     "tid": "pflegegrade"
+    },
+    {
+     "img": "tour/ritter/k46.jpg",
+     "folie": 46,
+     "spot": [
+      6.79,
+      16.15,
+      86.38,
+      65.57
+     ],
+     "titel": "Vier Leistungsarten",
+     "text": "**Pflegegeld** gibt es, wenn Angehörige pflegen – ohne Kostennachweis. Bei der **Sachleistung** rechnet die Kasse direkt mit dem Pflegedienst ab, bei **vollstationärer Pflege** mit dem Heim. Die **Kombination** verbindet beides.",
+     "tid": "spv-leistungen"
+    },
+    {
+     "img": "tour/ritter/k47.jpg",
+     "folie": 47,
+     "spot": [
+      5.92,
+      35.64,
+      73.86,
+      16.37
+     ],
+     "titel": "Wie viel zahlt die Kasse?",
+     "text": "Die Leistung hängt vom **Pflegegrad** und der **Art** ab. Im Heim zahlt die Kasse bei PG 3 zum Beispiel 1.319 € im Monat. Der Rest – im Schnitt rund **3.108 €** im ersten Jahr – bleibt als **Eigenanteil**.",
+     "tid": "spv-leistungen"
+    },
+    {
+     "img": "tour/ritter/k51.jpg",
+     "folie": 51,
+     "spot": [
+      16.67,
+      16.3,
+      60.42,
+      59.63
+     ],
+     "titel": "Wie wahrscheinlich ist Pflege?",
+     "text": "**3 von 4 Frauen** und **2 von 4 Männern** sterben als Pflegefall. Die durchschnittliche **Pflegedauer** liegt bei **6 bis 8 Jahren** – lang genug, um ein Vermögen aufzubrauchen.",
+     "tid": "pflege-zahlen"
+    },
+    {
+     "img": "tour/ritter/k53.jpg",
+     "folie": 53,
+     "spot": [
+      46.35,
+      29.63,
+      35.42,
+      35.19
+     ],
+     "titel": "Hier liegt das Problem",
+     "text": "**63 %** der Pflegebedürftigen werden zu Hause **überwiegend durch Angehörige** versorgt, nur 16 % im Heim. Die Pflege lastet also vor allem auf den Familien.",
+     "tid": "pflege-zahlen"
+    }
+   ]
+  },
+  {
+   "titel": "Pflege: Private Vorsorge",
+   "stops": [
+    {
+     "img": "tour/ritter/k22.jpg",
+     "folie": 22,
+     "spot": [
+      6.79,
+      38.28,
+      83.95,
+      41.16
+     ],
+     "titel": "Klausurfrage: Konsequenzen ohne Vorsorge",
+     "text": "Ohne ausreichende Vorsorge drohen **1. Vermögensverlust**, **2. Sozialhilfe** und **3. familiäre Belastung**. Kinder haften, sobald ihr Einkommen über **100.000 €** im Jahr liegt.",
+     "tid": "pflege-konsequenzen"
+    },
+    {
+     "img": "tour/ritter/k65.jpg",
+     "folie": 65,
+     "spot": [
+      6.25,
+      22.22,
+      91.15,
+      60.19
+     ],
+     "titel": "Wie schnell ist das Vermögen weg?",
+     "text": "100.000 € Vermögen, 4 % Zins, 2.000 € Entnahme im Monat: Nach 4 Jahren sind nur noch **12.862 €** übrig, im **5. Jahr ist alles aufgebraucht**. Deshalb ist **Vermögensschutz** das zentrale Kaufmotiv.",
+     "tid": "pflege-konsequenzen"
+    },
+    {
+     "img": "tour/ritter/k62.jpg",
+     "folie": 62,
+     "spot": [
+      22.92,
+      29.63,
+      54.17,
+      53.7
+     ],
+     "titel": "Einwand: „Ich spare lieber“",
+     "text": "Beim Sparen wächst das Geld nur langsam an. Der **Schaden kann aber jederzeit eintreten** – auch kurz nach Beginn. Die Versicherung zahlt dagegen **ab dem ersten Tag** die volle Leistung.",
+     "tid": "pflege-konsequenzen"
+    },
+    {
+     "img": "tour/ritter/k61.jpg",
+     "folie": 61,
+     "spot": [
+      40.83,
+      30.0,
+      17.08,
+      47.41
+     ],
+     "titel": "Der Pflege-Bahr",
+     "text": "Merkmale des **Pflege-Bahr**: **keine Risikoprüfung** (nur: noch kein Pflegegrad), **5 Jahre Wartezeit**, **5 € Förderung** im Monat, mindestens **600 €** Leistung, ab **18 Jahren**. Typische Wiederholungsfrage!",
+     "tid": "pflege-varianten"
+    },
+    {
+     "img": "tour/ritter/k71.jpg",
+     "folie": 71,
+     "spot": [
+      29.0,
+      15.76,
+      63.07,
+      62.61
+     ],
+     "titel": "Ritters Wiederholungsfragen",
+     "text": "Diese vier Fragen solltest du sicher beantworten können: Grund für die SPV, Pflege vs. andere Risiken, zwei Merkmale des Pflege-Bahr und der Fokus der Pflegegrade – die **Selbstständigkeit**.",
+     "tid": "pflegegrade"
+    }
+   ]
+  },
+  {
+   "titel": "Krankenversicherung: GKV",
+   "stops": [
+    {
+     "img": "tour/ritter/k76.jpg",
+     "folie": 76,
+     "spot": [
+      29.28,
+      23.18,
+      63.03,
+      37.1
+     ],
+     "titel": "Der Beitrag zur GKV",
+     "text": "**14,6 %** allgemeiner Beitragssatz plus im Schnitt **2,9 % Zusatzbeitrag**, seit 2019 **je zur Hälfte** von Arbeitnehmer und Arbeitgeber. Mit 14,6 % gibt es Krankengeld ab dem 43. Tag.",
+     "tid": "gkv-beitrag"
+    },
+    {
+     "img": "tour/ritter/k77.jpg",
+     "folie": 77,
+     "spot": [
+      29.28,
+      28.71,
+      63.73,
+      38.52
+     ],
+     "titel": "BBG und JAEG",
+     "text": "Die **BBG** begrenzt, bis zu welchem Einkommen Beiträge gezahlt werden. Wer über der **Jahresarbeitsentgeltgrenze** verdient, darf als Angestellter **in die PKV wechseln**.",
+     "tid": "gkv-beitrag"
+    },
+    {
+     "img": "tour/ritter/k80.jpg",
+     "folie": 80,
+     "spot": [
+      29.28,
+      28.91,
+      63.02,
+      37.41
+     ],
+     "titel": "Das Sachleistungsprinzip",
+     "text": "Die Leistungen der GKV stehen in **§ 2 SGB V**. Versicherte bekommen die Behandlung als **Sachleistung**, ohne selbst Geld vorzustrecken.",
+     "tid": "gkv-grundlagen"
+    },
+    {
+     "img": "tour/ritter/k81.jpg",
+     "folie": 81,
+     "spot": [
+      34.17,
+      56.48,
+      56.67,
+      13.89
+     ],
+     "titel": "Krankenhaus in der GKV",
+     "text": "**Keine freie Krankenhauswahl**, Mehrbettzimmer und **10 € pro Tag** für höchstens 28 Tage im Jahr. Hier setzt die Krankenhauszusatzversicherung an.",
+     "tid": "gkv-leistungen"
+    },
+    {
+     "img": "tour/ritter/k82.jpg",
+     "folie": 82,
+     "spot": [
+      34.9,
+      39.63,
+      59.38,
+      14.07
+     ],
+     "titel": "Krankengeld",
+     "text": "Ab der **7. Woche** zahlt die Kasse **70 % vom Brutto**, höchstens **90 % vom Netto**, für maximal **72 Wochen**. Die Lücke zum Netto schließt das private Krankentagegeld.",
+     "tid": "gkv-leistungen"
+    },
+    {
+     "img": "tour/ritter/k82.jpg",
+     "folie": 82,
+     "spot": [
+      35.42,
+      73.7,
+      52.6,
+      13.7
+     ],
+     "titel": "Zahnersatz in der GKV",
+     "text": "Die GKV zahlt beim Zahnersatz nur einen **Festzuschuss**, meist 50 % der Standardtherapie. Für **Implantate** gibt es **nichts**.",
+     "tid": "gkv-leistungen"
+    },
+    {
+     "img": "tour/ritter/k83.jpg",
+     "folie": 83,
+     "spot": [
+      35.94,
+      40.37,
+      58.33,
+      17.04
+     ],
+     "titel": "Schutz im Ausland",
+     "text": "In der EU zahlt die GKV nur **bis zu den deutschen Sätzen**. Ein **Rücktransport** wird **nie** übernommen – eine typische Lücke.",
+     "tid": "gkv-leistungen"
+    },
+    {
+     "img": "tour/ritter/k85.jpg",
+     "folie": 85,
+     "spot": [
+      2.6,
+      65.74,
+      78.65,
+      24.26
+     ],
+     "titel": "Wo ist das Kind versichert?",
+     "text": "Ist ein Elternteil **gesetzlich pflichtversichert** und der andere **privat**, ist das Kind laut Ritter **nicht automatisch beitragsfrei**, sondern **beitragspflichtig in der GKV**.",
+     "tid": "gkv-grundlagen"
+    }
+   ]
+  },
+  {
+   "titel": "Krankenversicherung: PKV, Beamte und Zusatz",
+   "stops": [
+    {
+     "img": "tour/ritter/k87.jpg",
+     "folie": 87,
+     "spot": [
+      29.69,
+      23.18,
+      61.32,
+      60.94
+     ],
+     "titel": "Die private Krankenversicherung",
+     "text": "Die PKV arbeitet nach dem **Individualprinzip**. Sie gilt für **Selbstständige**, **Angestellte über der JAEG** und **Beamte**. Es gibt **Voll**- und **Teilversicherung**.",
+     "tid": "pkv"
+    },
+    {
+     "img": "tour/ritter/k88.jpg",
+     "folie": 88,
+     "spot": [
+      30.21,
+      63.89,
+      55.21,
+      24.63
+     ],
+     "titel": "Schlechte Gesundheit?",
+     "text": "Nach der Gesundheitsprüfung droht ein **Beitragszuschlag** oder die **Ablehnung**. Tipp: Mit einer **kleinen Anwartschaft** sichert man sich den heutigen Gesundheitszustand.",
+     "tid": "pkv"
+    },
+    {
+     "img": "tour/ritter/k92.jpg",
+     "folie": 92,
+     "spot": [
+      28.12,
+      25.0,
+      44.79,
+      52.78
+     ],
+     "titel": "Die Altersrückstellung",
+     "text": "In jungen Jahren zahlt man einen **Mehrbeitrag**, der **verzinslich angelegt** wird. Im Alter, wenn die Kosten steigen, wird diese **Altersrückstellung** verbraucht.",
+     "tid": "pkv"
+    },
+    {
+     "img": "tour/ritter/k94.jpg",
+     "folie": 94,
+     "spot": [
+      14.58,
+      25.0,
+      64.58,
+      25.93
+     ],
+     "titel": "Drei Prinzipien der PKV",
+     "text": "**Vertragsfreiheit**, **Therapiefreiheit** und **freie Arzt- und Krankenhauswahl** – das sind die Leistungsvorteile der PKV gegenüber der GKV.",
+     "tid": "pkv"
+    },
+    {
+     "img": "tour/ritter/k96.jpg",
+     "folie": 96,
+     "spot": [
+      8.33,
+      26.85,
+      69.27,
+      16.85
+     ],
+     "titel": "Beamte: Beihilfe",
+     "text": "Der Dienstherr zahlt **50 %** der Gesundheitskosten. Den Rest deckt eine **Restkostenversicherung** in der PKV. In der GKV gibt es **keine Beihilfe**.",
+     "tid": "beamte"
+    },
+    {
+     "img": "tour/ritter/k96.jpg",
+     "folie": 96,
+     "spot": [
+      8.85,
+      49.07,
+      60.94,
+      11.11
+     ],
+     "titel": "Beamte: Heilfürsorge",
+     "text": "Polizei und Berufsfeuerwehr bekommen **100 %** über die **Heilfürsorge**. Mit der **Pension** wechseln sie in die Beihilfe – deshalb früh eine **große Anwartschaft** abschließen.",
+     "tid": "beamte"
+    },
+    {
+     "img": "tour/ritter/k99.jpg",
+     "folie": 99,
+     "spot": [
+      33.85,
+      15.74,
+      60.1,
+      73.15
+     ],
+     "titel": "Welche Zusatzversicherungen gibt es?",
+     "text": "**Krankentagegeld, Auslandsschutz, Pflege, Zahn, Krankenhaus, Brille, Vorsorge** – jede schließt eine bestimmte Lücke der GKV. Das steht in deinen Notizen als Klausurthema.",
+     "tid": "kv-zusatz"
+    },
+    {
+     "img": "tour/ritter/k103.jpg",
+     "folie": 103,
+     "spot": [
+      56.25,
+      71.3,
+      22.4,
+      22.78
+     ],
+     "titel": "„Wir zahlen 100 %“",
+     "text": "Hier heißt 100 %: dieselbe Leistung wie die GKV. Zahlt die GKV **0 €** – wie bei **Implantaten** –, sind 100 % davon auch **0 €**. Immer fragen: **100 % von was?**",
+     "tid": "zahnersatz"
+    },
+    {
+     "img": "tour/ritter/k104.jpg",
+     "folie": 104,
+     "spot": [
+      7.29,
+      39.81,
+      84.38,
+      36.11
+     ],
+     "titel": "Die Gebührenordnung (GOÄ/GOZ)",
+     "text": "Dieselbe Behandlung kostet je nach **Steigerungssatz** unterschiedlich viel: **1,0** in der GKV, **1,8** und **2,3** in der PKV, **3,5** bei privater Vereinbarung – im Beispiel 1.800 € bis 5.000 €.",
+     "tid": "zahnersatz"
+    }
+   ]
+  },
+  {
+   "titel": "Unfall: Gesetzliche Unfallversicherung",
+   "stops": [
+    {
+     "img": "tour/ritter/u6.jpg",
+     "folie": 6,
+     "spot": [
+      30.73,
+      37.04,
+      31.98,
+      17.59
+     ],
+     "titel": "Wann zahlt eine Unfallversicherung?",
+     "text": "Für eine Leistung braucht es einen **Invaliditätsgrad**, der durch einen **Unfall** entstanden ist. Krankheit allein reicht nicht.",
+     "tid": "uv-grundidee"
+    },
+    {
+     "img": "tour/ritter/u9.jpg",
+     "folie": 9,
+     "spot": [
+      30.21,
+      18.52,
+      59.58,
+      54.07
+     ],
+     "titel": "Wer ist gesetzlich geschützt?",
+     "text": "Nur **25,6 %** der Unfälle sind **gesetzlich** abgesichert (Schule, Arbeit, Arbeitsweg). **74,4 %** passieren in **Freizeit, Haushalt und Verkehr** – dort hilft nur die private Unfallversicherung.",
+     "tid": "uv-grundidee"
+    },
+    {
+     "img": "tour/ritter/u13.jpg",
+     "folie": 13,
+     "spot": [
+      6.79,
+      32.39,
+      50.86,
+      13.82
+     ],
+     "titel": "Unfall in der GUV",
+     "text": "Ein Unfall ist ein **zeitlich begrenztes, von außen auf den Körper einwirkendes Ereignis**, das zu einem Gesundheitsschaden oder zum Tod führt (§ 8 SGB VII).",
+     "tid": "guv-grundlagen"
+    },
+    {
+     "img": "tour/ritter/u13.jpg",
+     "folie": 13,
+     "spot": [
+      6.79,
+      58.59,
+      68.27,
+      23.05
+     ],
+     "titel": "Wer zahlt, wer leistet?",
+     "text": "Jeder in einem **Arbeits- oder Ausbildungsverhältnis** ist versichert. Der **Arbeitgeber zahlt** an die **Berufsgenossenschaft (BG)**, die auch leistet. Geschützt: Arbeitsunfall, Wegeunfall, Berufskrankheit.",
+     "tid": "guv-grundlagen"
+    },
+    {
+     "img": "tour/ritter/u16.jpg",
+     "folie": 16,
+     "spot": [
+      31.09,
+      29.02,
+      61.28,
+      36.34
+     ],
+     "titel": "Was ist ausgeschlossen?",
+     "text": "Ohne **Einwirkung von außen** gibt es keinen Schutz – etwa beim **Herzinfarkt am Schreibtisch**. Sachschäden zahlt die BG nur ausnahmsweise, z. B. eine **beschädigte Brille**.",
+     "tid": "guv-grundlagen"
+    },
+    {
+     "img": "tour/ritter/u21.jpg",
+     "folie": 21,
+     "spot": [
+      31.09,
+      29.02,
+      65.32,
+      44.61
+     ],
+     "titel": "Arbeitsunfall, Berufskrankheit, Wegeunfall",
+     "text": "**Arbeitsunfall**: infolge der versicherten Tätigkeit. **Berufskrankheit**: deutlich höhere Einwirkung als die übrige Bevölkerung (Tinnitus durch Lärm). **Wegeunfall**: direkter Weg – Umwege nur für Kinder, Fahrgemeinschaft oder Umleitung.",
+     "tid": "guv-definitionen"
+    },
+    {
+     "img": "tour/ritter/u30.jpg",
+     "folie": 30,
+     "spot": [
+      31.09,
+      39.81,
+      62.77,
+      40.05
+     ],
+     "titel": "Beispiel Glatteis",
+     "text": "Wer vor der Fahrt **privat die Straße prüft**, ist noch **nicht auf dem Weg zur Arbeit** – kein Wegeunfall. Erst im Auto auf dem Weg zur Arbeit wäre er geschützt.",
+     "tid": "guv-definitionen"
+    },
+    {
+     "img": "tour/ritter/u20.jpg",
+     "folie": 20,
+     "spot": [
+      31.25,
+      31.48,
+      66.67,
+      38.89
+     ],
+     "titel": "Der BG-Beitrag",
+     "text": "**Beitrag = (Lohnsumme · Gefahrklasse · Beitragsfuß) : 1.000.** Den Beitragsfuß legt die BG jedes Jahr nach ihrem Finanzbedarf neu fest.",
+     "tid": "guv-beitrag"
+    },
+    {
+     "img": "tour/ritter/u23.jpg",
+     "folie": 23,
+     "spot": [
+      31.09,
+      59.34,
+      62.62,
+      18.49
+     ],
+     "titel": "Verletztengeld",
+     "text": "Nach der Lohnfortzahlung zahlt die BG **80 % vom Regelentgelt**, höchstens **78 Wochen** – statt des Krankengelds, nicht zusätzlich.",
+     "tid": "guv-leistungen"
+    },
+    {
+     "img": "tour/ritter/u26.jpg",
+     "folie": 26,
+     "spot": [
+      31.09,
+      39.81,
+      64.02,
+      17.56
+     ],
+     "titel": "Hinterbliebenenrente",
+     "text": "Höchstens **80 % des Jahresarbeitsverdienstes**, zusätzlich zur Witwen- oder Witwerrente der Rentenversicherung. Bei **erneuter Heirat** endet sie.",
+     "tid": "guv-leistungen"
+    }
+   ]
+  },
+  {
+   "titel": "Unfall: Private Unfallversicherung",
+   "stops": [
+    {
+     "img": "tour/ritter/u37.jpg",
+     "folie": 37,
+     "spot": [
+      31.09,
+      45.08,
+      50.42,
+      17.56
+     ],
+     "titel": "Unfall nach § 178 VVG",
+     "text": "Ein **plötzlich von außen** auf den Körper wirkendes Ereignis, durch das die Person **unfreiwillig** einen Gesundheitsschaden erleidet. Die Unfreiwilligkeit wird **vermutet**.",
+     "tid": "puv-unfallbegriff"
+    },
+    {
+     "img": "tour/ritter/u38.jpg",
+     "folie": 38,
+     "spot": [
+      31.09,
+      25.7,
+      24.28,
+      49.5
+     ],
+     "titel": "Eselsbrücke PAUKE",
+     "text": "**P**lötzlich, von **A**ußen, **U**nfreiwillig, auf den **K**örper einwirkendes **E**reignis.",
+     "tid": "puv-unfallbegriff"
+    },
+    {
+     "img": "tour/ritter/u40.jpg",
+     "folie": 40,
+     "spot": [
+      31.09,
+      32.45,
+      59.58,
+      18.03
+     ],
+     "titel": "Erweiterter Unfallbegriff",
+     "text": "Auch **erhöhte Kraftanstrengung** zählt, wenn Muskeln, Sehnen, Bänder oder Kapseln verletzt werden. Aber Achtung: **Meniskus und Bandscheibe** sind **nicht** geschützt.",
+     "tid": "puv-unfallbegriff"
+    },
+    {
+     "img": "tour/ritter/u39.jpg",
+     "folie": 39,
+     "spot": [
+      30.08,
+      19.91,
+      64.83,
+      74.05
+     ],
+     "titel": "Privat oder gesetzlich?",
+     "text": "Die wichtigste Tabelle für die Klausur: Privat gilt **24 Stunden weltweit**, der **Kunde zahlt**. Gesetzlich gilt nur **Arbeitszeit und Arbeitswege**, der **Arbeitgeber zahlt** an die BG. Und ja: Man kann **beide** haben, beide zahlen.",
+     "tid": "uv-vergleich"
+    },
+    {
+     "img": "tour/ritter/u43.jpg",
+     "folie": 43,
+     "spot": [
+      6.79,
+      32.49,
+      81.14,
+      10.23
+     ],
+     "titel": "Wann gibt es eine Unfall-Rente?",
+     "text": "Die **Einmalzahlung** gibt es **ab 1 %** Invalidität. Eine **lebenslange Unfall-Rente** erst ab **mindestens 50 %**. Diese Frage steht in deinen Notizen.",
+     "tid": "puv-leistungsarten"
+    },
+    {
+     "img": "tour/ritter/u44.jpg",
+     "folie": 44,
+     "spot": [
+      6.79,
+      52.26,
+      79.46,
+      32.75
+     ],
+     "titel": "Fristen für die Invalidität",
+     "text": "**Dauerhaft** heißt länger als **3 Jahre**. Die Invalidität muss **innerhalb von 15 Monaten** eingetreten **und** von einem Arzt **schriftlich festgestellt** sein – sonst gibt es nichts.",
+     "tid": "gliedertaxe"
+    },
+    {
+     "img": "tour/ritter/u5.jpg",
+     "folie": 5,
+     "spot": [
+      26.56,
+      20.0,
+      37.19,
+      62.96
+     ],
+     "titel": "Die Gliedertaxe",
+     "text": "Feste Invaliditätsgrade nach den AUB: **Arm 70 %**, **Hand 55 %**, **Fuß 40 %**, **Auge 50 %**, Daumen 20 %. Bei Teilverlust gilt der entsprechende Anteil.",
+     "tid": "gliedertaxe"
+    },
+    {
+     "img": "tour/ritter/u50.jpg",
+     "folie": 50,
+     "spot": [
+      31.21,
+      36.36,
+      40.94,
+      51.5
+     ],
+     "titel": "Rechnen mit Progression 300",
+     "text": "Der Invaliditätsgrad wird in Stufen geteilt: bis 25 % Faktor 1, 26–50 % Faktor 3, ab 51 % Faktor 4. Bei 75 % IG und 100.000 € werden aus 75.000 € so **200.000 €**.",
+     "tid": "progression"
+    },
+    {
+     "img": "tour/ritter/u51.jpg",
+     "folie": 51,
+     "spot": [
+      31.21,
+      59.25,
+      57.43,
+      35.94
+     ],
+     "titel": "Grundsumme vor Progression",
+     "text": "Alle drei Varianten bringen 400.000 € bei Vollinvalidität. Am besten ist **Möglichkeit 1** mit **hoher Grundsumme**, weil die meisten Unfälle **unter 50 %** Invalidität liegen.",
+     "tid": "progression"
+    },
+    {
+     "img": "tour/ritter/u54.jpg",
+     "folie": 54,
+     "spot": [
+      31.09,
+      57.08,
+      62.65,
+      25.56
+     ],
+     "titel": "Betriebliche Unfallversicherung",
+     "text": "Der Arbeitgeber versichert seine Leute auch in der Freizeit – **zusätzlich** zur BG. Die Leistung ist für den Arbeitnehmer ein **geldwerter Vorteil** und muss **versteuert** werden.",
+     "tid": "buv"
+    }
+   ]
+  }
+ ]
+}
