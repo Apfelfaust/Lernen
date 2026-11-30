@@ -776,6 +776,71 @@
      "tid": "indexpolice"
     },
     {
+     "img": "tour/moebius/s246.jpg",
+     "folie": 246,
+     "spot": [
+      18.75,
+      27.78,
+      60.42,
+      50.0
+     ],
+     "titel": "Vier Varianten der Indexpartizipation",
+     "text": "Wer sich für den Index entscheidet, wählt eine Variante: **Cap**, **Indexquote**, **Partizipationsquote** oder **Hybrid**. Bei der Cap-Variante gibt es zusätzlich Garantie-Formen: Brutto-Beitrags-Garantie oder ein Garantiezins über 0 %.",
+     "tid": "indexpolice"
+    },
+    {
+     "img": "tour/moebius/s247.jpg",
+     "folie": 247,
+     "spot": [
+      34.69,
+      26.67,
+      21.67,
+      52.96
+     ],
+     "titel": "Beispiel: So rechnest du den Cap",
+     "text": "Jeder **positive** Monat zählt höchstens bis zum Cap, hier 3,3 %: Juli 4,40 % → **3,30 %**, Dezember 7,83 % → **3,30 %**, August 1,08 % bleibt 1,08 %. **Negative** Monate zählen **voll**, zum Beispiel Juni −6,49 %. Alle 12 Monate addiert ergeben **7,92 %**.",
+     "tid": "indexpolice"
+    },
+    {
+     "img": "tour/moebius/s247.jpg",
+     "folie": 247,
+     "spot": [
+      55.83,
+      26.67,
+      11.04,
+      52.96
+     ],
+     "titel": "Beispiel: Indexquote 70 %",
+     "text": "Hier zählt jeder **positive** Monat nur zu **70 %**: Juli 4,40 % · 0,7 = **3,08 %**, Dezember 7,83 % · 0,7 = **5,48 %**. Negative Monate zählen wieder **voll**. Die Summe ergibt **8,22 %**.",
+     "tid": "indexpolice"
+    },
+    {
+     "img": "tour/moebius/s247.jpg",
+     "folie": 247,
+     "spot": [
+      15.52,
+      73.7,
+      62.6,
+      13.52
+     ],
+     "titel": "Partizipationsquote und Beteiligungsquote",
+     "text": "Die **Partizipationsquote** schaut nur auf die **Jahres**veränderung des Index: 16,03 % · 0,5 = **8,02 %**. Manche Tarife kürzen das Cap-Ergebnis noch mit einer **Beteiligungsquote**: 7,92 % · 0,75 = **5,94 %**. Ist eine Summe negativ, gibt es **0 %** (Lock-in). Genau so rechnest du die Moodle-Aufgabe.",
+     "tid": "indexpolice"
+    },
+    {
+     "img": "tour/moebius/s249.jpg",
+     "folie": 249,
+     "spot": [
+      16.67,
+      27.78,
+      61.67,
+      60.74
+     ],
+     "titel": "Lock-in-Prinzip",
+     "text": "Jeder Jahresertrag wird **festgeschrieben** und erhöht den Policenwert dauerhaft. Ein schlechtes Indexjahr bringt **0 %**, aber nimmt dir die Gewinne der Vorjahre **nicht** wieder weg.",
+     "tid": "indexpolice"
+    },
+    {
      "img": "tour/moebius/s248.jpg",
      "folie": 248,
      "spot": [

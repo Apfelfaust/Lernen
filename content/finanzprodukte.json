@@ -2,8 +2,8 @@
  "format": 2,
  "fach": "finanzprodukte",
  "name": "Finanzprodukte · Möbius",
- "stand": "2026-11-28",
- "hinweis": "Klausur 16.12.: Großteil Rechnen – orientiert an den Moodle-Übungsaufgaben (alle hier als „Moodle“-Aufgaben nachgebaut). Eine Aufgabe eher Single Choice mit Wissensfragen (Ankreuzen-Aufgaben). Alle 6 Einheiten: Aktien, Anleihen, Fonds, Derivate, Zertifikate, Indexpolicen & Bitcoin.",
+ "stand": "2026-11-30",
+ "hinweis": "Klausur 16.12., Teil Möbius 65 Min., Schwierigkeit wie Moodle, jede Aufgabe mit Unteraufgaben. Sicher je eine Rechenaufgabe zu Aktien und zu Anleihen; Derivate: eine Aufgabe aus Forward/FRA, Future, Swap oder Option; Zertifikate (Discount, Bonus …); Indexpolice rechnen (Cap, Indexquote, Partizipation) und vergleichen, welche Variante besser gewesen wäre. Wissensteil: Single Choice / Wahr-Falsch zu Begriffen und Thesen (z. B. Bitcoin), keine Minuspunkte. Diagramme skizzieren. Nicht geprüft: Rendite per Newton/Interpolation.",
  "themen": [
   {
    "id": "aktie",
@@ -1118,8 +1118,15 @@
    "titel": "Wie berechnet man die Rendite einer Anleihe? (Newton-Verfahren)",
    "folien": "Kap. 1.2",
    "art": "rechnen",
-   "relevanz": "kern",
+   "relevanz": "mittel",
    "ansehen": [
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Nullstelle wird nicht geprüft",
+     "inhalt": "Möbius (30.11.): Die Rendite per Newton-Verfahren oder linearer Interpolation zu bestimmen, wird in der Klausur nicht abgefragt. Wissen solltest du nur, was die Rendite ist: der Zins, bei dem der Barwert dem Kurs entspricht.",
+     "falsch": "„Ich muss Newton für die Klausur üben.“",
+     "richtig": "„Newton/Interpolation nicht prüfungsrelevant – Fokus auf die Moodle-Aufgaben.“"
+    },
     {
      "typ": "frage",
      "titel": "Was ist die Rendite?",
@@ -1300,7 +1307,7 @@
    "titel": "Was ist ein Investmentfonds – und warum ist das Geld darin sicher?",
    "folien": "Skript S. 90–95",
    "art": "wissen",
-   "relevanz": "kern",
+   "relevanz": "mittel",
    "ansehen": [
     {
      "typ": "frage",
@@ -1428,7 +1435,7 @@
    "titel": "Wie berechnet man den Preis eines Fondsanteils?",
    "folien": "Skript S. 96–102",
    "art": "rechnen",
-   "relevanz": "kern",
+   "relevanz": "mittel",
    "ansehen": [
     {
      "typ": "frage",
@@ -3611,6 +3618,66 @@
     },
     {
      "typ": "frage",
+     "titel": "Wie skizziere ich das Diagramm für die Moodle-Aufgabe?",
+     "inhalt": "Möbius will eine **Skizze**, kein exaktes Zeichnen. Auf die x-Achse kommt der Aktienkurs am Laufzeitende, auf die y-Achse der Gewinn bzw. Verlust.\n**Aktie:** eine steigende Gerade, die bei 57,91 € die x-Achse schneidet.\n**Zertifikat:** zwischen **44 €** (Schwelle) und **93 €** (Bonuslevel) eine **waagerechte Linie** bei +16,01 € (93 − 76,99). Ab 93 € steigt sie parallel zur Aktie weiter.\n**Schwelle gerissen:** Wird 44 € berührt, gilt nur noch der Aktienkurs – das Zertifikat liegt dann sogar **unter** der Aktie, weil es teurer gekauft wurde (76,99 € statt 57,91 €)."
+    },
+    {
+     "typ": "frage",
+     "titel": "Ab welchem Kurs ist die Aktie besser? (Indifferenzkurs)",
+     "inhalt": "Das Zertifikat bringt bis 93 € sicher 20,79 %. Die Aktie holt das erst ein, wenn Kursgewinn **plus Dividende** ebenfalls 20,79 % ergibt."
+    },
+    {
+     "typ": "formel",
+     "teile": [
+      [
+       "x",
+       "Aktienkurs"
+      ],
+      " = ",
+      [
+       "57,91 · 1,2079",
+       ""
+      ],
+      " − ",
+      [
+       "3,58",
+       "Dividende"
+      ],
+      " = ",
+      [
+       "66,38 €",
+       ""
+      ]
+     ],
+     "inhalt": "x = 57,91 · 1,2079 − 3,58 = 66,38 €"
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "stark fallend (unter 44 €)",
+       "Aktie besser",
+       "kein Bonus, keine Dividende, teurer gekauft"
+      ],
+      [
+       "seitwärts bis leicht steigend (44 bis 66,38 €)",
+       "Zertifikat besser",
+       "Bonus 20,79 % sicher"
+      ],
+      [
+       "stark steigend (über 66,38 €)",
+       "Aktie besser",
+       "Kursgewinn plus Dividende"
+      ]
+     ],
+     "kopf": [
+      "Marktbewegung",
+      "Besser",
+      "Warum?"
+     ]
+    },
+    {
+     "typ": "frage",
      "titel": "Wann lohnt sich ein Bonus-Zertifikat?",
      "inhalt": "In **Seitwärtsmärkten** und bei **leicht steigenden oder leicht fallenden** Kursen, solange die Schwelle nicht berührt wird. Im fallenden Markt (Schwelle gerissen) ist es **gleich schlecht** wie die Aktie, im stark steigenden Markt **gleich gut** – abzüglich der Dividende, die der Zertifikatinhaber nicht bekommt."
     },
@@ -3667,7 +3734,8 @@
       ]
      ],
      "luecken": [
-      "Bonusrendite = (Bonuslevel − {{Briefkurs|Brief}}) ÷ Briefkurs"
+      "Bonusrendite = (Bonuslevel − {{Briefkurs|Brief}}) ÷ Briefkurs",
+      "Bei der RWE-Aufgabe ist die Aktie erst ab {{66,38|66,38 €}} € besser."
      ]
     },
     {
@@ -3898,7 +3966,7 @@
     {
      "typ": "frage",
      "titel": "Welche Varianten der Indexpartizipation gibt es?",
-     "inhalt": "**Cap:** Monatsrenditen werden addiert; positive Monate höchstens bis zum Cap, negative Monate **voll**.\n**Indexquote:** positive Monate nur zu einem Anteil (z. B. 70 %), negative voll.\n**Partizipationsquote:** Anteil (z. B. 50 %) an der **Jahres**veränderung des Index.\n**Hybrid:** Kombinationen."
+     "inhalt": "**Cap:** Monatsrenditen werden addiert; positive Monate höchstens bis zum Cap, negative Monate **voll**.\n**Indexquote:** positive Monate nur zu einem Anteil (z. B. 70 %), negative voll.\n**Partizipationsquote:** Anteil (z. B. 50 %) an der **Jahres**veränderung des Index.\n**Hybrid:** Kombinationen.\nManche Tarife kürzen das Cap-Ergebnis zusätzlich mit einer **Beteiligungsquote**, z. B. 7,92 % · 75 % = 5,94 %."
     },
     {
      "typ": "formel",
@@ -4302,34 +4370,6 @@
     "Barwert am letzten Kupontermin: 6 · RBF(5 %, 3) + 100/1,05³ = 102,72",
     "DP = 1,05^0,667 · 102,72 = 106,12 €",
     "CP = 106,12 − 4,00 = 102,12 €"
-   ]
-  },
-  {
-   "id": "newton-a",
-   "thema": "rendite",
-   "titel": "Rendite (Kochrezept)",
-   "text": "4 %-Anleihe, Restlaufzeit 3 Jahre, Kurs 97 €. Rendite in % (2 Nachkommastellen)?",
-   "antwort": 5.1,
-   "toleranz": 0.02,
-   "einheit": "%",
-   "weg": [
-    "Start i₀ = 4 %: PV = 3,00, PV′ = −277,51",
-    "i₁ = 5,08 %",
-    "i₂ = 5,10 % → PV ≈ 0"
-   ]
-  },
-  {
-   "id": "newton-b",
-   "thema": "rendite",
-   "titel": "Rendite über pari",
-   "text": "5 %-Anleihe, Restlaufzeit 3 Jahre, Kurs 103 €. Rendite in % (2 Nachkommastellen)?",
-   "antwort": 3.92,
-   "toleranz": 0.02,
-   "einheit": "%",
-   "weg": [
-    "Start i₀ = 5 %",
-    "i₁ = 3,90 %",
-    "i₂ = 3,92 % (Kurs > 100 → Rendite < Kupon)"
    ]
   },
   {
@@ -4875,6 +4915,18 @@
    ]
   },
   {
+   "id": "ip-bq",
+   "thema": "indexpolice",
+   "titel": "Cap mit Beteiligungsquote",
+   "text": "Cap-Variante ergibt 7,92 %. Zusätzlich gilt eine Beteiligungsquote von 75 %. Gutgeschriebene Jahresrendite in % (2 Nachkommastellen)?",
+   "antwort": 5.94,
+   "toleranz": 0.01,
+   "einheit": "%",
+   "weg": [
+    "7,92 % · 0,75 = 5,94 %"
+   ]
+  },
+  {
    "id": "m-kgv-mk",
    "thema": "kgv",
    "titel": "Moodle 1: Marktkapitalisierung",
@@ -5086,19 +5138,6 @@
    ]
   },
   {
-   "id": "m-anl-ikv",
-   "thema": "rendite",
-   "titel": "Moodle Anleihe 3: Rendite mit IKV",
-   "text": "5 %-Anleihe, Restlaufzeit genau 3 Jahre, Kurs 96,50 €. Rendite mit IKV() in % (2 Nachkommastellen)?",
-   "antwort": 6.32,
-   "toleranz": 0.02,
-   "einheit": "%",
-   "weg": [
-    "Zahlungsreihe: −96,50; 5; 5; 105",
-    "=IKV(…) = 6,32 %"
-   ]
-  },
-  {
    "id": "m-dc-d",
    "thema": "discount",
    "titel": "Moodle: Discount absolut",
@@ -5183,6 +5222,19 @@
    "einheit": "%",
    "weg": [
     "(65 − 57,91 + 3,58) ÷ 57,91 = 18,4 %"
+   ]
+  },
+  {
+   "id": "m-bo-ind",
+   "thema": "bonus",
+   "titel": "Moodle: Indifferenzkurs Bonus",
+   "text": "Bonus-Zertifikat RWE: Bonusrendite 20,79 %. Aktie gekauft zu 57,91 €, Dividende 3,58 €. Ab welchem Aktienkurs am Laufzeitende ist der Direktkauf genauso gut?",
+   "antwort": 66.38,
+   "toleranz": 0.03,
+   "einheit": "€",
+   "weg": [
+    "(x − 57,91 + 3,58) ÷ 57,91 = 20,79 %",
+    "x = 57,91 · 1,2079 − 3,58 = 66,38 €"
    ]
   },
   {
@@ -5642,6 +5694,119 @@
    "richtig": 1,
    "weg": [
     "Alle 210.000 Blöcke (~4 Jahre): 50 → 25 → 12,5 → 6,25 BTC je Block; Obergrenze ~21 Mio. BTC."
+   ]
+  },
+  {
+   "id": "sc-btc2",
+   "thema": "bitcoin",
+   "titel": "Blockchain",
+   "text": "Welche Aussage zur Blockchain ist richtig?",
+   "optionen": [
+    "Sie wird von der Europäischen Zentralbank geführt.",
+    "Sie ist ein öffentliches Register aller Transaktionen, das die Teilnehmer gemeinsam prüfen.",
+    "Sie speichert nur die Kontostände, keine Transaktionen.",
+    "Sie kann vom Emittenten jederzeit geändert werden."
+   ],
+   "richtig": 1,
+   "weg": [
+    "Blockchain = dezentrales, öffentliches Register; es gibt keinen Emittenten und keine Zentralbank."
+   ]
+  },
+  {
+   "id": "sc-btc3",
+   "thema": "bitcoin",
+   "titel": "Bitcoin-Menge",
+   "text": "Wie ist die Menge an Bitcoin geregelt?",
+   "optionen": [
+    "Unbegrenzt, jede Bank kann neue erzeugen.",
+    "Auf rund 21 Mio. BTC begrenzt.",
+    "Die EZB legt jedes Jahr eine Obergrenze fest.",
+    "Sie verdoppelt sich alle vier Jahre."
+   ],
+   "richtig": 1,
+   "weg": [
+    "Obergrenze ~21 Mio. BTC; durch das Halving wird die Neuschöpfung immer kleiner."
+   ]
+  },
+  {
+   "id": "sc-btc4",
+   "thema": "bitcoin",
+   "titel": "Bitcoin-Preis",
+   "text": "Wodurch entsteht der Preis eines Bitcoin?",
+   "optionen": [
+    "Durch Angebot und Nachfrage.",
+    "Durch einen festen Wechselkurs zum US-Dollar.",
+    "Durch die Kosten des Minings, die gesetzlich festgelegt sind.",
+    "Durch die Einlagensicherung."
+   ],
+   "richtig": 0,
+   "weg": [
+    "Bitcoin hat keinen inneren Wert und keinen Emittenten – der Preis entsteht am Markt."
+   ]
+  },
+  {
+   "id": "sc-btc5",
+   "thema": "bitcoin",
+   "titel": "Mining",
+   "text": "Was ist Mining?",
+   "optionen": [
+    "Der Kauf von Bitcoin an einer Börse.",
+    "Das Prüfen von Transaktionen in Blöcken und Lösen eines Rechenrätsels gegen eine Belohnung in neuen Bitcoin.",
+    "Das Aufbewahren von Bitcoin in einer Wallet.",
+    "Die Umrechnung von Bitcoin in Euro."
+   ],
+   "richtig": 1,
+   "weg": [
+    "Miner bestätigen Blöcke (~alle 10 Minuten) und erhalten dafür neue Bitcoin."
+   ]
+  },
+  {
+   "id": "sc-bonus3",
+   "thema": "bonus",
+   "titel": "Bonus vs. Discount",
+   "text": "Was unterscheidet beim Renditevergleich das Bonus-Zertifikat von einem Direktkauf der Aktie?",
+   "optionen": [
+    "Der Zertifikatinhaber erhält zusätzlich die Dividende.",
+    "Beim Direktkauf kommt die Dividende zur Rendite dazu, beim Zertifikat nicht.",
+    "Beide erhalten die Dividende.",
+    "Keiner erhält die Dividende."
+   ],
+   "richtig": 1,
+   "weg": [
+    "Der Inhaber des Bonus-Zertifikats verzichtet auf die Dividende – damit wird der Down-and-out-Put finanziert."
+   ]
+  },
+  {
+   "id": "sc-ip4",
+   "thema": "indexpolice",
+   "titel": "Moodle: Welche Variante wäre besser gewesen?",
+   "text": "Euro Stoxx 50 im Moodle-Jahr: Cap 3,2 % → 7,92 %; Indexquote 70 % → 7,52 %; Partizipationsquote 50 % → 8,36 %. Welche Variante wäre für den Kunden am besten gewesen?",
+   "optionen": [
+    "Cap-Variante",
+    "Indexquote",
+    "Partizipationsquote",
+    "Alle drei gleich"
+   ],
+   "richtig": 2,
+   "weg": [
+    "Partizipationsquote 8,36 % > Cap 7,92 % > Indexquote 7,52 %.",
+    "Grund: Der Index ist über das Jahr stark gestiegen (16,72 %) – die Jahresbetrachtung nimmt die Hälfte davon mit, während Cap und Indexquote starke Monate kappen bzw. kürzen und schwache Monate voll abziehen."
+   ]
+  },
+  {
+   "id": "sc-ip5",
+   "thema": "indexpolice",
+   "titel": "Wann ist der Cap gut?",
+   "text": "In welchem Marktumfeld ist die Cap-Variante typischerweise am stärksten?",
+   "optionen": [
+    "Wenige sehr starke Monate und viele Verlustmonate",
+    "Viele kleine, gleichmäßig positive Monate unter dem Cap",
+    "Ein stark fallender Markt",
+    "Ein Jahr mit einem einzigen großen Kurssprung"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Positive Monate unter dem Cap werden voll angerechnet – nur große Sprünge werden gekappt."
    ]
   }
  ]

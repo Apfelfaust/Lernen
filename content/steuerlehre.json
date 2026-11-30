@@ -3,7 +3,7 @@
  "fach": "steuerlehre",
  "name": "Steuerlehre · Ertel",
  "stand": "2026-11-26",
- "hinweis": "Relevant ist alles außer: „Nur zur Information“, Folie 227, 237, Personengesellschaften im Detail, 359, ab 363 (außer Kurzschema 372–375 und 385), Umsatzsteuer.",
+ "hinweis": "Teil Ertel am 14.12.: 50 Min. / 50 Punkte (Rest bis 120 = Avella). Aufgabe 1: 20 Punkte Wahr/Falsch – 10 Aussagen à 2 Punkte, kein Abzug. Dazu 3 Rechenaufgaben im Stil der Vorlesungsaufgaben (gleiches Tableau). Gesetzestexte mitbringen; der Tarif VZ 2026 liegt bei Bedarf als Anlage bei. § 32a EStG muss sitzen – auch Splitting wird nach § 32a gerechnet, keine Tabellen. Teileinkünfteverfahren (Anteile im Betriebsvermögen: 40 % steuerfrei, 60 % mit persönlichem Satz) muss man auch können. GewSt: Ob Freibeträge zu berücksichtigen sind, steht in der Aufgabenstellung. Tipp von Ertel: immer erst die Aufgabe lesen, dann den Sachverhalt bearbeiten. Nicht klausurrelevant: Endwertkriterium (Folie 54–57), alles mit „Nur zur Information“, Folie 227, 237, Personengesellschaften im Detail, 359, ab 363 (außer Kurzschema 372–375 und 385), Umsatzsteuer.",
  "themen": [
   {
    "id": "steuerbegriff",
@@ -479,6 +479,13 @@
    "relevanz": "kern",
    "ansehen": [
     {
+     "typ": "achtung",
+     "titel": "Achtung: Endwert nicht klausurrelevant",
+     "inhalt": "Ertel (30.11.): Das Endwertkriterium (Folie 54–57, Selbststudium) kommt in der Klausur nicht dran. Konzentrier dich auf den Kapitalwert mit und ohne Steuern.",
+     "falsch": "„Ich übe Endwert-Aufgaben.“",
+     "richtig": "„Kapitalwert ja, Endwert nein.“"
+    },
+    {
      "typ": "frage",
      "titel": "Was ist der Kapitalwert?",
      "inhalt": "Der Kapitalwert zeigt, was eine Investition heute wert ist. Dafür werden alle künftigen Ein- und Auszahlungen mit dem Kalkulationszins auf heute abgezinst und die Anschaffungsauszahlung abgezogen. Ist der Kapitalwert größer als 0, lohnt sich die Investition mehr als die Alternativanlage am Kapitalmarkt. Bei mehreren Alternativen wählt man die mit dem höchsten Kapitalwert."
@@ -584,31 +591,6 @@
       "KW = −15.000 + 5.770 · 1,07⁻¹ + 5.770 · 1,07⁻² + 5.770 · 1,07⁻³ = **+142,30**"
      ],
      "fazit": "Beide Kapitalwerte sind größer als 0: X sollte die Investition durchführen – mit und ohne Steuern. Bei genau 0 wäre X indifferent zwischen Maschine und Kapitalmarktanlage."
-    },
-    {
-     "typ": "frage",
-     "titel": "Was ist das Endwertkriterium? (Selbststudium, F. 54–57)",
-     "inhalt": "Statt auf heute (t₀) rechnet man alle Rückflüsse auf das Ende (T) auf. Die Anschaffungsauszahlung bleibt dabei außen vor. Dann vergleicht man mit dem Endwert der Unterlassungsalternative, also was die Anschaffungssumme am Kapitalmarkt gebracht hätte: EVᵤ = I₀ · (1 + i)ᵀ. Ist EV der Investition größer als EVᵤ, lohnt sie sich. Endwert- und Kapitalwertkriterium führen immer zur gleichen Entscheidung."
-    },
-    {
-     "typ": "beispiel",
-     "titel": "Beispiel Endwert (Folie 55–57)",
-     "gegeben": [
-      [
-       "Z = (−1.000; 1.200; 1.500; 1.300)",
-       "Zahlungen t₀ bis t₃"
-      ],
-      [
-       "i = 10 %",
-       ""
-      ]
-     ],
-     "rechnung": [
-      "EV = 1.200 · 1,1² + 1.500 · 1,1 + 1.300 = **4.402**",
-      "EVᵤ = 1.000 · 1,1³ = **1.331**",
-      "4.402 > 1.331 → durchführen",
-      "Abgezinst: (4.402 − 1.331) · 1,1⁻³ = 2.307,29 = Kapitalwert"
-     ]
     },
     {
      "typ": "achtung",
@@ -3085,14 +3067,15 @@
    "id": "kapg-bv",
    "thema": "kapg-ausschuettung",
    "titel": "Ausschüttung ins Betriebsvermögen (Folie 379)",
-   "text": "Wie vorher, aber die Anteile liegen im Betriebsvermögen (Teileinkünfteverfahren), persönlicher ESt-Satz 45 % + SolZ. Wie hoch ist die Gesamtsteuerbelastung in Prozent?",
+   "text": "Eine GmbH erzielt 100 TEUR Gewinn (Hebesatz 400 %, KSt 15 % + SolZ) und schüttet den Rest voll aus. Die Anteile gehören einem Einzelunternehmer und liegen in seinem Betriebsvermögen → Teileinkünfteverfahren (40 % steuerfrei), persönlicher ESt-Satz 45 % + SolZ. Wie hoch ist die Gesamtsteuerbelastung (GmbH + Gesellschafter) in Prozent?",
    "antwort": 49.81,
    "toleranz": 0.02,
    "einheit": "%",
    "weg": [
-    "Ausschüttung 70,175; 40 % steuerfrei → BMG 60 % = 42,105",
-    "ESt 45 % = 18,947; SolZ 5,5 % = 1,042 → 19,989",
-    "Gesamt 29,825 + 19,989 = 49,814 → 49,81 %"
+    "Ebene GmbH: GewSt 14 + KSt 15 + SolZ 0,825 = 29,825 → Ausschüttung 70,175",
+    "Teileinkünfteverfahren: nur 60 % steuerpflichtig → 70,175 · 60 % = 42,105",
+    "ESt 45 % · 42,105 = 18,947; SolZ 5,5 % · 18,947 = 1,042 → 19,989",
+    "Gesamt: 29,825 + 19,989 = 49,81 %"
    ]
   },
   {
@@ -3126,21 +3109,6 @@
    ]
   },
   {
-   "id": "ev-f55",
-   "thema": "kapitalwert",
-   "titel": "Endwert (Folie 55–57, Selbststudium)",
-   "text": "Zahlungsvektor Z = (−1.000; 1.200; 1.500; 1.300), i = 10 %. Berechne den Endwert der Investition (ohne die Anschaffungsauszahlung) in T = t₃.",
-   "antwort": 4402,
-   "toleranz": 1,
-   "einheit": "€",
-   "weg": [
-    "EV = 1.200 · 1,1² + 1.500 · 1,1¹ + 1.300 · 1,1⁰",
-    "= 1.452 + 1.650 + 1.300 = 4.402 €",
-    "Unterlassungsalternative: EVᵤ = 1.000 · 1,1³ = 1.331 €",
-    "4.402 > 1.331 → durchführen; (4.402 − 1.331) · 1,1⁻³ = 2.307,29 = Kapitalwert"
-   ]
-  },
-  {
    "id": "vv-f265",
    "thema": "vermietung",
    "titel": "Vermietung mit Kredit und Tilgung (Folie 265–266, Selbststudium)",
@@ -3153,6 +3121,342 @@
     "Werbungskosten (§ 9 Abs. 1 S. 3 Nr. 1 EStG): nur die Schuldzinsen 3.000 €",
     "Tilgung ist keine Werbungskosten (und der Kredit keine Einnahme)",
     "Einkünfte § 21 EStG = 20.000 − 3.000 = 17.000 €"
+   ]
+  },
+  {
+   "id": "wf-01",
+   "thema": "steuerbegriff",
+   "titel": "Wahr oder falsch?",
+   "text": "Steuern sind Geldleistungen, für die der Staat eine konkrete Gegenleistung erbringt.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Falsch. Nach § 3 Abs. 1 AO sind Steuern Geldleistungen OHNE Gegenleistung. Eine Gegenleistung gibt es bei Gebühren und Beiträgen."
+   ]
+  },
+  {
+   "id": "wf-02",
+   "thema": "steuerbegriff",
+   "titel": "Wahr oder falsch?",
+   "text": "Gebühren sind ein Entgelt für eine konkrete, individuell in Anspruch genommene Leistung der Verwaltung.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Wahr. Beispiel: Gebühr für einen Reisepass."
+   ]
+  },
+  {
+   "id": "wf-03",
+   "thema": "steuerpflicht",
+   "titel": "Wahr oder falsch?",
+   "text": "Unbeschränkt einkommensteuerpflichtig ist, wer im Inland einen Wohnsitz oder seinen gewöhnlichen Aufenthalt hat.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Wahr. § 1 Abs. 1 EStG – Wohnsitz (§ 8 AO) oder gewöhnlicher Aufenthalt (§ 9 AO) reicht."
+   ]
+  },
+  {
+   "id": "wf-04",
+   "thema": "steuerpflicht",
+   "titel": "Wahr oder falsch?",
+   "text": "Einen gewöhnlichen Aufenthalt hat, wer sich länger als drei Monate zusammenhängend im Inland aufhält.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Falsch. § 9 AO: länger als SECHS Monate."
+   ]
+  },
+  {
+   "id": "wf-05",
+   "thema": "steuerpflicht",
+   "titel": "Wahr oder falsch?",
+   "text": "Beschränkt Steuerpflichtige versteuern ihr gesamtes Welteinkommen in Deutschland.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Falsch. Beschränkt Steuerpflichtige versteuern nur ihre inländischen Einkünfte nach § 49 EStG."
+   ]
+  },
+  {
+   "id": "wf-06",
+   "thema": "einkunftsarten",
+   "titel": "Wahr oder falsch?",
+   "text": "Das Einkommensteuergesetz kennt sieben Einkunftsarten.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Wahr. § 2 Abs. 1 EStG: L+F, Gewerbe, selbständige Arbeit, nichtselbständige Arbeit, Kapital, V+V, sonstige."
+   ]
+  },
+  {
+   "id": "wf-07",
+   "thema": "einkunftsarten",
+   "titel": "Wahr oder falsch?",
+   "text": "Bei Einkünften aus Vermietung und Verpachtung wird der Gewinn ermittelt.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Falsch. V+V ist eine Überschusseinkunftsart: Einnahmen minus Werbungskosten. Gewinn nur bei L+F, Gewerbe, selbständiger Arbeit."
+   ]
+  },
+  {
+   "id": "wf-08",
+   "thema": "einkunftsarten",
+   "titel": "Wahr oder falsch?",
+   "text": "Werbungskosten gibt es bei den Gewinneinkunftsarten.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Falsch. Bei Gewinneinkünften heißen die Aufwendungen Betriebsausgaben. Werbungskosten gibt es bei den Überschusseinkünften."
+   ]
+  },
+  {
+   "id": "wf-09",
+   "thema": "zve-schema",
+   "titel": "Wahr oder falsch?",
+   "text": "Sonderausgaben und außergewöhnliche Belastungen werden vom Gesamtbetrag der Einkünfte abgezogen; das Ergebnis ist das Einkommen.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Wahr. § 2 Abs. 4 EStG."
+   ]
+  },
+  {
+   "id": "wf-10",
+   "thema": "tarif",
+   "titel": "Wahr oder falsch?",
+   "text": "Der Grundfreibetrag beträgt im Veranlagungszeitraum 2026 12.348 €.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Wahr. § 32a Abs. 1 Nr. 1 EStG."
+   ]
+  },
+  {
+   "id": "wf-11",
+   "thema": "tarif",
+   "titel": "Wahr oder falsch?",
+   "text": "Ab einem zu versteuernden Einkommen von 69.879 € beträgt der Grenzsteuersatz 42 %.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Wahr. Zone 4 des Tarifs 2026: 0,42 · x − 11.135,63."
+   ]
+  },
+  {
+   "id": "wf-12",
+   "thema": "tarif",
+   "titel": "Wahr oder falsch?",
+   "text": "Die tarifliche Einkommensteuer wird auf den nächsten vollen Euro aufgerundet.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Falsch. § 32a Abs. 1 Satz 6: abgerundet."
+   ]
+  },
+  {
+   "id": "wf-13",
+   "thema": "splitting",
+   "titel": "Wahr oder falsch?",
+   "text": "Beim Splitting wird die Steuer für die Hälfte des gemeinsamen zvE berechnet und dann verdoppelt.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Wahr. § 32a Abs. 5 EStG."
+   ]
+  },
+  {
+   "id": "wf-14",
+   "thema": "veranlagung",
+   "titel": "Wahr oder falsch?",
+   "text": "Das Splitting-Verfahren setzt eine Einzelveranlagung der Ehegatten voraus.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Falsch. Splitting gibt es nur bei Zusammenveranlagung nach §§ 26, 26b EStG."
+   ]
+  },
+  {
+   "id": "wf-15",
+   "thema": "werbungskosten-zufluss",
+   "titel": "Wahr oder falsch?",
+   "text": "Einnahmen sind grundsätzlich in dem Kalenderjahr zu versteuern, in dem sie zufließen.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Wahr. Zuflussprinzip, § 11 Abs. 1 EStG (Ausnahme: regelmäßig wiederkehrende Zahlungen um den Jahreswechsel, 10-Tage-Regel)."
+   ]
+  },
+  {
+   "id": "wf-16",
+   "thema": "kapitaleinkuenfte",
+   "titel": "Wahr oder falsch?",
+   "text": "Die Abgeltungsteuer beträgt 25 % zuzüglich Solidaritätszuschlag.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Wahr. § 32d Abs. 1 EStG; mit SolZ 26,375 %."
+   ]
+  },
+  {
+   "id": "wf-17",
+   "thema": "kapitaleinkuenfte",
+   "titel": "Wahr oder falsch?",
+   "text": "Bei Kapitaleinkünften können die tatsächlichen Werbungskosten abgezogen werden.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Falsch. Nur der Sparer-Pauschbetrag (1.000 € / 2.000 €), § 20 Abs. 9 EStG."
+   ]
+  },
+  {
+   "id": "wf-18",
+   "thema": "gewst-berechnen",
+   "titel": "Wahr oder falsch?",
+   "text": "Der Freibetrag von 24.500 € bei der Gewerbesteuer gilt auch für eine GmbH.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Falsch. Nur für natürliche Personen und Personengesellschaften, § 11 Abs. 1 GewStG."
+   ]
+  },
+  {
+   "id": "wf-19",
+   "thema": "gewst-berechnen",
+   "titel": "Wahr oder falsch?",
+   "text": "Die Steuermesszahl der Gewerbesteuer beträgt 3,5 %.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Wahr. § 11 Abs. 2 GewStG; GewSt = Gewerbeertrag · 3,5 % · Hebesatz."
+   ]
+  },
+  {
+   "id": "wf-20",
+   "thema": "gewst-berechnen",
+   "titel": "Wahr oder falsch?",
+   "text": "Auf die Gewerbesteuer wird ein Solidaritätszuschlag von 5,5 % erhoben.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Falsch. Der SolZ ist ein Zuschlag nur auf ESt und KSt – nicht auf die Gewerbesteuer."
+   ]
+  },
+  {
+   "id": "wf-21",
+   "thema": "kst",
+   "titel": "Wahr oder falsch?",
+   "text": "Der Körperschaftsteuersatz beträgt 15 %.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Wahr. § 23 KStG; mit SolZ 15,825 %."
+   ]
+  },
+  {
+   "id": "wf-22",
+   "thema": "gewst-berechnen",
+   "titel": "Wahr oder falsch?",
+   "text": "Einzelunternehmer können die Gewerbesteuer in Höhe des 4,0-Fachen des Messbetrags auf ihre Einkommensteuer anrechnen.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Wahr. § 35 EStG (begrenzt auf die tatsächlich gezahlte GewSt)."
+   ]
+  },
+  {
+   "id": "wf-23",
+   "thema": "kapg-ausschuettung",
+   "titel": "Wahr oder falsch?",
+   "text": "Liegen GmbH-Anteile im Betriebsvermögen, sind 40 % der Dividende steuerfrei (Teileinkünfteverfahren).",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Wahr. § 3 Nr. 40 EStG: 60 % werden mit dem persönlichen Steuersatz besteuert."
+   ]
+  },
+  {
+   "id": "wf-24",
+   "thema": "neutralitaet",
+   "titel": "Wahr oder falsch?",
+   "text": "Eine entscheidungsneutrale Steuer verändert die Rangfolge von Investitionsalternativen nicht.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Wahr. Neutral = die Steuer ändert nicht, welche Alternative man wählt."
    ]
   }
  ]

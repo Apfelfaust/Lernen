@@ -3,7 +3,7 @@
  "fach": "personenversicherung",
  "name": "Personenversicherung · Ritter",
  "stand": "2026-11-28",
- "hinweis": "Teilklausur 30 Min. / 30 Punkte: 15 P Pflege (inkl. Krankenversicherung), 15 P Unfall. Deine Notizen: Wiederholungsfragen, Pflege vs. andere Risiken, Grundverständnis KV, Zahnersatz/Knochenaufbau, Zusatzversicherungen; Unfall: privat vs. gesetzlich, wann zahlt wer, wann Unfall-Rente. ★ = Klausurschwerpunkt.",
+ "hinweis": "Teilklausur 30 Min. / 30 Punkte, KEINE Rechenaufgaben. 15 P Pflege/Kranken: Warum gibt es die SPV (Historie: 1995 Pflege-, 1884 Krankenversicherung), Bewertung des Pflegerisikos, Pflegesachleistung (ambulant) und vollstationäre Pflege, Pflege-Bahr vs. Pflege-Rente, Konsequenzen unzureichender Vorsorge (3 Stück, Folie 22), Krankenvorsorge-Produkte, was in alten (Zahn-)Verträgen prüfen. 15 P Unfall: wann private, wann gesetzliche UV, was ist die Unfall-Rente (ab 50 % Invalidität). ★ = Klausurschwerpunkt.",
  "themen": [
   {
    "id": "spv-grundlagen",
@@ -51,6 +51,10 @@
     {
      "typ": "merke",
      "inhalt": "**Merke:** SPV seit 1995 wegen steigender Sozialhilfebedürftigkeit, nur Teilkasko, Grundsatz „ambulant vor stationär“, Pflicht für alle – auch Beamte und Privatversicherte."
+    },
+    {
+     "typ": "merke",
+     "inhalt": "**Merke für die Klausur:** **1995** Einführung der gesetzlichen (sozialen) Pflegeversicherung als fünfte Säule der Sozialversicherung. **1884** Einführung der gesetzlichen Krankenversicherung (Bismarck)."
     }
    ],
    "puzzle": [
@@ -490,6 +494,11 @@
      "inhalt": "Die SPV kennt vier Leistungsarten. Welche passt, hängt davon ab, **wer pflegt** und **wo** gepflegt wird."
     },
     {
+     "typ": "merke",
+     "inhalt": "**Klausur: Diese zwei Leistungen musst du können.** **Pflegesachleistung** = ein **ambulanter** Pflegedienst pflegt zu Hause, die Pflegekasse rechnet direkt mit ihm ab. **Vollstationäre Pflege** = Pflege im **Heim**, die Kasse zahlt einen Teil, den Rest trägt der Pflegebedürftige (Eigenanteil).",
+     "titel": "Klausur: Diese zwei Leistungen"
+    },
+    {
      "typ": "tabelle",
      "zeilen": [
       [
@@ -908,6 +917,46 @@
      "inhalt": "Der **Pflege-Bahr** wird vom Staat mit **5 € im Monat** gefördert. Dafür gibt es **keine Risikoprüfung** – Voraussetzung ist nur, dass man noch **keinen Pflegegrad** hat. Im Gegenzug gilt eine **Wartezeit von 5 Jahren** (entfällt bei Unfall). Die Leistung beträgt **mindestens 600 € im Monat** in PG 5 und ist nicht frei wählbar."
     },
     {
+     "typ": "frage",
+     "titel": "Wie unterscheiden sich Pflege-Bahr und Pflege-Rente?",
+     "inhalt": "Beide zahlen im Pflegefall Geld **ohne Kostennachweis** – der Unterschied liegt in Förderung und Gestaltung:"
+    },
+    {
+     "typ": "tabelle",
+     "zeilen": [
+      [
+       "Staatliche Förderung",
+       "Ja, 5 € im Monat",
+       "Nein"
+      ],
+      [
+       "Risikoprüfung",
+       "Nein (nur: noch kein Pflegegrad)",
+       "Ja"
+      ],
+      [
+       "Wartezeit",
+       "5 Jahre (entfällt bei Unfall)",
+       "Nein"
+      ],
+      [
+       "Leistungshöhe",
+       "fest, nach Eintrittsalter, mind. 600 €/Monat in PG 5",
+       "frei wählbar (vereinbarte Monatsrente)"
+      ],
+      [
+       "Versicherbar",
+       "ab 18 Jahren",
+       "alle, i. d. R. bis 70 J."
+      ]
+     ],
+     "kopf": [
+      "Merkmal",
+      "Pflege-Bahr",
+      "Pflege-Rente"
+     ]
+    },
+    {
      "typ": "achtung",
      "titel": "Achtung: Kostenversicherung braucht Nachweis",
      "inhalt": "Nur die **Pflege-Kosten-Versicherung** verlangt einen **Kostennachweis** und ist in der Leistung begrenzt. Tagegeld und Rente zahlen den vereinbarten Betrag ohne Nachweis."
@@ -1146,7 +1195,7 @@
    "titel": "Wie berechnet sich der Beitrag zur GKV?",
    "folien": "Pflege-Skript 76–79",
    "art": "rechnen",
-   "relevanz": "kern",
+   "relevanz": "mittel",
    "ansehen": [
     {
      "typ": "frage",
@@ -2742,7 +2791,7 @@
    "titel": "Wie wird der Invaliditätsgrad bemessen?",
    "folien": "Unfall-Skript 5, 44–46",
    "art": "rechnen",
-   "relevanz": "kern",
+   "relevanz": "mittel",
    "ansehen": [
     {
      "typ": "frage",
@@ -2903,7 +2952,7 @@
    "titel": "Wie funktionieren Progression und Mehrleistung?",
    "folien": "Unfall-Skript 7, 47–51",
    "art": "rechnen",
-   "relevanz": "kern",
+   "relevanz": "mittel",
    "ansehen": [
     {
      "typ": "frage",
@@ -3132,222 +3181,132 @@
  ],
  "aufgaben": [
   {
-   "id": "pv-an-kinderlos",
-   "thema": "spv-beitrag",
-   "titel": "PV-Beitrag kinderlos",
-   "text": "Ein kinderloser Arbeitnehmer verdient 4.000 € brutto im Monat. Wie hoch ist sein eigener Anteil zur Pflegeversicherung?",
-   "antwort": 96,
-   "toleranz": 0.5,
-   "einheit": "€",
+   "id": "sc-r-1995",
+   "thema": "spv-grundlagen",
+   "titel": "Historie",
+   "text": "Wann wurde die soziale Pflegeversicherung eingeführt, wann die gesetzliche Krankenversicherung?",
+   "optionen": [
+    "1884 und 1995",
+    "1995 und 1884",
+    "1957 und 1884",
+    "1995 und 1927"
+   ],
+   "richtig": 1,
    "weg": [
-    "Unter der BBG → Beitrag auf das volle Brutto",
-    "AN-Satz kinderlos = 1,8 % + 0,6 % = 2,4 %",
-    "4.000 € · 2,4 % = 96 €"
+    "Pflegeversicherung 1995, Krankenversicherung 1884."
    ]
   },
   {
-   "id": "pv-an-bbg",
-   "thema": "spv-beitrag",
-   "titel": "PV-Beitrag über der BBG",
-   "text": "Ein kinderloser Arbeitnehmer verdient 7.000 € brutto im Monat. Wie hoch ist sein eigener Anteil zur Pflegeversicherung (BBG 5.812,50 €)?",
-   "antwort": 139.5,
-   "toleranz": 0.1,
-   "einheit": "€",
-   "weg": [
-    "Über der BBG → Beitrag nur auf 5.812,50 €",
-    "AN-Satz kinderlos = 2,4 %",
-    "5.812,50 € · 2,4 % = 139,50 €"
-   ]
-  },
-  {
-   "id": "gkv-an",
-   "thema": "gkv-beitrag",
-   "titel": "GKV-Anteil des Arbeitnehmers",
-   "text": "Eine Arbeitnehmerin verdient 3.000 € brutto im Monat. Ihre Kasse erhebt 2,9 % Zusatzbeitrag. Wie hoch ist ihr eigener Anteil zur Krankenversicherung?",
-   "antwort": 262.5,
-   "toleranz": 0.1,
-   "einheit": "€",
-   "weg": [
-    "Gesamt = 14,6 % + 2,9 % = 17,5 %, je zur Hälfte",
-    "AN-Anteil = 8,75 %",
-    "3.000 € · 8,75 % = 262,50 €"
-   ]
-  },
-  {
-   "id": "gkv-top",
-   "thema": "gkv-beitrag",
-   "titel": "KV-Höchstbeitrag",
-   "text": "Wie hoch ist der gesamte Krankenversicherungsbeitrag (AN und AG, ohne Pflege) für einen Topverdiener bei 14,6 % + 2,9 % Zusatzbeitrag (BBG 5.812,50 €)?",
-   "antwort": 1017.19,
-   "toleranz": 0.1,
-   "einheit": "€",
-   "weg": [
-    "14,6 % · 5.812,50 € = 848,63 €",
-    "2,9 % · 5.812,50 € = 168,56 €",
-    "Summe = 1.017,19 €"
-   ]
-  },
-  {
-   "id": "eigenanteil-heim",
+   "id": "sc-r-leist",
    "thema": "spv-leistungen",
-   "titel": "Eigenanteil im Heim",
-   "text": "Das Gesamtheimentgelt in PG 4 beträgt 4.758,30 € im Monat. Die Pflegekasse zahlt 1.775 €. Wie hoch ist der Eigenanteil?",
-   "antwort": 2983.3,
-   "toleranz": 0.1,
-   "einheit": "€",
+   "titel": "Pflegesachleistung",
+   "text": "Was ist eine Pflegesachleistung?",
+   "optionen": [
+    "Geld an Angehörige, die selbst pflegen",
+    "Ein ambulanter Pflegedienst pflegt zu Hause und rechnet direkt mit der Pflegekasse ab",
+    "Pflege im Heim",
+    "Zuschuss zum Umbau der Wohnung"
+   ],
+   "richtig": 1,
    "weg": [
-    "Eigenanteil = Gesamtheimentgelt − Anteil der Pflegekasse",
-    "4.758,30 € − 1.775,00 € = 2.983,30 €"
+    "Pflegesachleistung = ambulanter Dienst. Geld an Angehörige = Pflegegeld, Heim = vollstationäre Pflege."
    ]
   },
   {
-   "id": "pflege-summe40",
-   "thema": "pflege-kaufverhalten",
-   "titel": "Gezahlte Beiträge bei Eintritt mit 40",
-   "text": "Jemand schließt mit 40 Jahren eine Pflegezusatz für 30 € im Monat ab und zahlt bis zum Tod mit 84 Jahren. Wie viel zahlt er insgesamt ein?",
-   "antwort": 15840,
-   "toleranz": 1,
-   "einheit": "€",
+   "id": "sc-r-stat",
+   "thema": "spv-leistungen",
+   "titel": "Vollstationäre Pflege",
+   "text": "Was gilt bei vollstationärer Pflege?",
+   "optionen": [
+    "Die Pflegekasse zahlt alle Heimkosten.",
+    "Die Pflegekasse zahlt einen Teil, es bleibt ein hoher Eigenanteil.",
+    "Sie wird nur bei Pflegegrad 1 gezahlt.",
+    "Sie ersetzt das Pflegegeld der Angehörigen vollständig zu Hause."
+   ],
+   "richtig": 1,
    "weg": [
-    "Laufzeit = 84 − 40 = 44 Jahre",
-    "44 · 12 · 30 € = 15.840 €"
+    "Heim heißt nicht „Kasse zahlt alles“ – der Eigenanteil ist oft mehrere tausend Euro im Monat."
    ]
   },
   {
-   "id": "bg-muster",
-   "thema": "guv-beitrag",
-   "titel": "BG-Beitrag Muster GmbH",
-   "text": "Lohnsumme 511.654 €, Gefahrklasse 1,73, Beitragsfuß 4,88. Wie hoch ist der Beitrag zur BG?",
-   "antwort": 4319.59,
-   "toleranz": 0.5,
-   "einheit": "€",
+   "id": "sc-r-bahr",
+   "thema": "pflege-varianten",
+   "titel": "Pflege-Bahr vs. Pflege-Rente",
+   "text": "Welche Aussage trifft auf den Pflege-Bahr, aber NICHT auf die Pflege-Rente zu?",
+   "optionen": [
+    "Leistung ohne Kostennachweis",
+    "Staatliche Förderung von 5 € im Monat und keine Risikoprüfung",
+    "Leistungshöhe frei wählbar",
+    "Keine Wartezeit"
+   ],
+   "richtig": 1,
    "weg": [
-    "Beitrag = (Lohnsumme · Gefahrklasse · Beitragsfuß) : 1.000",
-    "511.654 · 1,73 · 4,88 : 1.000 = 4.319,59 €"
+    "Pflege-Bahr: gefördert (5 €/Monat), keine Gesundheitsfragen, aber 5 Jahre Wartezeit und feste Leistung.",
+    "Pflege-Rente: frei wählbar, mit Risikoprüfung, ohne Förderung."
    ]
   },
   {
-   "id": "bg-2",
-   "thema": "guv-beitrag",
-   "titel": "BG-Beitrag Handwerksbetrieb",
-   "text": "Ein Betrieb hat eine Lohnsumme von 800.000 €, Gefahrklasse 3,21, Beitragsfuß 5,00. Wie hoch ist der BG-Beitrag?",
-   "antwort": 12840,
-   "toleranz": 1,
-   "einheit": "€",
+   "id": "sc-r-kons",
+   "thema": "pflege-konsequenzen",
+   "titel": "Konsequenzen ohne Vorsorge",
+   "text": "Welche drei Konsequenzen drohen ohne ausreichende Pflegevorsorge (Folie 22)?",
+   "optionen": [
+    "Vermögensverlust, Sozialhilfe, familiäre Belastung",
+    "Beitragserhöhung, Kündigung, Wartezeit",
+    "Steuernachzahlung, Pfändung, Rentenkürzung",
+    "Kein Pflegegrad, keine Pflegesachleistung, kein Pflegegeld"
+   ],
+   "richtig": 0,
    "weg": [
-    "800.000 · 3,21 · 5,00 : 1.000",
-    "= 12.840 €"
+    "1. Vermögensverlust, 2. Sozialhilfe, 3. familiäre Belastung – Kinder haften ab über 100.000 € Jahreseinkommen (Einzelfallprüfung)."
    ]
   },
   {
-   "id": "uv-fuss",
-   "thema": "gliedertaxe",
-   "titel": "Fuß verloren",
-   "text": "Nach einem Freizeitunfall verliert eine Kundin einen Fuß. Grundsumme 100.000 €, keine Progression. Wie hoch ist die Invaliditätsleistung?",
-   "antwort": 40000,
-   "toleranz": 1,
-   "einheit": "€",
+   "id": "sc-r-uvrente",
+   "thema": "puv-leistungsarten",
+   "titel": "Unfall-Rente",
+   "text": "Ab welchem Invaliditätsgrad zahlt die private Unfallversicherung typischerweise eine Unfall-Rente?",
+   "optionen": [
+    "ab 1 %",
+    "ab 25 %",
+    "ab 50 %",
+    "ab 100 %"
+   ],
+   "richtig": 2,
    "weg": [
-    "Gliedertaxe: Fuß = 40 %",
-    "40 % · 100.000 € = 40.000 €",
-    "Keine Unfall-Rente, da unter 50 %"
+    "Unfall-Rente: lebenslange Monatsrente ab mind. 50 % Invalidität. Ab 1 % gibt es eine Einmalzahlung (Grundsumme · Invaliditätsgrad)."
    ]
   },
   {
-   "id": "uv-arm-teil",
-   "thema": "gliedertaxe",
-   "titel": "Arm teilweise beeinträchtigt",
-   "text": "Ein Arm ist nach einem Unfall dauerhaft zu einem Fünftel funktionsunfähig. Grundsumme 150.000 €, keine Progression. Wie hoch ist die Leistung?",
-   "antwort": 21000,
-   "toleranz": 1,
-   "einheit": "€",
+   "id": "sc-r-wer",
+   "thema": "uv-vergleich",
+   "titel": "Wann zahlt wer?",
+   "text": "Ein Arbeitnehmer verletzt sich am Wochenende beim Skifahren. Wer leistet?",
+   "optionen": [
+    "Die gesetzliche Unfallversicherung (Berufsgenossenschaft)",
+    "Nur die private Unfallversicherung, falls vorhanden",
+    "Beide gleichzeitig",
+    "Die Pflegeversicherung"
+   ],
+   "richtig": 1,
    "weg": [
-    "Arm = 70 % → ein Fünftel = 14 %",
-    "14 % · 150.000 € = 21.000 €"
+    "Die gesetzliche UV gilt nur bei Arbeits- und Wegeunfällen sowie Berufskrankheiten. Freizeitunfälle deckt nur die private UV."
    ]
   },
   {
-   "id": "uv-hand",
-   "thema": "gliedertaxe",
-   "titel": "Hand und Daumen",
-   "text": "Ein Kunde verliert bei einem Unfall einen Daumen und einen Zeigefinger. Grundsumme 200.000 €, keine Progression. Wie hoch ist die Leistung?",
-   "antwort": 60000,
-   "toleranz": 1,
-   "einheit": "€",
+   "id": "sc-r-zahn",
+   "thema": "zahnersatz",
+   "titel": "Alte Zahnzusatzverträge",
+   "text": "Was solltest du bei einem alten Zahnzusatzvertrag mit „100 %“ prüfen?",
+   "optionen": [
+    "Ob er sich auf den Rechnungsbetrag, den Restbetrag oder nur den Festzuschuss der GKV bezieht",
+    "Ob er eine Wartezeit von 5 Jahren hat",
+    "Ob er staatlich gefördert ist",
+    "Ob er Pflegesachleistungen enthält"
+   ],
+   "richtig": 0,
    "weg": [
-    "Daumen 20 % + Zeigefinger 10 % = 30 %",
-    "30 % · 200.000 € = 60.000 €"
-   ]
-  },
-  {
-   "id": "uv-prog75",
-   "thema": "progression",
-   "titel": "Progression 300 bei 75 %",
-   "text": "Grundsumme 100.000 €, Invaliditätsgrad 75 %, Progression 300 (bis 25 % Faktor 1, 26–50 % Faktor 3, ab 51 % Faktor 4). Wie hoch ist die Leistung?",
-   "antwort": 200000,
-   "toleranz": 1,
-   "einheit": "€",
-   "weg": [
-    "25 % · 100.000 € · 1 = 25.000 €",
-    "25 % · 100.000 € · 3 = 75.000 €",
-    "25 % · 100.000 € · 4 = 100.000 €",
-    "Summe = 200.000 €"
-   ]
-  },
-  {
-   "id": "uv-prog40",
-   "thema": "progression",
-   "titel": "Progression 300 bei 40 %",
-   "text": "Grundsumme 100.000 €, Invaliditätsgrad 40 %, Progression 300 (bis 25 % Faktor 1, 26–50 % Faktor 3, ab 51 % Faktor 4). Wie hoch ist die Leistung?",
-   "antwort": 70000,
-   "toleranz": 1,
-   "einheit": "€",
-   "weg": [
-    "25 % · 100.000 € · 1 = 25.000 €",
-    "15 % · 100.000 € · 3 = 45.000 €",
-    "Summe = 70.000 €"
-   ]
-  },
-  {
-   "id": "uv-prog-hand",
-   "thema": "progression",
-   "titel": "Hand mit Progression 300",
-   "text": "Eine Kundin verliert eine Hand (Gliedertaxe 55 %). Grundsumme 80.000 €, Progression 300 (bis 25 % Faktor 1, 26–50 % Faktor 3, ab 51 % Faktor 4). Wie hoch ist die Leistung?",
-   "antwort": 96000,
-   "toleranz": 1,
-   "einheit": "€",
-   "weg": [
-    "Hand = 55 %",
-    "25 % · 80.000 € · 1 = 20.000 €",
-    "25 % · 80.000 € · 3 = 60.000 €",
-    "5 % · 80.000 € · 4 = 16.000 €",
-    "Summe = 96.000 € – und ab 50 % auch Anspruch auf Unfall-Rente, falls versichert"
-   ]
-  },
-  {
-   "id": "uv-prog-einfach",
-   "thema": "uv-grundidee",
-   "titel": "Vereinfachte Progression (Folie 7)",
-   "text": "Vereinfachte Rechnung wie im Skript: Fuß amputiert (40 %), Grundsumme 100.000 €, Progression 400 % als Faktor 4,0 auf alles. Wie hoch ist die Leistung?",
-   "antwort": 160000,
-   "toleranz": 1,
-   "einheit": "€",
-   "weg": [
-    "40 % · 100.000 € = 40.000 €",
-    "· 4,0 = 160.000 €"
-   ]
-  },
-  {
-   "id": "uv-grundsumme",
-   "thema": "progression",
-   "titel": "Empfohlene Leistung bei Vollinvalidität",
-   "text": "Ein 40-Jähriger verdient 55.000 € brutto im Jahr. Welche Leistung bei Vollinvalidität wird nach der Faustregel empfohlen?",
-   "antwort": 275000,
-   "toleranz": 1,
-   "einheit": "€",
-   "weg": [
-    "Mit 40 Jahren: 5-faches Jahresbrutto",
-    "5 · 55.000 € = 275.000 €"
+    "Viele alte Verträge verdoppeln nur den GKV-Festzuschuss. Bei Implantaten zahlt die GKV 0 € – 100 % von 0 € sind 0 €. Auch Knochenaufbau und Anzahl der Implantate prüfen."
    ]
   }
  ]

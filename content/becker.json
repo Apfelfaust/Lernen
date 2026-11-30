@@ -2,7 +2,7 @@
  "format": 2,
  "fach": "vt-becker",
  "name": "Versicherungstheorie · Becker",
- "stand": "2026-11-26",
+ "stand": "30.11.2026",
  "hinweis": "Teilklausur Versicherungsökonomik (Probeklausuren: 40 Min., Rechnen + Zeichnen + Literatur). „Wie hoch ist der Nutzen?“ = rechnen; Zeichnung mit echten Werten, Lineal, farbigen Stiften. Kapitel 4 (Vertrieb) liegt nur als Bild vor.",
  "themen": [
   {
@@ -1564,6 +1564,326 @@
    "weg": [
     "EW = 18/37 · 2 + 19/37 · 0 = 0,973 €",
     "< 1 € → Spiellage unter der EWG"
+   ]
+  },
+  {
+   "id": "pk1-a",
+   "thema": "musterfaelle",
+   "titel": "PK 1 · 1a) Ist der Vertrag fair?",
+   "offen": true,
+   "klausur": "Probeklausur 1",
+   "punkte": "5 Punkte",
+   "bild": [
+    "content/aufg/becker/a-pk1-a.png"
+   ],
+   "ergebnis": "Nein. Die Prämie (150.000 €) liegt über dem erwarteten Schaden (120.000 €): p = 15 % > k = 12 %.",
+   "weg": [
+    "Schadenwahrscheinlichkeit bestimmen: Diebstahl (7 %) und Brand (5 %) führen beide zum Totalverlust und schließen sich gegenseitig aus – ein gestohlenes Auto kann nicht mehr in der Halle abbrennen. Deshalb werden sie addiert: k = 0,07 + 0,05 = 0,12. Mit 1 − k = 0,88 passiert nichts.",
+    "Erwarteten Schaden berechnen: k · L = 0,12 · 1.000.000 € = 120.000 €.",
+    "Definition hinschreiben: Eine Versicherung ist fair, wenn die Prämie genau dem erwarteten Schaden entspricht, also p = k (Prämie = k · S). Das VU macht dann im Erwartungswert weder Gewinn noch Verlust (Nullgewinnbedingung). Im Diagramm fällt die Versicherungsgerade dann mit der Erwartungswertgeraden zusammen.",
+    "Prämiensatz des Angebots: p = 150.000 / 1.000.000 = 0,15 = 15 %.",
+    "Vergleich: p = 15 % > k = 12 % → das VU verlangt 30.000 € mehr als den erwarteten Schaden. Der Vertrag ist also nicht fair (zugunsten des VU); der Aufschlag deckt z. B. Verwaltungskosten und Gewinn."
+   ],
+   "achtung": "In der Klausur addieren und kurz begründen („schließen sich aus, beide Totalverlust“). Nicht 1 − 0,93 · 0,95 rechnen."
+  },
+  {
+   "id": "pk1-b",
+   "thema": "musterfaelle",
+   "titel": "PK 1 · 1b) Soll er abschließen?",
+   "offen": true,
+   "klausur": "Probeklausur 1",
+   "punkte": "5 Punkte",
+   "bild": [
+    "content/aufg/becker/a-pk1-b.png"
+   ],
+   "ergebnis": "Ja: Nutzen mit Versicherung ≈ 8.973 > Nutzen ohne Versicherung = 8.800.",
+   "weg": [
+    "Zustände ohne Versicherung: kein Schaden (88 %) → 1.000.000 €; Schaden (12 %) → 0 €.",
+    "Erwartungsnutzen ohne Versicherung: EU₀ = 0,88 · u(1.000.000) + 0,12 · u(0).",
+    "Werte einsetzen: u(1.000.000) = 1.000.000^(2/3) = (∛1.000.000)² = 100² = 10.000 und u(0) = 0 → EU₀ = 0,88 · 10.000 = 8.800.",
+    "Mit Versicherung: Er zahlt sicher 150.000 €, der Schaden wird voll ersetzt. In beiden Zuständen bleiben 1.000.000 − 150.000 = 850.000 € (Punkt auf der Sicherheitslinie).",
+    "Nutzen mit Versicherung: u(850.000) = 850.000^(2/3). Taschenrechner: ∛850.000 ≈ 94,73, quadriert ≈ 8.973.",
+    "Vergleich und Antwort: 8.973 > 8.800 → Herr Schuhmacher sollte abschließen, obwohl die Prämie unfair ist. Grund: Er ist risikoavers (Exponent 2/3 < 1 → konkave Nutzenfunktion) und der drohende Totalverlust wiegt für ihn schwer.",
+    "Gegenprobe (optional, gibt Sicherheit): Sicherheitsäquivalent SÄ = 8.800^(3/2) ≈ 825.513 € → seine maximale Zahlungsbereitschaft ist 1.000.000 − 825.513 = 174.487 €. Die verlangten 150.000 € liegen darunter."
+   ]
+  },
+  {
+   "id": "pk1-c",
+   "thema": "musterfaelle",
+   "titel": "PK 1 · 1c) Nutzen auf der Erwartungswertgeraden",
+   "offen": true,
+   "klausur": "Probeklausur 1",
+   "punkte": "2 Punkte",
+   "bild": [
+    "content/aufg/becker/a-pk1-c.png"
+   ],
+   "ergebnis": "Nutzen ≈ 9.183 (faire Vollversicherung, sicher 880.000 €).",
+   "weg": [
+    "„Auf der Erwartungswertgeraden versichern“ heißt: zur fairen Prämie p = k = 12 % voll versichern. Prämie = 0,12 · 1.000.000 € = 120.000 €.",
+    "Sicheres Vermögen in beiden Zuständen: 1.000.000 − 120.000 = 880.000 € – das ist der Schnittpunkt von Erwartungswertgerade und Sicherheitslinie (Punkt E).",
+    "Nutzen: u(880.000) = 880.000^(2/3) ≈ 9.183 (∛880.000 ≈ 95,83, quadriert).",
+    "Einordnung: 9.183 > 8.973 > 8.800 – faire Vollversicherung wäre die beste der drei Lagen. Die Differenz zu b) ist der Nutzenverlust durch den unfairen Prämienaufschlag."
+   ]
+  },
+  {
+   "id": "pk1-d",
+   "thema": "musterfaelle",
+   "titel": "PK 1 · 1d) Zeichnung mit Indifferenzkurven",
+   "offen": true,
+   "klausur": "Probeklausur 1",
+   "punkte": "8 Punkte",
+   "bild": [
+    "content/aufg/becker/a-pk1-d.png"
+   ],
+   "ergebnis": "Drei Punkte A (1.000 | 0), V (850 | 850), E (880 | 880), Sicherheitslinie, Versicherungsgerade, Erwartungswertgerade und je eine Indifferenzkurve durch A, V und E (Werte in Tsd. €).",
+   "weg": [
+    "Achsen: waagrecht Wg = Vermögen ohne Schaden, senkrecht Wk = Vermögen im Schadenfall, beide in Tsd. € und gleich skaliert – sonst ist die Sicherheitslinie nicht 45°. Weil alles zwischen 800 und 1.000 passiert, darfst du die waagrechte Achse mit Achsenbruch bei 700 beginnen lassen (deutlich kennzeichnen).",
+    "Sicherheitslinie Wk = Wg gestrichelt einzeichnen.",
+    "A = (1.000 | 0): Ausgangssituation ohne Versicherung, auf der Wg-Achse.",
+    "V = (850 | 850): Vollversicherung für 150.000 €, auf der Sicherheitslinie. Versicherungsgerade von A durch V: Steigung −(1 − p)/p = −0,85/0,15 ≈ −5,67 (für 1 € weniger Wg gibt es 5,67 € mehr Wk).",
+    "E = (880 | 880): hypothetische faire Vollversicherung. Erwartungswertgerade von A durch E: Steigung −(1 − k)/k = −0,88/0,12 ≈ −7,33 – also steiler als die Versicherungsgerade.",
+    "Indifferenzkurven: Für ein Nutzenniveau gilt 0,88 · Wg^(2/3) + 0,12 · Wk^(2/3) = EU. Nach Wk aufgelöst: Wk = ((EU − 0,88 · Wg^(2/3)) / 0,12)^(3/2). Drei Kurven: durch A (EU = 8.800), durch V (≈ 8.973), durch E (≈ 9.183). Sie sind konvex zum Ursprung (Risikoaversion), schneiden sich nicht, und weiter rechts oben heißt höherer Nutzen.",
+    "Stützpunkte zum Einzeichnen (Wg → Wk, in Tsd. €). IK durch A: 800 → 1.021 · 850 → 653 · 900 → 351 · 950 → 122 · 1.000 → 0. IK durch V: 800 → 1.246 · 850 → 850 · 900 → 514 · 950 → 244 · 1.000 → 55. IK durch E: 850 → 1.110 · 880 → 880 · 900 → 738 · 950 → 426 · 1.000 → 180.",
+    "Alles beschriften (Punkte mit Koordinaten, Geraden, Kurven mit Nutzenniveau), mit Farben und Lineal. Becker: Eine Skizze ohne die konkreten Werte ist keine Zeichnung und bringt nicht die volle Punktzahl."
+   ],
+   "loesungBild": [
+    "content/aufg/becker/pk1-d.png"
+   ]
+  },
+  {
+   "id": "pk1-e",
+   "thema": "musterfaelle",
+   "titel": "PK 1 · 1e) Optimaler Versicherungsumfang",
+   "offen": true,
+   "klausur": "Probeklausur 1",
+   "punkte": "5 Punkte",
+   "bild": [
+    "content/aufg/becker/a-pk1-e.png"
+   ],
+   "ergebnis": "Teilversicherung: Das Optimum liegt auf der Versicherungsgerade zwischen A und V (rechts unterhalb der Sicherheitslinie), weil die Prämie unfair ist (p > k).",
+   "weg": [
+    "Wahlmöglichkeiten: Wenn er beliebige Teile oder Vielfache versichern kann, kann er jeden Punkt auf der Versicherungsgerade durch A und V wählen. Zwischen A und V = Teilversicherung, in V = Vollversicherung, oberhalb der Sicherheitslinie = Überversicherung.",
+    "Optimum allgemein: Er wählt den Punkt, an dem die höchste erreichbare Indifferenzkurve die Versicherungsgerade gerade berührt (Tangentialpunkt).",
+    "Steigung der Indifferenzkurven auf der Sicherheitslinie: Dort ist das Vermögen in beiden Zuständen gleich, also zählen nur die Wahrscheinlichkeiten → Steigung −(1 − k)/k ≈ −7,33, genau wie die Erwartungswertgerade.",
+    "Vergleich mit der Versicherungsgeraden: Sie ist wegen p > k flacher (≈ −5,67). In V schneidet die Indifferenzkurve die Versicherungsgerade also, statt sie zu berühren → V ist nicht optimal. Geht man auf der Versicherungsgeraden von V aus nach rechts unten, erreicht man höhere Indifferenzkurven.",
+    "Ergebnis: Das Optimum T liegt zwischen A und V, also Teilversicherung – er sollte weniger als den vollen Fahrzeugwert versichern (Satz von Mossin: Bei unfairer Prämie versichert sich ein Risikoaverser nicht voll).",
+    "Nur zur Kontrolle, in der Klausur nicht verlangt: Rechnerisch liegt T bei einer Versicherungssumme von etwa 502.000 € (Wg ≈ 924.700 €, Wk ≈ 426.700 €, Nutzen ≈ 9.033 > 8.973)."
+   ],
+   "loesungBild": [
+    "content/aufg/becker/pk1-e.png"
+   ]
+  },
+  {
+   "id": "pk1-f",
+   "thema": "musterfaelle",
+   "titel": "PK 1 · 1f) Versicherung über dem Fahrzeugwert?",
+   "offen": true,
+   "klausur": "Probeklausur 1",
+   "punkte": "5 Punkte",
+   "bild": [
+    "content/aufg/becker/a-pk1-f.png"
+   ],
+   "ergebnis": "Theoretisch ja, wenn der Prämiensatz unter der Schadenwahrscheinlichkeit liegt (p < k). Praktisch unwahrscheinlich.",
+   "weg": [
+    "Was gefragt ist: Versicherung über dem Fahrzeugwert = Überversicherung (S > 1 Mio. €). Im Schadenfall stünde er dann besser da als ohne Schaden – ein Punkt oberhalb der Sicherheitslinie.",
+    "Bedingung: Das Optimum liegt nur dann oberhalb der Sicherheitslinie, wenn die Versicherungsgerade steiler ist als die Indifferenzkurve auf der Sicherheitslinie, also (1 − p)/p > (1 − k)/k ⇔ p < k.",
+    "So müsste das Angebot aussehen: Prämiensatz unter 12 %, also weniger als 120.000 € pro 1 Mio. € Deckung, und das VU müsste Versicherungssummen über dem Fahrzeugwert zulassen. Beispiel im Bild mit p = 10 %: Optimum Ü bei rund 1,7 Mio. € Deckung.",
+    "Wahrscheinlich? Nein. Erstens würde das VU im Erwartungswert Verlust machen (Prämie < erwarteter Schaden) – im Wettbewerb nicht durchzuhalten.",
+    "Zweitens entsteht Moral Hazard: Wer im Schadenfall reicher ist als ohne Schaden, hat einen Anreiz, den Schaden herbeizuführen oder weniger aufzupassen.",
+    "Drittens gilt in der Sachversicherung das Bereicherungsverbot: Ersetzt wird höchstens der tatsächliche Schaden; eine erhebliche Überversicherung kann herabgesetzt werden (§ 74 VVG).",
+    "Kurzfassung für die Klausur: vorstellbar nur bei p < k; unwahrscheinlich wegen Verlust für das VU, Moral Hazard und Bereicherungsverbot."
+   ],
+   "loesungBild": [
+    "content/aufg/becker/pk1-f.png"
+   ]
+  },
+  {
+   "id": "pk1-2",
+   "thema": "musterfaelle",
+   "titel": "PK 1 · 2) Rede für das Provisionsabgabeverbot",
+   "offen": true,
+   "klausur": "Probeklausur 1",
+   "punkte": "10 Punkte",
+   "bild": [
+    "content/aufg/becker/a-pk1-2.png"
+   ],
+   "ergebnis": "Kurzes Statement mit mindestens fünf begründeten Argumenten für die Beibehaltung, Einstieg und Schlussappell.",
+   "weg": [
+    "Begriff klären (1 Satz): Das Provisionsabgabeverbot untersagt Vermittlern und Versicherern, Teile ihrer Provision als Rabatt an den Kunden weiterzugeben. Heute steht es in § 48b VAG (Bagatellgrenze 15 € pro Vertrag und Jahr).",
+    "Argument 1 – Beratungsqualität: Die Provision bezahlt die gesetzlich vorgeschriebene Beratung und Dokumentation (§§ 60, 61 VVG). Fließt sie als Rabatt zurück, fehlen Zeit und Geld für gute Beratung – der Verbraucher spart am falschen Ende.",
+    "Argument 2 – Fehlanreize bei der Produktwahl: Kunden würden den Vertrag mit dem höchsten Rabatt wählen statt den passenden. Hoch provisionierte Produkte würden attraktiver, nicht bedarfsgerechte.",
+    "Argument 3 – Gleichbehandlung: Gleiches Risiko soll gleich viel kosten. Ohne Verbot bekommen verhandlungsstarke Kunden Rabatt, die anderen zahlen den vollen Preis – ein „Basar“, der die Versichertengemeinschaft spaltet.",
+    "Argument 4 – Umdeckung und Storno: Rabatte locken dazu, bestehende Verträge zu kündigen und neu abzuschließen, um erneut Rabatt zu bekommen. Neue Abschlusskosten belasten Kunden und Kollektiv, besonders in der Lebensversicherung.",
+    "Argument 5 – Stornohaftung und Vermittlerstruktur: Wird ein Vertrag früh gekündigt, muss der Vermittler die Provision zurückzahlen, die er aber schon als Rabatt weitergegeben hat. Das gefährdet vor allem kleine Vermittler und damit die flächendeckende Beratung.",
+    "Argument 6 – Preis- statt Qualitätswettbewerb und Transparenz: Ein Rabattwettbewerb verdeckt die eigentlichen Tarifunterschiede; Kunden können Produkte schlechter vergleichen.",
+    "Aufbau der Rede: (1) Begrüßung und klare These („Wir plädieren für die Beibehaltung …“), (2) fünf Argumente kurz begründen, (3) das Gegenargument „Rabatte senken die Preise für Verbraucher“ entkräften (kurzfristige Ersparnis gegen schlechtere Beratung und Fehlanreize), (4) Schlussappell („Verbraucherschutz heißt gute Beratung, nicht Rabattschlacht“).",
+    "Beispiel-Einstieg: „Sehr geehrte Damen und Herren, als Präsident des GDV spreche ich mich klar für die Beibehaltung des Provisionsabgabeverbots aus – nicht im Interesse der Versicherer, sondern im Interesse der Kunden …“"
+   ],
+   "achtung": "Becker nennt als Literatur die Stellungnahmen von GDV, Verbraucherzentrale (VZBV) und AVL zur Konsultation 4/2012 sowie Sandkühler und Schiller. Die Folien zu Kapitel 4 liegen mir nicht als Text vor – gleich die Argumente kurz mit deinen Unterlagen ab und übernimm Beckers Wortwahl, wo sie abweicht."
+  },
+  {
+   "id": "pk2-a",
+   "thema": "musterfaelle",
+   "titel": "PK 2 · 1a) Ausgangslage und Spiel einzeichnen",
+   "offen": true,
+   "klausur": "Probeklausur 2",
+   "punkte": "8 Punkte (aa + ab)",
+   "bild": [
+    "content/aufg/becker/a-pk2-a.png"
+   ],
+   "ergebnis": "A = (1 | 1) auf der Sicherheitslinie (nicht spielen); S = (2 | 0) auf der Achse (alles auf Rot).",
+   "weg": [
+    "Modell übertragen: Statt „gesund/krank“ gibt es zwei Zustände: Rot kommt (Wahrscheinlichkeit 18/37 ≈ 48,6 %) und Rot kommt nicht (19/37 ≈ 51,4 % – Schwarz oder die Null).",
+    "Achsen: waagrecht Vermögen, wenn Rot kommt, senkrecht Vermögen, wenn Rot nicht kommt; gleich skaliert von 0 bis 2 €. Sicherheitslinie (45°) gestrichelt einzeichnen. (Andersherum ist auch richtig, wenn du es konsequent beschriftest.)",
+    "aa) Ausgangssituation: Er spielt nicht → in beiden Zuständen 1 € → A = (1 | 1). A liegt auf der Sicherheitslinie, weil es kein Risiko gibt.",
+    "ab) Er setzt den Euro auf Rot: Kommt Rot, bekommt er 2 € → Vermögen 2 €; kommt Rot nicht, ist der Einsatz weg → 0 €. Also S = (2 | 0), ein Punkt auf der waagrechten Achse.",
+    "Beide Punkte mit Koordinaten und kurzer Bedeutung beschriften, in verschiedenen Farben."
+   ],
+   "loesungBild": [
+    "content/aufg/becker/pk2-a.png"
+   ]
+  },
+  {
+   "id": "pk2-b",
+   "thema": "musterfaelle",
+   "titel": "PK 2 · 1b) Auf, über oder unter der EWG?",
+   "offen": true,
+   "klausur": "Probeklausur 2",
+   "punkte": "4 Punkte",
+   "bild": [
+    "content/aufg/becker/a-pk2-b.png"
+   ],
+   "ergebnis": "Unter der Erwartungswertgeraden: Der Erwartungswert des Spiels ist 36/37 ≈ 0,973 € < 1 €.",
+   "weg": [
+    "Erwartungswertgerade durch A: alle Lagen mit demselben Erwartungswert wie A (1 €): 18/37 · W_Rot + 19/37 · W_nichtRot = 1. Steigung −(18/37)/(19/37) = −18/19 ≈ −0,95; Achsenschnittpunkte ≈ 2,06 und ≈ 1,95.",
+    "Erwartungswert des Spiels: 18/37 · 2 € + 19/37 · 0 € = 36/37 ≈ 0,973 €.",
+    "Vergleich: 0,973 € < 1 € → S liegt unterhalb der Erwartungswertgeraden (auf einer parallelen Geraden weiter innen).",
+    "Kontrolle im Bild: Auf der EWG gehört zu W_Rot = 2 noch W_nichtRot = 1/19 ≈ 0,05 €. S hat dort aber 0 € → S liegt darunter.",
+    "Bedeutung: Das Spiel ist für ihn unfair – im Schnitt verliert er 1/37 ≈ 2,7 Cent pro Euro. Grund ist die Null, auf die keine Farbe gewinnt."
+   ],
+   "loesungBild": [
+    "content/aufg/becker/pk2-b.png"
+   ]
+  },
+  {
+   "id": "pk2-ca",
+   "thema": "musterfaelle",
+   "titel": "PK 2 · 1ca) Passt Spielen zur Risikoaversion?",
+   "offen": true,
+   "klausur": "Probeklausur 2",
+   "punkte": "4 Punkte",
+   "bild": [
+    "content/aufg/becker/a-pk2-ca.png"
+   ],
+   "ergebnis": "Nein. Spielen ist nur mit Risikofreude vereinbar.",
+   "weg": [
+    "Risikoavers heißt: Eine sichere Lage ist mehr wert als eine unsichere mit gleichem Erwartungswert (konkave Nutzenfunktion, Sicherheitsäquivalent unter dem Erwartungswert).",
+    "Ein Risikoaverser lehnt schon ein faires Spiel ab, bei dem der Erwartungswert dem Einsatz entspricht. Dieses Spiel ist sogar unfair (0,973 € < 1 €).",
+    "Selbst ein Risikoneutraler würde nicht spielen: Er schaut nur auf den Erwartungswert, und 1 € sicher ist mehr als 0,973 € erwartet.",
+    "Wenn Herr Sparbier trotzdem spielt, muss ihm die unsichere Lage S mehr Nutzen bringen als die sichere Lage A → er ist risikofreudig (konvexe Nutzenfunktion, z. B. u(W) = W²).",
+    "Ergänzung, die gut ankommt: Ein Spaßnutzen am Spiel selbst (Casino-Erlebnis mit Freunden) ist im Modell nicht abgebildet und könnte sein Verhalten zusätzlich erklären."
+   ]
+  },
+  {
+   "id": "pk2-cb",
+   "thema": "musterfaelle",
+   "titel": "PK 2 · 1cb) Zwei passende Indifferenzkurven",
+   "offen": true,
+   "klausur": "Probeklausur 2",
+   "punkte": "4 Punkte",
+   "bild": [
+    "content/aufg/becker/a-pk2-cb.png"
+   ],
+   "ergebnis": "Zwei konkave (nach außen gewölbte) Indifferenzkurven: eine durch A, eine höher liegende durch S.",
+   "weg": [
+    "Form: Bei Risikofreude sind die Indifferenzkurven konkav zum Ursprung, also nach außen gewölbt – genau umgekehrt wie beim Risikoaversen.",
+    "IK 1 durch A (1 | 1) = Nutzenniveau ohne Spiel. Auf der Sicherheitslinie hat sie die Steigung der Erwartungswertgeraden, berührt diese also in A und liegt sonst unterhalb.",
+    "IK 2 durch S (2 | 0) = Nutzenniveau beim Spiel. Sie muss weiter außen liegen als IK 1, weil er S gegenüber A vorzieht (er spielt ja).",
+    "Die beiden Kurven dürfen sich nicht schneiden und gehören zur selben Schar (gleiche Form, nur verschoben).",
+    "Im Bild beispielhaft mit u(W) = W²: 18/37 · W_Rot² + 19/37 · W_nichtRot² = 1 (durch A) bzw. = 72/37 ≈ 1,95 (durch S). Die genaue Funktion ist nicht vorgegeben – es zählt die richtige Krümmung und Lage.",
+    "Einen Satz dazuschreiben: Weil IK(S) höher liegt als IK(A), maximiert er seinen Nutzen, indem er spielt – obwohl S unter der Erwartungswertgeraden liegt."
+   ],
+   "loesungBild": [
+    "content/aufg/becker/pk2-cb.png"
+   ]
+  },
+  {
+   "id": "pk2-2-1",
+   "thema": "akerlof",
+   "titel": "PK 2 · 2.1) Was sind Lemons – warum kein niedrigerer Preis?",
+   "offen": true,
+   "klausur": "Probeklausur 2",
+   "punkte": "5 Punkte",
+   "bild": [
+    "content/aufg/becker/a-pk2-2-1.png"
+   ],
+   "ergebnis": "Lemons sind schlechte Gebrauchtwagen. Weil Käufer die Qualität nicht erkennen, zahlen sie für alle Autos denselben Durchschnittspreis – schlechte Qualität senkt nicht den Preis des einzelnen Autos.",
+   "weg": [
+    "Begriff: „Lemons“ ist amerikanischer Slang für Gebrauchtwagen schlechter Qualität (Montagsautos). Akerlof nutzt den Gebrauchtwagenmarkt als Beispiel für Märkte mit Qualitätsunsicherheit.",
+    "Asymmetrische Information: Nach einiger Zeit der Nutzung weiß der Besitzer, ob sein Auto gut oder ein Lemon ist. Der Käufer kann das vor dem Kauf nicht feststellen.",
+    "Folge für den Preis: Da Käufer gute und schlechte Autos nicht unterscheiden können, sind sie nur bereit, einen Preis nach der durchschnittlichen Qualität zu zahlen. Gute Autos und Lemons werden deshalb zum gleichen Preis gehandelt.",
+    "Darum kein niedrigerer Preis für Lemons: Die schlechte Qualität ist nicht beobachtbar, also kann sie sich nicht im Preis des einzelnen Autos niederschlagen – sie drückt nur den Durchschnittspreis für alle.",
+    "Beispiel von Akerlof: Ein Neuwagen verliert direkt nach dem Kauf stark an Wert. Der Besitzer kann nicht beweisen, dass sein Auto kein Lemon ist, und bekommt nur den Durchschnittspreis.",
+    "Gewinner und Verlierer: Der Besitzer eines Lemons bekommt mehr, als sein Auto wert ist; der Besitzer eines guten Autos weniger."
+   ]
+  },
+  {
+   "id": "pk2-2-2",
+   "thema": "akerlof",
+   "titel": "PK 2 · 2.2) Welches Marktversagen?",
+   "offen": true,
+   "klausur": "Probeklausur 2",
+   "punkte": "5 Punkte",
+   "bild": [
+    "content/aufg/becker/a-pk2-2-2.png"
+   ],
+   "ergebnis": "Adverse Selektion durch asymmetrische Information: Gute Qualität wird vom Markt verdrängt, im Extremfall bricht der Markt zusammen.",
+   "weg": [
+    "Art des Marktversagens: asymmetrische Information vor Vertragsschluss (Hidden Characteristics) → adverse Selektion (Negativauslese).",
+    "Ablauf: Zum Durchschnittspreis lohnt sich der Verkauf guter Autos nicht → ihre Besitzer ziehen sich zurück. Dadurch sinkt die Durchschnittsqualität, Käufer zahlen noch weniger, weitere gute Autos verschwinden.",
+    "Ergebnis: Schlechte Qualität verdrängt gute (ähnlich dem Gresham'schen Gesetz „schlechtes Geld verdrängt gutes“). Im Extremfall werden nur noch Lemons gehandelt oder der Markt bricht ganz zusammen.",
+    "Warum Marktversagen: Es finden Tauschgeschäfte nicht statt, bei denen beide Seiten gewinnen würden (Käufer würden für ein gutes Auto mehr zahlen, als der Verkäufer verlangt). Das ist ein Wohlfahrtsverlust.",
+    "Zusätzliche Kosten der Unehrlichkeit: Unehrliche Anbieter schaden nicht nur dem Käufer, sondern drängen ehrliche Anbieter aus dem Markt.",
+    "Übertragung auf Versicherungen (Akerlofs eigenes Beispiel): Bei Krankenversicherung für über 65-Jährige kennen die Versicherten ihr Risiko besser. Die Prämie steigt, Gesunde steigen aus, übrig bleiben die schlechten Risiken."
+   ]
+  },
+  {
+   "id": "pk2-2-3",
+   "thema": "akerlof",
+   "titel": "PK 2 · 2.3) Arbeitsmarkt für Minderheiten",
+   "offen": true,
+   "klausur": "Probeklausur 2",
+   "punkte": "5 Punkte",
+   "bild": [
+    "content/aufg/becker/a-pk2-2-3.png"
+   ],
+   "ergebnis": "Arbeitgeber können die Fähigkeiten einzelner Bewerber schlecht beobachten und nutzen die Gruppenzugehörigkeit als Ersatzmerkmal (statistische Diskriminierung). Das benachteiligt auch qualifizierte Mitglieder der Minderheit.",
+   "weg": [
+    "Informationsproblem: Arbeitgeber kennen die Produktivität und die Qualität der Ausbildung eines Bewerbers nicht genau.",
+    "Ersatzmerkmal: Statt der unbekannten Einzelqualität ziehen sie die Gruppenzugehörigkeit heran, weil sie im Durchschnitt mit Herkunft, Schulqualität und Ausbildung zusammenhängt. Aus Sicht des einzelnen Arbeitgebers ist das nicht einmal irrational – es ist statistische Diskriminierung.",
+    "Folge für Qualifizierte: Auch fähige Mitglieder der Minderheit werden wie der Gruppendurchschnitt behandelt, also schlechter eingestellt oder bezahlt – wie ein gutes Auto, das nur den Durchschnittspreis erzielt.",
+    "Folge für Bildung: Weil Arbeitgeber die eigene Ausbildung nicht voll honorieren, lohnt sich Bildung für Mitglieder der Minderheit privat weniger. Sie investieren weniger, der Gruppendurchschnitt bleibt niedrig – ein sich selbst verstärkender Kreislauf.",
+    "Verbindung zum Lemons-Modell: Wieder führt asymmetrische Information dazu, dass Qualität nicht belohnt wird und der Markt schlechtere Ergebnisse liefert."
+   ]
+  },
+  {
+   "id": "pk2-2-4",
+   "thema": "akerlof",
+   "titel": "PK 2 · 2.4) Maßnahmen gegen das Marktversagen",
+   "offen": true,
+   "klausur": "Probeklausur 2",
+   "punkte": "5 Punkte",
+   "bild": [
+    "content/aufg/becker/a-pk2-2-4.png"
+   ],
+   "ergebnis": "Gegenläufige Institutionen, die Qualitätsunsicherheit abbauen: Garantien, Markennamen, Ketten, Lizenzen/Zertifikate – und staatliche Eingriffe.",
+   "weg": [
+    "Garantien: Der Verkäufer übernimmt das Qualitätsrisiko. Für einen Lemon wäre eine Garantie teuer – so wird sie zum glaubwürdigen Qualitätssignal.",
+    "Markennamen: Sie zeigen Qualität an und geben dem Käufer ein Druckmittel – bei schlechter Qualität kauft er die Marke nicht mehr. Der Anbieter hat einen Anreiz, seinen Ruf zu schützen.",
+    "Ketten (z. B. Hotel- und Restaurantketten): Sie bieten bekannte, gleichbleibende Qualität, gerade für Reisende, die örtliche Anbieter nicht kennen.",
+    "Lizenzen und Zertifikate: Ärzte, Anwälte oder Friseure brauchen eine Zulassung; Bildungsabschlüsse und Auszeichnungen zeigen Qualifikation an. So wird Qualität sichtbar.",
+    "Staatliche Lösung bei Versicherungen: Eine Pflichtversicherung für alle (Beispiel Medicare für über 65-Jährige) verhindert, dass die guten Risiken aussteigen. Auch Gruppenversicherungen über den Arbeitgeber mildern die Negativauslese.",
+    "Gemeinsamer Gedanke: All diese Maßnahmen verringern die Informationsasymmetrie oder machen Qualität glaubwürdig erkennbar (Signaling, Screening, Reputation)."
    ]
   }
  ]
