@@ -1584,7 +1584,21 @@
     "Prämiensatz des Angebots: p = 150.000 / 1.000.000 = 0,15 = 15 %.",
     "Vergleich: p = 15 % > k = 12 % → das VU verlangt 30.000 € mehr als den erwarteten Schaden. Der Vertrag ist also nicht fair (zugunsten des VU); der Aufschlag deckt z. B. Verwaltungskosten und Gewinn."
    ],
-   "achtung": "In der Klausur addieren und kurz begründen („schließen sich aus, beide Totalverlust“). Nicht 1 − 0,93 · 0,95 rechnen."
+   "achtung": "In der Klausur addieren und kurz begründen („schließen sich aus, beide Totalverlust“). Nicht 1 − 0,93 · 0,95 rechnen.",
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Zwei Dinge: Erstens, ob der Preis von 150.000 € „gerecht“ ist, also genau dem entspricht, was im Schnitt an Schaden zu erwarten ist. Zweitens die Definition von „fair“ in einem Satz."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Die Schadenwahrscheinlichkeit k und den erwarteten Schaden (k mal Verlust). Fair heißt: Prämie = erwarteter Schaden."
+    ],
+    [
+     "So fängst du an",
+     "Frag dich: Mit welcher Wahrscheinlichkeit ist der Ferrari weg? Dann: Wie viel Schaden ist das im Durchschnitt? Den Betrag vergleichst du mit 150.000 €."
+    ]
+   ]
   },
   {
    "id": "pk1-b",
@@ -1605,6 +1619,20 @@
     "Nutzen mit Versicherung: u(850.000) = 850.000^(2/3). Taschenrechner: ∛850.000 ≈ 94,73, quadriert ≈ 8.973.",
     "Vergleich und Antwort: 8.973 > 8.800 → Herr Schuhmacher sollte abschließen, obwohl die Prämie unfair ist. Grund: Er ist risikoavers (Exponent 2/3 < 1 → konkave Nutzenfunktion) und der drohende Totalverlust wiegt für ihn schwer.",
     "Gegenprobe (optional, gibt Sicherheit): Sicherheitsäquivalent SÄ = 8.800^(3/2) ≈ 825.513 € → seine maximale Zahlungsbereitschaft ist 1.000.000 − 825.513 = 174.487 €. Die verlangten 150.000 € liegen darunter."
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Ob Herr Schuhmacher sich mit Versicherung besser fühlt als ohne. „Besser fühlen“ heißt im Modell: höherer (Erwartungs-)Nutzen. Er gibt dir den Weg sogar vor: beide Nutzen ausrechnen und vergleichen."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Die Nutzenfunktion u(w) = w^(2/3) und den Erwartungsnutzen: Nutzen in jedem Zustand mal Wahrscheinlichkeit, dann addieren."
+    ],
+    [
+     "So fängst du an",
+     "Schreib zuerst die zwei Lagen auf: ohne Versicherung (Auto da oder weg) und mit Versicherung (Prämie bezahlt, Schaden ersetzt). Dann für jede Lage den Nutzen berechnen."
+    ]
    ]
   },
   {
@@ -1623,6 +1651,20 @@
     "Sicheres Vermögen in beiden Zuständen: 1.000.000 − 120.000 = 880.000 € – das ist der Schnittpunkt von Erwartungswertgerade und Sicherheitslinie (Punkt E).",
     "Nutzen: u(880.000) = 880.000^(2/3) ≈ 9.183 (∛880.000 ≈ 95,83, quadriert).",
     "Einordnung: 9.183 > 8.973 > 8.800 – faire Vollversicherung wäre die beste der drei Lagen. Die Differenz zu b) ist der Nutzenverlust durch den unfairen Prämienaufschlag."
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Ein Gedankenspiel: Was wäre, wenn die Versicherung nur den fairen Preis verlangen würde? Wie viel Nutzen hätte er dann? Nur eine Zahl, deshalb nur 2 Punkte."
+    ],
+    [
+     "Was du dafür brauchst",
+     "„Auf der Erwartungswertgeraden versichern“ = zum fairen Preis (Prämie = erwarteter Schaden aus a) voll versichern."
+    ],
+    [
+     "So fängst du an",
+     "Nimm den erwarteten Schaden aus a) als Prämie, zieh ihn vom Vermögen ab und setz das sichere Vermögen in u(w) ein."
+    ]
    ]
   },
   {
@@ -1648,6 +1690,20 @@
    ],
    "loesungBild": [
     "content/aufg/becker/pk1-d.png"
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Eine echte Zeichnung mit den Zahlen aus a) bis c): wo er ohne Versicherung steht, wo mit der angebotenen Versicherung und wo mit der fairen. Dazu durch jeden Punkt die Kurve gleichen Nutzens."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Das Diagramm aus der Vorlesung: Vermögen ohne Schaden waagrecht, mit Schaden senkrecht, 45°-Sicherheitslinie, Indifferenzkurven. Die Nutzenwerte hast du aus b) und c)."
+    ],
+    [
+     "So fängst du an",
+     "Achsen gleich skaliert zeichnen, Sicherheitslinie rein, dann die drei Punkte eintragen. Erst danach die Kurven – für die Kurven ein paar Punkte ausrechnen, nicht frei Hand."
+    ]
    ]
   },
   {
@@ -1671,6 +1727,20 @@
    ],
    "loesungBild": [
     "content/aufg/becker/pk1-e.png"
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Wenn er die Versicherungssumme frei wählen dürfte (halbes Auto, ganzes Auto, doppeltes Auto) – welche Menge wäre für ihn am besten? Ohne Rechnen, nur mit Begründung im Diagramm."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Die Versicherungsgerade (alle Punkte, die er mit dieser Prämie erreichen kann) und die Regel: Das Optimum ist dort, wo die höchste Indifferenzkurve die Gerade gerade berührt."
+    ],
+    [
+     "So fängst du an",
+     "Frag dich: Ist der Preis fair oder zu teuer? Was passiert dann mit der Steigung der Versicherungsgeraden im Vergleich zur Erwartungswertgeraden – und wo landet deshalb der Berührpunkt?"
+    ]
    ]
   },
   {
@@ -1695,6 +1765,20 @@
    ],
    "loesungBild": [
     "content/aufg/becker/pk1-f.png"
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Ob es ein Angebot geben könnte, bei dem er freiwillig MEHR versichert, als das Auto wert ist – und ob das realistisch ist. Drei Teilfragen: vorstellbar? wie? wahrscheinlich?"
+    ],
+    [
+     "Was du dafür brauchst",
+     "Dieselbe Logik wie in e), nur umgedreht. Plus ein bisschen Praxis: Was würde das für das VU bedeuten, und welchen Anreiz hätte er dann?"
+    ],
+    [
+     "So fängst du an",
+     "Überleg: In e) war der Preis zu teuer → zu wenig versichert. Wie müsste der Preis also sein, damit er zu viel versichert? Danach: Würde ein VU so ein Angebot machen?"
+    ]
    ]
   },
   {
@@ -1719,7 +1803,21 @@
     "Aufbau der Rede: (1) Begrüßung und klare These („Wir plädieren für die Beibehaltung …“), (2) fünf Argumente kurz begründen, (3) das Gegenargument „Rabatte senken die Preise für Verbraucher“ entkräften (kurzfristige Ersparnis gegen schlechtere Beratung und Fehlanreize), (4) Schlussappell („Verbraucherschutz heißt gute Beratung, nicht Rabattschlacht“).",
     "Beispiel-Einstieg: „Sehr geehrte Damen und Herren, als Präsident des GDV spreche ich mich klar für die Beibehaltung des Provisionsabgabeverbots aus – nicht im Interesse der Versicherer, sondern im Interesse der Kunden …“"
    ],
-   "achtung": "Becker nennt als Literatur die Stellungnahmen von GDV, Verbraucherzentrale (VZBV) und AVL zur Konsultation 4/2012 sowie Sandkühler und Schiller. Die Folien zu Kapitel 4 liegen mir nicht als Text vor – gleich die Argumente kurz mit deinen Unterlagen ab und übernimm Beckers Wortwahl, wo sie abweicht."
+   "achtung": "Becker nennt als Literatur die Stellungnahmen von GDV, Verbraucherzentrale (VZBV) und AVL zur Konsultation 4/2012 sowie Sandkühler und Schiller. Die Folien zu Kapitel 4 liegen mir nicht als Text vor – gleich die Argumente kurz mit deinen Unterlagen ab und übernimm Beckers Wortwahl, wo sie abweicht.",
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Eine kurze Rede (5 Minuten) aus Sicht des Versicherer-Verbands: „Rabatte aus der Provision sollen verboten bleiben.“ Er will mindestens fünf Argumente sehen."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Was das Provisionsabgabeverbot ist (Vermittler darf dem Kunden keinen Teil seiner Provision als Rabatt geben) und die Argumente aus Beckers Literatur."
+    ],
+    [
+     "So fängst du an",
+     "Einen Satz zur Begrüßung und klare Position. Dann die Argumente durchnummerieren, jedes mit einem „weil …“. Zum Schluss ein Appell. Er bewertet die Argumente, nicht den Redestil."
+    ]
+   ]
   },
   {
    "id": "pk2-a",
@@ -1741,6 +1839,20 @@
    ],
    "loesungBild": [
     "content/aufg/becker/pk2-a.png"
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Er nimmt das Versicherungsdiagramm und wendet es auf Roulette an. Du sollst zwei Punkte einzeichnen: wo Herr Sparbier steht, wenn er nicht spielt, und wo, wenn er setzt."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Statt „gesund/krank“ gibt es hier „Rot kommt / Rot kommt nicht“. Ein Punkt im Diagramm = (Vermögen wenn Rot | Vermögen wenn nicht Rot)."
+    ],
+    [
+     "So fängst du an",
+     "Frag dich für jeden Fall: Wie viel Geld hat er, wenn Rot kommt? Wie viel, wenn nicht? Das sind die zwei Koordinaten."
+    ]
    ]
   },
   {
@@ -1763,6 +1875,20 @@
    ],
    "loesungBild": [
     "content/aufg/becker/pk2-b.png"
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Ob das Spiel im Durchschnitt so viel wert ist wie der sichere Euro (auf der Geraden), mehr (darüber) oder weniger (darunter). Der Hinweis verrät dir den Weg: Erwartungswert ausrechnen."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Erwartungswert = Wahrscheinlichkeit mal Auszahlung, für jeden Fall addiert. Die Erwartungswertgerade sind alle Punkte mit gleichem Durchschnittswert wie der sichere Euro."
+    ],
+    [
+     "So fängst du an",
+     "Wie viele der 37 Fächer sind rot? Damit den Durchschnittsgewinn ausrechnen und mit 1 € vergleichen."
+    ]
    ]
   },
   {
@@ -1782,6 +1908,20 @@
     "Selbst ein Risikoneutraler würde nicht spielen: Er schaut nur auf den Erwartungswert, und 1 € sicher ist mehr als 0,973 € erwartet.",
     "Wenn Herr Sparbier trotzdem spielt, muss ihm die unsichere Lage S mehr Nutzen bringen als die sichere Lage A → er ist risikofreudig (konvexe Nutzenfunktion, z. B. u(W) = W²).",
     "Ergänzung, die gut ankommt: Ein Spaßnutzen am Spiel selbst (Casino-Erlebnis mit Freunden) ist im Modell nicht abgebildet und könnte sein Verhalten zusätzlich erklären."
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Ob jemand, der Risiko eigentlich scheut, so ein Spiel überhaupt machen würde – und was es über Herrn Sparbier sagt, dass er es tut."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Die drei Risikoeinstellungen: risikoscheu, risikoneutral, risikofreudig – und dein Ergebnis aus b)."
+    ],
+    [
+     "So fängst du an",
+     "Nimm b): Ist das Spiel im Durchschnitt besser oder schlechter als nicht spielen? Würde ein Risikoscheuer dafür sein sicheres Geld hergeben?"
+    ]
    ]
   },
   {
@@ -1805,6 +1945,20 @@
    ],
    "loesungBild": [
     "content/aufg/becker/pk2-cb.png"
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Zwei Kurven gleichen Nutzens einzeichnen, die zu einem Spieler passen: eine durch „nicht spielen“, eine durch „spielen“. Es kommt auf Form und Lage an, nicht auf exakte Werte."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Dein Ergebnis aus ca): Er ist risikofreudig. Risikofreudige haben anders gekrümmte Indifferenzkurven als Risikoscheue."
+    ],
+    [
+     "So fängst du an",
+     "Überleg zuerst die Krümmung (nach innen oder nach außen gewölbt?). Dann: Welche der beiden Kurven muss höher liegen, wenn er sich fürs Spielen entscheidet?"
+    ]
    ]
   },
   {
@@ -1825,6 +1979,20 @@
     "Darum kein niedrigerer Preis für Lemons: Die schlechte Qualität ist nicht beobachtbar, also kann sie sich nicht im Preis des einzelnen Autos niederschlagen – sie drückt nur den Durchschnittspreis für alle.",
     "Beispiel von Akerlof: Ein Neuwagen verliert direkt nach dem Kauf stark an Wert. Der Besitzer kann nicht beweisen, dass sein Auto kein Lemon ist, und bekommt nur den Durchschnittspreis.",
     "Gewinner und Verlierer: Der Besitzer eines Lemons bekommt mehr, als sein Auto wert ist; der Besitzer eines guten Autos weniger."
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Erklär den Begriff „Lemons“ und warum ein schlechtes Auto trotzdem nicht billiger verkauft wird als ein gutes."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Die Grundidee aus Akerlofs Artikel: Verkäufer weiß mehr über die Qualität als der Käufer."
+    ],
+    [
+     "So fängst du an",
+     "Stell dir vor, du kaufst einen Gebrauchtwagen: Kannst du sehen, ob er gut ist? Was zahlst du dann – und was heißt das für den Besitzer eines schlechten Autos?"
+    ]
    ]
   },
   {
@@ -1845,6 +2013,20 @@
     "Warum Marktversagen: Es finden Tauschgeschäfte nicht statt, bei denen beide Seiten gewinnen würden (Käufer würden für ein gutes Auto mehr zahlen, als der Verkäufer verlangt). Das ist ein Wohlfahrtsverlust.",
     "Zusätzliche Kosten der Unehrlichkeit: Unehrliche Anbieter schaden nicht nur dem Käufer, sondern drängen ehrliche Anbieter aus dem Markt.",
     "Übertragung auf Versicherungen (Akerlofs eigenes Beispiel): Bei Krankenversicherung für über 65-Jährige kennen die Versicherten ihr Risiko besser. Die Prämie steigt, Gesunde steigen aus, übrig bleiben die schlechten Risiken."
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Wie nennt man das Problem, und was passiert am Ende mit dem Markt?"
+    ],
+    [
+     "Was du dafür brauchst",
+     "Die Fachbegriffe: asymmetrische Information, adverse Selektion – und die Kettenreaktion bei Akerlof."
+    ],
+    [
+     "So fängst du an",
+     "Denk aus Sicht eines Besitzers eines guten Autos: Verkauft er zum Durchschnittspreis? Was passiert mit dem Durchschnitt, wenn er nicht verkauft?"
+    ]
    ]
   },
   {
@@ -1864,6 +2046,20 @@
     "Folge für Qualifizierte: Auch fähige Mitglieder der Minderheit werden wie der Gruppendurchschnitt behandelt, also schlechter eingestellt oder bezahlt – wie ein gutes Auto, das nur den Durchschnittspreis erzielt.",
     "Folge für Bildung: Weil Arbeitgeber die eigene Ausbildung nicht voll honorieren, lohnt sich Bildung für Mitglieder der Minderheit privat weniger. Sie investieren weniger, der Gruppendurchschnitt bleibt niedrig – ein sich selbst verstärkender Kreislauf.",
     "Verbindung zum Lemons-Modell: Wieder führt asymmetrische Information dazu, dass Qualität nicht belohnt wird und der Markt schlechtere Ergebnisse liefert."
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Akerlof überträgt seine Idee auf den Arbeitsmarkt. Beschreib, was er dort beobachtet und warum das dasselbe Problem ist wie bei den Autos."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Die Parallele: Bewerber = Auto, Arbeitgeber = Käufer, der die Qualität nicht sieht."
+    ],
+    [
+     "So fängst du an",
+     "Frag dich: Woran erkennt ein Arbeitgeber, wie gut ein Bewerber ist? Wenn er es nicht weiß – woran orientiert er sich stattdessen, und was folgt daraus für gute Bewerber?"
+    ]
    ]
   },
   {
@@ -1884,6 +2080,20 @@
     "Lizenzen und Zertifikate: Ärzte, Anwälte oder Friseure brauchen eine Zulassung; Bildungsabschlüsse und Auszeichnungen zeigen Qualifikation an. So wird Qualität sichtbar.",
     "Staatliche Lösung bei Versicherungen: Eine Pflichtversicherung für alle (Beispiel Medicare für über 65-Jährige) verhindert, dass die guten Risiken aussteigen. Auch Gruppenversicherungen über den Arbeitgeber mildern die Negativauslese.",
     "Gemeinsamer Gedanke: All diese Maßnahmen verringern die Informationsasymmetrie oder machen Qualität glaubwürdig erkennbar (Signaling, Screening, Reputation)."
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Eine Aufzählung der Lösungen, die Akerlof selbst nennt, jeweils mit kurzer Begründung, warum sie helfen."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Die Idee hinter allen Lösungen: Qualität sichtbar oder glaubwürdig machen."
+    ],
+    [
+     "So fängst du an",
+     "Überleg, was dir beim Gebrauchtwagenkauf Sicherheit geben würde. Daraus ergeben sich die meisten Punkte; dann noch an Ärzte/Lizenzen und an Versicherungen denken."
+    ]
    ]
   }
  ]

@@ -2839,288 +2839,1452 @@
  ],
  "aufgaben": [
   {
-   "id": "kw-f70",
+   "id": "kw-f53",
    "thema": "kapitalwert",
-   "titel": "Kapitalwert nach Steuern (Folie 70)",
-   "text": "Maschine 100.000 €, Nutzung 4 Jahre, linear auf 0 abgeschrieben. Jährlicher Einzahlungsüberschuss 30.000 €. Zins vor Steuern 5 %, Steuersatz 30 %. Wie hoch ist der Kapitalwert nach Steuern?",
-   "antwort": 4682.76,
-   "toleranz": 2,
-   "einheit": "€",
-   "weg": [
-    "AfA = 100.000 ÷ 4 = 25.000 € pro Jahr",
-    "Bemessungsgrundlage = 30.000 − 25.000 = 5.000 € → Steuer 30 % = 1.500 €",
-    "Rückfluss nach Steuern = 30.000 − 1.500 = 28.500 €",
-    "iₛ = 0,05 · (1 − 0,3) = 3,5 %",
-    "KW = −100.000 + 28.500 · (1,035⁻¹ + 1,035⁻² + 1,035⁻³ + 1,035⁻⁴) = 4.682,76 € > 0 → investieren"
-   ]
-  },
-  {
-   "id": "arb-f260",
-   "thema": "nichtselbstaendig",
-   "titel": "Einkünfte Arbeitnehmer (Folie 260, VZ 2026)",
-   "text": "Arbeitnehmer A: 100 Tage ausschließlich Homeoffice, 110 Tage Fahrt ins Büro (einfache Entfernung 25 km), Bruttolohn 60.000 €. Wie hoch sind die Einkünfte aus nichtselbständiger Arbeit (VZ 2026)?",
-   "antwort": 58355,
-   "toleranz": 1,
-   "einheit": "€",
-   "weg": [
-    "Homeoffice: 6 € × 100 Tage = 600 € (§ 4 Abs. 5 S. 1 Nr. 6c EStG)",
-    "Fahrten: 0,38 € × 25 km × 110 Tage = 1.045 € (§ 9 Abs. 1 S. 3 Nr. 4 EStG)",
-    "Werbungskosten 1.645 € > Pauschbetrag 1.230 € → echte Werbungskosten ansetzen",
-    "60.000 − 1.645 = 58.355 €"
-   ]
-  },
-  {
-   "id": "kap-f269",
-   "thema": "kapitaleinkuenfte",
-   "titel": "Dividende mit Abgeltungsteuer (Folie 269)",
-   "text": "Eine GmbH erzielt 100 TEUR Gewinn vor Steuern (Hebesatz 400 %, KSt 15 %, SolZ auf KSt vernachlässigen) und schüttet alles aus. Was bleibt dem Aktionär netto nach Abgeltungsteuer und SolZ (in TEUR, Sparer-Pauschbetrag vernachlässigen)?",
-   "antwort": 52.27,
-   "toleranz": 0.02,
-   "einheit": "TEUR",
-   "weg": [
-    "GewSt = 100 × 3,5 % × 400 % = 14",
-    "KSt = 15 % × 100 = 15 → Ausschüttung 71",
-    "Abgeltungsteuer = 25 % × 71 = 17,75; SolZ = 5,5 % × 17,75 = 0,98",
-    "Netto = 71 − 17,75 − 0,98 = 52,27 TEUR (Gesamtbelastung 47,73 %)"
-   ]
-  },
-  {
-   "id": "vv-f279",
-   "thema": "vermietung",
-   "titel": "Vermietung einer Wohnung (Folie 279)",
-   "text": "A vermietet eine Wohnung für 1.200 € im Monat (1.000 € Kaltmiete + 200 € Nebenkosten), die er an den Versorger weiterzahlt. Zinsaufwand 3.000 € im Jahr. Wie hoch sind die Einkünfte aus Vermietung und Verpachtung im Jahr?",
-   "antwort": 9000,
-   "toleranz": 1,
-   "einheit": "€",
-   "weg": [
-    "Einnahmen: 12 × 1.200 = 14.400 € (Kaltmiete + Nebenkosten, § 8 EStG)",
-    "Werbungskosten: Zinsen 3.000 € + Nebenkosten 12 × 200 = 2.400 €",
-    "Einkünfte § 21 EStG = 14.400 − 5.400 = 9.000 €"
-   ]
-  },
-  {
-   "id": "gewst-fb",
-   "thema": "gewst-berechnen",
-   "titel": "Gewerbesteuer mit Freibetrag",
-   "text": "Einzelunternehmer, Gewerbeertrag 60.000 €, Hebesatz 400 %. Wie hoch ist die Gewerbesteuer?",
-   "antwort": 4970,
-   "toleranz": 1,
-   "einheit": "€",
-   "weg": [
-    "Freibetrag Einzelunternehmen: 60.000 − 24.500 = 35.500 € (auf volle 100 € abgerundet)",
-    "Messbetrag = 35.500 × 3,5 % = 1.242,50 €",
-    "GewSt = 1.242,50 × 400 % = 4.970 €",
-    "Anrechnung § 35: 4,0 × 1.242,50 = 4.970 € → hier vollständig"
-   ]
-  },
-  {
-   "id": "gewst-500",
-   "thema": "gewst-berechnen",
-   "titel": "Steuerbelastung bei Hebesatz 500 % (Folie 309)",
-   "text": "Einzelunternehmer A, Gewinn 100 TEUR, Hebesatz 500 %, ESt-Satz 42 %, Freibetrag und SolZ vernachlässigen. Wie hoch ist seine gesamte Steuerbelastung in Prozent?",
-   "antwort": 45.5,
-   "toleranz": 0.05,
-   "einheit": "%",
-   "weg": [
-    "GewSt = 100 × 3,5 % × 500 % = 17,5",
-    "ESt = 42 % × 100 = 42",
-    "Anrechnung § 35 = 4,0 × 3,5 % × 100 = 14 (nicht 17,5!)",
-    "Belastung = 17,5 + 42 − 14 = 45,5 → 45,5 %"
-   ]
-  },
-  {
-   "id": "kst-schema",
-   "thema": "kst",
-   "titel": "Kurzschema Kapitalgesellschaft (Folie 385)",
-   "text": "Kapitalgesellschaft, Gewinn 100 TEUR, Hebesatz 400 %, KSt 15 % + 5,5 % SolZ auf die KSt. Wie viel Gewinn bleibt nach Steuern im Unternehmen (TEUR, 2 Nachkommastellen)?",
-   "antwort": 70.18,
-   "toleranz": 0.01,
-   "einheit": "TEUR",
-   "weg": [
-    "GewSt = 100 × 3,5 % × 400 % = 14",
-    "KSt = 15 % × 100 = 15",
-    "SolZ = 5,5 % × 15 = 0,825",
-    "100 − 14 − 15 − 0,825 = 70,175 ≈ 70,18 TEUR"
-   ]
-  },
-  {
-   "id": "neutral-f63",
-   "thema": "neutralitaet",
-   "titel": "Anleihe vs. Wertpapier (Folie 63)",
-   "text": "S kann 1.000 entweder in eine Anleihe mit 10 % Zins (Zinsen mit 25 % besteuert) oder in ein Wertpapier mit 100 garantierter, steuerfreier Dividende anlegen. Wie hoch ist das Endvermögen der Anleihe nach Steuern nach einem Jahr?",
-   "antwort": 1075,
-   "toleranz": 0.5,
-   "einheit": "",
-   "weg": [
-    "Zinsen = 1.000 × 10 % = 100",
-    "Steuer = 25 % × 100 = 25",
-    "Endvermögen Anleihe = 1.000 + 100 − 25 = 1.075",
-    "Wertpapier: 1.000 + 100 = 1.100 (steuerfrei) → Wertpapier vorziehen"
-   ]
-  },
-  {
-   "id": "tarif-15000",
-   "thema": "tarif",
-   "titel": "ESt-Tarif 2026: zvE 15.000",
-   "text": "Wie hoch ist die Einkommensteuer (VZ 2026, Einzelveranlagung, ohne SolZ) bei einem zvE von 15.000 €?",
-   "anlage": "Anlage Tarif VZ 2026: bis 12.348 € → 0 · bis 17.799 € → (914,51·y + 1.400)·y mit y = (zvE − 12.348) ÷ 10.000 · bis 69.878 € → (173,10·z + 2.397)·z + 1.034,87 mit z = (zvE − 17.799) ÷ 10.000 · bis 277.825 € → 0,42·x − 11.135,63 · darüber 0,45·x − 19.470,38. Ergebnis auf volle Euro abrunden.",
-   "antwort": 435,
-   "toleranz": 1,
-   "einheit": "€",
-   "weg": [
-    "Zone 2: y = (15.000 − 12.348) ÷ 10.000 = 0,2652",
-    "(914,51 × 0,2652 + 1.400) × 0,2652 = 435,59",
-    "abrunden → 435 €"
-   ]
-  },
-  {
-   "id": "tarif-65000",
-   "thema": "tarif",
-   "titel": "ESt-Tarif 2026: zvE 65.000",
-   "text": "Wie hoch ist die Einkommensteuer (VZ 2026, Einzelveranlagung, ohne SolZ) bei einem zvE von 65.000 €?",
-   "anlage": "Anlage Tarif VZ 2026: bis 12.348 € → 0 · bis 17.799 € → (914,51·y + 1.400)·y mit y = (zvE − 12.348) ÷ 10.000 · bis 69.878 € → (173,10·z + 2.397)·z + 1.034,87 mit z = (zvE − 17.799) ÷ 10.000 · bis 277.825 € → 0,42·x − 11.135,63 · darüber 0,45·x − 19.470,38. Ergebnis auf volle Euro abrunden.",
-   "antwort": 16205,
-   "toleranz": 1,
-   "einheit": "€",
-   "weg": [
-    "Zone 3: z = (65.000 − 17.799) ÷ 10.000 = 4,7201",
-    "(173,10 × 4,7201 + 2.397) × 4,7201 + 1.034,87 = 16.205,…",
-    "abrunden → 16.205 €"
-   ]
-  },
-  {
-   "id": "tarif-100000",
-   "thema": "tarif",
-   "titel": "ESt-Tarif 2026: zvE 100.000",
-   "text": "Wie hoch ist die Einkommensteuer (VZ 2026, Einzelveranlagung, ohne SolZ) bei einem zvE von 100.000 €?",
-   "anlage": "Anlage Tarif VZ 2026: bis 12.348 € → 0 · bis 17.799 € → (914,51·y + 1.400)·y mit y = (zvE − 12.348) ÷ 10.000 · bis 69.878 € → (173,10·z + 2.397)·z + 1.034,87 mit z = (zvE − 17.799) ÷ 10.000 · bis 277.825 € → 0,42·x − 11.135,63 · darüber 0,45·x − 19.470,38. Ergebnis auf volle Euro abrunden.",
-   "antwort": 30864,
-   "toleranz": 1,
-   "einheit": "€",
-   "weg": [
-    "Zone 4: 0,42 × 100.000 − 11.135,63 = 30.864,37",
-    "abrunden → 30.864 €"
-   ]
-  },
-  {
-   "id": "tarif-400000",
-   "thema": "tarif",
-   "titel": "ESt-Tarif 2026: zvE 400.000",
-   "text": "Wie hoch ist die Einkommensteuer (VZ 2026, Einzelveranlagung, ohne SolZ) bei einem zvE von 400.000 €?",
-   "anlage": "Anlage Tarif VZ 2026: bis 12.348 € → 0 · bis 17.799 € → (914,51·y + 1.400)·y mit y = (zvE − 12.348) ÷ 10.000 · bis 69.878 € → (173,10·z + 2.397)·z + 1.034,87 mit z = (zvE − 17.799) ÷ 10.000 · bis 277.825 € → 0,42·x − 11.135,63 · darüber 0,45·x − 19.470,38. Ergebnis auf volle Euro abrunden.",
-   "antwort": 160529,
-   "toleranz": 1,
-   "einheit": "€",
-   "weg": [
-    "Zone 5: 0,45 × 400.000 − 19.470,38 = 160.529,62",
-    "abrunden → 160.529 €"
-   ]
-  },
-  {
-   "id": "splitting-f216",
-   "thema": "splitting",
-   "titel": "Splitting 55.000 € + 15.000 € (Folie 216, VZ 2026)",
-   "text": "Ehefrau zvE 55.000 €, Ehemann zvE 15.000 €. Wie hoch ist die Einkommensteuer bei Zusammenveranlagung (VZ 2026, ohne SolZ)?",
-   "anlage": "Anlage Tarif VZ 2026: bis 12.348 € → 0 · bis 17.799 € → (914,51·y + 1.400)·y mit y = (zvE − 12.348) ÷ 10.000 · bis 69.878 € → (173,10·z + 2.397)·z + 1.034,87 mit z = (zvE − 17.799) ÷ 10.000 · bis 277.825 € → 0,42·x − 11.135,63 · darüber 0,45·x − 19.470,38. Ergebnis auf volle Euro abrunden.",
-   "antwort": 11340,
-   "toleranz": 2,
-   "einheit": "€",
-   "weg": [
-    "Summe 70.000 ÷ 2 = 35.000",
-    "Zone 3: z = (35.000 − 17.799) ÷ 10.000 = 1,7201",
-    "(173,10 × 1,7201 + 2.397) × 1,7201 + 1.034,87 = 5.670",
-    "× 2 = 11.340 €",
-    "Einzeln: 12.347 + 435 = 12.782 € → Splittingvorteil 1.442 €"
-   ]
-  },
-  {
-   "id": "splitting-vorteil",
-   "thema": "splitting",
-   "titel": "Splittingvorteil (Folie 216, VZ 2026)",
-   "text": "Ehefrau zvE 55.000 €, Ehemann zvE 15.000 €. Um wie viel Euro ist die Zusammenveranlagung günstiger als die Einzelveranlagung (VZ 2026, ohne SolZ)?",
-   "anlage": "Anlage Tarif VZ 2026: bis 12.348 € → 0 · bis 17.799 € → (914,51·y + 1.400)·y mit y = (zvE − 12.348) ÷ 10.000 · bis 69.878 € → (173,10·z + 2.397)·z + 1.034,87 mit z = (zvE − 17.799) ÷ 10.000 · bis 277.825 € → 0,42·x − 11.135,63 · darüber 0,45·x − 19.470,38. Ergebnis auf volle Euro abrunden.",
-   "antwort": 1442,
-   "toleranz": 2,
-   "einheit": "€",
-   "weg": [
-    "Einzel Ehefrau 55.000: z = 3,7201 → 12.347 €",
-    "Einzel Ehemann 15.000: y = 0,2652 → 435 €",
-    "Summe einzeln 12.782 €",
-    "Zusammen 11.340 € → Vorteil 1.442 €"
-   ]
-  },
-  {
-   "id": "kapg-pv",
-   "thema": "kapg-ausschuettung",
-   "titel": "Gesamtbelastung bei Ausschüttung (Folie 378)",
-   "text": "GmbH, Gewinn 100 TEUR, Hebesatz 400 %, KSt 15 % + SolZ. Der Gewinn nach Steuern wird voll an die Gesellschafterin ausgeschüttet, die die Anteile im Privatvermögen hält (Abgeltungsteuer + SolZ). Wie hoch ist die Gesamtsteuerbelastung in Prozent?",
-   "antwort": 48.33,
-   "toleranz": 0.02,
-   "einheit": "%",
-   "weg": [
-    "GmbH: 15 + 0,825 + 14 = 29,825 → 70,175 bleiben",
-    "Abgeltungsteuer 25 % × 70,175 = 17,544; SolZ 5,5 % = 0,965 → 18,509",
-    "Gesamt 29,825 + 18,509 = 48,334 → 48,33 %"
-   ]
-  },
-  {
-   "id": "kapg-bv",
-   "thema": "kapg-ausschuettung",
-   "titel": "Ausschüttung ins Betriebsvermögen (Folie 379)",
-   "text": "Eine GmbH erzielt 100 TEUR Gewinn (Hebesatz 400 %, KSt 15 % + SolZ) und schüttet den Rest voll aus. Die Anteile gehören einem Einzelunternehmer und liegen in seinem Betriebsvermögen → Teileinkünfteverfahren (40 % steuerfrei), persönlicher ESt-Satz 45 % + SolZ. Wie hoch ist die Gesamtsteuerbelastung (GmbH + Gesellschafter) in Prozent?",
-   "antwort": 49.81,
-   "toleranz": 0.02,
-   "einheit": "%",
-   "weg": [
-    "Ebene GmbH: GewSt 14 + KSt 15 + SolZ 0,825 = 29,825 → Ausschüttung 70,175",
-    "Teileinkünfteverfahren: nur 60 % steuerpflichtig → 70,175 · 60 % = 42,105",
-    "ESt 45 % · 42,105 = 18,947; SolZ 5,5 % · 18,947 = 1,042 → 19,989",
-    "Gesamt: 29,825 + 19,989 = 49,81 %"
-   ]
-  },
-  {
-   "id": "kw-f66",
-   "thema": "kapitalwert",
-   "titel": "Kapitalwert mit Steuern und AfA (Folie 66–69)",
-   "text": "Maschine 15.000 € in t₀, Nutzungsdauer 3 Jahre, Restbuchwert 0, AfA linear. Rückflüsse je 6.100 € in t₁ bis t₃. Kapitalmarktzins i = 10 %, Steuersatz s = 30 %. Berechne den Kapitalwert mit Steuern (Besteuerung bei Real- und Alternativinvestition, mit AfA).",
-   "antwort": 142.3,
+   "titel": "Kapitalwert vor Steuern (Folie 53–54)",
+   "text": "Zahlungsvektor Z = (−1.000; 1.200; 1.500; 1.300) für t₀ bis t₃, Diskontierungszins i = 10 %, Steuern vernachlässigen. Wie hoch ist der Kapitalwert?",
+   "antwort": 2307.29,
    "toleranz": 0.5,
    "einheit": "€",
    "weg": [
-    "AfA = 15.000 ÷ 3 = 5.000 € pro Jahr",
-    "Steuer = 0,3 · (6.100 − 5.000) = 330 € pro Jahr",
-    "Rückfluss nach Steuern = 6.100 − 330 = 5.770 €",
-    "iₛ = 0,1 · (1 − 0,3) = 7 %",
-    "KW = −15.000 + 5.770 · 1,07⁻¹ + 5.770 · 1,07⁻² + 5.770 · 1,07⁻³ = 142,30 € > 0 → durchführen",
-    "Zum Vergleich ohne Steuern: KW = 169,79 €"
+    "Idee: Der Kapitalwert holt alle Zahlungen auf den heutigen Zeitpunkt t₀, damit man sie vergleichen und addieren kann. Eine Zahlung in t wird dafür durch (1 + i)^t geteilt.",
+    "t₀: −1.000 bleibt −1.000 (ist schon heute).",
+    "t₁: 1.200 ÷ 1,1 = 1.090,91.",
+    "t₂: 1.500 ÷ 1,1² = 1.500 ÷ 1,21 = 1.239,67.",
+    "t₃: 1.300 ÷ 1,1³ = 1.300 ÷ 1,331 = 976,71.",
+    "Addieren: −1.000 + 1.090,91 + 1.239,67 + 976,71 = 2.307,29 €.",
+    "Handlungsempfehlung (gibt in der Klausur Punkte!): KW > 0 → die Investition ist vorteilhafter als die Anlage am Kapitalmarkt zu 10 % und sollte durchgeführt werden."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s50.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s51.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Was die Zahlungsreihe heute wert ist – und ob sich die Investition lohnt."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Die Kapitalwertformel: jede Zahlung durch (1 + i)^t teilen und alles addieren."
+    ],
+    [
+     "So fängst du an",
+     "Schreib die vier Zahlungen untereinander mit ihrem Zeitpunkt t und dahinter jeweils „÷ 1,1^t“."
+    ]
    ]
   },
   {
    "id": "kw-f66-ohne",
    "thema": "kapitalwert",
-   "titel": "Kapitalwert ohne Steuern (Folie 66–68)",
+   "titel": "Standardmodell ohne Steuern (Folie 67–68)",
    "text": "Maschine 15.000 € in t₀, Rückflüsse je 6.100 € in t₁ bis t₃, i = 10 %. Berechne den Kapitalwert ohne Steuern und ohne Abschreibung.",
    "antwort": 169.79,
    "toleranz": 0.5,
    "einheit": "€",
    "weg": [
-    "KW = −15.000 + 6.100 · 1,1⁻¹ + 6.100 · 1,1⁻² + 6.100 · 1,1⁻³",
-    "= −15.000 + 5.545,45 + 5.041,32 + 4.583,02 = 169,79 € > 0 → durchführen"
+    "Ohne Steuern spielt die Abschreibung keine Rolle – sie ist keine Zahlung, nur eine Buchung. Es zählen nur die echten Zahlungen.",
+    "t₁: 6.100 ÷ 1,1 = 5.545,45.",
+    "t₂: 6.100 ÷ 1,21 = 5.041,32.",
+    "t₃: 6.100 ÷ 1,331 = 4.583,02.",
+    "KW = −15.000 + 5.545,45 + 5.041,32 + 4.583,02 = 169,79 €.",
+    "Aussage: KW > 0 → die Maschine bringt mehr als die Anlage am Kapitalmarkt (Unterlassungsalternative) → X sollte investieren."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s64.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s65.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Den ersten Teil der Aufgabe: Kapitalwert in einer Welt ganz ohne Steuern, plus Empfehlung."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Nur die Zahlungen (−15.000 und dreimal +6.100) und den Zins 10 %. AfA brauchst du hier noch nicht."
+    ],
+    [
+     "So fängst du an",
+     "Jeden Rückfluss durch 1,1^t teilen, dann alles mit −15.000 addieren."
+    ]
+   ]
+  },
+  {
+   "id": "kw-f66",
+   "thema": "kapitalwert",
+   "titel": "Standardmodell mit Steuern und AfA (Folie 67, 69)",
+   "text": "Maschine 15.000 € in t₀, Nutzungsdauer 3 Jahre, Restbuchwert 0, AfA linear. Rückflüsse je 6.100 € in t₁ bis t₃. Kapitalmarktzins i = 10 %, Steuersatz s = 30 %. Berechne den Kapitalwert mit Steuern (Besteuerung bei Real- und Alternativinvestition, mit AfA).",
+   "antwort": 142.3,
+   "toleranz": 0.5,
+   "einheit": "€",
+   "weg": [
+    "Schritt 1 – AfA: Die Maschine wird linear über 3 Jahre auf 0 abgeschrieben: 15.000 ÷ 3 = 5.000 € pro Jahr. Die AfA ist keine Zahlung, senkt aber die Steuer.",
+    "Schritt 2 – Bemessungsgrundlage: Rückfluss − AfA = 6.100 − 5.000 = 1.100 € pro Jahr. Nur dieser Gewinn wird besteuert.",
+    "Schritt 3 – Steuer: 30 % · 1.100 = 330 € pro Jahr.",
+    "Schritt 4 – Rückfluss nach Steuern: 6.100 − 330 = 5.770 € (die AfA wird NICHT abgezogen, sie ist kein Geldabfluss).",
+    "Schritt 5 – Zins nach Steuern: Auch die Alternative am Kapitalmarkt wird besteuert, deshalb wird mit iₛ = i · (1 − s) = 0,10 · 0,7 = 7 % abgezinst.",
+    "Schritt 6 – Abzinsen: 5.770 ÷ 1,07 = 5.392,52 · 5.770 ÷ 1,07² = 5.039,74 · 5.770 ÷ 1,07³ = 4.710,04.",
+    "KW = −15.000 + 5.392,52 + 5.039,74 + 4.710,04 = 142,30 € > 0 → auch mit Steuern vorteilhaft, X sollte investieren.",
+    "Tableau wie auf der Folie: Zeilen Rückflüsse, AfA, BMG, Steuer 30 %, Rückflüsse nach Steuern – genau so will Ertel es sehen."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s64.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s66.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Den zweiten Teil: Kapitalwert, wenn Steuern auf beiden Seiten anfallen und die Maschine abgeschrieben wird – plus Empfehlung."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Das Standardmodell: Steuer auf (Rückfluss − AfA) und Abzinsen mit dem Zins nach Steuern iₛ = i · (1 − s)."
+    ],
+    [
+     "So fängst du an",
+     "Baue das Tableau: erst AfA pro Jahr, dann BMG, dann Steuer, dann Rückfluss nach Steuern. Erst ganz am Ende abzinsen."
+    ]
+   ],
+   "achtung": "Zweimal Steuer berücksichtigen: in den Rückflüssen UND im Zins (7 % statt 10 %). Wer mit 10 % abzinst, macht den ChatGPT-Fehler von Folie 70."
+  },
+  {
+   "id": "kw-f70",
+   "thema": "kapitalwert",
+   "titel": "Übungsaufgabe 1 – Kapitalwert nach Steuern (Folie 70–71)",
+   "text": "Maschine 100.000 €, Nutzung 4 Jahre, linear auf 0 abgeschrieben. Jährlicher Einzahlungsüberschuss 30.000 €. Zins vor Steuern 5 %, Steuersatz 30 %. Wie hoch ist der Kapitalwert nach Steuern?",
+   "antwort": 4682.76,
+   "toleranz": 2,
+   "einheit": "€",
+   "weg": [
+    "AfA: 100.000 ÷ 4 = 25.000 € pro Jahr.",
+    "BMG: 30.000 − 25.000 = 5.000 € pro Jahr.",
+    "Steuer: 30 % · 5.000 = 1.500 € pro Jahr.",
+    "Rückfluss nach Steuern: 30.000 − 1.500 = 28.500 € pro Jahr.",
+    "Zins nach Steuern: iₛ = 0,05 · (1 − 0,3) = 0,035 = 3,5 %.",
+    "Abzinsen: 28.500 ÷ 1,035 = 27.536,23 · ÷ 1,035² = 26.605,06 · ÷ 1,035³ = 25.705,37 · ÷ 1,035⁴ = 24.836,10.",
+    "KW = −100.000 + 27.536,23 + 26.605,06 + 25.705,37 + 24.836,10 = 4.682,76 € > 0 → U sollte die Maschine kaufen.",
+    "Zur ChatGPT-Frage: Die Lösung ist falsch, weil ChatGPT mit i = 5 % statt iₛ = 3,5 % abgezinst hat – also so getan, als wären die Zinsen am Kapitalmarkt steuerfrei."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s67.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s68.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Den Kapitalwert nach Steuern selbst rechnen, eine Empfehlung geben und erklären, was ChatGPT falsch gemacht hat."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Dasselbe Standardmodell wie auf Folie 67–69, nur mit 4 Jahren."
+    ],
+    [
+     "So fängst du an",
+     "AfA ausrechnen, Tableau bauen, dann mit 3,5 % abzinsen."
+    ]
+   ]
+  },
+  {
+   "id": "kw-f72-vor",
+   "thema": "kapitalwert",
+   "titel": "Übungsaufgabe 2 – zwei Investitionen vor Steuern (Folie 72–73)",
+   "text": "I-1: Z = (−5.000; 3.000; 1.000; 2.000), I-2: Z = (−5.000; 4.000; 2.000; 0). Sie schließen sich gegenseitig aus. i = 7 %. Berechne beide Kapitalwerte vor Steuern. Gib den Kapitalwert der besseren Investition ein.",
+   "antwort": 485.2,
+   "toleranz": 0.5,
+   "einheit": "€",
+   "weg": [
+    "I-1: 3.000 ÷ 1,07 = 2.803,74 · 1.000 ÷ 1,07² = 873,44 · 2.000 ÷ 1,07³ = 1.632,60.",
+    "KW I-1 = −5.000 + 2.803,74 + 873,44 + 1.632,60 = 309,77 € (mit ungerundeten Zwischenwerten; gerundet addiert kommt 309,78 heraus – beides ist richtig).",
+    "I-2: 4.000 ÷ 1,07 = 3.738,32 · 2.000 ÷ 1,07² = 1.746,88 · t₃ = 0.",
+    "KW I-2 = −5.000 + 3.738,32 + 1.746,88 = 485,20 €.",
+    "Entscheidung: Beide KW > 0, also beide vorteilhaft. Da sie sich ausschließen, nimmt man die mit dem höheren KW → I-2 (485,20 > 309,77). I-2 bringt das Geld früher zurück."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s69.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s70.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Welche von zwei Investitionen besser ist – oder ob keine sich lohnt. Erst ohne Steuern."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Zweimal die Kapitalwertformel mit 7 %."
+    ],
+    [
+     "So fängst du an",
+     "Beide Zahlungsreihen getrennt abzinsen, dann vergleichen. „Schließen sich aus“ heißt: nur eine darf gewählt werden."
+    ]
+   ]
+  },
+  {
+   "id": "kw-f72-nach",
+   "thema": "kapitalwert",
+   "titel": "Übungsaufgabe 2 – zwei Investitionen nach Steuern (Folie 72, 74–75)",
+   "text": "Wie vorher (I-1: −5.000; 3.000; 1.000; 2.000 und I-2: −5.000; 4.000; 2.000; 0), jetzt mit s = 30 %, i = 7 % vor Steuern, lineare AfA über 3 Jahre, Standardmodell. Gib den Kapitalwert nach Steuern der besseren Investition ein.",
+   "antwort": 305.65,
+   "toleranz": 0.5,
+   "einheit": "€",
+   "weg": [
+    "AfA (für beide gleich): 5.000 ÷ 3 = 1.666,67 € pro Jahr – auch im Jahr 3 bei I-2, obwohl dort kein Rückfluss kommt.",
+    "iₛ = 0,07 · (1 − 0,3) = 4,9 %.",
+    "I-1 BMG: 3.000 − 1.666,67 = 1.333,33 · 1.000 − 1.666,67 = −666,67 · 2.000 − 1.666,67 = 333,33.",
+    "I-1 Steuer 30 %: −400 · +200 (negative BMG → Steuerersparnis, Verlustausgleich im Standardmodell) · −100. Rückflüsse nach Steuern: 2.600 · 1.200 · 1.900.",
+    "KW I-1 = −5.000 + 2.600 ÷ 1,049 + 1.200 ÷ 1,049² + 1.900 ÷ 1,049³ = −5.000 + 2.478,55 + 1.090,52 + 1.645,98 = 215,05 €.",
+    "I-2 BMG: 2.333,33 · 333,33 · −1.666,67 → Steuer −700 · −100 · +500 → Rückflüsse nach Steuern 3.300 · 1.900 · 500.",
+    "KW I-2 = −5.000 + 3.300 ÷ 1,049 + 1.900 ÷ 1,049² + 500 ÷ 1,049³ = −5.000 + 3.145,85 + 1.726,64 + 433,16 = 305,65 €.",
+    "Entscheidung: Beide auch nach Steuern > 0; I-2 bleibt besser (305,65 > 215,05)."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s69.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s71.jpg",
+    "content/aufg/steuer/s72.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Dieselbe Entscheidung wie vorher, jetzt in der Welt mit Steuern."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Standardmodell: AfA, BMG, Steuer, Rückfluss nach Steuern, Abzinsen mit iₛ = 4,9 %."
+    ],
+    [
+     "So fängst du an",
+     "Für jede Investition ein eigenes Tableau. Achte auf Jahre mit negativer BMG – dort gibt es eine Steuererstattung (+)."
+    ]
+   ],
+   "achtung": "Negative BMG nicht auf 0 setzen: Im Standardmodell gibt es einen sofortigen Verlustausgleich, die Steuer wird dann positiv (Erstattung)."
+  },
+  {
+   "id": "neutral-f61",
+   "thema": "neutralitaet",
+   "titel": "Implizite Steuer bei der steuerfreien Anleihe (Folie 61–63)",
+   "text": "Anleihe 1 (steuerpflichtig): 1.000 → 1.100 vor Steuern, 1.070 nach Steuern. Anleihe 2 (steuerfrei): 1.000 → 1.100. Wegen der Steuerfreiheit steigt der Kurs von Anleihe 2, bis beide nach Steuern gleich viel bringen. Wie hoch ist die implizite Steuer sᵢ auf Anleihe 2 in Prozent?",
+   "antwort": 30,
+   "toleranz": 0.1,
+   "einheit": "%",
+   "weg": [
+    "Renditen vorher: Anleihe 1 vor Steuern r₁ = 10 %, nach Steuern r₁ₛ = 70 ÷ 1.000 = 7 % → explizite Steuer 30 %. Anleihe 2 steuerfrei: 10 % vor und nach Steuern.",
+    "Reaktion des Marktes: Alle wollen die steuerfreie Anleihe 2 (10 % statt 7 %). Die Nachfrage steigt, damit der Kurs – bis Anleihe 2 auch nur noch 7 % bringt.",
+    "Neuer Kurs: 1.100 ÷ 1,07 = 1.028,04. Wer jetzt kauft, bekommt 1.100 für 1.028,04 → 7 % Rendite.",
+    "Implizite Steuer: sᵢ = (r₁ − r₂) ÷ r₁ = (10 % − 7 %) ÷ 10 % = 30 %.",
+    "Bedeutung: Der Käufer zahlt keinen Cent an den Fiskus (explizite Steuer 0 %), verliert aber trotzdem 30 % Rendite durch den höheren Kaufpreis – das ist die implizite Steuer. Den Vorteil hat der Emittent."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s58.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s59.jpg",
+    "content/aufg/steuer/s60.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Was mit der Rendite einer steuerfreien Anleihe passiert, wenn alle sie haben wollen – und wie viel „versteckte“ Steuer dadurch entsteht."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Rendite = Ertrag ÷ Einsatz, und die Formel sᵢ = (r₁ − r₂) ÷ r₁."
+    ],
+    [
+     "So fängst du an",
+     "Erst beide Renditen vor/nach Steuern aufschreiben. Dann überlegen: Bis zu welcher Rendite steigt der Kurs von Anleihe 2?"
+    ]
+   ]
+  },
+  {
+   "id": "neutral-f61-kurs",
+   "thema": "neutralitaet",
+   "titel": "Neuer Kurs der steuerfreien Anleihe (Folie 63)",
+   "text": "Wie vorher: Anleihe 2 zahlt steuerfrei 1.100 in t₁. Der Kurs steigt, bis sie nur noch dieselbe Rendite nach Steuern bietet wie Anleihe 1 (7 %). Auf welchen Kurs steigt Anleihe 2 in t₀?",
+   "antwort": 1028.04,
+   "toleranz": 0.05,
+   "einheit": "€",
+   "weg": [
+    "Ziel-Rendite: 7 % (so viel bringt Anleihe 1 nach Steuern).",
+    "Kurs = Rückzahlung ÷ (1 + Rendite) = 1.100 ÷ 1,07 = 1.028,04.",
+    "Probe: (1.100 − 1.028,04) ÷ 1.028,04 = 7 %.",
+    "Merke: Steuerfreiheit wird über einen höheren Preis „eingepreist“ – das ist der Mechanismus der impliziten Steuer."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s58.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s60.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Wie teuer die steuerfreie Anleihe wird, wenn der Markt den Steuervorteil wegkauft."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Abzinsen: heutiger Preis = Zahlung in t₁ ÷ (1 + Rendite)."
+    ],
+    [
+     "So fängst du an",
+     "Überleg dir zuerst die Rendite, auf die Anleihe 2 sinken muss."
+    ]
+   ]
+  },
+  {
+   "id": "neutral-f63",
+   "thema": "neutralitaet",
+   "titel": "Anleihe vs. Wertpapier (Folie 64–65, Selbststudium)",
+   "text": "S kann 1.000 entweder in eine Anleihe mit 10 % Zins (Zinsen mit 25 % besteuert) oder in ein Wertpapier mit 100 garantierter, steuerfreier Dividende anlegen. Wie hoch ist das Endvermögen der Anleihe nach Steuern nach einem Jahr?",
+   "antwort": 1075,
+   "toleranz": 0.5,
+   "einheit": "",
+   "weg": [
+    "Anleihe: Zinsen 10 % · 1.000 = 100. Sie sind steuerpflichtig: 25 % · 100 = 25 Steuer.",
+    "Endvermögen Anleihe nach Steuern: 1.000 + 100 − 25 = 1.075 (Formel auf der Folie: 1.000 + 1.000 · 0,1 · (1 − 0,25)).",
+    "Wertpapier: 100 Dividende, steuerfrei → Endvermögen 1.000 + 100 = 1.100 (vor und nach Steuern gleich).",
+    "Vor Steuern: beide 1.100 → S wäre indifferent.",
+    "Nach Steuern: 1.100 > 1.075 → Wertpapier wählen, es bringt 25 mehr.",
+    "Fazit: Die Besteuerung ist entscheidungsrelevant, das System ist nicht investitionsneutral. Ursache ist ein Bemessungsgrundlageneffekt – die Dividende bleibt außen vor."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s61.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s62.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Wie viel S nach einem Jahr hat – vor und nach Steuern – und welche Anlage sie wählen soll."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Endvermögen = Anfangsbetrag + Ertrag − Steuer auf den Ertrag."
+    ],
+    [
+     "So fängst du an",
+     "Rechne die Anleihe zuerst ohne, dann mit 25 % Steuer auf die Zinsen; das Wertpapier ist steuerfrei."
+    ]
+   ]
+  },
+  {
+   "id": "tarif-15000",
+   "thema": "tarif",
+   "titel": "ESt-Tarif 2026: zvE 15.000 € (Folie 207–208)",
+   "text": "Wie hoch ist die Einkommensteuer (VZ 2026, Einzelveranlagung, ohne SolZ und KiSt) bei einem zvE von 15.000 €?",
+   "antwort": 435,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Zone bestimmen: Das zvE von 15.000 € liegt im Bereich 12.349 bis 17.799 € → Formel Nr. 2 aus § 32a Abs. 1 S. 2 EStG.",
+    "Hilfsgröße ausrechnen: y = (zvE − 12.348) ÷ 10.000 = (15.000 − 12.348) ÷ 10.000 = 0,2652. y ist „ein Zehntausendstel des Teils über dem Grundfreibetrag“.",
+    "Einsetzen: (914,51 · 0,2652 + 1.400) · 0,2652 = 435,60. Tipp Taschenrechner: erst die Klammer, dann mal y.",
+    "Abrunden auf volle Euro (§ 32a Abs. 1 S. 1 EStG: „… jeweils in Euro …“, Nachkommastellen fallen weg) → 435 €.",
+    "Durchschnittsbelastung (falls gefragt): 435 ÷ 15.000 = 2,9 %. Der Grenzsteuersatz – also auf den nächsten Euro – ist höher; das ist der Unterschied zwischen Grenz- und Durchschnittssteuersatz."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s204.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s205.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Die Einkommensteuer nach der Formel in § 32a EStG – genau so kommt es in der Klausur (Tarif als Anlage)."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Den Tarif VZ 2026 (Anlage unten bzw. Gesetz) und den Taschenrechner."
+    ],
+    [
+     "So fängst du an",
+     "Zuerst schauen, in welcher Zone das zvE liegt – davon hängt die Formel ab. Dann Hilfsgröße y/z ausrechnen und einsetzen."
+    ]
+   ],
+   "anlage": "Anlage Tarif VZ 2026 (§ 32a Abs. 1 EStG): bis 12.348 € → 0 · bis 17.799 € → (914,51·y + 1.400)·y mit y = (zvE − 12.348) ÷ 10.000 · bis 69.878 € → (173,10·z + 2.397)·z + 1.034,87 mit z = (zvE − 17.799) ÷ 10.000 · bis 277.825 € → 0,42·x − 11.135,63 · darüber 0,45·x − 19.470,38 (x = zvE). Ergebnis auf volle Euro abrunden."
+  },
+  {
+   "id": "tarif-65000",
+   "thema": "tarif",
+   "titel": "ESt-Tarif 2026: zvE 65.000 € (Folie 207–208)",
+   "text": "Wie hoch ist die Einkommensteuer (VZ 2026, Einzelveranlagung, ohne SolZ und KiSt) bei einem zvE von 65.000 €?",
+   "antwort": 16205,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Zone bestimmen: Das zvE von 65.000 € liegt im Bereich 17.800 bis 69.878 € → Formel Nr. 3 aus § 32a Abs. 1 S. 2 EStG.",
+    "Hilfsgröße ausrechnen: z = (zvE − 17.799) ÷ 10.000 = (65.000 − 17.799) ÷ 10.000 = 4,7201.",
+    "Einsetzen: (173,10 · 4,7201 + 2.397) · 4,7201 + 1.034,87 = 16.205,50. Reihenfolge: Klammer, dann mal z, zum Schluss + 1.034,87.",
+    "Abrunden auf volle Euro (§ 32a Abs. 1 S. 1 EStG: „… jeweils in Euro …“, Nachkommastellen fallen weg) → 16.205 €.",
+    "Durchschnittsbelastung (falls gefragt): 16.205 ÷ 65.000 = 24,93 %. Der Grenzsteuersatz – also auf den nächsten Euro – ist höher; das ist der Unterschied zwischen Grenz- und Durchschnittssteuersatz."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s204.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s205.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Die Einkommensteuer nach der Formel in § 32a EStG – genau so kommt es in der Klausur (Tarif als Anlage)."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Den Tarif VZ 2026 (Anlage unten bzw. Gesetz) und den Taschenrechner."
+    ],
+    [
+     "So fängst du an",
+     "Zuerst schauen, in welcher Zone das zvE liegt – davon hängt die Formel ab. Dann Hilfsgröße y/z ausrechnen und einsetzen."
+    ]
+   ],
+   "anlage": "Anlage Tarif VZ 2026 (§ 32a Abs. 1 EStG): bis 12.348 € → 0 · bis 17.799 € → (914,51·y + 1.400)·y mit y = (zvE − 12.348) ÷ 10.000 · bis 69.878 € → (173,10·z + 2.397)·z + 1.034,87 mit z = (zvE − 17.799) ÷ 10.000 · bis 277.825 € → 0,42·x − 11.135,63 · darüber 0,45·x − 19.470,38 (x = zvE). Ergebnis auf volle Euro abrunden."
+  },
+  {
+   "id": "tarif-100000",
+   "thema": "tarif",
+   "titel": "ESt-Tarif 2026: zvE 100.000 € (Folie 207–208)",
+   "text": "Wie hoch ist die Einkommensteuer (VZ 2026, Einzelveranlagung, ohne SolZ und KiSt) bei einem zvE von 100.000 €?",
+   "antwort": 30864,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Zone bestimmen: Das zvE von 100.000 € liegt im Bereich 69.879 bis 277.825 € → Formel Nr. 4 aus § 32a Abs. 1 S. 2 EStG.",
+    "Hier gibt es keine Hilfsgröße: x ist einfach das zvE. 0,42 · 100.000 − 11.135,63 = 30.864,37. Die 42 % sind der Grenzsteuersatz, die 11.135,63 € ziehen den Vorteil der niedrigeren Zonen ab.",
+    "Abrunden auf volle Euro (§ 32a Abs. 1 S. 1 EStG: „… jeweils in Euro …“, Nachkommastellen fallen weg) → 30.864 €.",
+    "Durchschnittsbelastung (falls gefragt): 30.864 ÷ 100.000 = 30,86 %. Der Grenzsteuersatz – also auf den nächsten Euro – ist höher; das ist der Unterschied zwischen Grenz- und Durchschnittssteuersatz."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s204.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s205.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Die Einkommensteuer nach der Formel in § 32a EStG – genau so kommt es in der Klausur (Tarif als Anlage)."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Den Tarif VZ 2026 (Anlage unten bzw. Gesetz) und den Taschenrechner."
+    ],
+    [
+     "So fängst du an",
+     "Zuerst schauen, in welcher Zone das zvE liegt – davon hängt die Formel ab. Dann Hilfsgröße y/z ausrechnen und einsetzen."
+    ]
+   ],
+   "anlage": "Anlage Tarif VZ 2026 (§ 32a Abs. 1 EStG): bis 12.348 € → 0 · bis 17.799 € → (914,51·y + 1.400)·y mit y = (zvE − 12.348) ÷ 10.000 · bis 69.878 € → (173,10·z + 2.397)·z + 1.034,87 mit z = (zvE − 17.799) ÷ 10.000 · bis 277.825 € → 0,42·x − 11.135,63 · darüber 0,45·x − 19.470,38 (x = zvE). Ergebnis auf volle Euro abrunden."
+  },
+  {
+   "id": "tarif-270000",
+   "thema": "tarif",
+   "titel": "ESt-Tarif 2026: zvE 270.000 € (Folie 207–208)",
+   "text": "Wie hoch ist die Einkommensteuer (VZ 2026, Einzelveranlagung, ohne SolZ und KiSt) bei einem zvE von 270.000 €?",
+   "antwort": 102264,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Zone bestimmen: Das zvE von 270.000 € liegt im Bereich 69.879 bis 277.825 € → Formel Nr. 4 aus § 32a Abs. 1 S. 2 EStG.",
+    "Hier gibt es keine Hilfsgröße: x ist einfach das zvE. 0,42 · 270.000 − 11.135,63 = 102.264,37. Die 42 % sind der Grenzsteuersatz, die 11.135,63 € ziehen den Vorteil der niedrigeren Zonen ab.",
+    "Abrunden auf volle Euro (§ 32a Abs. 1 S. 1 EStG: „… jeweils in Euro …“, Nachkommastellen fallen weg) → 102.264 €.",
+    "Durchschnittsbelastung (falls gefragt): 102.264 ÷ 270.000 = 37,88 %. Der Grenzsteuersatz – also auf den nächsten Euro – ist höher; das ist der Unterschied zwischen Grenz- und Durchschnittssteuersatz."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s204.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s205.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Die Einkommensteuer nach der Formel in § 32a EStG – genau so kommt es in der Klausur (Tarif als Anlage)."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Den Tarif VZ 2026 (Anlage unten bzw. Gesetz) und den Taschenrechner."
+    ],
+    [
+     "So fängst du an",
+     "Zuerst schauen, in welcher Zone das zvE liegt – davon hängt die Formel ab. Dann Hilfsgröße y/z ausrechnen und einsetzen."
+    ]
+   ],
+   "anlage": "Anlage Tarif VZ 2026 (§ 32a Abs. 1 EStG): bis 12.348 € → 0 · bis 17.799 € → (914,51·y + 1.400)·y mit y = (zvE − 12.348) ÷ 10.000 · bis 69.878 € → (173,10·z + 2.397)·z + 1.034,87 mit z = (zvE − 17.799) ÷ 10.000 · bis 277.825 € → 0,42·x − 11.135,63 · darüber 0,45·x − 19.470,38 (x = zvE). Ergebnis auf volle Euro abrunden."
+  },
+  {
+   "id": "tarif-400000",
+   "thema": "tarif",
+   "titel": "ESt-Tarif 2026: zvE 400.000 € (Folie 207–208)",
+   "text": "Wie hoch ist die Einkommensteuer (VZ 2026, Einzelveranlagung, ohne SolZ und KiSt) bei einem zvE von 400.000 €?",
+   "antwort": 160529,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Zone bestimmen: Das zvE von 400.000 € liegt im Bereich ab 277.826 € → Formel Nr. 5 aus § 32a Abs. 1 S. 2 EStG.",
+    "Reichensteuer-Zone, x = zvE: 0,45 · 400.000 − 19.470,38 = 160.529,62.",
+    "Abrunden auf volle Euro (§ 32a Abs. 1 S. 1 EStG: „… jeweils in Euro …“, Nachkommastellen fallen weg) → 160.529 €.",
+    "Durchschnittsbelastung (falls gefragt): 160.529 ÷ 400.000 = 40,13 %. Der Grenzsteuersatz – also auf den nächsten Euro – ist höher; das ist der Unterschied zwischen Grenz- und Durchschnittssteuersatz."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s204.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s205.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Die Einkommensteuer nach der Formel in § 32a EStG – genau so kommt es in der Klausur (Tarif als Anlage)."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Den Tarif VZ 2026 (Anlage unten bzw. Gesetz) und den Taschenrechner."
+    ],
+    [
+     "So fängst du an",
+     "Zuerst schauen, in welcher Zone das zvE liegt – davon hängt die Formel ab. Dann Hilfsgröße y/z ausrechnen und einsetzen."
+    ]
+   ],
+   "anlage": "Anlage Tarif VZ 2026 (§ 32a Abs. 1 EStG): bis 12.348 € → 0 · bis 17.799 € → (914,51·y + 1.400)·y mit y = (zvE − 12.348) ÷ 10.000 · bis 69.878 € → (173,10·z + 2.397)·z + 1.034,87 mit z = (zvE − 17.799) ÷ 10.000 · bis 277.825 € → 0,42·x − 11.135,63 · darüber 0,45·x − 19.470,38 (x = zvE). Ergebnis auf volle Euro abrunden."
+  },
+  {
+   "id": "grenz-f211-vv",
+   "thema": "tarif",
+   "titel": "Einnahmen V+V 20.000 € – Steuer und Belastung (Folie 211–212)",
+   "text": "Einnahmen aus Vermietung und Verpachtung 20.000 € (keine Werbungskosten angegeben), Einzelveranlagung, Tarif VZ 2025. Wie hoch ist die Einkommensteuer?",
+   "antwort": 1639,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Einkünfte: Bei V+V gibt es keinen Werbungskosten-Pauschbetrag → Einkünfte = 20.000 €. Annahme der Folie: das ist zugleich das zvE.",
+    "Zone: 20.000 liegt zwischen 17.444 und 68.480 → Zone 3 (Tarif 2025).",
+    "z = (20.000 − 17.443) ÷ 10.000 = 0,2557.",
+    "(176,64 · 0,2557 + 2.397) · 0,2557 + 1.015,13 = 1.639,6 → abgerundet 1.639 €.",
+    "SolZ: 0, weil die ESt unter der Freigrenze liegt (VZ 2025: 19.950 €).",
+    "Durchschnittsbelastung: 1.639 ÷ 20.000 = 8,20 %."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s208.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s209.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Wie viel Steuer auf 20.000 € Mieteinnahmen anfällt und wie viel Prozent das im Schnitt sind."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Tarif 2025 (Formel in der Anlage) und die Frage, ob es bei V+V einen Pauschbetrag gibt."
+    ],
+    [
+     "So fängst du an",
+     "Erst Einkünfte bestimmen (Pauschbetrag ja/nein?), dann Zone und Formel."
+    ]
+   ],
+   "anlage": "Tarif VZ 2025 (so auf der Folie): bis 12.096 € → 0 · bis 17.443 € → (932,30·y + 1.400)·y mit y = (zvE − 12.096) ÷ 10.000 · bis 68.480 € → (176,64·z + 2.397)·z + 1.015,13 mit z = (zvE − 17.443) ÷ 10.000 · bis 277.825 € → 0,42·x − 10.911,92 · darüber 0,45·x − 19.246,67. Ergebnis auf volle Euro abrunden."
+  },
+  {
+   "id": "grenz-f211-kap",
+   "thema": "kapitaleinkuenfte",
+   "titel": "Kapitalerträge 40.000 € – Abgeltungsteuer (Folie 211–212)",
+   "text": "Einnahmen aus Kapitalvermögen 40.000 €, Einzelveranlagung, keine Kirchensteuer. Wie hoch sind Kapitalertragsteuer plus SolZ zusammen?",
+   "antwort": 10286.25,
+   "toleranz": 0.5,
+   "einheit": "€",
+   "weg": [
+    "Sparer-Pauschbetrag: § 20 Abs. 9 EStG → 1.000 € abziehen → BMG 39.000 €. Echte Werbungskosten wären verboten (§ 20 Abs. 9 S. 1 Hs. 2).",
+    "Abgeltungsteuer 25 % (§ 32d Abs. 1 EStG) – NICHT der Tarif nach § 32a: 25 % · 39.000 = 9.750 €.",
+    "SolZ 5,5 % auf die Abgeltungsteuer: 5,5 % · 9.750 = 536,25 €. Bei Kapitalerträgen gibt es keine SolZ-Freigrenze.",
+    "Zusammen: 9.750 + 536,25 = 10.286,25 €.",
+    "Belastung bezogen auf die BMG: 25 % · 1,055 = 26,375 % (so auf der Folie)."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s208.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s209.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Wie Kapitalerträge besteuert werden – nicht mit dem normalen Tarif."
+    ],
+    [
+     "Was du dafür brauchst",
+     "§ 20 Abs. 9 EStG (Sparer-Pauschbetrag) und § 32d Abs. 1 EStG (25 %), plus 5,5 % SolZ."
+    ],
+    [
+     "So fängst du an",
+     "Pauschbetrag abziehen, 25 % rechnen, dann SolZ darauf."
+    ]
+   ]
+  },
+  {
+   "id": "grenz-f211-nsa",
+   "thema": "nichtselbstaendig",
+   "titel": "Arbeitslohn 30.000 € – Steuer (Folie 211–212)",
+   "text": "Einnahmen aus nichtselbständiger Arbeit 30.000 €, keine Werbungskosten angegeben, Einzelveranlagung, Tarif VZ 2025. Wie hoch ist die Einkommensteuer?",
+   "antwort": 3956,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Arbeitnehmer-Pauschbetrag: § 9a S. 1 Nr. 1 a) EStG → 1.230 € werden immer abgezogen, wenn keine höheren Werbungskosten nachgewiesen sind.",
+    "Einkünfte = zvE (Annahme): 30.000 − 1.230 = 28.770 €.",
+    "Zone 3 (Tarif 2025): z = (28.770 − 17.443) ÷ 10.000 = 1,1327.",
+    "(176,64 · 1,1327 + 2.397) · 1,1327 + 1.015,13 = 3.956,8 → abgerundet 3.956 €.",
+    "SolZ: 0 (unter der Freigrenze). Durchschnittsbelastung: 3.956 ÷ 28.770 = 13,75 %."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s208.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s209.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Die Steuer auf ein Gehalt von 30.000 € – mit dem Pauschbetrag, den jeder Arbeitnehmer automatisch bekommt."
+    ],
+    [
+     "Was du dafür brauchst",
+     "§ 9a EStG (1.230 €) und den Tarif 2025."
+    ],
+    [
+     "So fängst du an",
+     "Erst den Pauschbetrag abziehen, dann Zone bestimmen und einsetzen."
+    ]
+   ],
+   "anlage": "Tarif VZ 2025 (so auf der Folie): bis 12.096 € → 0 · bis 17.443 € → (932,30·y + 1.400)·y mit y = (zvE − 12.096) ÷ 10.000 · bis 68.480 € → (176,64·z + 2.397)·z + 1.015,13 mit z = (zvE − 17.443) ÷ 10.000 · bis 277.825 € → 0,42·x − 10.911,92 · darüber 0,45·x − 19.246,67. Ergebnis auf volle Euro abrunden."
+  },
+  {
+   "id": "splitting-f216",
+   "thema": "splitting",
+   "titel": "Splitting 55.000 € + 15.000 € (Folie 216, 218)",
+   "text": "Ehefrau zvE 55.000 €, Ehemann zvE 15.000 €. Wie hoch ist die Einkommensteuer bei Zusammenveranlagung (VZ 2026, ohne SolZ)?",
+   "antwort": 11340,
+   "toleranz": 2,
+   "einheit": "€",
+   "weg": [
+    "Splittingverfahren (§ 32a Abs. 5 EStG): Beide zvE addieren: 55.000 + 15.000 = 70.000 €.",
+    "Halbieren: 70.000 ÷ 2 = 35.000 € – auf diesen Betrag wird der normale Tarif angewendet.",
+    "Zone 3: z = (35.000 − 17.799) ÷ 10.000 = 1,7201.",
+    "(173,10 · 1,7201 + 2.397) · 1,7201 + 1.034,87 = 5.670,… → abgerundet 5.670 €.",
+    "Verdoppeln: 5.670 · 2 = 11.340 € – das zahlen beide zusammen.",
+    "Erst abrunden, dann verdoppeln (so rechnet Ertel)."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s213.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s215.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Die gemeinsame Steuer eines Ehepaars mit dem Splittingverfahren – ohne Tabelle, nur mit § 32a."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Den Ablauf: addieren, halbieren, Tarif anwenden, verdoppeln."
+    ],
+    [
+     "So fängst du an",
+     "Rechne zuerst das halbe gemeinsame zvE aus und such dafür die Zone."
+    ]
+   ],
+   "anlage": "Anlage Tarif VZ 2026 (§ 32a Abs. 1 EStG): bis 12.348 € → 0 · bis 17.799 € → (914,51·y + 1.400)·y mit y = (zvE − 12.348) ÷ 10.000 · bis 69.878 € → (173,10·z + 2.397)·z + 1.034,87 mit z = (zvE − 17.799) ÷ 10.000 · bis 277.825 € → 0,42·x − 11.135,63 · darüber 0,45·x − 19.470,38 (x = zvE). Ergebnis auf volle Euro abrunden."
+  },
+  {
+   "id": "splitting-vorteil",
+   "thema": "splitting",
+   "titel": "Splittingvorteil (Folie 216, 218)",
+   "text": "Ehefrau zvE 55.000 €, Ehemann zvE 15.000 €. Um wie viel Euro ist die Zusammenveranlagung günstiger als die Einzelveranlagung (VZ 2026, ohne SolZ)?",
+   "antwort": 1442,
+   "toleranz": 2,
+   "einheit": "€",
+   "weg": [
+    "Einzeln Ehefrau: zvE 55.000 → Zone 3, z = (55.000 − 17.799) ÷ 10.000 = 3,7201 → (173,10 · 3,7201 + 2.397) · 3,7201 + 1.034,87 = 12.347 €.",
+    "Einzeln Ehemann: zvE 15.000 → Zone 2, y = 0,2652 → (914,51 · 0,2652 + 1.400) · 0,2652 = 435 €.",
+    "Summe Einzelveranlagung: 12.347 + 435 = 12.782 €.",
+    "Zusammenveranlagung (Splitting, vorige Aufgabe): 11.340 €.",
+    "Vorteil: 12.782 − 11.340 = 1.442 €.",
+    "Warum? Durch das Halbieren rutscht das hohe Einkommen der Ehefrau in einen niedrigeren Grenzsteuersatz – der progressive Tarif wirkt schwächer. Bei gleich hohen Einkommen gibt es keinen Vorteil (Beispiel 2)."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s213.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s215.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Wie viel das Ehepaar durch das Splitting spart."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Zwei Einzelberechnungen nach Tarif und das Splitting-Ergebnis."
+    ],
+    [
+     "So fängst du an",
+     "Rechne für jeden Ehegatten seine eigene Steuer, addiere, zieh die Splitting-Steuer ab."
+    ]
+   ],
+   "anlage": "Anlage Tarif VZ 2026 (§ 32a Abs. 1 EStG): bis 12.348 € → 0 · bis 17.799 € → (914,51·y + 1.400)·y mit y = (zvE − 12.348) ÷ 10.000 · bis 69.878 € → (173,10·z + 2.397)·z + 1.034,87 mit z = (zvE − 17.799) ÷ 10.000 · bis 277.825 € → 0,42·x − 11.135,63 · darüber 0,45·x − 19.470,38 (x = zvE). Ergebnis auf volle Euro abrunden."
+  },
+  {
+   "id": "splitting-f219",
+   "thema": "splitting",
+   "titel": "Splitting bei gleich hohen Einkommen (Folie 219, 221)",
+   "text": "Ehefrau und Ehemann haben jeweils ein zvE von 250.000 €. Wie hoch ist die Einkommensteuer bei Zusammenveranlagung (VZ 2026, ohne SolZ)?",
+   "antwort": 187728,
+   "toleranz": 2,
+   "einheit": "€",
+   "weg": [
+    "Addieren: 250.000 + 250.000 = 500.000 €; halbieren: 250.000 €.",
+    "Zone 4 (69.879 bis 277.825 €), keine Hilfsgröße: 0,42 · 250.000 − 11.135,63 = 93.864,37 → 93.864 €.",
+    "Verdoppeln: 93.864 · 2 = 187.728 €.",
+    "Einzeln: jeder 93.864 € → zusammen ebenfalls 187.728 €.",
+    "Ergebnis: kein Splittingvorteil, weil beide gleich viel verdienen. Der Vorteil entsteht nur bei unterschiedlich hohen Einkommen."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s216.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s218.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Ob Splitting auch dann etwas bringt, wenn beide gleich viel verdienen."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Splitting-Ablauf und Formel Zone 4."
+    ],
+    [
+     "So fängst du an",
+     "Halbes gemeinsames zvE ausrechnen – fällt dir etwas auf, wenn du es mit dem Einzel-zvE vergleichst?"
+    ]
+   ],
+   "anlage": "Anlage Tarif VZ 2026 (§ 32a Abs. 1 EStG): bis 12.348 € → 0 · bis 17.799 € → (914,51·y + 1.400)·y mit y = (zvE − 12.348) ÷ 10.000 · bis 69.878 € → (173,10·z + 2.397)·z + 1.034,87 mit z = (zvE − 17.799) ÷ 10.000 · bis 277.825 € → 0,42·x − 11.135,63 · darüber 0,45·x − 19.470,38 (x = zvE). Ergebnis auf volle Euro abrunden."
+  },
+  {
+   "id": "arb-f259",
+   "thema": "nichtselbstaendig",
+   "titel": "Arbeitszimmer: Jahrespauschale (Folie 259–260)",
+   "text": "Herr S darf die tatsächlichen Kosten seines häuslichen Arbeitszimmers ansetzen. Er hat an 220 Tagen ausschließlich dort gearbeitet. Die tatsächlichen Aufwendungen betragen 800 €. Wie viel kann er höchstens geltend machen?",
+   "antwort": 1260,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Wahlrecht: Statt der tatsächlichen Kosten darf die Jahrespauschale von 1.260 € abgezogen werden (§ 4 Abs. 5 S. 1 Nr. 6b EStG), wenn das Arbeitszimmer der Mittelpunkt der Tätigkeit ist.",
+    "Vergleich: 1.260 € > 800 € tatsächliche Kosten → die Pauschale ist günstiger.",
+    "Tagespauschale (6 € pro Tag, § 4 Abs. 5 S. 1 Nr. 6c EStG) kommt nicht zusätzlich in Frage (Nr. 6c S. 3). Sie wäre ohnehin auf 1.260 € gedeckelt (220 · 6 = 1.320 → max. 1.260).",
+    "Der Arbeitnehmer-Pauschbetrag von 1.230 € kommt nicht zusätzlich dazu – er gilt nur, wenn die gesamten Werbungskosten niedriger sind (§ 9a S. 1 Nr. 1 a) EStG).",
+    "Ergebnis: 1.260 €."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s256.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s257.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Welcher Betrag für das Arbeitszimmer abzugsfähig ist: echte Kosten, Jahrespauschale oder Tagespauschale."
+    ],
+    [
+     "Was du dafür brauchst",
+     "§ 4 Abs. 5 S. 1 Nr. 6b (Jahrespauschale 1.260 €) und Nr. 6c (Tagespauschale 6 €/Tag)."
+    ],
+    [
+     "So fängst du an",
+     "Vergleiche die echten Kosten mit der Jahrespauschale – und prüf, ob die Tagespauschale daneben erlaubt ist."
+    ]
+   ]
+  },
+  {
+   "id": "arb-f261",
+   "thema": "nichtselbstaendig",
+   "titel": "Einkünfteermittlung mit Pauschbetrag (Folie 261–262)",
+   "text": "Arbeitnehmer mit Einnahmen 40.000 €. Fall 1: Werbungskosten 2.000 €, Fall 2: Werbungskosten 1.000 €. Wie hoch sind die Einkünfte aus nichtselbständiger Arbeit in Fall 2?",
+   "antwort": 38770,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Überschusseinkunft: Einkünfte = Einnahmen − Werbungskosten (§ 2 Abs. 2 S. 1 Nr. 2 EStG).",
+    "Pauschbetrag: § 9a S. 1 Nr. 1 a) EStG – mindestens 1.230 € werden abgezogen, wenn nicht höhere Werbungskosten nachgewiesen werden.",
+    "Fall 1: 2.000 € > 1.230 € → echte WK ansetzen → 40.000 − 2.000 = 38.000 €.",
+    "Fall 2: 1.000 € < 1.230 € → Pauschbetrag ansetzen → 40.000 − 1.230 = 38.770 €.",
+    "Merke: Es wird immer der höhere Betrag abgezogen – entweder echte WK oder Pauschbetrag, nie beides."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s258.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s259.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Wie viel vom Gehalt als Einkünfte übrig bleibt – mit echten Werbungskosten oder mit dem Pauschbetrag."
+    ],
+    [
+     "Was du dafür brauchst",
+     "§ 9a EStG: Arbeitnehmer-Pauschbetrag 1.230 €."
+    ],
+    [
+     "So fängst du an",
+     "Vergleiche bei jedem Fall die Werbungskosten mit 1.230 € – der höhere Betrag wird abgezogen."
+    ]
+   ]
+  },
+  {
+   "id": "arb-f260",
+   "thema": "nichtselbstaendig",
+   "titel": "Abschlussbeispiel VZ 2026 (Folie 263, 265)",
+   "text": "Arbeitnehmer A: 100 Tage ausschließlich Homeoffice, 110 Tage Fahrt ins Büro (einfache Entfernung 25 km), Bruttolohn 60.000 €. Wie hoch sind die Einkünfte aus nichtselbständiger Arbeit (VZ 2026)?",
+   "antwort": 58355,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Einnahmen: Arbeitslohn 60.000 € (§ 19 Abs. 1 S. 1 Nr. 1 i.V.m. § 8 Abs. 1 S. 1 EStG).",
+    "Homeoffice: Tagespauschale 6 € · 100 Tage = 600 € (§ 4 Abs. 5 S. 1 Nr. 6c S. 1 EStG, gilt über § 9 Abs. 5 auch für Arbeitnehmer). Nur Tage, an denen er NICHT ins Büro fährt.",
+    "Fahrten: Entfernungspauschale ab VZ 2026 einheitlich 0,38 € ab dem ersten Kilometer: 0,38 · 25 km · 110 Tage = 1.045 € (§ 9 Abs. 1 S. 3 Nr. 4 S. 2 EStG). Nur einfache Strecke zählen!",
+    "Werbungskosten gesamt: 600 + 1.045 = 1.645 €.",
+    "Vergleich mit Pauschbetrag: 1.645 € > 1.230 € → echte Werbungskosten ansetzen.",
+    "Einkünfte: 60.000 − 1.645 = 58.355 €.",
+    "Vorteil gegenüber VZ 2025 (dort ersten 20 km nur 0,30 €): 1.645 − 1.469 = 176 € mehr Werbungskosten."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s260.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s262.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Die Einkünfte eines Arbeitnehmers mit Homeoffice und Pendelstrecke – mit exakten Paragraphen."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Tagespauschale (6 €/Tag), Entfernungspauschale (2026: 0,38 €/km ab km 1) und den Pauschbetrag 1.230 € zum Vergleich."
+    ],
+    [
+     "So fängst du an",
+     "Werbungskosten in zwei Blöcke teilen (Homeoffice-Tage, Bürotage), addieren, mit 1.230 € vergleichen."
+    ]
+   ]
+  },
+  {
+   "id": "arb-f263-2025",
+   "thema": "nichtselbstaendig",
+   "titel": "Abschlussbeispiel VZ 2025 (Folie 263–264)",
+   "text": "Wie vorher (100 Tage Homeoffice, 110 Tage ins Büro, 25 km einfach, 60.000 € brutto), aber VZ 2025: Entfernungspauschale 0,30 € für die ersten 20 km, 0,38 € ab km 21. Wie hoch sind die Einkünfte?",
+   "antwort": 58531,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Homeoffice: 6 € · 100 = 600 €.",
+    "Kilometer 1–20: 0,30 € · 20 km · 110 Tage = 660 € (§ 9 Abs. 1 S. 3 Nr. 4 S. 1 EStG a.F.).",
+    "Kilometer 21–25: 0,38 € · 5 km · 110 Tage = 209 € (Nr. 4 S. 8 a.F.).",
+    "Werbungskosten: 600 + 660 + 209 = 1.469 € > 1.230 € → echte WK ansetzen.",
+    "Einkünfte: 60.000 − 1.469 = 58.531 €.",
+    "Vergleich 2026: 58.355 € → durch die neue Pauschale 176 € weniger Einkünfte."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s260.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s261.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Dieselbe Rechnung nach altem Recht (gestaffelte Entfernungspauschale) – für den Vergleich."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Die Staffel 2025: 0,30 € bis km 20, 0,38 € ab km 21."
+    ],
+    [
+     "So fängst du an",
+     "Die 25 km in 20 + 5 aufteilen und getrennt rechnen."
+    ]
+   ]
+  },
+  {
+   "id": "kap-f269",
+   "thema": "kapitaleinkuenfte",
+   "titel": "Dividende mit Abgeltungsteuer (Folie 272–273)",
+   "text": "Eine GmbH erzielt 100 TEUR Gewinn vor Steuern (Hebesatz 400 %, KSt 15 %, SolZ auf KSt vernachlässigen) und schüttet alles aus. Was bleibt dem Aktionär netto nach Abgeltungsteuer und SolZ (in TEUR, Sparer-Pauschbetrag vernachlässigen)?",
+   "antwort": 52.27,
+   "toleranz": 0.02,
+   "einheit": "TEUR",
+   "weg": [
+    "Ebene GmbH – Gewerbesteuer: 100 · 3,5 % · 400 % = 14 TEUR (Messzahl 3,5 % mal Hebesatz 400 % = 14 %).",
+    "Ebene GmbH – Körperschaftsteuer: 15 % · 100 = 15 TEUR (§ 23 Abs. 1 KStG; hier ohne SolZ auf KSt, so verlangt die Folie).",
+    "Ausschüttung: 100 − 14 − 15 = 71 TEUR (Belastung GmbH 29 %).",
+    "Ebene Aktionär – Abgeltungsteuer: 25 % · 71 = 17,75 TEUR (§ 32d Abs. 1 EStG; Sparer-Pauschbetrag laut Aufgabe schon ausgeschöpft).",
+    "SolZ auf die Abgeltungsteuer: 5,5 % · 17,75 = 0,97625 TEUR.",
+    "Netto: 71 − 17,75 − 0,97625 = 52,27375 ≈ 52,27 TEUR → Gesamtbelastung 47,73 %."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s269.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s270.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Wie viel von 100 TEUR Gewinn am Ende beim Aktionär ankommt – über zwei Ebenen."
+    ],
+    [
+     "Was du dafür brauchst",
+     "GmbH-Ebene: GewSt 14 % und KSt 15 %. Aktionärs-Ebene: Abgeltungsteuer 25 % + 5,5 % SolZ."
+    ],
+    [
+     "So fängst du an",
+     "Erst ausrechnen, was die GmbH ausschütten kann; erst dann die Steuer beim Aktionär."
+    ]
+   ]
+  },
+  {
+   "id": "kap-f272-tev",
+   "thema": "kapitaleinkuenfte",
+   "titel": "Dividende im Teileinkünfteverfahren (Folie 272–273)",
+   "text": "Wie vorher: Die GmbH schüttet 71 TEUR aus. Jetzt gilt beim Anteilseigner das Teileinkünfteverfahren mit einem ESt-Satz von 42 % + 5,5 % SolZ (keine KiSt). Wie viel bleibt ihm netto (TEUR)?",
+   "antwort": 52.12,
+   "toleranz": 0.02,
+   "einheit": "TEUR",
+   "weg": [
+    "Ausschüttung wie vorher: 71 TEUR.",
+    "Teileinkünfteverfahren (§ 3 Nr. 40 d) EStG): 40 % sind steuerfrei, nur 60 % werden besteuert → BMG 60 % · 71 = 42,6 TEUR.",
+    "ESt 42 % · 42,6 = 17,892 TEUR.",
+    "SolZ 5,5 % · 17,892 = 0,98406 TEUR.",
+    "Netto: 71 − 17,892 − 0,98406 = 52,12394 ≈ 52,12 TEUR → Gesamtbelastung 47,88 %.",
+    "Vergleich: Abgeltungsteuer 52,27 TEUR netto → hier ist die Abgeltungsteuer minimal besser."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s269.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s270.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Dasselbe wie vorher, nur mit dem Teileinkünfteverfahren statt Abgeltungsteuer – und der Vergleich."
+    ],
+    [
+     "Was du dafür brauchst",
+     "§ 3 Nr. 40 EStG: 60 % steuerpflichtig, darauf der persönliche Satz 42 %, plus SolZ."
+    ],
+    [
+     "So fängst du an",
+     "Erst 60 % der Ausschüttung nehmen, dann 42 % Steuer darauf."
+    ]
+   ]
+  },
+  {
+   "id": "kap-f275",
+   "thema": "kapitaleinkuenfte",
+   "titel": "Veräußerungsgewinn Aktien (Folie 275–276)",
+   "text": "Kleinaktionär A kauft 100 Aktien zu je 100 € und verkauft sie später zu je 200 €. Beim Kauf und beim Verkauf fallen jeweils 50 € Kosten an (insgesamt, nicht pro Aktie). Sparer-Pauschbetrag vernachlässigen. Wie hoch ist die Nettofinanzposition nach Abgeltungsteuer + SolZ?",
+   "antwort": 7288.88,
+   "toleranz": 0.02,
+   "einheit": "€",
+   "weg": [
+    "Einordnung: Gewinne aus dem Verkauf von Anteilen sind Einkünfte aus Kapitalvermögen (§ 20 Abs. 2 S. 1 Nr. 1 EStG i.V.m. § 2 Abs. 1 S. 1 Nr. 5 EStG).",
+    "Veräußerungsgewinn nach § 20 Abs. 4 S. 1 EStG: Erlös 100 · 200 = 20.000 € − Verkaufskosten 50 € − Anschaffungskosten 100 · 100 = 10.000 € − Anschaffungsnebenkosten 50 € = 9.900 €.",
+    "Hier dürfen die Kosten abgezogen werden – Ausnahme vom Werbungskostenabzugsverbot, weil § 20 Abs. 4 sie ausdrücklich nennt.",
+    "Steuersatz zusammen: 25 % · (1 + 5,5 %) = 26,375 %.",
+    "Steuer: 26,375 % · 9.900 = 2.611,125 €.",
+    "Nettofinanzposition: 9.900 − 2.611,125 = 7.288,875 ≈ 7.288,88 €."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s272.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s273.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Wie viel A nach Steuern an seinem Aktienverkauf verdient."
+    ],
+    [
+     "Was du dafür brauchst",
+     "§ 20 Abs. 4 EStG (Gewinnformel) und den kombinierten Satz 26,375 %."
+    ],
+    [
+     "So fängst du an",
+     "Schreib die Gewinnformel untereinander: Erlös − Verkaufskosten − Anschaffungskosten − Nebenkosten."
+    ]
+   ]
+  },
+  {
+   "id": "vv-f279",
+   "thema": "vermietung",
+   "titel": "V+V Beispiel 1 – Wohnung mit Nebenkosten (Folie 283–285)",
+   "text": "A vermietet eine Wohnung für 1.200 € im Monat (1.000 € Kaltmiete + 200 € Nebenkosten), die er an den Versorger weiterzahlt. Zinsaufwand 3.000 € im Jahr. Wie hoch sind die Einkünfte aus Vermietung und Verpachtung im Jahr?",
+   "antwort": 9000,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Einkunftsart: Einkünfte aus V+V (§ 21 Abs. 1 S. 1 Nr. 1 i.V.m. § 2 Abs. 1 S. 1 Nr. 6 EStG), Überschusseinkunft, Zufluss-/Abflussprinzip (§ 11 EStG).",
+    "Einnahmen (§ 8 Abs. 1 S. 1 EStG): Kaltmiete 12 · 1.000 = 12.000 € plus Nebenkosten 12 · 200 = 2.400 € → 14.400 €. Auch die Nebenkosten sind Einnahmen!",
+    "Werbungskosten: Schuldzinsen 3.000 € (§ 9 Abs. 1 S. 3 Nr. 1 S. 1 EStG).",
+    "Werbungskosten: Nebenkosten 2.400 €, die A weiterzahlt (§ 9 Abs. 1 S. 1 EStG) – ein „durchlaufender Posten“.",
+    "Werbungskosten gesamt: 5.400 €.",
+    "Einkünfte V+V: 14.400 − 5.400 = 9.000 € (§ 2 Abs. 2 S. 1 Nr. 2 EStG)."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s280.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s281.jpg",
+    "content/aufg/steuer/s282.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Die Vermietungseinkünfte mit Begründung und Paragraphen – auch wie Nebenkosten behandelt werden."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Einnahmen (§ 8) minus Werbungskosten (§ 9). Nebenkosten stehen auf beiden Seiten."
+    ],
+    [
+     "So fängst du an",
+     "Erst alle Einnahmen im Jahr sammeln, dann alle Ausgaben, die mit der Vermietung zusammenhängen."
+    ]
+   ]
+  },
+  {
+   "id": "vv-f286",
+   "thema": "vermietung",
+   "titel": "V+V Beispiel 2 – teils vermietet, teils Tochter (Folie 286–288)",
+   "text": "A vermietet eine Wohnung im Zweifamilienhaus an B für 2.000 € Kaltmiete + 500 € Nebenkosten im Monat; die zweite Wohnung überlässt er seiner Tochter unentgeltlich. Erhaltungsaufwand: Wohnung B 1.000 €, Wohnung Tochter 500 €, Allgemeineigentum 800 € (je 50 %). Die Nebenkosten zahlt A weiter. Wie hoch sind die Einkünfte aus V+V?",
+   "antwort": 22600,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Einnahmen nur aus der Wohnung von B (§ 8 Abs. 1 S. 1 i.V.m. § 21 Abs. 1 S. 1 Nr. 1 EStG): Miete 12 · 2.000 = 24.000 € + Nebenkosten 12 · 500 = 6.000 € → 30.000 €.",
+    "Werbungskosten sind Aufwendungen zur Erwerbung, Sicherung und Erhaltung der Einnahmen (§ 9 Abs. 1 S. 1 EStG) – also nur, was mit der vermieteten Wohnung zusammenhängt.",
+    "Nebenkosten von B: 6.000 € (durchlaufender Posten).",
+    "Erhaltungsaufwand Wohnung B: 1.000 € (sofort abzugsfähig).",
+    "Erhaltungsaufwand Wohnung Tochter: 0 € – ihr stehen keine Einnahmen gegenüber, also nicht abzugsfähig.",
+    "Allgemeineigentum: nur der Anteil von B, 50 % · 800 = 400 €.",
+    "Werbungskosten gesamt: 6.000 + 1.000 + 400 = 7.400 €.",
+    "Einkünfte V+V: 30.000 − 7.400 = 22.600 €."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s283.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s284.jpg",
+    "content/aufg/steuer/s285.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Welche Kosten man abziehen darf, wenn nur eine von zwei Wohnungen Miete bringt."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Den Zusammenhang Einnahme ↔ Werbungskosten (§ 9 Abs. 1 S. 1 EStG)."
+    ],
+    [
+     "So fängst du an",
+     "Jede Ausgabe einzeln prüfen: Gehört sie zur vermieteten Wohnung? Gemeinsame Kosten aufteilen."
+    ]
    ]
   },
   {
    "id": "vv-f265",
    "thema": "vermietung",
-   "titel": "Vermietung mit Kredit und Tilgung (Folie 265–266, Selbststudium)",
+   "titel": "V+V Beispiel 3 – Kredit und Tilgung (Folie 289–290)",
    "text": "V erzielt 20.000 € Mieteinnahmen. Für die Renovierung der vermieteten Wohnung hat er einen Kredit aufgenommen: Schuldzinsen 3.000 €, Tilgung 4.000 €. Wie hoch sind die Einkünfte aus Vermietung und Verpachtung?",
    "antwort": 17000,
    "toleranz": 1,
    "einheit": "€",
    "weg": [
-    "Einnahmen (§ 8 EStG): 20.000 €",
-    "Werbungskosten (§ 9 Abs. 1 S. 3 Nr. 1 EStG): nur die Schuldzinsen 3.000 €",
-    "Tilgung ist keine Werbungskosten (und der Kredit keine Einnahme)",
-    "Einkünfte § 21 EStG = 20.000 − 3.000 = 17.000 €"
+    "Einkunftsart: V+V nach § 21 Abs. 1 S. 1 Nr. 1 i.V.m. § 2 Abs. 1 S. 1 Nr. 6 EStG, ermittelt als Überschuss (§ 2 Abs. 2 S. 1 Nr. 2 EStG).",
+    "Einnahmen: Mieten 20.000 € (§ 8 Abs. 1 S. 1 EStG). Der Kreditbetrag ist KEINE Einnahme.",
+    "Werbungskosten: Schuldzinsen 3.000 € (§ 9 Abs. 1 S. 3 Nr. 1 S. 1 EStG), weil der Kredit laut Vertrag der Renovierung dient.",
+    "Tilgung 4.000 € ist KEINE Werbungskosten – sie ist nur Rückzahlung von geliehenem Geld, kein Aufwand.",
+    "Einkünfte: 20.000 − 3.000 = 17.000 €.",
+    "Dass V genug Eigenmittel hätte, ist egal. Würde er den Kredit aber privat verwenden, entfiele der Zinsabzug (Veranlassungsprinzip, § 9 Abs. 1 S. 1 EStG)."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s286.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s287.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Welche Zahlungen rund um einen Kredit steuerlich zählen – und welche nicht."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Unterschied Zinsen (Aufwand) vs. Tilgung (Rückzahlung)."
+    ],
+    [
+     "So fängst du an",
+     "Liste alle Geldflüsse auf und frag bei jedem: Einnahme? Werbungskosten? Oder gar nichts?"
+    ]
+   ]
+  },
+  {
+   "id": "gewst-f301",
+   "thema": "gewst-grundlagen",
+   "titel": "Beginn der Gewerbesteuerpflicht (Folie 301–302)",
+   "text": "A mietet ab 1. April Geschäftsräume (6.000 € Miete pro Monat), lässt im April für 10.000 € renovieren und eröffnet den Laden am 1. Juli. Wie hoch sind die Kosten, die gewerbesteuerlich NICHT berücksichtigt werden?",
+   "antwort": 28000,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Gewerbebetrieb nach § 15 Abs. 2 S. 1 EStG: selbständig, nachhaltig, Gewinnerzielungsabsicht, Beteiligung am allgemeinen wirtschaftlichen Verkehr, keine LuF/freier Beruf/Vermögensverwaltung.",
+    "Sachliche GewSt-Pflicht (§ 2 Abs. 1 GewStG) beginnt erst, wenn ALLE Merkmale erfüllt sind – v. a. die Beteiligung am allgemeinen Verkehr. Das ist erst mit der Eröffnung am 1. Juli der Fall.",
+    "Vorher sind es nur Vorbereitungshandlungen (R 2.5 Abs. 1 GewStR).",
+    "Kosten vor dem 1. Juli: Miete April bis Juni 3 · 6.000 = 18.000 € + Renovierung 10.000 € = 28.000 €.",
+    "Folge: Diese 28.000 € mindern den Gewerbeertrag nicht. Einkommensteuerlich sind sie dagegen als vorweggenommene Betriebsausgaben abziehbar."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s298.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s299.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Ab wann A Gewerbesteuer zahlen muss – und was mit den Kosten davor passiert."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Die Merkmale des Gewerbebetriebs (§ 15 Abs. 2 EStG) und § 2 Abs. 1 GewStG."
+    ],
+    [
+     "So fängst du an",
+     "Prüf Monat für Monat, ab wann A wirklich am Markt auftritt. Alles davor ist Vorbereitung."
+    ]
+   ]
+  },
+  {
+   "id": "gewst-f310",
+   "thema": "gewst-berechnen",
+   "titel": "Einzelunternehmer: Steuerbelastung bei 400 % (Folie 310–311)",
+   "text": "Gewerblicher Grundstückshändler A, Gewinn 100 TEUR, Hebesatz 400 %, ESt-Satz 42 %. SolZ, KiSt und Freibeträge vernachlässigen. Wie hoch ist seine gesamte Steuerbelastung in Prozent?",
+   "antwort": 42,
+   "toleranz": 0.05,
+   "einheit": "%",
+   "weg": [
+    "Gewerbesteuer: Gewerbeertrag 100 (§ 7 S. 1 GewStG) · Messzahl 3,5 % (§ 11 Abs. 2 GewStG) = Messbetrag 3,5 · Hebesatz 400 % = 14 TEUR.",
+    "Einkommensteuer: BMG ist der volle Gewinn 100 (die GewSt ist nicht abziehbar, § 4 Abs. 5b EStG) → 42 % · 100 = 42 TEUR.",
+    "GewSt-Anrechnung (§ 35 EStG): 4,0 · Messbetrag = 4,0 · 3,5 = 14 TEUR, höchstens die tatsächlich gezahlte GewSt (14) → volle Anrechnung.",
+    "Belastung: 14 + 42 − 14 = 42 TEUR → 42 %.",
+    "Vergleich mit einem Freiberufler (§ 18 EStG): keine GewSt, ESt 42 → ebenfalls 42 %. Bei 400 % gleicht § 35 die GewSt also genau aus."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s307.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s308.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Wie hoch die Steuer für einen Gewerbetreibenden insgesamt ist – und der Vergleich mit einem Freiberufler."
+    ],
+    [
+     "Was du dafür brauchst",
+     "GewSt-Berechnung (Messzahl × Hebesatz) und die Anrechnung nach § 35 EStG (Faktor 4,0)."
+    ],
+    [
+     "So fängst du an",
+     "Rechne drei Posten: GewSt, ESt, Anrechnung. Belastung = GewSt + ESt − Anrechnung."
+    ]
+   ]
+  },
+  {
+   "id": "gewst-500",
+   "thema": "gewst-berechnen",
+   "titel": "Abwandlung: Hebesatz 500 % (Folie 312–313)",
+   "text": "Einzelunternehmer A, Gewinn 100 TEUR, Hebesatz 500 %, ESt-Satz 42 %, Freibetrag und SolZ vernachlässigen. Wie hoch ist seine gesamte Steuerbelastung in Prozent?",
+   "antwort": 45.5,
+   "toleranz": 0.05,
+   "einheit": "%",
+   "weg": [
+    "Gewerbesteuer: Messbetrag 3,5 % · 100 = 3,5 · Hebesatz 500 % = 17,5 TEUR.",
+    "Einkommensteuer: 42 % · 100 = 42 TEUR.",
+    "Anrechnung § 35 EStG: gedeckelt auf 4,0 · Messbetrag = 4,0 · 3,5 = 14 TEUR – NICHT 17,5!",
+    "Belastung: 17,5 + 42 − 14 = 45,5 TEUR → 45,5 %.",
+    "Mehrbelastung gegenüber 400 %: 45,5 − 42 = 3,5 Prozentpunkte. Das ist der Teil der GewSt, der über dem Faktor 4,0 liegt und nicht angerechnet wird (definitive GewSt-Belastung)."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s309.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s310.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Was passiert, wenn die Gemeinde mehr als 400 % Hebesatz verlangt."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Dieselbe Rechnung wie vorher, aber: Die Anrechnung ist auf 4,0 × Messbetrag begrenzt."
+    ],
+    [
+     "So fängst du an",
+     "GewSt mit 500 % rechnen, dann prüfen, wie viel davon angerechnet wird."
+    ]
+   ]
+  },
+  {
+   "id": "gewst-fb",
+   "thema": "gewst-berechnen",
+   "titel": "Gewerbesteuer mit Freibetrag (Zusatzaufgabe)",
+   "text": "Einzelunternehmer, Gewerbeertrag 60.000 €, Hebesatz 400 %. Wie hoch ist die Gewerbesteuer?",
+   "antwort": 4970,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Gewerbeertrag 60.000 € (Hinzurechnungen/Kürzungen gibt es hier keine).",
+    "Auf volle 100 € abrunden (§ 11 Abs. 1 S. 3 GewStG) – hier schon glatt.",
+    "Freibetrag für Einzelunternehmen und Personengesellschaften 24.500 € (§ 11 Abs. 1 S. 3 Nr. 1 GewStG) abziehen: 60.000 − 24.500 = 35.500 €. Kapitalgesellschaften bekommen keinen Freibetrag!",
+    "Messbetrag: 35.500 · 3,5 % = 1.242,50 € (§ 11 Abs. 2 GewStG).",
+    "Gewerbesteuer: 1.242,50 · 400 % = 4.970 € (§ 16 GewStG).",
+    "Anrechnung § 35 EStG: 4,0 · 1.242,50 = 4.970 € → hier vollständig angerechnet."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Die Gewerbesteuer eines Einzelunternehmers – mit dem Freibetrag, den Ertel in der Aufgabe nennt."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Ablauf: Gewerbeertrag − Freibetrag → × 3,5 % → × Hebesatz."
+    ],
+    [
+     "So fängst du an",
+     "Freibetrag abziehen, dann Messbetrag, dann Hebesatz."
+    ]
+   ]
+  },
+  {
+   "id": "kst-f371",
+   "thema": "kst",
+   "titel": "Nicht abziehbare Betriebsausgaben (Folie 371–372)",
+   "text": "Die K-GmbH hat einen Steuerbilanzgewinn von 200.000 €. In der GuV gebucht: KSt-Vorauszahlung 30.000 €, SolZ-Vorauszahlung 1.650 €, Verspätungszuschlag zur KSt 400 €, Gewerbesteueraufwand 28.000 €, Säumniszuschlag zur GewSt 500 €, Beiratsvergütungen 8.000 €. Wie hoch ist die Summe der Einkünfte?",
+   "antwort": 264550,
+   "toleranz": 1,
+   "einheit": "€",
+   "weg": [
+    "Ausgangsgröße: Steuerbilanzgewinn 200.000 €. Die gebuchten Aufwendungen haben den Gewinn gemindert – steuerlich sind manche davon nicht abziehbar und werden außerbilanziell wieder hinzugerechnet.",
+    "KSt-Vorauszahlung + 30.000 € und SolZ + 1.650 €: Steuern vom Einkommen sind nicht abziehbar (§ 10 Nr. 2 KStG).",
+    "Verspätungszuschlag zur KSt + 400 €: steuerliche Nebenleistung (§ 3 Abs. 4 AO) zu einer nicht abziehbaren Steuer → ebenfalls § 10 Nr. 2 KStG.",
+    "Gewerbesteuer + 28.000 €: keine Betriebsausgabe (§ 8 Abs. 1 S. 1 KStG i.V.m. § 4 Abs. 5b EStG).",
+    "Säumniszuschlag zur GewSt + 500 €: Nebenleistung zur GewSt → teilt deren Schicksal (§ 4 Abs. 5b EStG, § 3 Abs. 4 AO).",
+    "Beiratsvergütungen: nur zur Hälfte abziehbar (§ 10 Nr. 4 KStG) → + 4.000 €.",
+    "Summe: 200.000 + 30.000 + 1.650 + 400 + 28.000 + 500 + 4.000 = 264.550 € (§ 9 Abs. 2 KStG)."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s368.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s369.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Welche Aufwendungen der GmbH steuerlich wieder dazugerechnet werden müssen – mit exakter Norm."
+    ],
+    [
+     "Was du dafür brauchst",
+     "§ 10 KStG (nicht abziehbare Aufwendungen) und § 4 Abs. 5b EStG (GewSt)."
+    ],
+    [
+     "So fängst du an",
+     "Gehe die Liste Posten für Posten durch und frag: abziehbar, nicht abziehbar oder nur zur Hälfte?"
+    ]
+   ],
+   "achtung": "Beiratsvergütungen nur zur HÄLFTE hinzurechnen (4.000, nicht 8.000)."
+  },
+  {
+   "id": "kst-schema",
+   "thema": "kst",
+   "titel": "Besteuerung der Kapitalgesellschaft (Folie 379–382)",
+   "text": "Kapitalgesellschaft, Gewinn 100 TEUR, Hebesatz 400 %, KSt 15 % + 5,5 % SolZ auf die KSt. Wie viel Gewinn bleibt nach Steuern im Unternehmen (TEUR, 2 Nachkommastellen)?",
+   "antwort": 70.18,
+   "toleranz": 0.01,
+   "einheit": "TEUR",
+   "weg": [
+    "Körperschaftsteuer: zvE 100 TEUR · 15 % = 15 TEUR (§ 23 Abs. 1 KStG).",
+    "SolZ auf die KSt: 5,5 % · 15 = 0,825 TEUR (§ 1 Abs. 1 SolZG).",
+    "Gewerbesteuer: Gewerbeertrag 100 (abgerundet auf volle 100 €, § 11 Abs. 1 S. 3 GewStG) · 3,5 % = Messbetrag 3,5 · Hebesatz 400 % = 14 TEUR. Kein Freibetrag bei Kapitalgesellschaften!",
+    "Steuerlast gesamt: 15 + 0,825 + 14 = 29,825 TEUR.",
+    "Gewinn nach Steuern: 100 − 29,825 = 70,175 ≈ 70,18 TEUR – kann ausgeschüttet oder thesauriert werden.",
+    "Die GewSt ist bei der KSt nicht abziehbar (§ 8 Abs. 1 S. 1 KStG i.V.m. § 4 Abs. 5b EStG), darum ist die BMG für beide Steuern 100."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s376.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s377.jpg",
+    "content/aufg/steuer/s378.jpg",
+    "content/aufg/steuer/s379.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Was die GmbH an Steuern zahlt und was danach übrig bleibt."
+    ],
+    [
+     "Was du dafür brauchst",
+     "KSt 15 %, SolZ 5,5 % auf die KSt, GewSt 3,5 % × Hebesatz."
+    ],
+    [
+     "So fängst du an",
+     "Alle drei Steuern auf dieselbe BMG 100 rechnen und abziehen."
+    ]
+   ]
+  },
+  {
+   "id": "kapg-pv",
+   "thema": "kapg-ausschuettung",
+   "titel": "Ausschüttung ins Privatvermögen – Grundfall (Folie 384–385)",
+   "text": "GmbH, Gewinn 100 TEUR, Hebesatz 400 %, KSt 15 % + SolZ. Der Gewinn nach Steuern wird voll an die Gesellschafterin ausgeschüttet, die die Anteile im Privatvermögen hält (Abgeltungsteuer + SolZ). Wie hoch ist die Gesamtsteuerbelastung in Prozent?",
+   "antwort": 48.33,
+   "toleranz": 0.02,
+   "einheit": "%",
+   "weg": [
+    "Ebene GmbH: KSt 15 + SolZ 0,825 + GewSt 14 = 29,825 TEUR → Gewinn nach Steuern 70,175 TEUR.",
+    "Vollausschüttung 70,175 TEUR: Einkünfte nach § 20 Abs. 1 Nr. 1 EStG, Kapitalertrag nach § 43 Abs. 1 S. 1 Nr. 1 EStG.",
+    "Kapitalertragsteuer mit abgeltender Wirkung 25 % (§ 43 Abs. 5 S. 1, § 32d Abs. 1 EStG): 25 % · 70,175 = 17,544 TEUR.",
+    "SolZ 5,5 % · 17,544 = 0,965 TEUR → Steuer auf Ausschüttung 18,509 TEUR.",
+    "Gesamtsteuerbelastung: 29,825 + 18,509 = 48,334 TEUR → 48,33 %.",
+    "Option: Bei mind. 25 % Beteiligung (oder 1 % + berufliche Tätigkeit) könnte A zum Teileinkünfteverfahren optieren (§ 32d Abs. 2 Nr. 3 EStG) – lohnt sich hier nicht (49,81 %)."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s381.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s382.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Wie viel Prozent von 100 TEUR insgesamt an Steuern weggehen, wenn alles an eine Privatperson ausgeschüttet wird."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Ebene GmbH (29,825) und Abgeltungsteuer + SolZ auf die Ausschüttung."
+    ],
+    [
+     "So fängst du an",
+     "Erst den Gewinn nach Steuern der GmbH, dann 26,375 % darauf, dann alles addieren."
+    ]
+   ]
+  },
+  {
+   "id": "kapg-bv",
+   "thema": "kapg-ausschuettung",
+   "titel": "Ausschüttung ins Betriebsvermögen – Abwandlung 1 (Folie 384, 387)",
+   "text": "Eine GmbH erzielt 100 TEUR Gewinn (Hebesatz 400 %, KSt 15 % + SolZ) und schüttet den Rest voll aus. Die Anteile gehören einem Einzelunternehmer und liegen in seinem Betriebsvermögen → Teileinkünfteverfahren (40 % steuerfrei), persönlicher ESt-Satz 45 % + SolZ. Wie hoch ist die Gesamtsteuerbelastung (GmbH + Gesellschafter) in Prozent?",
+   "antwort": 49.81,
+   "toleranz": 0.02,
+   "einheit": "%",
+   "weg": [
+    "Ebene GmbH wie im Grundfall: 29,825 TEUR Steuern → Ausschüttung 70,175 TEUR.",
+    "Anteile im Betriebsvermögen → Teileinkünfteverfahren (§ 3 Nr. 40 d) S. 1 EStG): 40 % steuerfrei = 28,07 TEUR.",
+    "BMG = 60 % · 70,175 = 42,105 TEUR.",
+    "Persönliche ESt 45 % · 42,105 = 18,947 TEUR; SolZ 5,5 % · 18,947 = 1,042 TEUR → 19,989 TEUR.",
+    "Gesamtbelastung: 29,825 + 19,989 = 49,814 → 49,81 %.",
+    "Kosten im Zusammenhang mit den Anteilen sind dann auch nur zu 60 % abziehbar (§ 3c Abs. 2 S. 1 EStG, Teilabzugsverbot).",
+    "Empfehlung: Abgeltungsteuer (48,33 %) ist hier günstiger als TEV (49,81 %)."
+   ],
+   "klausur": "Skript-Rechenaufgaben",
+   "bild": [
+    "content/aufg/steuer/s381.jpg"
+   ],
+   "loesungBild": [
+    "content/aufg/steuer/s384.jpg"
+   ],
+   "erklaerung": [
+    [
+     "Was Ertel wissen will",
+     "Dieselbe Ausschüttung, aber die Anteile liegen im Betriebsvermögen → anderes Verfahren."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Teileinkünfteverfahren: 60 % steuerpflichtig mit dem persönlichen Satz."
+    ],
+    [
+     "So fängst du an",
+     "Die Ausschüttung 70,175 übernehmen, 60 % davon nehmen, 45 % + SolZ darauf."
+    ]
    ]
   },
   {

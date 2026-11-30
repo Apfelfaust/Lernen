@@ -100,6 +100,9 @@ table.mx{display:table!important;width:auto;min-width:100%;font-size:13px}
 .fb{border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.45}
 .aimgs{display:flex;flex-direction:column;gap:8px}.aimg{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:zoom-in}
 .aimgcap{font-size:11.5px;color:var(--muted,#6B7280);margin-top:-4px}
+.capro{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:-4px}.capro .aimgcap{margin-top:0}
+.fqbtn{flex:none;height:32px;padding:0 12px;border-radius:16px;font-size:13px;font-weight:600;border:1px solid #BCD0EE;background:var(--blue-xl);color:var(--blue-d)}
+.fqbox{background:var(--blue-xl);border:1px solid #BCD0EE;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.5;color:var(--ink,#1d2433)}.fqbox b{color:var(--blue-d)}.fqbox ul{margin:4px 0 0;padding-left:18px}
 .lb{position:fixed;inset:0;z-index:999;background:rgba(10,16,28,.94);overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y pinch-zoom;padding:56px 8px 24px}
 .lb img{display:block;width:100%;height:auto;margin:0 auto;background:#fff;border-radius:6px}.lb.big img{width:230%;max-width:none}
 .lbx{position:fixed;top:10px;right:10px;z-index:1000;width:40px;height:40px;border-radius:20px;border:0;background:#fff;font-size:20px;line-height:40px;padding:0}
@@ -886,11 +889,13 @@ function renderWahl(it,f){
   }
   app.innerHTML=inject(h,bh(a.titel,""));
 }
+const fqHTML=(a,u)=>a.erklaerung?(u.fq?`<div class="fqbox">${a.erklaerung.map(([t,x])=>`<div style="margin-bottom:6px"><b>${esc(t)}</b><br>${esc(x)}</div>`).join("")}</div>`:""):"";
+const imgsQ=(a,u,cap)=>{const h=imgsHTML(a.bild,"");return (h?h:"")+`<div class="capro">${a.bild&&a.bild.length?`<div class="aimgcap">${esc(cap)} · antippen zum Vergrößern</div>`:"<span></span>"}${a.erklaerung?`<button class="fqbtn" data-act="fq">${u.fq?"Erklärung ausblenden":"Frage verstehen"}</button>`:""}</div>`+fqHTML(a,u)};
 const imgsHTML=(arr,cap)=>arr&&arr.length?`<div class="aimgs">${arr.map(src=>`<img class="aimg" src="${esc(src)}" alt="${esc(cap||"Bild")}" loading="lazy" data-act="zoom" data-src="${esc(src)}">`).join("")}${cap?`<div class="aimgcap">${esc(cap)} · antippen zum Vergrößern</div>`:""}</div>`:"";
 function renderOffen(it,f){
   const a=it.a,u=S.ui;
   let h=`<div class="head">${sessHead(f.name,a.klausur||"Aufgabe")}<!--T--></div>`;
-  h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px">${a.punkte?`<span class="badge grey" style="align-self:flex-start">${esc(a.punkte)}</span>`:""}${imgsHTML(a.bild,"Original aus der Probeklausur")}${a.text?`<p class="txt">${esc(a.text)}</p>`:""}
+  h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px">${a.punkte?`<span class="badge grey" style="align-self:flex-start">${esc(a.punkte)}</span>`:""}${imgsQ(a,u,"Original aus der Probeklausur")}${a.text?`<p class="txt">${esc(a.text)}</p>`:""}
   <label class="muted" style="display:flex;flex-direction:column;gap:6px">Deine Antwort in Stichpunkten (oder auf Papier rechnen/zeichnen)<textarea class="oans" id="oans" ${u.checked?"readonly":""}>${esc(u.val||"")}</textarea></label></div>`;
   if(!u.checked)h+=`<button class="btn-p" data-act="checko">Lösung zeigen</button>`;
   else{
@@ -907,7 +912,7 @@ function renderAufgabe(it,f){
   if(a.optionen)return renderWahl(it,f);
   if(a.offen)return renderOffen(it,f);
   let h=`<div class="head">${sessHead(f.name,"Rechnen")}<!--T--></div>`;
-  h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px">${imgsHTML(a.bild,"Aufgabenfolie aus dem Skript")}<p class="txt">${esc(a.text)}</p>
+  h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px">${(a.bild||a.erklaerung)?imgsQ(a,u,"Aufgabenfolie aus dem Skript"):""}<p class="txt">${esc(a.text)}</p>
   ${a.anlage?`<details><summary>Anlage (wie in der Klausur)</summary><p class="txt muted" style="font-size:13px">${esc(a.anlage)}</p></details>`:""}
   <label class="muted" style="display:flex;flex-direction:column;gap:6px">Dein Ergebnis${a.einheit?" in "+esc(a.einheit):""}<input class="numin" id="num" inputmode="decimal" value="${esc(u.val||"")}" ${u.checked?"readonly":""} autocomplete="off"></label></div>`;
   if(!u.checked)h+=`<div class="row" style="gap:8px"><button style="flex:1" data-act="checka" data-skip="1">Lösung zeigen</button><button class="btn-p" style="flex:1" data-act="checka">Prüfen</button></div>`;
@@ -1056,6 +1061,7 @@ function act(e,b){
     u.res=sols.map((alts,i)=>a==="check3"&&norm(u.vals[i]||"")!==""&&alts.some(x=>norm(x)===norm(u.vals[i]||"")));
     u.checked=true;render();return}
   if(a==="reveal4"){u.ans=$("#ans").value;u.revealed=true;u.kp=[];render();return}
+  if(a==="fq"){const o=$("#oans"),n=$("#num");if(o)u.val=o.value;if(n&&!u.checked)u.val=n.value;u.fq=!u.fq;render();return}
   if(a==="checko"){u.val=($("#oans")||{}).value||"";u.checked=true;render();return}
   if(a==="checka"&&it.a&&it.a.optionen){
     u.skip=!!d.skip; u.o=d.o!==undefined?+d.o:-1; u.ok=!u.skip&&u.o===it.a.richtig;
