@@ -1059,7 +1059,7 @@ async function exportFile(){
   const data={app:"lernapp",format:2,device:store.device,exportiert:new Date().toISOString(),p:store.p,seen:store.seen};
   const name="lernstand.json";
   const file=new File([JSON.stringify(data)],name,{type:"application/json"});
-  try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:name});store.dirty=0;store.lastExport=data.exportiert;save();render();return}}catch(err){if(err.name==="AbortError")return}
+  try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file]});store.dirty=0;store.lastExport=data.exportiert;save();render();return}}catch(err){if(err.name==="AbortError")return}
   store.dirty=0;store.lastExport=data.exportiert;save();
   const url=URL.createObjectURL(file);const el=document.createElement("a");el.href=url;el.download=name;document.body.appendChild(el);el.click();el.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
   render();

@@ -790,8 +790,8 @@
       ]
      ],
      "luecken": [
-      "Eine Steuer ist entscheidungsneutral, wenn sie nicht ändert, welche {{Alternative}} man wählt.",
-      "Mit Steuern bleiben bei der Anleihe {{1.075|1075|1.075 €}} €."
+      "Eine Steuer ist entscheidungsneutral, wenn sie nicht ändert, welche {{Alternative|Option|Möglichkeit}} man wählt.",
+      "S legt 1.000 € in eine Anleihe mit 10 % Zins an, die Zinsen werden mit 25 % besteuert. Nach einem Jahr hat S {{1.075|1075|1.075 €}} €."
      ]
     },
     {
