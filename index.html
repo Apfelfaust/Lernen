@@ -94,6 +94,7 @@ table.mx{display:table!important;width:auto;min-width:100%;font-size:13px}
 .zdots{display:flex;gap:6px;justify-content:center}.zdots i{width:8px;height:8px;border-radius:4px;background:rgba(255,255,255,.35);display:block}.zdots i.c{background:#fff}.zdots i.d{background:rgba(255,255,255,.75)}.zdots i.c{width:20px}
 .tag{display:inline-block;font-size:11px;font-weight:700;background:var(--blue);color:#fff;border-radius:6px;padding:2px 6px;margin-bottom:4px}
 .gap{display:inline-block;min-width:80px;max-width:100%;height:34px;border:none;border-bottom:2px solid var(--blue);background:var(--blue-xl);border-radius:6px 6px 0 0;padding:0 8px;font-weight:600;font-size:15px;font-family:inherit;color:var(--blue-d);margin:2px 0}
+.gap.kbhid{background:transparent;border-bottom-color:transparent}
 .gap.bad{background:var(--red-l);border-color:var(--red);color:var(--red-d)}
 .cloze{font-size:16px;line-height:2.2}
 .fb{border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.45}
@@ -746,7 +747,7 @@ function renderReward(){
 const BURGER=(n=22)=>`<svg width="${n}" height="${n}" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 13c0-5 5-8 11-8s11 3 11 8z" fill="#F4B860"/><circle cx="11" cy="9" r=".9" fill="#FFF4DC"/><circle cx="16" cy="7.6" r=".9" fill="#FFF4DC"/><circle cx="21" cy="9" r=".9" fill="#FFF4DC"/><path d="M4 15.5c2-1.6 4 1 6 0s4 1 6 0 4 1 6 0 4-1.6 6 0v1.2H4z" fill="#79C47C"/><path d="M5 17.5h22l-3 3h-16z" fill="#FFD166"/><rect x="4.5" y="19.5" width="23" height="4.2" rx="2.1" fill="#8A5A44"/><path d="M5 25h22c0 1.8-1.4 3-3.2 3H8.2C6.4 28 5 26.8 5 25z" fill="#F4B860"/></svg>`;
 function hapToday(){try{const o=JSON.parse(localStorage.getItem("hap")||"{}");return o.d===today()?o.n:0}catch(e){return 0}}
 function hapPlus(){try{localStorage.setItem("hap",JSON.stringify({d:today(),n:hapToday()+1}))}catch(e){}}
-const HAP=12;
+const HAP=8;
 function startSession(what,fid,tid,extra){
   let q=[];
   if(what==="due")q=dueCards();
@@ -1133,6 +1134,15 @@ function closeBubble(){if(FS)SY.bclosed=true;else{SY.loaded=true;store.loadDay=t
 $("#file").addEventListener("change",importFile);
 loadContent().then(render).catch(()=>{app.innerHTML=`<div class="card"><b>Inhalte konnten nicht geladen werden.</b><p class="txt muted">Die App muss über GitHub Pages (oder einen Webserver) geöffnet werden, nicht als Datei. Offline funktioniert sie, sobald sie einmal online geladen wurde.</p></div>`});
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+
+/* Lücken hinter der (durchsichtigen) iOS-Tastatur ausblenden */
+(function(){const vv=window.visualViewport;if(!vv)return;
+ function upd(){const ae=document.activeElement,open=ae&&ae.tagName==="INPUT"&&(window.innerHeight-vv.height)>120;
+  const lim=vv.offsetTop+vv.height;
+  document.querySelectorAll(".gap").forEach(g=>{const r=g.getBoundingClientRect();g.classList.toggle("kbhid",!!open&&g!==ae&&r.top>lim-4)})}
+ vv.addEventListener("resize",upd);vv.addEventListener("scroll",upd);window.addEventListener("scroll",upd,{passive:true});
+ document.addEventListener("focusin",()=>setTimeout(upd,350));document.addEventListener("focusout",()=>setTimeout(upd,50));
+})();
 </script>
 </body>
 </html>
