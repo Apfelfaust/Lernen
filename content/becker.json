@@ -3,7 +3,7 @@
  "fach": "vt-becker",
  "name": "Versicherungstheorie · Becker",
  "stand": "30.11.2026",
- "hinweis": "Teilklausur Versicherungsökonomik (Probeklausuren: 40 Min., Rechnen + Zeichnen + Literatur). „Wie hoch ist der Nutzen?“ = rechnen; Zeichnung mit echten Werten, Lineal, farbigen Stiften. Kapitel 4 (Vertrieb) liegt nur als Bild vor.",
+ "hinweis": "Teilklausur Versicherungsökonomik (Probeklausuren: 40 Min., Rechnen + Zeichnen + Literatur). „Wie hoch ist der Nutzen?“ = rechnen; Zeichnung mit echten Werten, Lineal, farbigen Stiften. Kapitel 4 (Vertrieb) liegt nur als Bild vor. Stoffende: Folie 110 (Übung Unisex). Moral Hazard ab Folie 111 wurde nicht behandelt und ist nicht prüfungsrelevant.",
  "themen": [
   {
    "id": "modell",
@@ -381,6 +381,11 @@
     {
      "typ": "merke",
      "inhalt": "**Merke:** SÄ unter EWG = risikoavers · SÄ auf EWG = risikoneutral · SÄ über EWG = risikofreudig."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie sehen die Indifferenzkurven bei Risikofreude aus?",
+     "inhalt": "**Warum sind die Kurven umgekehrt gewölbt?** Die Wölbung zeigt die Risikoeinstellung. Risikoscheu: Er mag die sichere Mitte. Mischt man zwei Lagen, die ihm gleich lieb sind, ist die Mischung (näher an der SL) besser → Kurven zum Ursprung hin gewölbt (konvex). Risikofreudig: Er mag die Extreme. Die Mischung ist ihm schlechter → Kurven nach außen gewölbt (konkav). Risikoneutral: Die Kurven sind Geraden – die Erwartungswertgeraden.\n**Was bleibt gleich?** Auf der SL hat jede Kurve die Steigung der EWG. Beim Risikoscheuen liegt die Kurve sonst OBERHALB der EWG, beim Risikofreudigen UNTERHALB.\n**So liest du es (Becker Folie 31):** Zeichne die IK durch die unsichere Lage bis zur SL. Dort liegt das SÄ. Risikoscheu: SÄ < Erwartungswert. Risikoneutral: SÄ = Erwartungswert. Risikofreudig: SÄ > Erwartungswert – die sichere Position ist ihm weniger wert als die unsichere.\n**Alltag (Folie 30–31):** Spielcasino, Lotto, Bungeesprung – nur mit Risikofreude erklärbar."
     }
    ],
    "puzzle": [
@@ -435,7 +440,7 @@
     {
      "typ": "frage",
      "titel": "Wie wählt der VN?",
-     "inhalt": "Der VN kann jeden Punkt auf der Versicherungsgeraden erreichen. Er wählt den Punkt, an dem er die höchste Indifferenzkurve berührt. Wo dieser Punkt liegt, hängt nur davon ab, ob die Prämie fair, zu hoch oder zu niedrig ist. Diese drei Fälle reichen, um Argumentationsaufgaben ohne Rechnung zu lösen."
+     "inhalt": "Der VN kann jeden Punkt auf der Versicherungsgeraden erreichen. Er wählt den Punkt, an dem er die höchste Indifferenzkurve berührt. Wo dieser Punkt liegt, hängt nur davon ab, ob die Prämie fair, zu hoch oder zu niedrig ist. Diese drei Fälle reichen, um Argumentationsaufgaben ohne Rechnung zu lösen. Die Abkürzungen: k = Schadenwahrscheinlichkeit (wie wahrscheinlich der Schaden eintritt, bei Schuhmacher 12 %), p = Prämiensatz (Prämie pro 1 € Versicherungssumme, bei Schuhmacher 150.000 ÷ 1.000.000 = 15 %), S = Versicherungssumme (wie viel versichert ist), L = möglicher Schaden (bei Schuhmacher 1 Mio. €)."
     },
     {
      "typ": "frage",
@@ -1290,105 +1295,6 @@
      "merke": "Pool-Prämie = gewichteter Durchschnitt der Wahrscheinlichkeiten."
     }
    ]
-  },
-  {
-   "id": "moral-hazard",
-   "ast": "Versicherungsmärkte: Adverse Selection und Moral Hazard",
-   "titel": "Warum führt Moral Hazard zu Marktversagen oder Ineffizienz?",
-   "folien": "111–126",
-   "art": "wissen",
-   "relevanz": "kern",
-   "ansehen": [
-    {
-     "typ": "frage",
-     "titel": "Wie ist die Ausgangslage?",
-     "inhalt": "Alle VN haben zunächst das hohe Risiko κh. Durch Vorsorge, etwa Sport, Vorsorgeuntersuchungen oder Nichtrauchen, können sie es auf κg senken. Das kostet sie V."
-    },
-    {
-     "typ": "formel",
-     "teile": [
-      [
-       "W − V − κg·L",
-       "mit Vorsorge"
-      ],
-      " > ",
-      [
-       "W − κh·L",
-       "ohne Vorsorge"
-      ]
-     ],
-     "inhalt": "W − V − κg·L > W − κh·L",
-     "titel": "Vorsorge lohnt sich gesamtwirtschaftlich"
-    },
-    {
-     "typ": "frage",
-     "titel": "Wo liegt das Problem?",
-     "inhalt": "Nach Vertragsschluss sieht das VU nicht, ob der VN wirklich vorsorgt (Hidden Action)."
-    },
-    {
-     "typ": "frage",
-     "titel": "Was passiert Schritt für Schritt?",
-     "inhalt": "**Schritt 1 – symmetrisch:** Die VU bieten einen Vertrag zu ph und einen günstigeren mit Vorsorgepflicht zu pg an. Alle wählen Vorsorge → stabil und effizient.\n**Schritt 2 – asymmetrisch:** Die VN schließen den g-Vertrag ab, sparen sich aber V. Die VU machen Verlust (Π = (κg − κh) · L < 0) und stellen das Angebot ein → Marktversagen.\n**Schritt 3 – nur h-Verträge:** Nullgewinn ist möglich, aber es gibt keinen Vorsorgeanreiz, oder VN verzichten auf die zu teure Versicherung → ineffizient.\n**Schritt 4 – Teilversicherung:** Mit Restrisiko lohnt sich Vorsorge wieder, die VN weichen nicht ab (anreizkompatibel). Aber ihr Nutzen sinkt, weil der risikoaverse VN ein Restrisiko trägt."
-    },
-    {
-     "typ": "merke",
-     "inhalt": "**Merke:** Bei Moral Hazard kommt es zwangsläufig zu Marktversagen oder Ineffizienz."
-    }
-   ],
-   "puzzle": [
-    "Vorsorge V senkt κh auf κg",
-    "Teilversicherung schafft Vorsorgeanreiz"
-   ],
-   "karten": [
-    {
-     "id": "mh-1",
-     "titel": "Modell und Marktversagen",
-     "frage": "Warum führt Moral Hazard bei asymmetrischer Information zu Marktversagen?",
-     "kernpunkte": [
-      "Alle VN haben zunächst das hohe Risiko κh, Vorsorge zu Kosten V senkt es auf κg.",
-      "Vorsorge lohnt sich gesamtwirtschaftlich: W − V − κg·L > W − κh·L.",
-      "Bei symmetrischer Information gibt es einen Vertrag mit Vorsorgepflicht – stabil und effizient.",
-      "Bei asymmetrischer Information schließen die VN den g-Vertrag ab, sparen sich aber V.",
-      "Die VU machen Verlust und stellen das Angebot ein – Marktversagen."
-     ],
-     "zuordnen": [
-      [
-       "V",
-       "Kosten der Vorsorge, z. B. Sport, Vorsorgeuntersuchung oder Verzicht auf Tabak"
-      ],
-      [
-       "Vertrag mit Vorsorgepflicht",
-       "Günstigerer Vertrag zu pg für VN, die sich zur Vorsorge verpflichten"
-      ],
-      [
-       "Defektieren",
-       "Der VN schließt den günstigen Vertrag ab, verzichtet aber heimlich auf die Vorsorge"
-      ],
-      [
-       "Teilversicherung",
-       "Lässt ein Restrisiko beim VN, damit sich Vorsorge für ihn wieder lohnt"
-      ]
-     ],
-     "luecken": [
-      "Wenn alle sich die Vorsorge sparen, macht das VU einen {{Verlust}}.",
-      "Das VU sieht nicht, ob der VN vorsorgt – das ist {{Hidden Action}}."
-     ]
-    },
-    {
-     "id": "mh-2",
-     "titel": "Lösungen und ihre Grenzen",
-     "frage": "Welche Verträge bleiben den VU gegen Moral Hazard – und warum bleibt der Markt trotzdem ineffizient?",
-     "kernpunkte": [
-      "Nur h-Verträge: Nullgewinn ist möglich, aber es gibt keinen Vorsorgeanreiz.",
-      "Teilversicherung: Mit Restrisiko lohnt sich Vorsorge wieder, der Vertrag ist anreizkompatibel.",
-      "Aber der Nutzen sinkt, weil der risikoaverse VN ein Restrisiko trägt.",
-      "Bei Moral Hazard kommt es zwangsläufig zu Marktversagen oder Ineffizienz."
-     ],
-     "luecken": [
-      "Ein anreizkompatibler Vertrag gegen Moral Hazard ist eine {{Teilversicherung}}."
-     ]
-    }
-   ]
   }
  ],
  "aufgaben": [
@@ -1689,7 +1595,7 @@
     "Alles beschriften (Punkte mit Koordinaten, Geraden, Kurven mit Nutzenniveau), mit Farben und Lineal. Becker: Eine Skizze ohne die konkreten Werte ist keine Zeichnung und bringt nicht die volle Punktzahl."
    ],
    "loesungBild": [
-    "content/aufg/becker/pk1-d.png"
+    "content/aufg/becker/schuh-d.png"
    ],
    "erklaerung": [
     [
@@ -1704,6 +1610,14 @@
      "So fängst du an",
      "Achsen gleich skaliert zeichnen, Sicherheitslinie rein, dann die drei Punkte eintragen. Erst danach die Kurven – für die Kurven ein paar Punkte ausrechnen, nicht frei Hand."
     ]
+   ],
+   "tipps": [
+    "Die unterste Indifferenzkurve geht immer durch den Ausgangspunkt A – sie zeigt den Nutzen ohne Versicherung.",
+    "Schuhmacher: SÄ = 8.800^(3/2) ≈ 825.513 € → die IK durch A geht auch durch (825,5 | 825,5) Tsd. € auf der SL. Der waagrechte Abstand von dort bis 1.000 ist die maximale Zahlungsbereitschaft (174,5 Tsd. €). Die IK durch V hat ihr SÄ in V selbst (850), die IK durch E in E (880).",
+    "Auf der Sicherheitslinie hat JEDE Indifferenzkurve die Steigung der Erwartungswertgeraden, also −(1 − k)/k. Zeichne dort einen kurzen Strich parallel zur EWG und lass die Kurve an dieser Stelle genau so steil durchlaufen.",
+    "Indifferenzkurven eines Risikoscheuen sind zum Ursprung hin gewölbt (konvex), schneiden sich nie, und weiter rechts oben bedeutet mehr Nutzen.",
+    "Erst Punkte mit Lineal eintragen (Stützpunkte), dann mit freier Hand einen gleichmäßigen Bogen hindurch. Jede Kurve in einer eigenen Farbe und mit Nutzenniveau beschriften.",
+    "Steigung der EWG hier: −0,88/0,12 ≈ −7,33. Die IK durch E berührt die EWG in E; die IK durch V schneidet die flachere VG in V."
    ]
   },
   {
@@ -1726,7 +1640,8 @@
     "Nur zur Kontrolle, in der Klausur nicht verlangt: Rechnerisch liegt T bei einer Versicherungssumme von etwa 502.000 € (Wg ≈ 924.700 €, Wk ≈ 426.700 €, Nutzen ≈ 9.033 > 8.973)."
    ],
    "loesungBild": [
-    "content/aufg/becker/pk1-e.png"
+    "content/aufg/becker/pk1-e-skizze.png",
+    "content/aufg/becker/schuh-e.png"
    ],
    "erklaerung": [
     [
@@ -1741,6 +1656,12 @@
      "So fängst du an",
      "Frag dich: Ist der Preis fair oder zu teuer? Was passiert dann mit der Steigung der Versicherungsgeraden im Vergleich zur Erwartungswertgeraden – und wo landet deshalb der Berührpunkt?"
     ]
+   ],
+   "tipps": [
+    "Optimum-Check: Hat die IK im Schnittpunkt mit der VG NICHT die Steigung der VG (sie schneidet die VG), ist das kein Optimalpunkt. Für das Optimum die IK wählen, die genau die Steigung der VG hat (sie berührt die VG nur) – bei p > k liegt dieser Punkt unterhalb der SL, also Teilversicherung.",
+    "Auf der SL hat die IK die Steigung der EWG (−7,33), die VG ist flacher (−5,67) → in V schneiden sich IK und VG, also ist V nicht optimal.",
+    "Das Optimum T ist der Punkt, an dem eine IK die VG nur berührt (gleiche Steigung) – rechts unterhalb der SL.",
+    "Die IK durch T liegt zwischen IK V und IK E und darf keine der beiden schneiden."
    ]
   },
   {
@@ -1764,7 +1685,7 @@
     "Kurzfassung für die Klausur: vorstellbar nur bei p < k; unwahrscheinlich wegen Verlust für das VU, Moral Hazard und Bereicherungsverbot."
    ],
    "loesungBild": [
-    "content/aufg/becker/pk1-f.png"
+    "content/aufg/becker/schuh-f.png"
    ],
    "erklaerung": [
     [
@@ -1779,6 +1700,10 @@
      "So fängst du an",
      "Überleg: In e) war der Preis zu teuer → zu wenig versichert. Wie müsste der Preis also sein, damit er zu viel versichert? Danach: Würde ein VU so ein Angebot machen?"
     ]
+   ],
+   "tipps": [
+    "Optimum-Check: Hat die IK im Schnittpunkt mit der VG NICHT die Steigung der VG (sie schneidet die VG), ist das kein Optimalpunkt. Für das Optimum die IK wählen, die genau die Steigung der VG hat (sie berührt die VG nur) – bei p < k liegt dieser Punkt oberhalb der SL, also Überversicherung.",
+    "Bei p < k ist die VG steiler als die EWG. Auf der SL ist die IK so steil wie die EWG, also flacher als die VG → Berührpunkt links oberhalb der SL (Überversicherung)."
    ]
   },
   {
@@ -1922,6 +1847,9 @@
      "So fängst du an",
      "Nimm b): Ist das Spiel im Durchschnitt besser oder schlechter als nicht spielen? Würde ein Risikoscheuer dafür sein sicheres Geld hergeben?"
     ]
+   ],
+   "loesungBild": [
+    "content/aufg/becker/sp-folie31.png"
    ]
   },
   {
@@ -1936,15 +1864,16 @@
    ],
    "ergebnis": "Zwei konkave (nach außen gewölbte) Indifferenzkurven: eine durch A, eine höher liegende durch S.",
    "weg": [
-    "Form: Bei Risikofreude sind die Indifferenzkurven konkav zum Ursprung, also nach außen gewölbt – genau umgekehrt wie beim Risikoaversen.",
-    "IK 1 durch A (1 | 1) = Nutzenniveau ohne Spiel. Auf der Sicherheitslinie hat sie die Steigung der Erwartungswertgeraden, berührt diese also in A und liegt sonst unterhalb.",
-    "IK 2 durch S (2 | 0) = Nutzenniveau beim Spiel. Sie muss weiter außen liegen als IK 1, weil er S gegenüber A vorzieht (er spielt ja).",
-    "Die beiden Kurven dürfen sich nicht schneiden und gehören zur selben Schar (gleiche Form, nur verschoben).",
-    "Im Bild beispielhaft mit u(W) = W²: 18/37 · W_Rot² + 19/37 · W_nichtRot² = 1 (durch A) bzw. = 72/37 ≈ 1,95 (durch S). Die genaue Funktion ist nicht vorgegeben – es zählt die richtige Krümmung und Lage.",
+    "Warum umgekehrt gewölbt? Ein Risikofreudiger mag die Extreme. Mischt man zwei Lagen, die ihm gleich lieb sind, findet er die Mischung schlechter → seine Kurven sind nach außen gewölbt (konkav). Beim Risikoscheuen ist es umgekehrt.",
+    "Warum liegt die sichere Lage hier niedriger? Herr Sparbier geht ins Casino und setzt – er wählt also freiwillig S statt A. Dann muss S für ihn mehr Nutzen bringen: Die IK durch S liegt höher als die durch A.",
+    "IK 1 durch A (1 | 1): Auf der SL hat sie die Steigung der EWG, berührt die EWG also in A und liegt sonst UNTER ihr (beim Risikoscheuen wäre sie darüber).",
+    "IK 2 durch S (2 | 0): gleiche Form, weiter außen. Sie trifft die SL oberhalb von A (im Beispiel bei ≈ 1,40) – dort liegt das SÄ des Spiels. SÄ > 1 € heißt: Das Spiel ist ihm mehr wert als der sichere Euro.",
+    "Die beiden Kurven dürfen sich nicht schneiden. Im Bild beispielhaft mit u(W) = W² gezeichnet; die genaue Funktion ist nicht vorgegeben – es zählen Krümmung und Lage.",
     "Einen Satz dazuschreiben: Weil IK(S) höher liegt als IK(A), maximiert er seinen Nutzen, indem er spielt – obwohl S unter der Erwartungswertgeraden liegt."
    ],
    "loesungBild": [
-    "content/aufg/becker/pk2-cb.png"
+    "content/aufg/becker/sp-cb.png",
+    "content/aufg/becker/sp-folie31.png"
    ],
    "erklaerung": [
     [
@@ -1959,6 +1888,13 @@
      "So fängst du an",
      "Überleg zuerst die Krümmung (nach innen oder nach außen gewölbt?). Dann: Welche der beiden Kurven muss höher liegen, wenn er sich fürs Spielen entscheidet?"
     ]
+   ],
+   "tipps": [
+    "Risikofreude → Kurven nach AUSSEN gewölbt; risikoscheu → nach innen; risikoneutral → Geraden (= EWG).",
+    "Auf der SL hat jede Kurve die Steigung der EWG. Die IK durch A berührt die EWG in A und liegt sonst unter ihr.",
+    "Die IK durch S bis zur SL verlängern: Der Schnittpunkt ist das SÄ. Liegt er über A (über 1 €), zieht er das Spiel vor.",
+    "Merke (Becker Folie 31): risikoscheu SÄ < EW, risikoneutral SÄ = EW, risikofreudig SÄ > EW.",
+    "Farben: IK A grau, IK S blau, EWG rot, SL grau gestrichelt – und jede Kurve beschriften."
    ]
   },
   {
@@ -2093,6 +2029,332 @@
     [
      "So fängst du an",
      "Überleg, was dir beim Gebrauchtwagenkauf Sicherheit geben würde. Daraus ergeben sich die meisten Punkte; dann noch an Ärzte/Lizenzen und an Versicherungen denken."
+    ]
+   ]
+  },
+  {
+   "id": "uni-1",
+   "thema": "adverse-selection",
+   "titel": "Unisex 1) Warum nach Geschlecht differenziert?",
+   "offen": true,
+   "klausur": "Übung Unisex (Folie 110)",
+   "bild": [
+    "content/aufg/becker/s110.jpg"
+   ],
+   "ergebnis": "Weil das Geschlecht ein leicht beobachtbares Merkmal für das Sterberisiko ist. So konnten die VU jeder Gruppe ihre faire Prämie berechnen und Adverse Selektion vermeiden.",
+   "weg": [
+    "Risikolebensversicherung: Sie zahlt, wenn die versicherte Person stirbt. Der „Schaden“ ist hier also der Todesfall.",
+    "Männer haben statistisch eine höhere Sterbewahrscheinlichkeit als gleichaltrige Frauen → Männer = hohes Risiko h, Frauen = niedriges Risiko g.",
+    "Das Geschlecht kann das VU ohne Aufwand sehen. Es baut also einen Teil der asymmetrischen Information ab (Screening über ein beobachtbares Merkmal).",
+    "Folge: Jede Gruppe bekommt ihre risikogerechte (faire) Prämie: Frauen p_g = κ_g, Männer p_h = κ_h.",
+    "Vorteil für das VU: Kein Typ subventioniert den anderen, die Nullgewinnbedingung hält, und gute Risiken wandern nicht ab."
+   ],
+   "loesungBild": [],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Warum sich das für das VU gelohnt hat, nicht nur dass es erlaubt war."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Die Idee aus Kapitel 3.1: Wer das Risiko unterscheiden kann, kann faire Preise je Typ setzen."
+    ],
+    [
+     "So fängst du an",
+     "Frag dich: Wer stirbt im Schnitt früher, und warum ist das für eine Todesfallversicherung wichtig?"
+    ]
+   ]
+  },
+  {
+   "id": "uni-2",
+   "thema": "adverse-selection",
+   "titel": "Unisex 2) Zeichnung vor 2013",
+   "offen": true,
+   "klausur": "Übung Unisex (Folie 110)",
+   "bild": [
+    "content/aufg/becker/s110.jpg"
+   ],
+   "ergebnis": "Separationsgleichgewicht: zwei faire Versicherungsgeraden (= Erwartungswertgeraden), Frauen steil, Männer flach. Beide Gruppen sind voll versichert, Frauen in Fg, Männer in Fh auf der Sicherheitslinie. Effizient.",
+   "weg": [
+    "Achsen wie immer: waagrecht Vermögen ohne Schaden (Person lebt), senkrecht Vermögen im Schadenfall (Todesfall, für die Hinterbliebenen). Sicherheitslinie einzeichnen.",
+    "Ausgangspunkt A ohne Versicherung: rechts unten, weil im Todesfall das Einkommen wegfällt (W₀ − L).",
+    "Zwei Versicherungsgeraden von A aus: Frauen zur Prämie κ_g, also steil (Steigung −(1 − κ_g)/κ_g). Männer zur Prämie κ_h, also flacher.",
+    "Weil die Prämien fair sind, liegt jede Versicherungsgerade genau auf der Erwartungswertgeraden ihrer Gruppe.",
+    "Faire Prämie → jede Gruppe versichert sich voll: Optimum auf der Sicherheitslinie, Frauen in Fg (weiter oben rechts, billiger), Männer in Fh (weiter unten links, teurer).",
+    "Je eine Indifferenzkurve pro Gruppe, die ihre Gerade genau auf der Sicherheitslinie berührt. Die Kurve der Männer ist flacher, weil sie das höhere Risiko haben.",
+    "Ergebnis hinschreiben: effizientes Separationsgleichgewicht, Nullgewinn bei beiden Verträgen."
+   ],
+   "loesungBild": [
+    "content/aufg/becker/uni-vor.png"
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Das Versicherungsdiagramm für die Zeit, als Männer und Frauen unterschiedliche Tarife hatten."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Zwei Typen (g und h), je eine faire Gerade, Sicherheitslinie."
+    ],
+    [
+     "So fängst du an",
+     "Erst A und die Sicherheitslinie, dann zwei Geraden mit unterschiedlicher Steigung, dann je den Punkt auf der Sicherheitslinie."
+    ]
+   ],
+   "tipps": [
+    "Pro Gruppe gilt: Auf der SL hat ihre IK die Steigung ihrer eigenen fairen Geraden. Bei fairer Prämie berührt die IK die VG deshalb genau auf der SL → Vollversicherung.",
+    "Die IK der Männer (hohes Risiko) ist auf der SL flacher als die der Frauen."
+   ]
+  },
+  {
+   "id": "uni-3",
+   "thema": "adverse-selection",
+   "titel": "Unisex 3) Zeichnung ab 2013",
+   "offen": true,
+   "klausur": "Übung Unisex (Folie 110)",
+   "bild": [
+    "content/aufg/becker/s110.jpg"
+   ],
+   "ergebnis": "Eine Pool-Versicherungsgerade mit Unisex-Prämie zwischen den beiden Erwartungswertgeraden. Für Frauen ist sie zu teuer → Teilversicherung (Tg unter der Sicherheitslinie). Für Männer ist sie zu billig → Überversicherung (Th über der Sicherheitslinie).",
+   "weg": [
+    "Unisex heißt: ein Preis für alle. Die Pool-Prämie ist der gewichtete Durchschnitt: p = λ·κ_h + (1 − λ)·κ_g (λ = Anteil der Männer im Bestand).",
+    "Die Pool-Versicherungsgerade liegt deshalb zwischen der EWG der Frauen und der EWG der Männer.",
+    "Frauen: Für sie gilt p > κ_g, der Preis ist unfair zu ihren Lasten → wie bei Schuhmacher: Teilversicherung, ihr Optimum Tg liegt rechts unterhalb der Sicherheitslinie.",
+    "Männer: Für sie gilt p < κ_h, der Preis ist subventioniert → ihr Optimum Th liegt links oberhalb der Sicherheitslinie (Überversicherung, bei der Risiko-LV: höhere Versicherungssumme).",
+    "Frauen subventionieren also Männer. Solange beide Gruppen im Bestand bleiben, macht das VU im Durchschnitt Nullgewinn (Pool-Gleichgewicht).",
+    "In die Zeichnung: beide EWG gestrichelt, Pool-Gerade durchgezogen, P auf der Sicherheitslinie, Tg und Th mit je einer Indifferenzkurve, die die Pool-Gerade berührt."
+   ],
+   "loesungBild": [
+    "content/aufg/becker/uni-nach.png",
+    "content/aufg/becker/uni-frauen.png",
+    "content/aufg/becker/uni-maenner.png"
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Wie das Bild aussieht, wenn alle denselben Preis zahlen müssen."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Pool-Prämie = Durchschnitt beider Risiken und die Regeln von gestern: zu teuer → Teilversicherung, zu billig → Überversicherung."
+    ],
+    [
+     "So fängst du an",
+     "Zeichne zuerst wieder beide EWG wie in 2), dann eine Gerade genau dazwischen. Frag dich für jede Gruppe: Ist dieser Preis für sie zu teuer oder zu billig?"
+    ]
+   ],
+   "tipps": [
+    "Optimum-Check: Hat die IK im Schnittpunkt mit der VG NICHT die Steigung der VG (sie schneidet die VG), ist das kein Optimalpunkt. Für das Optimum die IK wählen, die genau die Steigung der VG hat (sie berührt die VG nur) – bei Frauen Teilversicherung, bei Männern Überversicherung.",
+    "Die Indifferenzkurven sind dieselben wie vor 2013 – auf der SL immer so steil wie die alte faire Gerade ihres Typs.",
+    "Frauen: alte Gerade steiler als die Pool-Gerade → die IK durch P schneidet die Pool-Gerade zweimal → Optimum rechts unterhalb der SL.",
+    "Männer: alte Gerade flacher als die Pool-Gerade → Optimum links oberhalb der SL."
+   ]
+  },
+  {
+   "id": "uni-4",
+   "thema": "adverse-selection",
+   "titel": "Unisex 4) Adverse Selektion ab 2013",
+   "offen": true,
+   "klausur": "Übung Unisex (Folie 110)",
+   "bild": [
+    "content/aufg/becker/s110.jpg"
+   ],
+   "ergebnis": "Frauen fragen weniger oder keine Versicherung nach, Männer mehr. Der Anteil der hohen Risiken im Bestand steigt, die Pool-Prämie reicht nicht mehr, das VU muss sie erhöhen. Die Pool-Gerade dreht Richtung EWG der Männer: Das Gleichgewicht aus 3) ist nicht stabil.",
+   "weg": [
+    "Adverse Selektion = die schlechten Risiken sind im Bestand überrepräsentiert, weil der Einheitspreis für die guten zu teuer ist.",
+    "Frauen: Der Unisex-Tarif ist für sie zu teuer → sie versichern weniger (Teilversicherung) oder verzichten ganz.",
+    "Männer: Der Tarif ist für sie günstig → sie versichern mehr.",
+    "Folge: Der Anteil λ der Männer im Bestand steigt. Die kalkulierte Pool-Prämie deckt den erwarteten Schaden nicht mehr → Verlust für das VU (Nullgewinnbedingung verletzt).",
+    "Das VU muss die Prämie erhöhen → die Pool-Gerade wird flacher und dreht Richtung EWG der Männer. Dadurch wird es für Frauen noch unattraktiver → weitere Frauen steigen aus.",
+    "Ergebnis: Das Pool-Gleichgewicht aus 3) ist nicht stabil. Im Extremfall bleiben fast nur Männer, und die Prämie nähert sich ihrer fairen Prämie κ_h.",
+    "Bezug zur Vorlesung: Das entspricht dem instabilen Pool-Gleichgewicht aus Kapitel 3.1 (Rothschild/Stiglitz)."
+   ],
+   "loesungBild": [
+    "content/aufg/becker/uni-as.png"
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Was sich nach der Unisex-Pflicht im Bestand verschiebt und was das mit dem Gleichgewicht aus 3) macht."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Den Begriff Adverse Selektion und deine Zeichnung aus 3)."
+    ],
+    [
+     "So fängst du an",
+     "Frag dich: Wer verlässt den Pool, wer bleibt? Was passiert dann mit dem Durchschnittsrisiko und damit mit der Prämie?"
+    ]
+   ]
+  },
+  {
+   "id": "pool-p",
+   "thema": "adverse-selection",
+   "klausur": "Übung Pool-Versicherung (01.12.)",
+   "titel": "Pool 0) Faire Pool-Prämie für Vollversicherung",
+   "text": "Sachverhalt: Zwei Typen von Versicherten, g und h. Vermögen W = 100 €, möglicher Schaden (Krankheitskosten) L = 90 €. Anteil der h-Typen λ_h = 30 %, also 70 % g-Typen.\nTyp g: Erkrankungswahrscheinlichkeit κ_g = 1 ‰ (0,1 %), Nutzenfunktion u_g(W) = W^(1/4) (vierte Wurzel).\nTyp h: Erkrankungswahrscheinlichkeit κ_h = 1 %, Nutzenfunktion u_h(W) = √W.\nDas VU kann g und h nicht unterscheiden, die Versicherten kennen ihren Typ aber. Das VU bietet eine faire Pool-Versicherung an.\nVorbereitung: Wie hoch ist die faire Pool-Prämie für eine Vollversicherung (in €)?",
+   "antwort": 0.333,
+   "toleranz": 0.002,
+   "einheit": "€",
+   "weg": [
+    "Fair heißt: Prämie = erwarteter Schaden des ganzen Bestands. Weil das VU die Typen nicht unterscheiden kann, rechnet es mit der durchschnittlichen Wahrscheinlichkeit.",
+    "Pool-Wahrscheinlichkeit: κ_P = λ_h · κ_h + (1 − λ_h) · κ_g = 0,3 · 0,01 + 0,7 · 0,001 = 0,003 + 0,0007 = 0,0037 (0,37 %).",
+    "Prämie für Vollversicherung (S = L = 90 €): 0,0037 · 90 = 0,333 €.",
+    "Sicheres Vermögen mit Versicherung: 100 − 0,333 = 99,667 € in beiden Zuständen.",
+    "Zum Vergleich die fairen Einzelprämien: g 0,001 · 90 = 0,09 €, h 0,01 · 90 = 0,90 €. Der Pool liegt dazwischen: für g zu teuer, für h zu billig."
+   ],
+   "loesungBild": [
+    "content/aufg/becker/pool-praemie-zwei-wege.png",
+    "content/aufg/becker/versicherungsgerade-erklaert.png"
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Den Preis, den das VU für alle verlangt, wenn es niemanden unterscheiden kann."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Pool-Wahrscheinlichkeit = gewichteter Durchschnitt, dann mal Schaden."
+    ],
+    [
+     "So fängst du an",
+     "Rechne erst den Durchschnitt aus 30 % h und 70 % g, dann mal 90 €."
+    ]
+   ]
+  },
+  {
+   "id": "pool-a-g",
+   "thema": "adverse-selection",
+   "klausur": "Übung Pool-Versicherung (01.12.)",
+   "offen": true,
+   "punkte": "Teil a)",
+   "titel": "Pool a) Nimmt g die Pool-Vollversicherung an?",
+   "text": "Sachverhalt: Zwei Typen von Versicherten, g und h. Vermögen W = 100 €, möglicher Schaden (Krankheitskosten) L = 90 €. Anteil der h-Typen λ_h = 30 %, also 70 % g-Typen.\nTyp g: Erkrankungswahrscheinlichkeit κ_g = 1 ‰ (0,1 %), Nutzenfunktion u_g(W) = W^(1/4) (vierte Wurzel).\nTyp h: Erkrankungswahrscheinlichkeit κ_h = 1 %, Nutzenfunktion u_h(W) = √W.\nDas VU kann g und h nicht unterscheiden, die Versicherten kennen ihren Typ aber. Das VU bietet eine faire Pool-Versicherung an.\na) Würde Typ g eine faire Pool-Vollversicherung annehmen?",
+   "ergebnis": "Nein. Nutzen ohne Versicherung ≈ 3,16089 > Nutzen mit Pool ≈ 3,15964. g würde höchstens 0,175 € zahlen, der Pool verlangt 0,333 €.",
+   "weg": [
+    "Pool-Prämie (Vorbereitung): 0,333 €, sicheres Vermögen 99,667 €.",
+    "Ohne Versicherung: EU_g = 0,999 · u(100) + 0,001 · u(10). Vierte Wurzel: 100^(1/4) = 3,16228 und 10^(1/4) = 1,77828 (Taschenrechner: zweimal Wurzel ziehen).",
+    "EU_g = 0,999 · 3,16228 + 0,001 · 1,77828 = 3,15912 + 0,00178 = 3,16089.",
+    "Mit Pool-Vollversicherung: u(99,667) = 99,667^(1/4) = 3,15964.",
+    "Vergleich: 3,15964 < 3,16089 → g lehnt ab.",
+    "Gegenprobe über die Zahlungsbereitschaft: SÄ = 3,16089^4 = 99,825 € → g zahlt höchstens 100 − 99,825 = 0,175 €. Verlangt werden 0,333 €.",
+    "Warum, obwohl g sogar stärker risikoscheu ist (vierte Wurzel)? Seine faire Prämie wäre nur 0,09 €. Der Pool verlangt fast das Vierfache – das ist ihm die Sicherheit nicht wert."
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Ob sich der Einheitspreis für den guten Typ lohnt – also ob er mit Versicherung mehr Nutzen hat als ohne."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Erwartungsnutzen ohne Versicherung und Nutzen bei sicherem Vermögen, jeweils mit u = W^(1/4)."
+    ],
+    [
+     "So fängst du an",
+     "Erst die Pool-Prämie, dann beide Nutzenwerte für g ausrechnen und vergleichen – wie bei Schuhmacher."
+    ]
+   ]
+  },
+  {
+   "id": "pool-a-h",
+   "thema": "adverse-selection",
+   "klausur": "Übung Pool-Versicherung (01.12.)",
+   "offen": true,
+   "punkte": "Teil a)",
+   "titel": "Pool a) Nimmt h die Pool-Vollversicherung an?",
+   "text": "Sachverhalt: Zwei Typen von Versicherten, g und h. Vermögen W = 100 €, möglicher Schaden (Krankheitskosten) L = 90 €. Anteil der h-Typen λ_h = 30 %, also 70 % g-Typen.\nTyp g: Erkrankungswahrscheinlichkeit κ_g = 1 ‰ (0,1 %), Nutzenfunktion u_g(W) = W^(1/4) (vierte Wurzel).\nTyp h: Erkrankungswahrscheinlichkeit κ_h = 1 %, Nutzenfunktion u_h(W) = √W.\nDas VU kann g und h nicht unterscheiden, die Versicherten kennen ihren Typ aber. Das VU bietet eine faire Pool-Versicherung an.\na) Würde Typ h eine faire Pool-Vollversicherung annehmen?",
+   "ergebnis": "Ja. Nutzen mit Pool ≈ 9,98334 > ohne ≈ 9,93162. h würde bis zu 1,363 € zahlen, der Pool kostet nur 0,333 €.",
+   "weg": [
+    "Ohne Versicherung: EU_h = 0,99 · √100 + 0,01 · √10 = 0,99 · 10 + 0,01 · 3,16228 = 9,9 + 0,03162 = 9,93162.",
+    "Mit Pool-Vollversicherung: √99,667 = 9,98334.",
+    "Vergleich: 9,98334 > 9,93162 → h nimmt an.",
+    "Gegenprobe: SÄ = 9,93162² = 98,637 € → h zahlt bis zu 100 − 98,637 = 1,363 €.",
+    "Der Pool ist für h ein Schnäppchen: Seine faire Prämie wäre 0,90 €, er zahlt nur 0,333 € – die g-Typen subventionieren ihn."
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Dieselbe Frage für den schlechten Typ."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Erwartungsnutzen mit u = √W."
+    ],
+    [
+     "So fängst du an",
+     "Gleiche Rechnung wie bei g, nur mit Quadratwurzel und 1 % Wahrscheinlichkeit."
+    ]
+   ]
+  },
+  {
+   "id": "pool-b",
+   "thema": "adverse-selection",
+   "klausur": "Übung Pool-Versicherung (01.12.)",
+   "offen": true,
+   "punkte": "Teil b)",
+   "titel": "Pool b) Kommt es zu Marktversagen?",
+   "text": "Sachverhalt: Zwei Typen von Versicherten, g und h. Vermögen W = 100 €, möglicher Schaden (Krankheitskosten) L = 90 €. Anteil der h-Typen λ_h = 30 %, also 70 % g-Typen.\nTyp g: Erkrankungswahrscheinlichkeit κ_g = 1 ‰ (0,1 %), Nutzenfunktion u_g(W) = W^(1/4) (vierte Wurzel).\nTyp h: Erkrankungswahrscheinlichkeit κ_h = 1 %, Nutzenfunktion u_h(W) = √W.\nDas VU kann g und h nicht unterscheiden, die Versicherten kennen ihren Typ aber. Das VU bietet eine faire Pool-Versicherung an.\nb) Würde es zu einem Marktversagen kommen?",
+   "ergebnis": "Ja. Nur h kauft, das VU macht Verlust (0,333 € Prämie gegen 0,90 € erwarteten Schaden), der Pool ist nicht stabil. Am Ende ist nur h versichert, g bleibt unversichert, obwohl er eine faire g-Versicherung kaufen würde → adverse Selektion, ineffizient.",
+   "weg": [
+    "Aus a): g lehnt ab, h nimmt an → im Bestand sind nur noch h-Typen (adverse Selektion: die guten Risiken wandern ab).",
+    "Folge für das VU: Es kalkuliert mit 0,333 € pro Vertrag, der erwartete Schaden eines h-Typs ist aber 0,01 · 90 = 0,90 € → Verlust 0,567 € pro Vertrag. Die Nullgewinnbedingung ist verletzt.",
+    "Das Pool-Angebot ist daher nicht stabil. Das VU muss die Prämie auf die h-Prämie von 0,90 € erhöhen – dann ist nur noch h versichert.",
+    "g bleibt ohne Versicherung, obwohl er für eine Versicherung zu seinem fairen Preis (0,09 €) gern zahlen würde, sogar bis 0,175 €. Ein Tausch, bei dem beide gewinnen würden, findet nicht statt → ineffizient.",
+    "Ergebnis: Ja, Marktversagen durch asymmetrische Information (Hidden Characteristics → adverse Selektion).",
+    "Ergänzung (Rothschild/Stiglitz): Das VU könnte versuchen, die Typen zu trennen, indem es g nur eine Teilversicherung anbietet, die für h unattraktiv ist. Auch das ist ineffizient, weil g dann nicht voll versichert ist."
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Was mit dem Markt passiert, wenn nur einer der beiden Typen den Pool-Vertrag kauft."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Dein Ergebnis aus a) und die Nullgewinnbedingung des VU."
+    ],
+    [
+     "So fängst du an",
+     "Frag dich: Wer bleibt im Bestand? Reicht die Prämie dann noch? Und wer bleibt am Ende ohne Versicherung?"
+    ]
+   ]
+  },
+  {
+   "id": "pool-c",
+   "thema": "adverse-selection",
+   "klausur": "Übung Pool-Versicherung (01.12.)",
+   "offen": true,
+   "punkte": "Teil c)",
+   "titel": "Pool c) Zeichnen",
+   "text": "Sachverhalt: Zwei Typen von Versicherten, g und h. Vermögen W = 100 €, möglicher Schaden (Krankheitskosten) L = 90 €. Anteil der h-Typen λ_h = 30 %, also 70 % g-Typen.\nTyp g: Erkrankungswahrscheinlichkeit κ_g = 1 ‰ (0,1 %), Nutzenfunktion u_g(W) = W^(1/4) (vierte Wurzel).\nTyp h: Erkrankungswahrscheinlichkeit κ_h = 1 %, Nutzenfunktion u_h(W) = √W.\nDas VU kann g und h nicht unterscheiden, die Versicherten kennen ihren Typ aber. Das VU bietet eine faire Pool-Versicherung an.\nc) Stellen Sie die Situation grafisch dar.",
+   "ergebnis": "Von A (100 | 10) aus drei Geraden: EWG g (sehr steil), EWG h (flacher) und die Pool-Gerade dazwischen mit P (99,67 | 99,67) auf der SL. P liegt über der IK von h durch A (h nimmt an), aber unter der IK von g durch A (g lehnt ab).",
+   "weg": [
+    "Achsen Wg (gesund) und Wk (krank), Sicherheitslinie 45°, Ausgangspunkt A (100 | 10).",
+    "Faire Geraden: EWG g mit Steigung −(1 − 0,001)/0,001 ≈ −999 (fast senkrecht), EWG h mit −0,99/0,01 = −99. Die Pool-Gerade (−0,9963/0,0037 ≈ −269) liegt dazwischen und schneidet die SL in P (99,667 | 99,667).",
+    "Weil die echten Zahlen fast senkrechte Linien ergeben: schematisch und übertrieben zeichnen und das dazuschreiben.",
+    "Durch A je eine Indifferenzkurve für g und h (konvex, auf der SL so steil wie ihre EWG).",
+    "Ablesen und beschriften: P liegt über der IK von h → h nimmt an. P liegt unter der IK von g → g lehnt ab → adverse Selektion."
+   ],
+   "loesungBild": [
+    "content/aufg/becker/pool-c.png",
+    "content/aufg/becker/versicherungsgerade-erklaert.png"
+   ],
+   "tipps": [
+    "Die IK durch A ist hier entscheidend: Sie zeigt den Nutzen ohne Versicherung. Ein Vertrag wird nur angenommen, wenn sein Punkt ÜBER dieser Kurve liegt.",
+    "Die g-Linie ist die steilste, weil g kaum krank wird – jeder Euro Schutz ist für ihn sehr billig zu haben, wenn der Preis fair ist.",
+    "Farben: g blau, h rot, Pool schwarz, SL grau gestrichelt."
+   ],
+   "erklaerung": [
+    [
+     "Was Becker wissen will",
+     "Die Situation aus a) im Versicherungsdiagramm: drei Geraden und zwei Indifferenzkurven."
+    ],
+    [
+     "Was du dafür brauchst",
+     "Faire Geraden je Typ, die Pool-Gerade dazwischen, die IK durch A für jeden Typ."
+    ],
+    [
+     "So fängst du an",
+     "Zeichne A und die SL, dann die drei Geraden von A aus, dann P auf der SL – erst zum Schluss die Kurven."
     ]
    ]
   }

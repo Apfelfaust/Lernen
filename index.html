@@ -902,6 +902,7 @@ function renderOffen(it,f){
     if(a.ergebnis)h+=`<div class="fb ok"><b>Ergebnis:</b> ${esc(a.ergebnis)}</div>`;
     if(a.loesungBild)h+=`<div class="card">${imgsHTML(a.loesungBild,"Musterlösung – Zeichnung")}</div>`;
     h+=`<div class="card"><b style="font-size:14px">Lösungsweg Schritt für Schritt</b><ol class="steps">${a.weg.map(s=>`<li>${esc(s)}</li>`).join("")}</ol></div>`;
+    if(a.tipps)h+=`<div class="fqbox"><b>Zeichentipps</b><ul>${a.tipps.map(t=>`<li style="margin:4px 0">${esc(t)}</li>`).join("")}</ul></div>`;
     if(a.achtung)h+=`<div class="fb bad"><b>Achtung:</b> ${esc(a.achtung)}</div>`;
     h+=rateBar("good");
   }

@@ -29,6 +29,13 @@
    "tour": "tour_ritter.json"
   },
   {
+   "id": "personenversicherung-geiger",
+   "name": "Personenversicherung · Geiger",
+   "klausur": "2026-12-16",
+   "datei": "geiger.json",
+   "tour": "tour_geiger.json"
+  },
+  {
    "id": "vt-gent-emmert",
    "name": "Versicherungstheorie · Gent-Emmert",
    "klausur": "2026-12-18",

@@ -563,60 +563,8 @@
    ]
   },
   {
-   "titel": "Kapitel 3.2: Moral Hazard und Klausur",
+   "titel": "Klausur",
    "stops": [
-    {
-     "img": "tour/becker/b105.jpg",
-     "folie": 112,
-     "spot": [
-      4.49,
-      23.7,
-      89.74,
-      55.0
-     ],
-     "titel": "Moral Hazard: das Modell",
-     "text": "Alle VN haben zunächst das hohe Risiko k_h. Mit **Vorsorge (Kosten V)** – Sport, Vorsorgeuntersuchung, Nichtrauchen – können sie es auf **k_g senken**. Das lohnt sich gesamtwirtschaftlich.",
-     "tid": "moral-hazard"
-    },
-    {
-     "img": "tour/becker/b106.jpg",
-     "folie": 113,
-     "spot": [
-      0.38,
-      19.44,
-      94.49,
-      76.85
-     ],
-     "titel": "Moral Hazard in der Grafik",
-     "text": "Die Vorsorgekosten **V verschieben den Ausgangspunkt** nach links unten (−V). Dafür gilt danach die **steilere EWG_g** mit dem niedrigeren Risiko.",
-     "tid": "moral-hazard"
-    },
-    {
-     "img": "tour/becker/b109.jpg",
-     "folie": 116,
-     "spot": [
-      4.49,
-      19.26,
-      91.03,
-      68.33
-     ],
-     "titel": "Schritt 2: versprechen, aber nicht tun",
-     "text": "Bei asymmetrischer Information **versprechen** VN Vorsorge, um den günstigen g-Vertrag zu bekommen – und lassen sie dann weg. Das VU macht **Verlust** und stellt das Angebot ein: **Marktversagen**.",
-     "tid": "moral-hazard"
-    },
-    {
-     "img": "tour/becker/b119.jpg",
-     "folie": 126,
-     "spot": [
-      4.49,
-      23.7,
-      91.54,
-      67.78
-     ],
-     "titel": "Beurteilung Moral Hazard",
-     "text": "Ein effizientes GG mit freiwilliger Vorsorge entsteht nicht. Einheitliche h-Verträge bieten **keinen Vorsorgeanreiz**, Teilversicherung lässt **Risiko beim risikoaversen VN**. **→ Bei Moral Hazard immer Marktversagen oder Ineffizienz.**",
-     "tid": "moral-hazard"
-    },
     {
      "img": "tour/becker/b123.jpg",
      "folie": 136,

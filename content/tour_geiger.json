@@ -1,0 +1,880 @@
+{
+ "titel": "Folien-Tour Personenversicherung (Geiger)",
+ "modus": "einfuehrung",
+ "w": 720.0,
+ "h": 405.0,
+ "kapitel": [
+  {
+   "titel": "Geschichte und Grundlagen der Lebensversicherung",
+   "stops": [
+    {
+     "img": "tour/geiger/v1-8.jpg",
+     "folie": "8 (V1)",
+     "spot": [
+      2.57,
+      25.65,
+      94.08,
+      45.23
+     ],
+     "titel": "Frage 2: Der Grundgedanke von früher",
+     "text": "Schon in der **Antike** zahlten Gemeinschaften in einen **gemeinsamen Topf** ein. Daraus wurden Familien von Verstorbenen oder Kranken unterstützt. Das war noch keine Lebensversicherung, aber der **Grundstein der sozialen Absicherung**: Viele zahlen wenig, wenige im Unglück bekommen viel.",
+     "tid": "geschichte"
+    },
+    {
+     "img": "tour/geiger/v1-9.jpg",
+     "folie": "9 (V1)",
+     "spot": [
+      2.57,
+      26.11,
+      94.37,
+      40.88
+     ],
+     "titel": "Frage 2: Tontinen im 17. Jahrhundert",
+     "text": "Der Ursprung der modernen LV liegt im **17. Jahrhundert in Frankreich und England**: **Tontinen**. Mitglieder zahlten ein, das Kapital samt Zinsen wurde an die verteilt, die noch lebten. Risikostreuung ja, aber **undurchsichtig** und noch nicht ausgereift.",
+     "tid": "geschichte"
+    },
+    {
+     "img": "tour/geiger/v1-10.jpg",
+     "folie": "10 (V1)",
+     "spot": [
+      5.72,
+      60.3,
+      91.93,
+      20.34
+     ],
+     "titel": "Frage 4: Wahrscheinlichkeitsrechnung – Zufall messbar machen",
+     "text": "Drei Meilensteine: **Pascal und Fermat (1654)** machen den **Zufall messbar**. **Halley (1693)** baut aus Kirchenbüchern die ersten **Sterbetafeln** für ein Kollektiv. **Bernoulli (1713)**: **Gesetz der großen Zahlen** – je mehr Versicherte, desto kleiner der Einfluss des Zufalls. Erst damit kann man Beiträge berechnen.",
+     "tid": "geschichte"
+    },
+    {
+     "img": "tour/geiger/v1-11.jpg",
+     "folie": "11 (V1)",
+     "spot": [
+      4.43,
+      65.56,
+      91.61,
+      28.67
+     ],
+     "titel": "Frage 1: Die gesetzliche Rentenversicherung",
+     "text": "Initiator: Reichskanzler **Otto von Bismarck** (Kaiserliche Botschaft von Wilhelm I., 1881). Das **Gesetz betreffend die Invaliditäts- und Altersversicherung** trat am **1. Januar 1891** in Kraft (beschlossen 1889). Leistungen: Altersrente **ab 70**, Invaliditätsrente, medizinische Heilbehandlung.",
+     "tid": "geschichte"
+    },
+    {
+     "img": "tour/geiger/v1-14.jpg",
+     "folie": "14 (V1)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 5: GDV-Definition und die drei Funktionen",
+     "text": "GDV: LV ist der **Oberbegriff** für Versicherungen der **privaten Altersvorsorge** und für Versicherungen gegen **biometrische Risiken** (Tod, Invalidität). Drei Funktionen: **Sicherungsfunktion** (biometrische Risiken, Kreditsicherung), **Sparfunktion** (Altersvorsorge, Vermögensaufbau) und **steuerliche Funktion** (Beiträge absetzbar bei bestimmten Lösungen, steueroptimierte Anlage) – Geiger will die steuerliche besonders hören.",
+     "tid": "definition-lv"
+    },
+    {
+     "img": "tour/geiger/v1-15.jpg",
+     "folie": "15 (V1)",
+     "spot": [
+      2.57,
+      18.62,
+      92.23,
+      40.26
+     ],
+     "titel": "Frage 6: Der Grundgedanke in eigenen Worten",
+     "text": "LV/RV ist die **eigenverantwortliche Absicherung** des wirtschaftlichen Risikos aus der **Ungewissheit des menschlichen Lebens** – zu früh sterben, sehr lange leben, nicht mehr arbeiten können. Es sind **Summenversicherungen**. Lebensversicherung zahlt **Kapital**, Rentenversicherung **wiederkehrende Zahlungen**.",
+     "tid": "definition-lv"
+    },
+    {
+     "img": "tour/geiger/v1-18.jpg",
+     "folie": "18 (V1)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 7: Versorgungsziele mit je zwei Produkten",
+     "text": "Drei Ziele: **Altersversorgung** (Rentenversicherung, Kapital-LV), **Hinterbliebenenversorgung** (Risiko-LV, Sterbegeldversicherung) und **Invaliditätsrisiko** – Arbeitskraft und schwere Krankheit (BU-Versicherung, Grundfähigkeitsversicherung). Pro Ziel zwei Produkte nennen.",
+     "tid": "versorgungsziele"
+    }
+   ]
+  },
+  {
+   "titel": "Soziale Sicherung und gesetzliche Rente",
+   "stops": [
+    {
+     "img": "tour/geiger/v1-20.jpg",
+     "folie": "20 (V1)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 8: Soziale Sicherung",
+     "text": "Das **Sozialstaatsprinzip** steht unveränderbar im Grundgesetz: **Art. 20 Abs. 1 und Art. 28 Abs. 1 GG**. Zur sozialen Sicherung gehören alle **Sozialversicherungen** und beitragsfreie Geld- und Sachleistungen, die vor Risiken im Lebenslauf schützen – Krankheit, Arbeitslosigkeit, Alter, Armut.",
+     "tid": "soziale-sicherung"
+    },
+    {
+     "img": "tour/geiger/v1-21.jpg",
+     "folie": "21 (V1)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 9: Die gesetzlichen Sicherungssysteme",
+     "text": "Drei Systeme fürs Alter: **DRV** (alle Arbeitnehmer, Umlage + Steuerzuschuss), **berufsständische Versorgungswerke** (Ärzte, Anwälte, Steuerberater – Kapitaldeckung) und **Beamtenversorgung** (aus Steuern, keine Beiträge). Immer abgrenzen nach **wer – was – Finanzierung**.",
+     "tid": "soziale-sicherung"
+    },
+    {
+     "img": "tour/geiger/v1-22.jpg",
+     "folie": "22 (V1)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 10: Sozial- vs. Privatversicherung",
+     "text": "Mindestens vier Punkte mit Beschreibung: **Pflicht vs. Freiwilligkeit**, **Leistungen gesetzlich vs. vertraglich**, **Umlage vs. Kapitaldeckung**, **Beitrag 50/50 AN/AG vs. 100 % VN**, **SGB vs. VVG/VAG**, **Sozialgericht vs. Zivilgericht**. Nimm die Tabelle als Gerüst.",
+     "tid": "sozial-vs-privat"
+    },
+    {
+     "img": "tour/geiger/v1-23.jpg",
+     "folie": "23 (V1)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 11: Umlage- vs. Kapitaldeckungsverfahren",
+     "text": "**Umlage**: Die heutigen Beitragszahler finanzieren die heutigen Rentner – **Generationenvertrag** (1957, Adenauer), anfällig für Demografie. **Kapitaldeckung**: Jeder spart **seinen eigenen Kapitalstock** an, die Leistung hängt von der Kapitalanlage ab. Umlage → **GRV**; Kapitaldeckung → **private LV/RV**, Versorgungswerke.",
+     "tid": "sozial-vs-privat"
+    },
+    {
+     "img": "tour/geiger/v1-25.jpg",
+     "folie": "25 (V1)",
+     "spot": [
+      2.57,
+      18.17,
+      96.76,
+      65.81
+     ],
+     "titel": "Frage 12: Leistungsarten der DRV",
+     "text": "Vier Gruppen mit Unterformen: **Altersrenten** (Regelaltersrente, langjährig, besonders langjährig, schwerbehindert), **Erwerbsminderungsrenten** (voll, teilweise), **Hinterbliebenenrenten** (Witwen/Witwer groß/klein, Halb-/Vollwaisen) und **Rehabilitation**.",
+     "tid": "grv-leistungen"
+    },
+    {
+     "img": "tour/geiger/v1-26.jpg",
+     "folie": "26 (V1)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 12: Die Altersrenten im Detail",
+     "text": "**Regelaltersrente**: ab 67 (Jahrgang 1964+), 5 Jahre Wartezeit. **Langjährig Versicherte**: 35 Jahre, ab 63 **mit Abschlägen**. **Besonders langjährig**: 45 Jahre Pflichtbeiträge, **ohne Abschlag** – für 1964+ ab 65; nicht vorzeitig möglich.",
+     "tid": "grv-leistungen"
+    },
+    {
+     "img": "tour/geiger/v1-27.jpg",
+     "folie": "27 (V1)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 13: Volle und halbe Erwerbsminderungsrente",
+     "text": "**Voll**: Man kann auf dem allgemeinen Arbeitsmarkt **weniger als 3 Stunden** täglich arbeiten – in **allen** Tätigkeiten. **Teilweise/halb**: **3 bis unter 6 Stunden**, die Rente ist **halb so hoch**. Versicherungsrechtliche Voraussetzungen müssen erfüllt sein.",
+     "tid": "grv-leistungen"
+    },
+    {
+     "img": "tour/geiger/v1-28.jpg",
+     "folie": "28 (V1)",
+     "spot": [
+      2.57,
+      19.23,
+      94.57,
+      58.28
+     ],
+     "titel": "Frage 14: Große Witwenrente",
+     "text": "Große Witwenrente ab **47 Jahren**, bei **Erwerbsminderung** oder wenn ein **Kind unter 18** erzogen wird. Höhe **55 %** der Rente des Verstorbenen, **unbefristet**. Eigenes Einkommen über dem **Freibetrag (1.122,53 €)** wird zu **40 %** angerechnet.",
+     "tid": "grv-leistungen"
+    },
+    {
+     "img": "tour/geiger/v1-29.jpg",
+     "folie": "29 (V1)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 14: Kleine Witwenrente und Waisenrente",
+     "text": "**Kleine Witwenrente**: unter 47, nicht erwerbsgemindert, kein Kind – **25 %**, höchstens **24 Monate**. **Halbwaise 10 %**, **Vollwaise 20 %**, plus Zuschlag; bis 18, in Ausbildung bis 27.",
+     "tid": "grv-leistungen"
+    },
+    {
+     "img": "tour/geiger/v1-30.jpg",
+     "folie": "30 (V1)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Fragen 15 und 16: Beitragssatz und Beitragsbemessungsgrenze",
+     "text": "Beitragssatz **18,6 %**, Arbeitnehmer und Arbeitgeber je **die Hälfte (9,3 %)**. Beiträge nur bis zur **Beitragsbemessungsgrenze**: **2026: 101.400 €** im Jahr (2025: 96.600 €). Darüber ist das Einkommen beitragsfrei.",
+     "tid": "grv-beitraege"
+    },
+    {
+     "img": "tour/geiger/v1-31.jpg",
+     "folie": "31 (V1)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 17: Die Rentenformel – Entgeltpunkte und Zugangsfaktor",
+     "text": "**Rente = Entgeltpunkte × Zugangsfaktor × aktueller Rentenwert × Rentenartfaktor.** **EP** pro Jahr = eigenes Entgelt ÷ Durchschnittsentgelt (2026: **51.944 €**). **Zugangsfaktor** 1,0 bei Regelaltersrente, **−0,3 % je Monat früher** (max. 14,4 %), **+0,5 % je Monat später**.",
+     "tid": "grv-formel"
+    },
+    {
+     "img": "tour/geiger/v1-32.jpg",
+     "folie": "32 (V1)",
+     "spot": [
+      2.57,
+      41.43,
+      42.09,
+      34.7
+     ],
+     "titel": "Frage 17: Aktueller Rentenwert",
+     "text": "Der **aktuelle Rentenwert** ist die Monatsrente für **einen Entgeltpunkt**: ab 1.7.2026 **42,52 €**. Er wird jedes Jahr zum 1. Juli angepasst (§ 68 SGB VI) nach Löhnen, Beitragssatz und **Nachhaltigkeitsfaktor**. Eine „Rentenerhöhung“ ist genau das: Der Rentenwert steigt.",
+     "tid": "grv-formel"
+    },
+    {
+     "img": "tour/geiger/v1-33.jpg",
+     "folie": "33 (V1)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 17: Rentenartfaktor",
+     "text": "Der **Rentenartfaktor** bestimmt die Höhe je nach Rentenart: Altersrente und volle EM-Rente **1,0**, teilweise EM **0,5**, große Witwenrente **0,55**, kleine **0,25**, Halbwaise **0,1**, Vollwaise **0,2**.",
+     "tid": "grv-formel"
+    },
+    {
+     "img": "tour/geiger/v1-35.jpg",
+     "folie": "35 (V1)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 13: Zurechnungszeit bei der EM-Rente",
+     "text": "Wer jung erwerbsgemindert wird, hätte kaum Entgeltpunkte. Deshalb gibt es die **Zurechnungszeit**: Man tut so, als hätte die Person bis **67** im bisherigen Durchschnitt weitergearbeitet. Dafür **Abschlag 0,3 % je Monat, max. 10,8 %**.",
+     "tid": "grv-leistungen"
+    },
+    {
+     "img": "tour/geiger/v1-36.jpg",
+     "folie": "36 (V1)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 19: Der Eckrentner",
+     "text": "Der **Eckrentner (Standardrente)** hat **45 Jahre** immer genau das **Durchschnittsentgelt** verdient → **45 Entgeltpunkte**. 2026: 45 × 42,52 € = **1.913,40 €** brutto im Monat. **Verwechslungsgefahr**: Die tatsächliche Durchschnittsrente ist viel niedriger (Männer 1.449 €, Frauen 994 €).",
+     "tid": "grv-formel"
+    },
+    {
+     "img": "tour/geiger/v1-38.jpg",
+     "folie": "38 (V1)",
+     "spot": [
+      5.15,
+      30.18,
+      54.52,
+      34.54
+     ],
+     "titel": "Frage 20: Das Rentenniveau sinkt",
+     "text": "Das **Sicherungsniveau vor Steuern** (Standardrente im Verhältnis zum Durchschnittsentgelt) ist **rückläufig**. Auch wenn die Renten absolut steigen, wird die **Schere zwischen Arbeits- und Renteneinkommen größer** – die gesetzliche Rente reicht nicht zur Erhaltung des Lebensstandards.",
+     "tid": "grv-zukunft"
+    },
+    {
+     "img": "tour/geiger/v1-41.jpg",
+     "folie": "41 (V1)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 20: Herausforderungen der GRV",
+     "text": "**Umlageverfahren** + **Demografie**: Lebenserwartung steigt (65-jährige Frauen von 79,3 auf 86,1 Jahre), weniger Beitragszahler. Der **Bundeszuschuss** ist mit rund **100 Mrd. €** der größte Posten im Bundeshaushalt – etwa **30 %** der GRV-Ausgaben.",
+     "tid": "grv-zukunft"
+    },
+    {
+     "img": "tour/geiger/v1-24.jpg",
+     "folie": "24 (V1)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 21: Wer bekommt die Renteninformation?",
+     "text": "Alle Versicherten, die **27 Jahre** alt sind und **5 Jahre Beitragszeiten** haben – **einmal im Jahr**. Inzwischen gibt es auch die **digitale Rentenübersicht** über alle Schichten.",
+     "tid": "grv-zukunft"
+    },
+    {
+     "img": "tour/geiger/v1-43.jpg",
+     "folie": "43 (V1)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 21: Was steht drin – und ist das verbindlich?",
+     "text": "Inhalt: Rente bei **voller Erwerbsminderung** heute, **Regelaltersrente** aus bisherigen Beiträgen und **hochgerechnet** bei gleichen Beiträgen, Beispiele für **Rentenanpassungen**, Hinweise auf Kaufkraft, Steuern und Abgaben. **Nicht verbindlich** – es ist eine Prognose.",
+     "tid": "grv-zukunft"
+    }
+   ]
+  },
+  {
+   "titel": "Grundlagen der Lebens-/Rentenversicherung",
+   "stops": [
+    {
+     "img": "tour/geiger/v2-10.jpg",
+     "folie": "10 (V2)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 24: Die beteiligten Personen",
+     "text": "**Versicherungsnehmer**: Vertragspartner mit allen Rechten und Pflichten. **Versicherte Person**: Auf ihr Leben läuft der Vertrag, ihre Gesundheit zählt für die Risikoprüfung; sie muss mitunterschreiben. **Bezugsberechtigter**: bekommt die Leistung. **Beitragszahler**: grundsätzlich der VN, kann aber auch jemand anderes sein.",
+     "tid": "vertrag-personen"
+    },
+    {
+     "img": "tour/geiger/v2-11.jpg",
+     "folie": "11 (V2)",
+     "spot": [
+      3.9,
+      52.79,
+      88.36,
+      9.52
+     ],
+     "titel": "Frage 24: Widerrufliches vs. unwiderrufliches Bezugsrecht",
+     "text": "Beim **widerruflichen** Bezugsrecht kann der VN den Begünstigten bis zum Versicherungsfall **ändern**. Beim **unwiderruflichen** hat der Begünstigte eine **gesicherte Position**. Das Recht auf die Leistung entsteht erst mit dem Versicherungsfall.",
+     "tid": "vertrag-personen"
+    },
+    {
+     "img": "tour/geiger/v2-12.jpg",
+     "folie": "12 (V2)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 25: Das Äquivalenzprinzip",
+     "text": "Grundprinzip der Kalkulation: Die **erwarteten Beitragseinnahmen** müssen den **erwarteten Leistungen** entsprechen (§ 138 Abs. 1 VAG). Weil Beiträge **im Voraus** für sehr lange Laufzeiten festgelegt werden, wird **vorsichtig** kalkuliert. Verantwortlich ist der **Aktuar** (§ 11a VAG).",
+     "tid": "kalkulation"
+    },
+    {
+     "img": "tour/geiger/v2-16.jpg",
+     "folie": "16 (V2)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 27: Wie sich der Beitrag zusammensetzt",
+     "text": "**Risikoanteil + Sparanteil + Kostenanteil = Gesamtbeitrag.** Beispiel von Geiger: 30-Jähriger, klassische RV, **100 €** im Monat → **2 €** Risiko (Beitragsrückgewähr im Todesfall), **90 €** Sparen, **8 €** Kosten (Abschluss und Verwaltung).",
+     "tid": "kalkulation"
+    },
+    {
+     "img": "tour/geiger/v2-18.jpg",
+     "folie": "18 (V2)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 28: Überschüsse und Mindestzuführung",
+     "text": "Weil vorsichtig kalkuliert wird, entstehen **Überschüsse** aus **Kapitalanlage**, **Risiko** und **Kosten**. Die **MindZV** schreibt vor, was mindestens an die Kunden geht: **90 %** Kapitalanlage, **75 %** Risiko, **50 %** Kosten. Vom Kostengewinn darf die LV also **höchstens die Hälfte** behalten.",
+     "tid": "ueberschuesse"
+    },
+    {
+     "img": "tour/geiger/v2-19.jpg",
+     "folie": "19 (V2)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 28: Überschüsse im Rentenbezug",
+     "text": "**Dynamische Überschussrente**: Die Rente steigt mit jeder Zuteilung und kann **nie sinken**. **Sofortüberschussrente**: **höhere Startrente**, die aber fallen kann, wenn der Überschusssatz sinkt. Die garantierte Rente bleibt immer.",
+     "tid": "ueberschuesse"
+    },
+    {
+     "img": "tour/geiger/v2-21.jpg",
+     "folie": "21 (V2)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 47: Anlageformen",
+     "text": "Von **Garantie** zu **Chance**: **klassisch mit Garantie** → **klassisch ohne Garantie (Beitragserhalt)** → **indexbasiert/hybrid** → **fondsgebunden (inkl. ETF)**. Je mehr Chance, desto höher Renditeerwartung **und** Anlagerisiko. Der Markt geht seit der Niedrigzinsphase weg von Garantieprodukten.",
+     "tid": "dritte-schicht"
+    }
+   ]
+  },
+  {
+   "titel": "Das Drei-Schichten-Modell",
+   "stops": [
+    {
+     "img": "tour/geiger/v2-24.jpg",
+     "folie": "24 (V2)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 29: Vom Säulen- zum Schichtenmodell",
+     "text": "Mit dem **Alterseinkünftegesetz 2005** wurde aus dem Drei-Säulen-Modell das **Drei-Schichten-Modell**. Früher entschied der **Träger**, heute die **steuerliche Behandlung**. Die Schichten unterscheiden sich in **Förderung** und **Besteuerung**.",
+     "tid": "drei-schichten"
+    },
+    {
+     "img": "tour/geiger/v2-25.jpg",
+     "folie": "25 (V2)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 29: Die drei Schichten",
+     "text": "**1. Basisversorgung**: GRV, Versorgungswerke, landwirtschaftliche Alterskasse, **Rürup** – nicht beleihbar, nicht vererbbar, nicht kapitalisierbar. **2. Zusatzversorgung**: **bAV** und **Riester** (ab 2027 **Altersvorsorgedepot**), steuerlich gefördert. **3. Privatvorsorge** aus **versteuertem Einkommen**: private LV/RV, Fonds, Aktien.",
+     "tid": "drei-schichten"
+    },
+    {
+     "img": "tour/geiger/v2-31.jpg",
+     "folie": "31 (V2)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 30: Steuern je Schicht",
+     "text": "**1. Schicht**: Beiträge **100 %** absetzbar bis zum Höchstbetrag, Leistung **nachgelagert** im **Kohortenprinzip**. **2. Schicht**: Beiträge gefördert, Leistung **voll nachgelagert** mit persönlichem Steuersatz. **3. Schicht**: Beiträge **nicht** absetzbar; Rente nur mit **Ertragsanteil** (Rente mit 67 → **17 %**), Kapital: Besteuerung des **Ertrags**.",
+     "tid": "drei-schichten"
+    },
+    {
+     "img": "tour/geiger/v2-43.jpg",
+     "folie": "43 (V2)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 30: Das Kohortenprinzip",
+     "text": "Für Renten der 1. Schicht wird im **Jahr des Rentenbeginns** der steuerpflichtige Anteil festgelegt; ab dem 2. Jahr wird der **steuerfreie Teil in Euro** lebenslang eingefroren. Jeder Jahrgang bildet eine **Kohorte**; der Anteil steigt um **0,5 Prozentpunkte** pro Jahr bis **100 % im Jahr 2058**. Rentenerhöhungen werden voll besteuert.",
+     "tid": "drei-schichten"
+    },
+    {
+     "img": "tour/geiger/v2-44.jpg",
+     "folie": "44 (V2)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 30: Kohorte im Beispiel",
+     "text": "Rentenbeginn 2020 → **80 %** steuerpflichtig. Im zweiten Jahr: 12.500 € Rente, davon 80 % = 10.000 € steuerpflichtig → **Freibetrag 2.500 €** bleibt für immer gleich. Im dritten Jahr bei 13.000 €: **10.500 €** steuerpflichtig.",
+     "tid": "drei-schichten"
+    }
+   ]
+  },
+  {
+   "titel": "1. Schicht: Basis-/Rürup-Rente",
+   "stops": [
+    {
+     "img": "tour/geiger/v2-34.jpg",
+     "folie": "34 (V2)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Fragen 31 und 32: Rürup im Überblick",
+     "text": "Seit **2005**, benannt nach **Bert Rürup**; private, kapitalgedeckte Vorsorge mit **Steuerförderung** (§ 10 Abs. 1 Nr. 2 b aa EStG), **keine Zulagen**. **Insolvenzgeschützt** (§ 851c ZPO), Rente **frühestens ab 62**. Nicht beleihbar, nicht veräußerbar, nicht frei vererbbar, nicht kapitalisierbar – **nur lebenslange Rente**. Achtung: Die Höchstbeträge auf der Folie sind von **2024** – 2026 gelten **30.826 € / 61.652 €**.",
+     "tid": "ruerup"
+    },
+    {
+     "img": "tour/geiger/v2-35.jpg",
+     "folie": "35 (V2)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 32: Funktionsprinzip und Vorteile",
+     "text": "Beiträge zu **100 %** als Sonderausgaben, Rentenbeginn flexibel **62 bis 70**, **garantierter Rentenfaktor**, Fondswechsel möglich, **Hartz-IV-sicher und insolvenzgeschützt**. Hinterbliebenenschutz nur für Ehegatten/Lebenspartner und waisenrentenberechtigte Kinder.",
+     "tid": "ruerup"
+    },
+    {
+     "img": "tour/geiger/v2-37.jpg",
+     "folie": "37 (V2)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 34: Steuervorteil vereinfacht",
+     "text": "Beitrag **× Grenzsteuersatz** = Steuerersparnis. Max Muster, ledig, zvE 40.000 €: 1.000 € × **31,9 %** = **319 €** Ersparnis → **Nettobeitrag 681 €**.",
+     "tid": "ruerup"
+    },
+    {
+     "img": "tour/geiger/v2-39.jpg",
+     "folie": "39 (V2)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 34: Freibetrag – GRV-Beiträge abziehen",
+     "text": "Vom **Höchstbetrag** ziehst du die **gesamten GRV-Beiträge (AN + AG)** ab. Folie (Werte 2025): 29.344 € − 7.440 € = **21.904 €**. Mit 2026-Werten: 30.826 € − 7.440 € = **23.386 €**. 1.200 € Beitrag × 28,4 % = **340,80 €** Ersparnis.",
+     "tid": "ruerup"
+    },
+    {
+     "img": "tour/geiger/v2-41.jpg",
+     "folie": "41 (V2)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 34: Rürup bei 100.000 € Brutto",
+     "text": "GRV-Beitrag 18,6 % (bis BBG). Folie 2025: 29.344 − 17.967,60 = **11.376,40 €**. Mit 2026: 100.000 × 18,6 % = 18.600 € → 30.826 − 18.600 = **12.226 €**. 6.000 € Beitrag × 42 % = **2.520 €** Ersparnis – die Förderquote entspricht dem **Grenzsteuersatz**.",
+     "tid": "ruerup"
+    }
+   ]
+  },
+  {
+   "titel": "2. Schicht: Riester und Altersvorsorgedepot",
+   "stops": [
+    {
+     "img": "tour/geiger/v3-2.jpg",
+     "folie": "2 (V3)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Riester im Überblick",
+     "text": "Eingeführt **2002** nach der Rentenreform 2001, benannt nach **Walter Riester**. Private, kapitalgedeckte Vorsorge mit **Steuerförderung (§ 10a EStG)** und **Zulagen (§§ 84 ff. EStG)**. Kritik: **intransparent**, **hohe Kosten**, **restriktive Garantien**, Geringverdiener schließen nicht ab.",
+     "tid": "riester"
+    },
+    {
+     "img": "tour/geiger/v3-3.jpg",
+     "folie": "3 (V3)",
+     "spot": [
+      2.57,
+      75.88,
+      84.72,
+      16.05
+     ],
+     "titel": "Frage 36: Warum das Neugeschäft einbricht",
+     "text": "Seit 1/2022 sank der **Rechnungszins auf 0,25 %**. Damit war die vorgeschriebene **100-%-Beitragsgarantie nicht mehr darstellbar** → viele Versicherer haben das **Neugeschäft eingestellt**. Auch die Erhöhung auf 1 % änderte wenig. Bestehende Verträge haben **Bestandsschutz**.",
+     "tid": "riester"
+    },
+    {
+     "img": "tour/geiger/v3-4.jpg",
+     "folie": "4 (V3)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Riester-Zulagen auf einen Blick",
+     "text": "**Grundzulage 175 €**, **Berufseinsteigerbonus 200 €** einmalig (unter 25), **Kinderzulage 185 €** (vor 2008 geboren) bzw. **300 €** (ab 2008). Max. Sonderausgabenabzug **2.100 €**. **Mindesteigenbeitrag**: 4 % des Vorjahreseinkommens minus Zulagen, mindestens **60 €**.",
+     "tid": "riester"
+    },
+    {
+     "img": "tour/geiger/v3-7.jpg",
+     "folie": "7 (V3)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 37: Begünstigter Personenkreis",
+     "text": "Geregelt in **§ 10a Abs. 1 EStG**. Begünstigt sind alle **gesetzlich Rentenversicherungspflichtigen**: Arbeitnehmer, pflichtversicherte Selbständige, **Kindererziehende** (36 Monate), **ALG-Bezieher**, nicht befreite Minijobber – außerdem **Beamte, Richter, Soldaten** und Landwirte der LAK.",
+     "tid": "riester"
+    },
+    {
+     "img": "tour/geiger/v3-8.jpg",
+     "folie": "8 (V3)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 37: Nicht begünstigt",
+     "text": "**Freiwillig** Versicherte, **nicht pflichtversicherte Selbständige**, Mitglieder **berufsständischer Versorgungswerke** (Ärzte, Anwälte), **befreite Minijobber**, **Altersrentner**, **Studenten**. Ausnahme: Ehegatten können **mittelbar** über die Ehegattenregelung gefördert werden.",
+     "tid": "riester"
+    },
+    {
+     "img": "tour/geiger/v3-11.jpg",
+     "folie": "11 (V3)",
+     "spot": [
+      5.54,
+      27.83,
+      90.45,
+      15.75
+     ],
+     "titel": "Frage 38: Der Dauerzulageantrag",
+     "text": "Mit dem **Dauerzulageantrag** bevollmächtigt der Kunde den Anbieter, die Zulagen **jedes Jahr automatisch** für ihn zu beantragen – **bis auf Widerruf**. Im Gegenzug muss er **alle Änderungen** (Einkommen, Kinder, Familienstand) mitteilen. Die Zulage läuft über die ZfA (DRV) an den Versicherer und dann in den Vertrag.",
+     "tid": "riester"
+    },
+    {
+     "img": "tour/geiger/v3-22.jpg",
+     "folie": "22 (V3)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 40: Förderung beim Altersvorsorgedepot",
+     "text": "**Grundzulage**: **50 %** auf die ersten **360 €** Eigenbeitrag (= 180 €) + **25 %** auf 360,01 bis **1.800 €** (= 360 €) → max. **540 €**. **Kinderzulage** 100 % bis **300 €** je Kind. **Berufseinsteigerbonus 200 €** (unter 25). Mindestbeitrag **120 €**, Höchstbeitrag 6.840 €. Dazu Sonderausgabenabzug bis 1.800 € + Zulagen → **Steuerrückerstattung**.",
+     "tid": "avd"
+    },
+    {
+     "img": "tour/geiger/v3-23.jpg",
+     "folie": "23 (V3)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 40: Grundzulage in der Tabelle",
+     "text": "Unter 120 € im Jahr gibt es nichts. Bei **360 €** sind es **180 €**, bei **1.200 €** sind es 180 + 25 % × 840 = **390 €**, ab **1.800 €** das Maximum von **540 €**. Mehr Eigenbeitrag bringt danach keine höhere Zulage.",
+     "tid": "avd"
+    },
+    {
+     "img": "tour/geiger/v3-27.jpg",
+     "folie": "27 (V3)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 41: Wer jetzt neu fördern kann",
+     "text": "Neu unmittelbar förderberechtigt beim AVD: **Selbständige** mit Einkünften nach **§ 15 oder § 18 EStG** (mit Steuererklärung) und **Pflichtmitglieder berufsständischer Versorgungswerke** – beide konnten **nicht riestern**. Nicht förderberechtigt: Vollrentner, befreite Minijobber, freiwillig Versicherte.",
+     "tid": "avd"
+    }
+   ]
+  },
+  {
+   "titel": "2. Schicht: Betriebliche Altersvorsorge",
+   "stops": [
+    {
+     "img": "tour/geiger/v3-42.jpg",
+     "folie": "42 (V3)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 42: Wann liegt eine bAV vor?",
+     "text": "§ 1 Abs. 1 **BetrAVG**: Der **Arbeitgeber** sagt dem Arbeitnehmer **aus Anlass des Arbeitsverhältnisses** Leistungen der **Alters-, Invaliditäts- oder Hinterbliebenenversorgung** zu. Immer drei Rechtskreise getrennt prüfen: **Arbeitsrecht, Steuerrecht, Sozialversicherungsrecht**. Fünf Durchführungswege, vier Zusagearten.",
+     "tid": "bav"
+    },
+    {
+     "img": "tour/geiger/v3-44.jpg",
+     "folie": "44 (V3)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 42: Die fünf Durchführungswege",
+     "text": "**Versicherungsförmig**: **Direktversicherung**, **Pensionskasse**, **Pensionsfonds**. **Nicht versicherungsförmig**: **Unterstützungskasse** und **Direktzusage (Pensionszusage)**.",
+     "tid": "bav"
+    },
+    {
+     "img": "tour/geiger/v3-43.jpg",
+     "folie": "43 (V3)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 43: Anspruch auf Entgeltumwandlung",
+     "text": "**§ 1a BetrAVG**: Jeder GRV-pflichtversicherte Arbeitnehmer darf bis **4 % der BBG** umwandeln (2026: **4.056 €**). Der **Arbeitgeber** bestimmt Durchführungsweg und Anbieter. Er muss **15 % Zuschuss** zahlen, soweit er Sozialabgaben spart. Tarifverträge gehen vor.",
+     "tid": "bav"
+    },
+    {
+     "img": "tour/geiger/v3-49.jpg",
+     "folie": "49 (V3)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 44: Vorteile für Arbeitgeber und Arbeitnehmer",
+     "text": "**Arbeitgeber**: Image, **Mitarbeiterbindung**, weniger Lohnnebenkosten, Steuervorteile, Anspruch erfüllt, Durchführungsweg selbst bestimmen. **Arbeitnehmer**: **Steuer- und SV-Ersparnis** in der Ansparphase, günstige Kollektivtarife (oft ohne Gesundheitsprüfung), zusätzliche Rente, Absicherung von Familie und BU, Hartz-IV-sicher.",
+     "tid": "bav"
+    },
+    {
+     "img": "tour/geiger/v3-46.jpg",
+     "folie": "46 (V3)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 46: So funktioniert die Direktversicherung",
+     "text": "Der **Arbeitgeber** schließt eine Rentenversicherung auf das Leben des **Arbeitnehmers** ab. Beiträge gehen **direkt vom Brutto** ab und sind in Grenzen **steuer- und SV-frei**. Steuern und ggf. Sozialabgaben kommen erst bei Auszahlung (**nachgelagert**). Für den AG Betriebsausgabe, **kein Bilanzausweis**.",
+     "tid": "bav"
+    },
+    {
+     "img": "tour/geiger/v3-47.jpg",
+     "folie": "47 (V3)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 46: Steuer und Sozialversicherung beim Arbeitnehmer",
+     "text": "Einzahlung: bis **8 % der BBG steuerfrei**, bis **4 % SV-frei** (§ 3 Nr. 63 EStG). Auszahlung: **voll steuerpflichtig** (§ 22 Nr. 5 EStG) und **KV/PV-pflichtig** für gesetzlich Versicherte – mit **Freibetrag in der KV (2026: 197,75 €)** und gleich hoher **Freigrenze in der PV**.",
+     "tid": "bav"
+    },
+    {
+     "img": "tour/geiger/v3-52.jpg",
+     "folie": "52 (V3)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 46: Beispielrechnung",
+     "text": "Bilanzbuchhalter, 40.000 € brutto, 15 % AG-Zuschuss, steuer- und SV-optimal 2026: **338 €** fließen monatlich in den Vertrag, sein **Nettoaufwand** ist nur **162,06 €**. Das ist die Hebelwirkung der bAV.",
+     "tid": "bav"
+    },
+    {
+     "img": "tour/geiger/v3-60.jpg",
+     "folie": "60 (V3)",
+     "spot": [
+      1.94,
+      8.89,
+      96.11,
+      87.9
+     ],
+     "titel": "Frage 45: Wohin die bAV-Politik will",
+     "text": "Ziele seit dem **BRSG**: **mehr Verbreitung in KMU**, **Geringverdiener fördern** (§ 100 EStG, Grenze aktuell **2.575 €** brutto im Monat), Digitalisierung und Vereinfachung, bessere **Portabilität**. Stichworte: Opting-out, mehr Flexibilität.",
+     "tid": "bav"
+    }
+   ]
+  },
+  {
+   "titel": "Todesfall und Arbeitskraft",
+   "stops": [
+    {
+     "img": "tour/geiger/v1-16.jpg",
+     "folie": "16 (V1)",
+     "spot": [
+      2.95,
+      28.69,
+      93.49,
+      22.11
+     ],
+     "titel": "Frage 57: Risiko-Lebensversicherung",
+     "text": "Leistung nur bei **Tod während der Laufzeit** → **Hinterbliebenenvorsorge**. Trotz steigendem Sterberisiko bleiben die **Beiträge gleich**: Am Anfang wird etwas für das höhere Risiko im Alter zurückgelegt und bis zum Ende wieder abgebaut. Varianten (nicht auf der Folie): **konstant**, **linear fallend**, **annuitätisch fallend** (Baufinanzierung).",
+     "tid": "todesfall"
+    },
+    {
+     "img": "tour/geiger/v1-16.jpg",
+     "folie": "16 (V1)",
+     "spot": [
+      2.95,
+      50.56,
+      90.24,
+      22.11
+     ],
+     "titel": "Frage 57: Gemischte Kapitalversicherung",
+     "text": "Zahlt bei **Tod oder Erleben** des Vertragsendes. Zusätzlich zum Risikoanteil fließen **Sparanteile** in die Deckungsrückstellung, die bis zum Ende auf die Versicherungssumme wächst – also Hinterbliebenen- **und** Altersvorsorge.",
+     "tid": "todesfall"
+    },
+    {
+     "img": "tour/geiger/v1-17.jpg",
+     "folie": "17 (V1)",
+     "spot": [
+      2.57,
+      20.15,
+      84.41,
+      14.67
+     ],
+     "titel": "Fragen 49 und 50: BU-Versicherung",
+     "text": "Die BU zahlt bei **bedingungsgemäßer Berufsunfähigkeit** eine **Rente in vereinbarter Höhe**, meist **bis zum Renteneintritt**. Abwandlungen: **Erwerbsunfähigkeits-** und **Grundfähigkeitsversicherung** – das sind deine zwei Möglichkeiten zum Abgrenzen. Alles Weitere (Verweisung, Dynamik, Beitrag) steht in der App unter „Arbeitskraft“.",
+     "tid": "arbeitskraft"
+    },
+    {
+     "img": "tour/geiger/v1-17.jpg",
+     "folie": "17 (V1)",
+     "spot": [
+      2.57,
+      34.55,
+      78.32,
+      14.67
+     ],
+     "titel": "Frage 57: Restschuldversicherung",
+     "text": "Sichert einen **Kreditnehmer** gegen **Tod, Invalidität oder Arbeitslosigkeit** ab und **übernimmt die Kreditrückzahlung**.",
+     "tid": "todesfall"
+    }
+   ]
+  }
+ ]
+}
