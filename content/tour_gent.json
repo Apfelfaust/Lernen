@@ -1,0 +1,371 @@
+{
+ "titel": "Folien-Tour Theoretische VBL (Gent-Emmert)",
+ "modus": "einfuehrung",
+ "w": 960,
+ "h": 540,
+ "kapitel": [
+  {
+   "titel": "Kapitel 3 · Aufbau von Versicherungsunternehmen",
+   "stops": [
+    {
+     "img": "tour/gent/s37.jpg",
+     "folie": 37,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Welche Rechtsformen sind erlaubt?",
+     "text": "Geregelt in **§ 8 Abs. 2 VAG**. Ein Versicherungsunternehmen darf nur betrieben werden als **Aktiengesellschaft** (auch als Europäische Gesellschaft, SE), als **Versicherungsverein auf Gegenseitigkeit (VVaG)** oder als **öffentlich-rechtlicher Versicherer** (Körperschaft oder Anstalt).",
+     "tid": "rechtsformen"
+    },
+    {
+     "img": "tour/gent/s38.jpg",
+     "folie": 38,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Welche Rechtsformen sind nicht erlaubt?",
+     "text": "**Nicht zugelassen** sind Einzelkaufleute, Personengesellschaften (GbR, OHG, KG), die **GmbH** und Genossenschaften. Achtung: Die GmbH ist zwar eine Kapitalgesellschaft, darf aber **trotzdem nicht** versichern.",
+     "tid": "rechtsformen"
+    },
+    {
+     "img": "tour/gent/s39.jpg",
+     "folie": 39,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Warum gibt es diese Vorschrift?",
+     "text": "Versicherte verlassen sich oft **jahrzehntelang** darauf, dass ihr Versicherer zahlt. Deshalb sind nur Rechtsformen erlaubt, die **auf Dauer angelegt** sind, **ausreichend Kapital** haben und **streng beaufsichtigt** werden können. Ziel: **Schutz der Versicherten**.",
+     "tid": "rechtsformen"
+    },
+    {
+     "img": "tour/gent/s42.jpg",
+     "folie": 42,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Was ist das Spartentrennungsprinzip?",
+     "text": "**§§ 8 Abs. 4 und 164 VAG**: **Lebensversicherung** und **substitutive Krankenversicherung** dürfen nicht zusammen mit anderen Sparten in einem Unternehmen betrieben werden. Deshalb haben Konzerne eigene Gesellschaften für Leben, Kranken und Schaden/Unfall.",
+     "tid": "spartentrennung"
+    },
+    {
+     "img": "tour/gent/s43.jpg",
+     "folie": 43,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Warum gibt es die Spartentrennung?",
+     "text": "Leben- und Krankenversicherte sparen über viele Jahre **Kapital** an. Dieses Geld soll **geschützt** sein und nicht Verluste anderer Sparten (z. B. eines Großschadens in der Sachversicherung) mitfinanzieren – **keine Quersubventionierung**.",
+     "tid": "spartentrennung"
+    },
+    {
+     "img": "tour/gent/s44.jpg",
+     "folie": 44,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Sonderregel Rechtsschutzversicherung",
+     "text": "Betreibt ein **Kompositversicherer** (mehrere Sparten) auch Rechtsschutz, muss er die **Schadenregulierung** auf ein **anderes, unabhängiges Unternehmen** ausgliedern. Grund: **Interessenkonflikt** – im Streit könnte der Versicherer über seine Haftpflichtsparte selbst der Gegner sein.",
+     "tid": "spartentrennung"
+    }
+   ]
+  },
+  {
+   "titel": "Kapitel 6 · Risiko und Versicherbarkeit",
+   "stops": [
+    {
+     "img": "tour/gent/s82.jpg",
+     "folie": 82,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Was sind Risikomerkmale?",
+     "text": "Risikomerkmale sind **Eigenschaften eines versicherten Risikos**, die nachweislich mit der **Schadenhäufigkeit** und der **Schadenhöhe** zusammenhängen. Mit ihnen bildet der Versicherer **Risikoklassen** aus möglichst gleichartigen Risiken – die Grundlage für die **Prämie**.",
+     "tid": "risikomerkmale"
+    },
+    {
+     "img": "tour/gent/s83.jpg",
+     "folie": 83,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Objektiv, subjektiv, moralisches Risiko",
+     "text": "**Objektive** Merkmale hängen **nicht vom Verhalten** ab: Eigenschaften von Sachen (Bauart eines Gebäudes, Wetterlage) oder Personen (Alter). **Subjektive** Merkmale hängen **vom Verhalten** ab (Fahrverhalten). **Moralisches Risiko**: Der Kunde verhält sich **wegen der Versicherung** anders, z. B. meldet er mehr oder höhere Schäden.",
+     "tid": "risikomerkmale"
+    },
+    {
+     "img": "tour/gent/s84.jpg",
+     "folie": 84,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Beispiel Kfz-Versicherung",
+     "text": "Klassische **Tarifierungsmerkmale**: Fahrzeugart, Regionalklasse, Typklasse, Fahrleistung, Abstellort, Alter, Beruf, Schadenfreiheitsklasse. Gut zum Merken als konkretes Beispiel für Risikomerkmale.",
+     "tid": "risikomerkmale"
+    },
+    {
+     "img": "tour/gent/s85.jpg",
+     "folie": 85,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Welchen Risiken ist ein VU ausgesetzt?",
+     "text": "Das **Gesamtrisiko** = Gefahr, die Unternehmensziele zu verfehlen. Vier Arten: **unternehmerische Risiken**, **versicherungstechnische Risiken**, **Kapitalanlagerisiken** und **sonstige Risiken** (z. B. operationelle).",
+     "tid": "risiken-vu"
+    },
+    {
+     "img": "tour/gent/s87.jpg",
+     "folie": 87,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Versicherungstechnisches Risiko",
+     "text": "Der Versicherer reduziert die Schwankung durch **Ausgleich im Kollektiv** (viele homogene, unabhängige Risiken) und **Ausgleich in der Zeit**. Was übrig bleibt, ist das **versicherungstechnische Risiko**: **Zufallsrisiko** (Schadenanzahl, Schadenhöhe), **Änderungsrisiko**, **Irrtumsrisiko** und das Risiko aus **asymmetrischer Information**.",
+     "tid": "risiken-vu"
+    },
+    {
+     "img": "tour/gent/s88.jpg",
+     "folie": 88,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Asymmetrische Information",
+     "text": "Eine Vertragspartei weiß mehr als die andere. **Vor** Vertragsabschluss → **Adverse Selektion** (Negativauslese). **Nach** Vertragsabschluss → **Moral Hazard** (moralisches Risiko).",
+     "tid": "asym"
+    },
+    {
+     "img": "tour/gent/s89.jpg",
+     "folie": 89,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Adverse Selektion – der „Worst-Case-Kunde“",
+     "text": "Weil der Versicherer gute und schlechte Risiken **nicht unterscheiden** kann, kalkuliert er einen **Durchschnittspreis** – dann versichern sich **überproportional viele schlechte Risiken**. Beispiel: Handy-Versicherung. Gegenmittel: **Screening** (Gesundheitsfragen) und **Tarifdifferenzierung** (z. B. nach Alter).",
+     "tid": "asym"
+    },
+    {
+     "img": "tour/gent/s90.jpg",
+     "folie": 90,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Moral Hazard – „Versicherte wird fahrlässig“",
+     "text": "Nach Vertragsabschluss **sinkt der Anreiz zur Vorsicht**, weil das Risiko beim Versicherer liegt. Beispiel: das Fahrrad in der WG wird nicht mehr abgeschlossen. Gegenmittel: **Selbstbeteiligung**, **Obliegenheiten** im Vertrag, **Prämiendifferenzierung / Bonus-Malus-System**.",
+     "tid": "asym"
+    },
+    {
+     "img": "tour/gent/s95.jpg",
+     "folie": 95,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Versicherbarkeit nach Farny",
+     "text": "Ein Risiko ist versicherbar bei: **Zufälligkeit** (Eintritt, Zeitpunkt, Höhe ungewiss, unabhängig vom Verhalten des VN), **Schätzbarkeit** der Schadenverteilung (Erwartungswert, Streuung), **Eindeutigkeit** (klar abgegrenzter Versicherungsfall), **Unabhängigkeit** der Risiken (kein Kumul) und **Größe** (Obergrenze für das Schadenpotenzial eines Risikos). Fazit der Folie: Es gibt **keine harte Grenze** der Versicherbarkeit – es liegt immer in der Entscheidung des Versicherers. Die fünf Farny-Merkmale sind laut Folie **klausurrelevant**.",
+     "tid": "farny"
+    },
+    {
+     "img": "tour/gent/s97.jpg",
+     "folie": 97,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Die Grenzen der Versicherbarkeit verschieben sich",
+     "text": "Versicherbarkeit ist **nicht statisch**. Bei neuen Risiken reagieren Versicherer mit **neuen Deckungsarten** (z. B. Maschinenbruchversicherung) oder in **Zusammenarbeit mit dem Staat** (z. B. Kernenergie, Terror nach 9/11).",
+     "tid": "farny"
+    }
+   ]
+  },
+  {
+   "titel": "Kapitel 7 · Kalkulation",
+   "stops": [
+    {
+     "img": "tour/gent/s115.jpg",
+     "folie": 115,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Was besagt das Äquivalenzprinzip?",
+     "text": "Die **reine Risikoprämie** soll dem **Erwartungswert der Schäden** entsprechen – die Basis jeder Prämienkalkulation. **Individuell**: bezogen auf das einzelne Risiko. **Kollektiv**: bezogen auf einen Bestand gleichartiger (homogener) oder ungleichartiger (heterogener) Risiken.",
+     "tid": "aequivalenz"
+    },
+    {
+     "img": "tour/gent/s116.jpg",
+     "folie": 116,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Ziel des Äquivalenzprinzips",
+     "text": "Der Bestand muss **mindestens** Risikoprämien in Höhe des **kollektiven Erwartungswerts** der Schäden einbringen. Das individuelle Äquivalenzprinzip verteilt diesen Erwartungswert **verursachungsgerecht** auf die einzelnen Risiken: Jedes Risiko zahlt seinen eigenen Erwartungswert.",
+     "tid": "aequivalenz"
+    },
+    {
+     "img": "tour/gent/s117.jpg",
+     "folie": 117,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Prämien-Kosten-Modell",
+     "text": "Die tatsächliche Prämie besteht nicht nur aus der Risikoprämie: Dazu kommen ein **Sicherheitszuschlag**, **Kostenzuschläge** (Abschluss, Verwaltung) und ein **Gewinnzuschlag** – das ergibt die Bruttoprämie.",
+     "tid": "aequivalenz"
+    }
+   ]
+  },
+  {
+   "titel": "Kapitel 8 · nur Combined Ratio",
+   "stops": [
+    {
+     "img": "tour/gent/s130.jpg",
+     "folie": 130,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Was zeigt die Combined Ratio?",
+     "text": "**Kombinierte Schaden-/Kostenquote** = (**Schadenaufwand + Verwaltungs- und Abschlusskosten**) ÷ **Prämieneinnahmen**. Je **niedriger**, desto profitabler. **Über 100 %** deutet auf **Cashflow Underwriting** hin: Der Gewinn kommt nur noch aus der Kapitalanlage der Prämien.",
+     "tid": "cr"
+    },
+    {
+     "img": "tour/gent/s131.jpg",
+     "folie": 131,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Vorteil, Nachteil, Rechenbeispiel",
+     "text": "**Vorteil**: Ohne Kapitalerträge sieht man die Profitabilität des **Kerngeschäfts**. **Nachteil**: keine zeitliche Abgrenzung der Schadenfälle – schwer über lange Zeiträume zu deuten. **Beispiel**: (700 + 100 + 180) ÷ 1.000 = **98 %**.",
+     "tid": "cr"
+    }
+   ]
+  },
+  {
+   "titel": "Kapitel 9 · nur RPA und Folie 150",
+   "stops": [
+    {
+     "img": "tour/gent/s144.jpg",
+     "folie": 144,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Was ist RPA?",
+     "text": "**Robotic Process Automation** ist eine **installierbare Software**, keine Maschine. Sie übernimmt **repetitive Tätigkeiten**, kommuniziert mit anderen Systemen, liest Daten aus, verändert sie und trägt sie woanders ein – über die **Benutzeroberfläche**, wie ein Mensch. Es sind **keine tiefen Änderungen** an der bestehenden IT nötig.",
+     "tid": "rpa"
+    },
+    {
+     "img": "tour/gent/s143.jpg",
+     "folie": 143,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "RPA im Vergleich",
+     "text": "RPA hat einen **geringen Einsatz künstlicher Intelligenz** und einen eher **geringen Automatisierungsgrad**. Darüber kommen kognitive Automation, digitale Assistenten und **autonome Agenten** (viel KI, hoher Automatisierungsgrad).",
+     "tid": "rpa"
+    },
+    {
+     "img": "tour/gent/s145.jpg",
+     "folie": 145,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Was bringt RPA?",
+     "text": "**Effizienzsteigerung**, **Qualitätssteigerung**, **Kosteneinsparung**, **Kundenzufriedenheit** und mehr **Fokus auf wichtige Aufgaben** für die Mitarbeiter.",
+     "tid": "rpa"
+    },
+    {
+     "img": "tour/gent/s148.jpg",
+     "folie": 148,
+     "spot": [
+      3,
+      14,
+      94,
+      74
+     ],
+     "titel": "Welche Prozesse eignen sich für RPA?",
+     "text": "Acht Kriterien von der Folie: **manuelle, sich wiederholende Tätigkeiten**, **regelbasiert**, **wenige Ausnahmen**, **keine geplanten Änderungen**, **standardisierter, lesbarer, digitaler Input**, **hohe Stückzahlen**, **erprobt und stabil**, **erkennbares Einsparungspotenzial**. Beispiel: Adressänderungen oder Daten von einem System ins andere übertragen.",
+     "tid": "rpa"
+    },
+    {
+     "img": "tour/gent/s150.jpg",
+     "folie": 150,
+     "spot": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "titel": "Folie 150: GENO-BPMN",
+     "text": "Die Notationselemente zum Zeichnen eines Prozesses: **Aufgaben** (einzelne, nicht weiter zerlegte Tätigkeit), **Ereignisse** (Start-, Zwischen-, Endereignis – sie lösen aus oder beenden), **Teilprozesse**, **Datenobjekte und Konnektoren** (Sequenzfluss), **Pools und Artefakte** (wer ist beteiligt), **Querverweise** und **Verzweigungen** (Gateways: Entscheidung oder parallel). Gent-Emmert hat diese Folie ausdrücklich als relevant genannt.",
+     "tid": "bpmn"
+    }
+   ]
+  }
+ ]
+}

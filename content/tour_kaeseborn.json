@@ -1,0 +1,197 @@
+{
+ "titel": "Folien-Tour Käseborn",
+ "modus": "einfuehrung",
+ "w": 1920,
+ "h": 1080,
+ "kapitel": [
+  {
+   "titel": "Combined Ratio",
+   "stops": [
+    {
+     "img": "tour/kaeseborn/s39.jpg",
+     "folie": "39 (Start)",
+     "spot": [
+      3,
+      22,
+      94,
+      70
+     ],
+     "titel": "Aufgabe 1: Die Kennzahlen im Überblick",
+     "text": "**Schadenquote** = Schadenaufwand ÷ Beiträge, **Kostenquote** = Kosten ÷ Beiträge. Die **Combined Ratio** ist die Ergebniskennzahl der **Versicherungstechnik**: Welcher Anteil bleibt nach Leistung und Kosten vom Beitrag übrig? **Nettoverzinsung** misst die Kapitalanlage – die ist **nicht** Teil der CR.",
+     "tid": "cr"
+    },
+    {
+     "img": "tour/kaeseborn/s40.jpg",
+     "folie": "40 (Start)",
+     "spot": [
+      3,
+      15,
+      94,
+      75
+     ],
+     "titel": "Aufgabe 1 und 2: Combined Ratio",
+     "text": "**CR = Schadenquote + Kostenquote** („Schaden-Kosten-Quote“). **Unter 100 %** → Gewinn aus dem Versicherungsgeschäft. Probleme: über **Schadenreservierung** beeinflussbar, das **Kapitalanlageergebnis fehlt**. Käseborn: Die CR misst **ausschließlich**, ob die Versicherungslösung funktioniert.",
+     "tid": "cr"
+    },
+    {
+     "img": "tour/kaeseborn/s42.jpg",
+     "folie": "42 (Start)",
+     "spot": [
+      3,
+      15,
+      94,
+      80
+     ],
+     "titel": "Aufgabe 1: Was verbessert die CR?",
+     "text": "Für jede Maßnahme prüfen: Senkt sie **Schäden, Abschlusskosten oder Verwaltungskosten** – oder erhöht sie die **Beiträge**? Dann wirkt sie. **Achtung Falle**: Asset Management outsourcen, Bankgebühren der Kapitalanlage, Kunstsammlung verkaufen → das ist **Kapitalanlage**, wirkt **nicht** auf die CR.",
+     "tid": "cr-wirkung"
+    },
+    {
+     "img": "tour/kaeseborn/s43.jpg",
+     "folie": "43 (Start)",
+     "spot": [
+      3,
+      15,
+      94,
+      80
+     ],
+     "titel": "Aufgabe 1: Was verschlechtert die CR?",
+     "text": "Wirkt: Inflation, Klimaschäden, Rabatte, Heiz- und Stromkosten, Brand im Rechenzentrum, Fehlzeiten, **Maklercourtage**, **Werbung**. Wirkt **nicht**: Personal im **Beteiligungsmanagement und Kapitalanlagecontrolling**. Sonderfall **Umsatzsteuer auf 25 %**: wirkt doch, weil Versicherer keine Vorsteuer abziehen können und die Steuer zu Kosten wird. **Ertragsteuern** wirken dagegen nicht. Und: 12 % Tariflohnsteigerung erhöht die Personalkosten.",
+     "tid": "cr-wirkung"
+    }
+   ]
+  },
+  {
+   "titel": "Folie 14 · Vertrieb",
+   "stops": [
+    {
+     "img": "tour/kaeseborn/d14.jpg",
+     "folie": "14 (Teil IId)",
+     "spot": [
+      3,
+      20,
+      68,
+      72
+     ],
+     "titel": "Frage 3–5: Wachstumstreiberbaum",
+     "text": "Die Spitzenkennzahl **Ø Erlös je AD-Mitarbeiter** wird in ihre Treiber zerlegt: **Anzahl Kunden × Ø Erlös je Kunde ÷ Anzahl AD-Mitarbeiter**. Nicht zeichnen, sondern die Zusammenhänge erklären und die Treiber auflisten.",
+     "tid": "vertrieb"
+    },
+    {
+     "img": "tour/kaeseborn/d14.jpg",
+     "folie": "14 (Teil IId)",
+     "spot": [
+      18,
+      26,
+      51,
+      32
+     ],
+     "titel": "Oberer Ast: Anzahl Kunden",
+     "text": "**Kunden = Bestandskunden + Neukunden**. **Neukunden = Kundentermine × Kundengewinnungsquote**. **Kundentermine = Kundenansprachen × Terminquote**. Stellhebel: mehr ansprechen, besser terminieren, besser abschließen.",
+     "tid": "vertrieb"
+    },
+    {
+     "img": "tour/kaeseborn/d14.jpg",
+     "folie": "14 (Teil IId)",
+     "spot": [
+      17,
+      57,
+      52,
+      31
+     ],
+     "titel": "Unterer Ast: Ø Erlös je Kunde",
+     "text": "**Ø Erlös je Kunde = Verträge je Kunde × Ø Erlös je Vertrag**. **Verträge = Bestand + Neuabschlüsse − Stornierungen**. Stellhebel: Cross-Selling, höherwertige Verträge, weniger Storno.",
+     "tid": "vertrieb"
+    }
+   ]
+  },
+  {
+   "titel": "Folie 22 · Betrieb",
+   "stops": [
+    {
+     "img": "tour/kaeseborn/d22.jpg",
+     "folie": "22 (Teil IId)",
+     "spot": [
+      11,
+      42,
+      22,
+      55
+     ],
+     "titel": "Frage 3–5: Kennzahlen-Cockpit (roter Kasten)",
+     "text": "Nur der rote Kasten zählt: **7 Kategorien** mit ihren Kennzahlen. Eselsbrücke: **Geld – Kunde – Prozesse (ESAV) – Mitarbeiter**.",
+     "tid": "betrieb"
+    },
+    {
+     "img": "tour/kaeseborn/d22.jpg",
+     "folie": "22 (Teil IId)",
+     "spot": [
+      11,
+      51,
+      22,
+      20
+     ],
+     "titel": "Finanzen, Kunde, Effizienz",
+     "text": "**Finanzen/Kosten**: Betriebskostenquote, Stückkosten je Bestandsvertrag. **Kunde/V-Partner**: Kunden- und Vertriebspartnerzufriedenheit. **Prozesse/Effizienz**: Calls und Arbeitsvolumen je verfügbarer AK, Weiterleitungsquote intern, Abgabequote Backoffice.",
+     "tid": "betrieb"
+    },
+    {
+     "img": "tour/kaeseborn/d22.jpg",
+     "folie": "22 (Teil IId)",
+     "spot": [
+      11,
+      71,
+      22,
+      26
+     ],
+     "titel": "Service, Automatisierung, Vertriebssupport, Mitarbeiter",
+     "text": "**Prozesse/Service**: fachliche Qualität, Beschwerden, SLA-Erreichung. **Prozesse/Autom.-Digit.**: Dunkelverarbeitungsquote, Self-Service-Quote, Einwilligungsquote Datennutzung. **Prozesse/Vertriebssupport**: Cross-/Upselling-Quote, Angebotsquote. **Mitarbeiter**: Fluktuation, Anwesenheit.",
+     "tid": "betrieb"
+    }
+   ]
+  },
+  {
+   "titel": "Folie 39 · Schaden",
+   "stops": [
+    {
+     "img": "tour/kaeseborn/d39.jpg",
+     "folie": "39 (Teil IId)",
+     "spot": [
+      2,
+      24,
+      80,
+      27
+     ],
+     "titel": "1. Optimierung der Schadenbearbeitung",
+     "text": "Schneller und effizienter regulieren. Kennzahlen: **Schadenabschlussquote**, **Durchlaufzeiten**, **Anzahl Wiedereröffnungen**.",
+     "tid": "schaden"
+    },
+    {
+     "img": "tour/kaeseborn/d39.jpg",
+     "folie": "39 (Teil IId)",
+     "spot": [
+      2,
+      51,
+      80,
+      20
+     ],
+     "titel": "2. Reduzierung des Schadenaufwands",
+     "text": "Weniger auszahlen. Kennzahlen: **Schadendurchschnitt**, **Schadenfrequenz**, **Betrugsfälle**. Senkt direkt die Schadenquote – und damit die **Combined Ratio**.",
+     "tid": "schaden"
+    },
+    {
+     "img": "tour/kaeseborn/d39.jpg",
+     "folie": "39 (Teil IId)",
+     "spot": [
+      2,
+      71,
+      80,
+      20
+     ],
+     "titel": "3. Performanceanalyse von Partnernetzwerken",
+     "text": "Werkstätten, Handwerker, Gutachter steuern. Kennzahlen: **Einhaltung von Service Levels**, **Kundenzufriedenheit**, **Kosten pro Schaden**.",
+     "tid": "schaden"
+    }
+   ]
+  }
+ ]
+}

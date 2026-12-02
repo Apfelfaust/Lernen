@@ -1,0 +1,639 @@
+{
+ "format": 2,
+ "fach": "vt-kaeseborn",
+ "name": "Versicherungstheorie · Käseborn",
+ "stand": "2026-12-02",
+ "hinweis": "Klausur am 18.12. (vermutlich zusammen mit Gent-Emmert und Becker). Käseborn-Teil: 35 Punkte. Aufgabe 1: Multiple Choice zur Combined Ratio (Einstieg, was wirkt/was nicht). Aufgabe 2: Combined Ratio berechnen. Fragen 3–5: ausschließlich die drei markierten Folien 14, 22 (nur roter Kasten), 39 – erklären und auflisten können, Folie 14 nicht als Baum zeichnen. Kapitalanlage und Steuern wirken nicht auf die CR. Ein Punkt aus der Mitschrift ist noch offen: „Folie mit Grafik und Weg zeichnen“.",
+ "themen": [
+  {
+   "id": "cr",
+   "ast": "1 Combined Ratio (Aufgaben 1 und 2)",
+   "titel": "Was misst die Combined Ratio – und wie rechnet man sie?",
+   "folien": "Start F39–40",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist die Combined Ratio?",
+     "inhalt": "Die **Combined Ratio (CR)**, auf Deutsch **Schaden-Kosten-Quote**, ist die **versicherungstechnische Rentabilitätskennzahl** eines Schaden-/Unfallversicherers. Sie zeigt, welcher Anteil der Beiträge für **Schäden** und **Kosten** draufgeht. Käseborn: Mit der CR messen Sie **ausschließlich, ob die Versicherungslösung funktioniert**."
+    },
+    {
+     "typ": "merke",
+     "titel": "Formel",
+     "inhalt": "**CR = Schadenquote + Kostenquote**\n\n**Schadenquote** = Aufwendungen für Versicherungsfälle (Schadenzahlungen + Schadenrückstellungen + Schadenregulierungskosten) ÷ verdiente Beiträge.\n\n**Kostenquote** = Aufwendungen für den Versicherungsbetrieb ÷ verdiente Beiträge. Sie besteht aus **Abschlusskosten** (Provision, Courtage, Werbung) und **Verwaltungskosten** (Bestandsverwaltung, Inkasso, Gebäude, IT)."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie liest man das Ergebnis?",
+     "inhalt": "**Unter 100 %**: Das VU verdient schon mit dem Versicherungsgeschäft selbst Geld (versicherungstechnischer Gewinn). **Über 100 %**: Schäden und Kosten sind höher als die Beiträge – Verlust in der Technik, der nur noch über Kapitalanlageerträge ausgeglichen werden kann. Beispiel: CR 96 % → von 100 € Beitrag bleiben 4 € technischer Gewinn."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Was NICHT in die CR gehört",
+     "inhalt": "**Kapitalanlage** (Erträge, Asset-Management-Kosten, Bankgebühren für die Kapitalanlage, Kapitalanlagecontrolling) und **Steuern** wirken **nicht** auf die CR. Käseborn: „Davon lassen Sie sich nicht beirren – das würde Becker machen.“ Genau das ist der Kritikpunkt an der CR: Die Profitabilität hängt auch vom Kapitalanlageergebnis ab, das die CR nicht sieht. Außerdem lässt sie sich über die **Schadenreservierung** beeinflussen."
+    }
+   ],
+   "puzzle": [
+    "Combined Ratio → Schadenquote + Kostenquote",
+    "Unter 100 % → versicherungstechnischer Gewinn",
+    "Kapitalanlage → wirkt nicht auf die CR",
+    "Courtage → Abschlusskosten"
+   ],
+   "karten": [
+    {
+     "id": "cr-1",
+     "titel": "Begriff und Formel",
+     "frage": "Was ist die Combined Ratio, wie wird sie berechnet und was sagt sie aus?",
+     "kernpunkte": [
+      "**Schaden-Kosten-Quote**, versicherungstechnische Rentabilitätskennzahl (Schaden/Unfall).",
+      "**CR = Schadenquote + Kostenquote**, jeweils bezogen auf die verdienten Beiträge.",
+      "**Unter 100 %** → Gewinn aus dem Versicherungsgeschäft; über 100 % → technischer Verlust.",
+      "Misst **ausschließlich**, ob die Versicherungslösung funktioniert – **ohne** Kapitalanlage und Steuern.",
+      "Kritik: über Schadenreservierung beeinflussbar, Kapitalanlageergebnis fehlt."
+     ],
+     "zuordnen": [
+      [
+       "Schadenquote",
+       "Schadenaufwand ÷ Beiträge"
+      ],
+      [
+       "Kostenquote",
+       "Betriebsaufwand ÷ Beiträge"
+      ],
+      [
+       "Combined Ratio",
+       "Schadenquote + Kostenquote"
+      ]
+     ],
+     "luecken": [
+      "Die Combined Ratio heißt auf Deutsch {{Schaden-Kosten-Quote|Schadenkostenquote}}.",
+      "Liegt die CR unter {{100}} %, verdient das VU mit dem Versicherungsgeschäft Geld."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cr-wirkung",
+   "ast": "1 Combined Ratio (Aufgaben 1 und 2)",
+   "titel": "Was wirkt auf die Combined Ratio – und was nicht?",
+   "folien": "Start F41–43",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Die Prüffrage für jedes Beispiel",
+     "inhalt": "Frag dich: **Landet das im Schadenaufwand, in den Abschlusskosten, in den Verwaltungskosten oder in den Beiträgen?** Dann wirkt es. Landet es in der **Kapitalanlage**, bei **Steuern** oder ist es ein reiner Einmaleffekt außerhalb der Technik, dann wirkt es **nicht**."
+    },
+    {
+     "typ": "merke",
+     "titel": "Wirkt auf die CR",
+     "inhalt": "**Schäden**: Schadeninflation, mehr Naturkatastrophen durch Klimawandel, Betrug, strengere oder laxere Schadenregulierung, Rückversicherung (netto). **Abschlusskosten**: **Provisionen, Maklercourtage**, **Werbung**, Rabattaktionen (senken die Beiträge). **Verwaltung**: **Bestandsverwaltung, Inkasso**, Personal, Heizung, Strom, Fensterreinigung, Gebäude, Rechenzentrum, Briefe statt Mails, Geschäftsstellen. **Beiträge**: Beitragserhöhungen verbessern, Nachlässe verschlechtern."
+    },
+    {
+     "typ": "merke",
+     "titel": "Wirkt NICHT auf die CR",
+     "inhalt": "**Kapitalanlage**: Asset Management outsourcen, Bankgebühren für die Kapitalanlage, Personal im **Kapitalanlagecontrolling** und Beteiligungsmanagement, Kunstsammlung verkaufen (Kapitalanlage). **Steuern**. Alles, was zum Kapitalanlageergebnis oder unter die Linie gehört."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Sonderfall Umsatzsteuer (Folie 43)",
+     "inhalt": "Auf Folie 43 steht „Erhöhung der Umsatzsteuer auf 25 %“ bei den Verschlechterern. Grund: Versicherer sind **umsatzsteuerfrei** und dürfen deshalb **keine Vorsteuer** abziehen – die Umsatzsteuer auf eingekaufte Leistungen (IT, Gebäude, Dienstleister) wird für sie zu **Kosten** und erhöht die Kostenquote. Nicht verwechseln mit **Ertragsteuern** auf den Gewinn: Die wirken **nicht**. Ebenso wirkt ein **Tarifabschluss mit 12 % Lohnsteigerung** (Personalkosten)."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Wort zum Sonntag",
+     "inhalt": "Käseborn: Viele Versicherer haben **veraltete Bestandsführungssysteme**, und **IT-Projekte werden begonnen, aber nicht zu Ende gebracht**. Das treibt die Verwaltungskosten – und damit die CR."
+    }
+   ],
+   "puzzle": [
+    "Maklercourtage → wirkt auf die CR",
+    "Inkasso → wirkt auf die CR",
+    "Asset Management → wirkt nicht",
+    "Steuern → wirken nicht"
+   ],
+   "karten": [
+    {
+     "id": "crw-1",
+     "titel": "Verbessern",
+     "frage": "Die CR einer Sparte liegt über 100 %. Mit welchen Maßnahmen kann der Versicherer sie verbessern?",
+     "kernpunkte": [
+      "**Schäden senken**: Schadenregulierung verschärfen, Betrug erkennen, Partnernetzwerke (Werkstätten), Prävention.",
+      "**Abschlusskosten senken**: Provisionen/Courtage nachverhandeln, weniger Werbung, keine Rabattaktionen.",
+      "**Verwaltungskosten senken**: Outsourcing (Kantine, Druck, Rechenzentrum), Mails statt Briefe, Geschäftsstellen schließen, Digitalisierung, Abfindungsprogramm.",
+      "**Beiträge erhöhen**.",
+      "Rückversicherung anpassen (netto)."
+     ]
+    },
+    {
+     "id": "crw-2",
+     "titel": "Wirkt oder wirkt nicht?",
+     "frage": "Ordnen Sie zu: Welche Sachverhalte wirken auf die CR, welche nicht?",
+     "kernpunkte": [
+      "Wirkt: Schadeninflation, Klimaschäden, Provisionen/Courtage, Werbung, Rabatte, Bestandsverwaltung, Inkasso, Heiz-/Stromkosten, Brand im Rechenzentrum, Fehlzeiten/Überstunden.",
+      "Wirkt nicht: Kapitalanlage (Asset Management, Bankgebühren der Kapitalanlage, Kapitalanlagecontrolling, Beteiligungsmanagement), Steuern."
+     ],
+     "zuordnen": [
+      [
+       "Höhere Maklercourtage",
+       "wirkt auf die CR"
+      ],
+      [
+       "Mehr Werbung",
+       "wirkt auf die CR"
+      ],
+      [
+       "Kosten der Bestandsverwaltung",
+       "wirkt auf die CR"
+      ],
+      [
+       "Asset Management outsourcen",
+       "wirkt nicht auf die CR"
+      ],
+      [
+       "Steuern",
+       "wirken nicht auf die CR"
+      ],
+      [
+       "Mehr Personal im Kapitalanlagecontrolling",
+       "wirkt nicht auf die CR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vertrieb",
+   "ast": "2 Die drei markierten Folien (Fragen 3–5)",
+   "titel": "Wie steuert man den Vertrieb – der Wachstumstreiberbaum (Folie 14)",
+   "folien": "Teil IId F14",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "achtung",
+     "titel": "Nicht zeichnen – erklären und auflisten",
+     "inhalt": "Laut Käseborn und Kommilitonen: Den Baum **nicht zeichnen**, sondern die **Zusammenhänge erklären** und die **Treiber auflisten** können."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was zeigt der Baum?",
+     "inhalt": "Er zerlegt die Spitzenkennzahl **Ø Erlös je Außendienstmitarbeiter** in ihre **Treiber**. So sieht man, an welcher Stellschraube man drehen muss, wenn der Erlös zu niedrig ist. Verknüpft wird mit **×**, **+**, **−** und **÷**."
+    },
+    {
+     "typ": "merke",
+     "titel": "Die Zusammenhänge",
+     "inhalt": "**Ø Erlös je AD-Mitarbeiter** = Anzahl Kunden × Ø Erlös je Kunde ÷ Anzahl AD-Mitarbeiter.\n\n**Anzahl Kunden** = Bestandskunden + **Neukunden**.\n**Neukunden** = Anzahl Kundentermine × **Kundengewinnungsquote**.\n**Kundentermine** = Anzahl Kundenansprachen × **Terminquote**.\n\n**Ø Erlös je Kunde** = **Verträge je Kunde** × **Ø Erlös je Vertrag**.\n**Verträge je Kunde** = Verträge ÷ Anzahl Kunden.\n**Verträge** = Verträge im Bestand + **Neuabschlüsse** − **Stornierungen**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wofür braucht man das?",
+     "inhalt": "Der Vertrieb kann gezielt steuern: mehr **Kundenansprachen**, bessere **Terminquote**, höhere **Abschlussquote**, mehr **Cross-Selling** (Verträge je Kunde), weniger **Storno**. Die Treiber links sind Ergebnisgrößen, die rechts sind **Stellhebel**, die man direkt beeinflussen kann."
+    }
+   ],
+   "puzzle": [
+    "Neukunden → Termine × Kundengewinnungsquote",
+    "Kundentermine → Ansprachen × Terminquote",
+    "Verträge → Bestand + Neuabschlüsse − Storno",
+    "Ø Erlös je Kunde → Verträge je Kunde × Ø Erlös je Vertrag"
+   ],
+   "karten": [
+    {
+     "id": "vt-1",
+     "titel": "Wachstumstreiberbaum",
+     "frage": "Erklären Sie den Wachstumstreiberbaum im Vertrieb: Welche Zusammenhänge bestehen und welche Treiber gibt es?",
+     "kernpunkte": [
+      "Spitze: **Ø Erlös je AD-Mitarbeiter** = Anzahl Kunden × Ø Erlös je Kunde ÷ Anzahl AD-Mitarbeiter.",
+      "**Anzahl Kunden** = Bestandskunden + Neukunden; **Neukunden** = Kundentermine × Kundengewinnungsquote; **Termine** = Kundenansprachen × Terminquote.",
+      "**Ø Erlös je Kunde** = Verträge je Kunde × Ø Erlös je Vertrag.",
+      "**Verträge** = Bestand + Neuabschlüsse − Stornierungen.",
+      "Nutzen: Stellhebel erkennen und gezielt steuern."
+     ],
+     "zuordnen": [
+      [
+       "Neukunden",
+       "Kundentermine × Kundengewinnungsquote"
+      ],
+      [
+       "Kundentermine",
+       "Kundenansprachen × Terminquote"
+      ],
+      [
+       "Anzahl Kunden",
+       "Bestandskunden + Neukunden"
+      ],
+      [
+       "Ø Erlös je Kunde",
+       "Verträge je Kunde × Ø Erlös je Vertrag"
+      ],
+      [
+       "Verträge",
+       "Bestand + Neuabschlüsse − Stornierungen"
+      ]
+     ],
+     "luecken": [
+      "Die Spitzenkennzahl des Baums ist der Ø Erlös je {{AD-Mitarbeiter|Außendienstmitarbeiter}}.",
+      "Neukunden ergeben sich aus Kundenterminen mal {{Kundengewinnungsquote}}."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "betrieb",
+   "ast": "2 Die drei markierten Folien (Fragen 3–5)",
+   "titel": "Wie steuert man den Versicherungsbetrieb – das Kennzahlen-Cockpit (Folie 22)",
+   "folien": "Teil IId F22",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "achtung",
+     "titel": "Nur der rote Kasten",
+     "inhalt": "Gelernt werden müssen nur die **Kategorien** und ihre **Kennzahlen** (roter Kasten) – nicht die Zahlen in Ist/Plan."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist das Cockpit?",
+     "inhalt": "Ein **Management-Cockpit** für den Versicherungsbetrieb (Kundenservice): Für jede Kennzahl stehen Ist, Ziel/Plan, Abweichung, Trend und Frequenz (monatlich). So sieht die Leitung auf einen Blick, wo der Betrieb vom Ziel abweicht."
+    },
+    {
+     "typ": "merke",
+     "titel": "Die 7 Kategorien mit ihren Kennzahlen",
+     "inhalt": "**Finanzen/Kosten**: Betriebskostenquote, Stückkosten je Bestandsvertrag.\n**Kunde/V-Partner**: Kundenzufriedenheit, Vertriebspartnerzufriedenheit.\n**Prozesse/Effizienz**: eingehende Calls je verfügbarer Arbeitskraft, Arbeitsvolumen je verfügbarer AK, Weiterleitungsquote intern, Abgabequote Backoffice.\n**Prozesse/Service**: fachliche Qualität, Beschwerden, **SLA-Erreichung** (Service-Level-Agreement).\n**Prozesse/Automatisierung & Digitalisierung**: **Dunkelverarbeitungsquote**, Self-Service-Quote, Einwilligungsquote Datennutzung.\n**Prozesse/Vertriebssupport**: Cross-/Upselling-Quote, Angebotsquote.\n**Mitarbeiter**: Fluktuation, Anwesenheit."
+    },
+    {
+     "typ": "frage",
+     "titel": "Eselsbrücke",
+     "inhalt": "**Geld – Kunde – Prozesse (4×) – Mitarbeiter.** Die vier Prozess-Kategorien: **E**ffizienz, **S**ervice, **A**utomatisierung, **V**ertriebssupport → „**ESAV**“."
+    }
+   ],
+   "puzzle": [
+    "Dunkelverarbeitungsquote → Prozesse/Automatisierung",
+    "SLA-Erreichung → Prozesse/Service",
+    "Fluktuation → Mitarbeiter",
+    "Stückkosten je Bestandsvertrag → Finanzen/Kosten"
+   ],
+   "karten": [
+    {
+     "id": "bt-1",
+     "titel": "Kennzahlen-Cockpit",
+     "frage": "Nennen Sie die Kennzahlenkategorien zur Steuerung des Versicherungsbetriebs (Kundenservice) mit je mindestens einer Kennzahl und erklären Sie diese.",
+     "kernpunkte": [
+      "**Finanzen/Kosten**: Betriebskostenquote, Stückkosten je Bestandsvertrag.",
+      "**Kunde/V-Partner**: Kunden- und Vertriebspartnerzufriedenheit.",
+      "**Prozesse/Effizienz**: Calls und Arbeitsvolumen je AK, Weiterleitungs- und Abgabequote.",
+      "**Prozesse/Service**: fachliche Qualität, Beschwerden, SLA-Erreichung.",
+      "**Prozesse/Autom.-Digit.**: Dunkelverarbeitungs-, Self-Service-, Einwilligungsquote.",
+      "**Prozesse/Vertriebssupport**: Cross-/Upselling-, Angebotsquote.",
+      "**Mitarbeiter**: Fluktuation, Anwesenheit."
+     ],
+     "zuordnen": [
+      [
+       "Betriebskostenquote",
+       "Finanzen/Kosten"
+      ],
+      [
+       "Vertriebspartnerzufriedenheit",
+       "Kunde/V-Partner"
+      ],
+      [
+       "Weiterleitungsquote intern",
+       "Prozesse/Effizienz"
+      ],
+      [
+       "Beschwerden",
+       "Prozesse/Service"
+      ],
+      [
+       "Self-Service-Quote",
+       "Prozesse/Automatisierung"
+      ],
+      [
+       "Angebotsquote",
+       "Prozesse/Vertriebssupport"
+      ],
+      [
+       "Anwesenheit",
+       "Mitarbeiter"
+      ]
+     ],
+     "luecken": [
+      "Der Anteil der Vorgänge, die ohne Menschen durchlaufen, heißt {{Dunkelverarbeitungsquote}}.",
+      "SLA steht für {{Service-Level-Agreement|Service Level Agreement}}."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "schaden",
+   "ast": "2 Die drei markierten Folien (Fragen 3–5)",
+   "titel": "Wie steuert man die Schadenbearbeitung – drei Stoßrichtungen (Folie 39)",
+   "folien": "Teil IId F39",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Worum geht es?",
+     "inhalt": "Die **Schadenperformance** wird über **drei Stoßrichtungen** gesteuert. Jede hat eigene **Kennzahlen**, an denen man misst, ob man vorankommt."
+    },
+    {
+     "typ": "merke",
+     "titel": "Stoßrichtungen und Kennzahlen",
+     "inhalt": "**1. Optimierung der Schadenbearbeitung** (schneller, effizienter): **Schadenabschlussquote**, **Durchlaufzeiten**, **Anzahl Wiedereröffnungen**.\n**2. Reduzierung des Schadenaufwands** (weniger zahlen): **Schadendurchschnitt**, **Schadenfrequenz**, **Betrugsfälle**.\n**3. Performanceanalyse von Partnernetzwerken** (Werkstätten, Handwerker, Gutachter): **Einhaltung von Service Levels**, **Kundenzufriedenheit**, **Kosten pro Schaden**."
+    },
+    {
+     "typ": "frage",
+     "titel": "Erklären können",
+     "inhalt": "**Schadenabschlussquote**: Anteil der Schäden, die im Zeitraum abschließend erledigt wurden. **Durchlaufzeit**: Tage von Meldung bis Abschluss. **Wiedereröffnungen**: zeigen schlechte Qualität beim ersten Abschluss. **Schadendurchschnitt**: Aufwand je Schaden. **Schadenfrequenz**: Anzahl Schäden je Vertrag. **Betrugsfälle**: erkannte Betrugsversuche. **Service Level**: Partner hält vereinbarte Zeiten/Qualität ein."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Brücke zur CR",
+     "inhalt": "Stoßrichtung 2 senkt direkt die **Schadenquote** und damit die **Combined Ratio**. Stoßrichtung 1 senkt die **Schadenregulierungskosten**, die ebenfalls im Schadenaufwand stecken."
+    }
+   ],
+   "puzzle": [
+    "Durchlaufzeiten → Optimierung der Schadenbearbeitung",
+    "Betrugsfälle → Reduzierung des Schadenaufwands",
+    "Kosten pro Schaden → Partnernetzwerke",
+    "Schadenfrequenz → Reduzierung des Schadenaufwands"
+   ],
+   "karten": [
+    {
+     "id": "sd-1",
+     "titel": "Stoßrichtungen",
+     "frage": "Nennen und erklären Sie die drei Stoßrichtungen von Schadenperformance-Kennzahlen mit je drei Kennzahlen.",
+     "kernpunkte": [
+      "**1. Optimierung der Schadenbearbeitung**: Schadenabschlussquote, Durchlaufzeiten, Anzahl Wiedereröffnungen.",
+      "**2. Reduzierung des Schadenaufwands**: Schadendurchschnitt, Schadenfrequenz, Betrugsfälle.",
+      "**3. Performanceanalyse von Partnernetzwerken**: Einhaltung Service Level, Kundenzufriedenheit, Kosten pro Schaden."
+     ],
+     "zuordnen": [
+      [
+       "Schadenabschlussquote",
+       "Optimierung der Schadenbearbeitung"
+      ],
+      [
+       "Anzahl Wiedereröffnungen",
+       "Optimierung der Schadenbearbeitung"
+      ],
+      [
+       "Schadendurchschnitt",
+       "Reduzierung des Schadenaufwands"
+      ],
+      [
+       "Betrugsfälle",
+       "Reduzierung des Schadenaufwands"
+      ],
+      [
+       "Einhaltung Service Level",
+       "Partnernetzwerke"
+      ],
+      [
+       "Kosten pro Schaden",
+       "Partnernetzwerke"
+      ]
+     ],
+     "luecken": [
+      "Die drei Stoßrichtungen sind Optimierung der Schadenbearbeitung, Reduzierung des {{Schadenaufwands}} und Performanceanalyse von {{Partnernetzwerken}}."
+     ]
+    }
+   ]
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "cr-r1",
+   "thema": "cr",
+   "titel": "CR berechnen (Grundfall)",
+   "text": "Sparte Kfz: verdiente Beiträge 500 Mio. €, Aufwendungen für Versicherungsfälle 360 Mio. €, Abschlusskosten 70 Mio. €, Verwaltungskosten 45 Mio. €. Wie hoch ist die Combined Ratio in %?",
+   "antwort": 95,
+   "toleranz": 0.05,
+   "einheit": "%",
+   "weg": [
+    "Schadenquote = 360 ÷ 500 = 72 %",
+    "Kostenquote = (70 + 45) ÷ 500 = 115 ÷ 500 = 23 %",
+    "CR = 72 % + 23 % = 95 %",
+    "Bedeutung: unter 100 % → von 100 € Beitrag bleiben 5 € versicherungstechnischer Gewinn."
+   ],
+   "klausur": "Combined Ratio rechnen"
+  },
+  {
+   "id": "cr-r2",
+   "thema": "cr",
+   "titel": "CR mit Störgrößen",
+   "text": "Sparte Wohngebäude: Beiträge 200 Mio. €, Schadenzahlungen 120 Mio. €, Erhöhung der Schadenrückstellung 30 Mio. €, Schadenregulierungskosten 10 Mio. €, Provisionen/Courtage 24 Mio. €, Verwaltungskosten 16 Mio. €, Kapitalanlageerträge 18 Mio. €, Ertragsteuern 5 Mio. €. Combined Ratio in %?",
+   "antwort": 100,
+   "toleranz": 0.05,
+   "einheit": "%",
+   "weg": [
+    "Schadenaufwand = 120 + 30 + 10 = 160 Mio. € → Schadenquote 160 ÷ 200 = 80 %",
+    "Kosten = 24 + 16 = 40 Mio. € → Kostenquote 40 ÷ 200 = 20 %",
+    "CR = 80 % + 20 % = 100 %",
+    "Kapitalanlageerträge und Steuern bleiben draußen – genau die Falle, vor der Käseborn warnt.",
+    "Bedeutung: Die Sparte ist technisch genau bei null; Gewinn kommt nur aus der Kapitalanlage."
+   ],
+   "klausur": "Combined Ratio rechnen"
+  },
+  {
+   "id": "cr-r3",
+   "thema": "cr",
+   "titel": "Versicherungstechnisches Ergebnis",
+   "text": "Beiträge 80 Mio. €, Combined Ratio 104 %. Wie hoch ist das versicherungstechnische Ergebnis in Mio. € (Verlust negativ)?",
+   "antwort": -3.2,
+   "toleranz": 0.01,
+   "einheit": "Mio. €",
+   "weg": [
+    "Schäden + Kosten = 104 % × 80 = 83,2 Mio. €",
+    "Ergebnis = 80 − 83,2 = −3,2 Mio. €"
+   ],
+   "klausur": "Combined Ratio rechnen"
+  },
+  {
+   "id": "cr-r4",
+   "thema": "cr",
+   "titel": "Kostenquote zurückrechnen",
+   "text": "Eine Sparte hat eine Schadenquote von 68 % und eine Combined Ratio von 97 %. Die Beiträge betragen 150 Mio. €. Wie hoch sind die gesamten Kosten (Abschluss + Verwaltung) in Mio. €?",
+   "antwort": 43.5,
+   "toleranz": 0.01,
+   "einheit": "Mio. €",
+   "weg": [
+    "Kostenquote = 97 % − 68 % = 29 %",
+    "Kosten = 29 % × 150 = 43,5 Mio. €"
+   ],
+   "klausur": "Combined Ratio rechnen"
+  },
+  {
+   "id": "mc-1",
+   "thema": "cr",
+   "titel": "Multiple Choice",
+   "text": "Was misst die Combined Ratio?",
+   "optionen": [
+    "Die Rendite der Kapitalanlagen",
+    "Ob das reine Versicherungsgeschäft profitabel ist",
+    "Den Gewinn nach Steuern",
+    "Die Eigenkapitalrendite für Aktionäre"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Die CR misst ausschließlich die Versicherungstechnik: Schäden + Kosten im Verhältnis zu den Beiträgen. Kapitalanlage (Nettoverzinsung), Steuern und RoE sind eigene Kennzahlen."
+   ],
+   "klausur": "Combined Ratio Multiple Choice"
+  },
+  {
+   "id": "mc-2",
+   "thema": "cr",
+   "titel": "Multiple Choice",
+   "text": "Eine CR von 92 % bedeutet …",
+   "optionen": [
+    "Das VU macht 92 % Gewinn",
+    "8 % der Beiträge bleiben als versicherungstechnischer Gewinn",
+    "Das VU macht einen technischen Verlust von 8 %",
+    "Die Schadenquote beträgt 92 %"
+   ],
+   "richtig": 1,
+   "weg": [
+    "92 % der Beiträge gehen für Schäden und Kosten drauf, 8 % bleiben übrig. Unter 100 % = Gewinn."
+   ],
+   "klausur": "Combined Ratio Multiple Choice"
+  },
+  {
+   "id": "mc-3",
+   "thema": "cr-wirkung",
+   "titel": "Multiple Choice",
+   "text": "Welcher Sachverhalt wirkt NICHT auf die Combined Ratio?",
+   "optionen": [
+    "Höhere Maklercourtage",
+    "Steigende Schadenkosten durch Inflation",
+    "Outsourcing des Asset Managements",
+    "Mehr Werbeaufwendungen"
+   ],
+   "richtig": 2,
+   "weg": [
+    "Asset Management = Kapitalanlage → nicht in der CR. Courtage und Werbung sind Abschlusskosten, Inflation erhöht den Schadenaufwand."
+   ],
+   "klausur": "Combined Ratio Multiple Choice"
+  },
+  {
+   "id": "mc-4",
+   "thema": "cr-wirkung",
+   "titel": "Multiple Choice",
+   "text": "Welcher Sachverhalt wirkt auf die Combined Ratio?",
+   "optionen": [
+    "Höhere Ertragsteuern",
+    "Nachverhandelte Bankgebühren für die Kapitalanlage",
+    "Höhere Kosten der Bestandsverwaltung und des Inkassos",
+    "Mehr Personal im Kapitalanlagecontrolling"
+   ],
+   "richtig": 2,
+   "weg": [
+    "Bestandsverwaltung und Inkasso sind Verwaltungskosten → Kostenquote. Steuern und alles rund um die Kapitalanlage bleiben draußen."
+   ],
+   "klausur": "Combined Ratio Multiple Choice"
+  },
+  {
+   "id": "mc-5",
+   "thema": "cr-wirkung",
+   "titel": "Multiple Choice",
+   "text": "Welche Maßnahme verbessert die Combined Ratio?",
+   "optionen": [
+    "Die Kunstsammlung verkaufen",
+    "Die Schadenregulierung verschärfen",
+    "Höhere Dividende an die Aktionäre",
+    "Umschichtung in Aktien"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Strengere Schadenregulierung senkt den Schadenaufwand → Schadenquote sinkt. Die anderen betreffen Kapitalanlage bzw. Gewinnverwendung."
+   ],
+   "klausur": "Combined Ratio Multiple Choice"
+  },
+  {
+   "id": "mc-6",
+   "thema": "cr-wirkung",
+   "titel": "Multiple Choice",
+   "text": "Zu welcher Quote gehören Provision und Courtage?",
+   "optionen": [
+    "Schadenquote",
+    "Kostenquote (Abschlusskosten)",
+    "Nettoverzinsung",
+    "Gar nicht zur CR"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Provisionen und Courtage sind Abschlusskosten → Kostenquote → Teil der CR."
+   ],
+   "klausur": "Combined Ratio Multiple Choice"
+  },
+  {
+   "id": "mc-7",
+   "thema": "cr-wirkung",
+   "titel": "Multiple Choice",
+   "text": "Ein Brand im Rechenzentrum des Versicherers …",
+   "optionen": [
+    "wirkt nicht auf die CR, weil er kein Kundenschaden ist",
+    "verschlechtert die CR über die Verwaltungskosten",
+    "verbessert die CR",
+    "wirkt nur auf die Kapitalanlage"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Das Rechenzentrum gehört zum Versicherungsbetrieb → höhere Verwaltungskosten → Kostenquote steigt (steht so auf Käseborns Folie 43)."
+   ],
+   "klausur": "Combined Ratio Multiple Choice"
+  },
+  {
+   "id": "mc-8",
+   "thema": "cr-wirkung",
+   "titel": "Multiple Choice",
+   "text": "Mehr Rabattaktionen für Versicherungsnehmer …",
+   "optionen": [
+    "verschlechtern die CR, weil die Beiträge sinken",
+    "verbessern die CR",
+    "wirken nicht auf die CR",
+    "wirken nur auf die Steuer"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Rabatte senken die Beitragseinnahmen – der Nenner wird kleiner, Schaden- und Kostenquote steigen."
+   ],
+   "klausur": "Combined Ratio Multiple Choice"
+  },
+  {
+   "id": "mc-9",
+   "thema": "vertrieb",
+   "titel": "Multiple Choice",
+   "text": "Neukunden ergeben sich im Wachstumstreiberbaum aus …",
+   "optionen": [
+    "Bestandskunden − Stornierungen",
+    "Kundenterminen × Kundengewinnungsquote",
+    "Verträgen je Kunde × Ø Erlös je Vertrag",
+    "Kundenansprachen ÷ AD-Mitarbeiter"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Kundenansprachen × Terminquote = Kundentermine; Kundentermine × Kundengewinnungsquote = Neukunden."
+   ],
+   "klausur": "Combined Ratio Multiple Choice"
+  },
+  {
+   "id": "mc-10",
+   "thema": "schaden",
+   "titel": "Multiple Choice",
+   "text": "„Betrugsfälle“ ist eine Kennzahl welcher Stoßrichtung?",
+   "optionen": [
+    "Optimierung der Schadenbearbeitung",
+    "Reduzierung des Schadenaufwands",
+    "Performanceanalyse von Partnernetzwerken",
+    "Steuerung der Betriebsprozesse"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Reduzierung des Schadenaufwands: Schadendurchschnitt, Schadenfrequenz, Betrugsfälle."
+   ],
+   "klausur": "Combined Ratio Multiple Choice"
+  }
+ ]
+}

@@ -12,7 +12,8 @@
    "id": "bilanzierung",
    "name": "Bilanzierung · Avella",
    "klausur": "2026-12-14",
-   "datei": null
+   "datei": "avella.json",
+   "tour": "tour_avella.json"
   },
   {
    "id": "finanzprodukte",
@@ -39,7 +40,8 @@
    "id": "vt-gent-emmert",
    "name": "Versicherungstheorie · Gent-Emmert",
    "klausur": "2026-12-18",
-   "datei": "gent-emmert.json"
+   "datei": "gent-emmert.json",
+   "tour": "tour_gent.json"
   },
   {
    "id": "vt-becker",
@@ -52,7 +54,8 @@
    "id": "vt-kaeseborn",
    "name": "Versicherungstheorie · Käseborn",
    "klausur": "2026-12-18",
-   "datei": null
+   "datei": "kaeseborn.json",
+   "tour": "tour_kaeseborn.json"
   }
  ]
 }

@@ -176,6 +176,23 @@ body.tourw #app{max-width:1180px;padding-bottom:120px}
 .tmini{position:absolute;right:8px;bottom:8px;width:86px;border-radius:5px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.35);border:1.5px solid #fff;z-index:3}
 .tmini img{display:block;width:100%;filter:brightness(.78)}
 .tmini b{position:absolute;border:1.5px solid #FFD84D;border-radius:2px}
+.ptbox{display:flex;flex-direction:column;gap:10px}
+.ptq{font-size:19px;font-weight:700;line-height:1.32}
+.ptpill{background:#E8EFFF;color:var(--blue);font-weight:700;font-size:13px;padding:6px 11px;border-radius:999px;white-space:nowrap}
+.ptta{width:100%;box-sizing:border-box;min-height:130px;border:1.5px solid #D4DBE7;border-radius:14px;padding:12px;font:inherit;font-size:15px;line-height:1.5;resize:vertical;color:var(--ink,#141a26);background:#fff}
+.ptchk{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;border-radius:14px;padding:11px 13px;min-height:44px;background:#FFF7F6;box-shadow:inset 0 0 0 1.5px #F3C9C4;font-weight:500}
+.ptchk.on{background:#F3FBF6;box-shadow:inset 0 0 0 1.5px #BFE6CD}
+.ptchk .bx{width:24px;height:24px;flex-shrink:0;border-radius:7px;box-shadow:inset 0 0 0 2px #C3CBD8;background:#fff;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px}
+.ptchk.on .bx{background:#16A34A;box-shadow:none}
+.ptchk span.tx{font-size:14.5px;line-height:1.45;color:#141a26}
+.ptmine{background:#F4F6FA;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.5;white-space:pre-line;color:#3A4356}
+.ptscore{background:#E8F7EE;color:#11713A;font-weight:800;font-size:14px;padding:6px 12px;border-radius:999px}
+abbr.ab{text-decoration:underline dotted 1.5px;text-underline-offset:3px;cursor:help}
+.ptabk{font-size:13px;color:var(--sub)}.ptabk summary{cursor:pointer;font-weight:600;color:var(--blue);min-height:32px;display:flex;align-items:center}
+.ptabk div{line-height:1.6}
+.ptbar{height:10px;background:#E6EBF3;border-radius:6px;overflow:hidden}.ptbar b{display:block;height:10px;border-radius:6px}
+.ptgap{display:flex;gap:10px;align-items:flex-start;padding:9px 11px;border-radius:12px;background:#FFF7ED;font-size:14px;line-height:1.4;text-align:left;width:100%;font-weight:500}
+.ptgap i{font-style:normal;font-size:11.5px;font-weight:700;color:#C2410C;background:#FFEDD5;border-radius:6px;padding:2px 6px;flex-shrink:0}
 .tcard{display:flex;flex-direction:column;gap:6px;touch-action:pan-y}
 .tql{font-size:12px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.04em}
 .tpill{}@media (max-width:480px){.tpill{display:none}.tarr{width:34px;height:42px}}
@@ -460,7 +477,7 @@ function renderFach(){
   <div class="row" style="gap:8px"><button style="flex:1" data-act="start" data-what="rechnen" data-fid="${esc(fid)}">Rechnen</button><button style="flex:1" data-act="puzzle" data-fid="${esc(fid)}">Mindmap-Puzzle</button></div>`;
   {const tp=+(lsGet("tour:"+fid)||0);
   h+=f.tour?`<button class="tourc" data-act="tour" data-fid="${esc(fid)}"><span class="tico on">${IC.slides}</span><span style="flex:1;text-align:left"><b>Folien-Tour · Einführung</b><span class="muted" style="display:block;margin-top:2px;font-weight:500">${tp>0?`Weiter bei Stopp ${tp+1}`:"Einmal geführt durch die wichtigsten Folien"}${lsGet("tourdone:"+fid)?" · ✓ schon durch":""}</span></span>${IC.chev}</button>
-  <div class="tourph sm"><span class="tico"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="2" y="4" width="22" height="16" rx="2.5" fill="#fff" stroke="#9AA3AE" stroke-width="2"/><rect x="5" y="7" width="16" height="10" rx="1" fill="#9AA3AE" opacity=".35"/><rect x="7" y="10" width="9" height="4" rx="1" fill="#fff" stroke="#9AA3AE" stroke-width="1.5"/><path d="M13 20v3M9 23h8" stroke="#9AA3AE" stroke-width="2" stroke-linecap="round"/></svg></span><div style="flex:1"><div class="row between"><b>Folien-Tour · Prüfung</b><span class="soon">Bald</span></div><div class="muted" style="margin-top:2px">Mit Prüffragen kurz vor der Klausur</div></div></div>`
+  ${ptButtons(fid)}`
   :`<div class="tourph"><div class="tico"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="2" y="4" width="22" height="16" rx="2.5" fill="#fff" stroke="#9AA3AE" stroke-width="2"/><rect x="5" y="7" width="16" height="10" rx="1" fill="#9AA3AE" opacity=".35"/><rect x="7" y="10" width="9" height="4" rx="1" fill="#fff" stroke="#9AA3AE" stroke-width="1.5"/><path d="M13 20v3M9 23h8" stroke="#9AA3AE" stroke-width="2" stroke-linecap="round"/></svg></div><div style="flex:1"><div class="row between"><b>Folien-Tour</b><span class="soon">Bald</span></div><div class="muted" style="margin-top:2px">Gesamtbild vor der Klausur: die wichtigsten Folien in Reihenfolge</div></div></div>`;}
   let ast=null;
   themen(f).forEach(t=>{
@@ -589,6 +606,8 @@ const tourWide=()=>matchMedia("(min-width:900px)").matches;
 function segsHTML(T,i){const st=T.flat[i];let b=0;for(let q=0;q<st.ki;q++)b+=T.kapitel[q].stops.length;const inK=i-b;
   return T.kapitel.map((k,ki)=>`<div class="tseg ${ki<st.ki?"d":ki===st.ki?"c":""}" style="flex:${k.stops.length}">${ki===st.ki?`<b style="width:${(inK+.5)/k.stops.length*100}%"></b><i style="left:calc(${(inK+.5)/k.stops.length*100}% - 8px)"></i>`:""}</div>`).join("")}
 function renderTour(){
+  if(view.tour.pm)return renderPT();
+  if(view.tour.res)return renderPTres();
   const v=view.tour,T=TOURS[v.fid],n=T.flat.length,s=T.flat[v.i],K=T.kapitel;
   const pos=K.map(k=>k.stops.length);let st0=0;for(let q=0;q<s.ki;q++)st0+=pos[q];
   const inK=v.i-st0, minLeft=Math.max(1,Math.round((n-v.i)*0.45));
@@ -599,7 +618,7 @@ function renderTour(){
   app.innerHTML=`<div class="tgrid"><aside class="tagenda"><div class="tat">Agenda · ${esc(fach(v.fid).name.split(" · ")[0])}</div>${ag}</aside><div class="tmain">
   <div class="row between" style="gap:10px"><div class="row" style="min-width:0"><button class="back" data-act="tourclose" aria-label="Tour schließen">${IC.back}</button><div style="min-width:0"><div class="muted" style="font-size:12px;font-weight:600">Folien-Tour · Stopp ${v.i+1} von ${n}</div><div class="ttitle">${esc(K[s.ki].titel)}</div></div></div><div class="row" style="gap:8px"><span class="pill tpill">Folie ${s.folie}</span>${ringHTML(v.i/n,minLeft)}</div></div>
   <div class="tslide" id="tsl"><div class="tzl" id="tzl"><img src="content/${esc(s.img)}" alt="Folie ${s.folie}" draggable="false"><div class="tspot" id="tspot"></div></div><svg class="tarr" id="tarr" width="44" height="54" viewBox="0 0 44 54" aria-hidden="true"><path d="M22 50 L22 10 M9 22 L22 6 L35 22" fill="none" stroke="#1F2328" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity=".35"/><path d="M22 50 L22 10 M9 22 L22 6 L35 22" fill="none" stroke="#FFD84D" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="tmini" id="tmini"><img src="content/${esc(s.img)}" alt=""><b style="left:${s.spot[0]}%;top:${s.spot[1]}%;width:${s.spot[2]}%;height:${s.spot[3]}%"></b></div></div>
-  <div class="card tcard"><div class="tql">Kapitel ${s.ki+1} · Folie ${s.folie}</div><div class="tq">${rt(s.titel)}</div><p class="txt">${rt(s.text)}</p>
+  <div class="card tcard"><div class="tql">Kapitel ${s.ki+1} · Folie ${s.folie}</div><div class="tq">${rt(s.titel)}</div><p class="txt">${abk(rt(s.text),v.fid)}</p>${abkBox(s.titel+" "+s.text,v.fid)}
   <button class="fall-link" data-act="tourthema" data-tid="${esc(s.tid)}">Thema in der App öffnen ›</button>
   <div class="row" style="gap:8px;margin-top:6px"><button style="flex:1" data-act="tourprev" ${v.i?"":"disabled"}>Zurück</button><button class="btn-p" style="flex:2" data-act="tournext">${last?"Tour beenden":"Weiter"}</button></div></div>
   </div></div>${strip}`;
@@ -615,7 +634,7 @@ function tourLayout(anim){
     let tx=W*.5-k*(l+w/2)*W,ty=H*.5-k*(t+h/2)*H;tx=Math.min(0,Math.max(W-k*W,tx));ty=Math.min(0,Math.max(H-k*H,ty));return {k,tx,ty,l,t,w,h}};
   const put=(c,spot)=>{v.cur={k:c.k,tx:c.tx,ty:c.ty,W,H};zl.style.transform=`translate(${c.tx}px,${c.ty}px) scale(${c.k})`;
     sp.style.left=spot[0]+"%";sp.style.top=spot[1]+"%";sp.style.width=spot[2]+"%";sp.style.height=spot[3]+"%";
-    sp.style.boxShadow=`0 0 0 ${2.5/c.k}px #336DE6,0 0 0 6000px rgba(40,46,58,.2)`;sp.style.borderRadius=(7/c.k)+"px"};
+    sp.style.boxShadow=`0 0 0 ${2.5/c.k}px #336DE6,0 0 0 6000px rgba(20,24,34,${v.pm&&v.ph==="q"?.82:.2})`;sp.style.borderRadius=(7/c.k)+"px"};
   const c=calc(s.spot);
   const same=anim&&v.prev&&v.prev.img===s.img&&!RM.matches;
   if(same){zl.style.transition="none";sp.style.transition="none";put(calc(v.prev.spot),v.prev.spot);zl.offsetWidth;zl.style.transition="";sp.style.transition=""}
@@ -631,8 +650,96 @@ function tourLayout(anim){
   else ar.style.display="none";
   ar.classList.remove("bob");ar.offsetWidth;ar.classList.add("bob");
 }
+/* ============ Prüfungs-Tour ============ */
+const ABK={HGB:"Handelsgesetzbuch",EStG:"Einkommensteuergesetz",AO:"Abgabenordnung",VAG:"Versicherungsaufsichtsgesetz",VVG:"Versicherungsvertragsgesetz",SGB:"Sozialgesetzbuch",GG:"Grundgesetz",BetrAVG:"Betriebsrentengesetz",BRSG:"Betriebsrentenstärkungsgesetz",PublG:"Publizitätsgesetz",AktG:"Aktiengesetz",KStG:"Körperschaftsteuergesetz",GewStG:"Gewerbesteuergesetz",UStG:"Umsatzsteuergesetz",ZPO:"Zivilprozessordnung",
+HB:"Handelsbilanz",StB:"Steuerbilanz",VG:"Vermögensgegenstand",AV:"Anlagevermögen",UV:"Umlaufvermögen",SAV:"Sachanlagevermögen",AK:"Anschaffungskosten",HK:"Herstellungskosten",AHK:"Anschaffungs- oder Herstellungskosten",GoB:"Grundsätze ordnungsmäßiger Buchführung",GoF:"Geschäfts- oder Firmenwert",EK:"Eigenkapital",FK:"Fremdkapital",RAP:"Rechnungsabgrenzungsposten",ARAP:"aktiver Rechnungsabgrenzungsposten",PRAP:"passiver Rechnungsabgrenzungsposten",KapG:"Kapitalgesellschaft",PersG:"Personengesellschaft",GuV:"Gewinn- und Verlustrechnung",GuVR:"Gewinn- und Verlustrechnung","JÜ":"Jahresüberschuss",JA:"Jahresabschluss",KFR:"Kapitalflussrechnung",CF:"Cashflow",NWP:"Niederstwertprinzip",ND:"Nutzungsdauer",RBW:"Restbuchwert",RLZ:"Restlaufzeit",GKV:"Gesamtkostenverfahren",UKV:"Umsatzkostenverfahren",RP:"Realisationsprinzip",IP:"Imparitätsprinzip",VP:"Vorsichtsprinzip",PP:"Periodisierungsprinzip",AWP:"Anschaffungswertprinzip",LB:"Lagebericht",WP:"Wirtschaftsprüfer",VFE:"Vermögens-, Finanz- und Ertragslage",BA:"Bilanzanalyse",FiBu:"Finanzbuchführung",Fibu:"Finanzbuchführung",Rst:"Rückstellung",LuL:"Lieferungen und Leistungen",RHB:"Roh-, Hilfs- und Betriebsstoffe",GWG:"geringwertiges Wirtschaftsgut",AfA:"Absetzung für Abnutzung",FIFO:"first in, first out",LIFO:"last in, first out",FiFo:"first in, first out",LiFo:"last in, first out",IFRS:"International Financial Reporting Standards",RoE:"Return on Equity (Eigenkapitalrendite)",ROI:"Return on Investment",EBIT:"Gewinn vor Zinsen und Steuern",
+ESt:"Einkommensteuer",KSt:"Körperschaftsteuer",GewSt:"Gewerbesteuer",SolZ:"Solidaritätszuschlag",USt:"Umsatzsteuer",zvE:"zu versteuerndes Einkommen",
+BBG:"Beitragsbemessungsgrenze",GRV:"gesetzliche Rentenversicherung",DRV:"Deutsche Rentenversicherung",EP:"Entgeltpunkte",EM:"Erwerbsminderung",ARW:"aktueller Rentenwert",ZF:"Zugangsfaktor",RAF:"Rentenartfaktor",LV:"Lebensversicherung",RV:"Rentenversicherung",VN:"Versicherungsnehmer",VU:"Versicherungsunternehmen",AVD:"Altersvorsorgedepot",bAV:"betriebliche Altersversorgung",AN:"Arbeitnehmer",BU:"Berufsunfähigkeit",EU:"Erwerbsunfähigkeit",KV:"Krankenversicherung",PV:"Pflegeversicherung",SV:"Sozialversicherung",PKV:"private Krankenversicherung",GKV_:"",ZfA:"Zentrale Zulagenstelle für Altersvermögen",MindZV:"Mindestzuführungsverordnung",RfB:"Rückstellung für Beitragsrückerstattung",GDV:"Gesamtverband der Deutschen Versicherungswirtschaft",KMU:"kleine und mittlere Unternehmen",ETF:"börsengehandelter Indexfonds",
+CR:"Combined Ratio (Schaden-Kosten-Quote)",KPI:"Kennzahl (Key Performance Indicator)",RPA:"Robotic Process Automation",BPMN:"Business Process Model and Notation",VVaG:"Versicherungsverein auf Gegenseitigkeit",SE:"Europäische Gesellschaft",AD:"Außendienst",SLA:"Service-Level-Agreement",DAV:"Deutsche Aktuarvereinigung"};
+const ABK_F={"vt-kaeseborn":{AK:"Arbeitskraft"},"personenversicherung-geiger":{GKV:"gesetzliche Krankenversicherung",EK:"Eigenkapital"},"personenversicherung":{GKV:"gesetzliche Krankenversicherung"}};
+function abkMap(fid){return Object.assign({},ABK,ABK_F[fid]||{})}
+const abkRe=m=>new RegExp("(?<![\\wÄÖÜäöüß§-])("+Object.keys(m).filter(k=>m[k]).sort((a,b)=>b.length-a.length).map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")(?![\\wÄÖÜäöüß-])","g");
+function abk(html,fid){const m=abkMap(fid),re=abkRe(m);return html.split(/(<[^>]+>)/).map(p=>p.startsWith("<")?p:p.replace(re,(x)=>`<abbr class="ab" title="${esc(m[x])}" data-act="abk" data-t="${esc(x+" = "+m[x])}">${x}</abbr>`)).join("")}
+function abkFound(txt,fid){const m=abkMap(fid),re=abkRe(m),f=new Set();String(txt).replace(re,x=>{f.add(x);return x});return [...f].map(k=>[k,m[k]])}
+function abkBox(txt,fid){const f=abkFound(txt,fid);return f.length?`<details class="ptabk"><summary>Abkürzungen auf dieser Folie (${f.length})</summary><div>${f.map(([k,v])=>`<b>${esc(k)}</b> = ${esc(v)}`).join("<br>")}</div></details>`:""}
+function ptQ(s){if(s.pfrage)return s.pfrage;let t=s.titel.replace(/^(BA )?Frag(e|en) [\d,und ]+:\s*/,"").replace(/\s*\(Folie [^)]*\)\s*$/,"");
+  if(/\?$/.test(t))return t;if(/^(Was|Wie|Wer|Wann|Warum|Wo|Welche)/.test(t))return t+"?";return "Erläutern Sie: "+t}
+function ptNr(s){const m=s.titel.match(/^((BA )?Frag(e|en) [\d,und ]+):/);return m?m[1]:""}
+function ptChecks(s){if(s.check)return s.check;
+  const seen=new Set(),out=[];(s.text.match(/\*\*(.+?)\*\*/g)||[]).forEach(x=>{const t=x.slice(2,-2).trim(),k=t.toLowerCase();if(t.length>1&&!seen.has(k)){seen.add(k);out.push("**"+t+"**")}});
+  if(out.length>=2)return out.slice(0,8);
+  return s.text.split(/(?<=[.!])\s+(?=[A-ZÄÖÜ*„(0-9])/).map(x=>x.trim()).filter(x=>x.length>2).slice(0,6)}
+const ptKey=s=>s.img+"|"+s.titel;
+function ptRes(fid){try{return JSON.parse(lsGet("ptres:"+fid)||"{}")}catch(e){return {}}}
+function ptGaps(fid){const T=TOURS[fid],R=ptRes(fid);if(!T)return [];return T.flat.map((s,i)=>i).filter(i=>{const r=R[ptKey(T.flat[i])];return r&&r.g<r.m})}
+function ptButtons(fid){const R=ptRes(fid),vals=Object.values(R),gaps=vals.filter(r=>r.g<r.m).length,pp=+(lsGet("ptour:"+fid)||0);
+  return `<button class="tourc" data-act="ptstart" data-fid="${esc(fid)}" data-m="kap"><span class="tico on">${IC.slides}</span><span style="flex:1;text-align:left"><b>Prüfungs-Tour · Kapitelweise</b><span class="muted" style="display:block;margin-top:2px;font-weight:500">${pp>0?`Weiter bei Frage ${pp+1}`:"Frage beantworten, aufdecken, mit Checkliste abhaken"}${vals.length?` · ${vals.length} beantwortet`:""}</span></span>${IC.chev}</button>
+  <div class="row" style="gap:8px"><button style="flex:1" data-act="ptstart" data-fid="${esc(fid)}" data-m="sim">Klausur-Simulation · 12 Fragen</button>${gaps?`<button style="flex:1" data-act="ptstart" data-fid="${esc(fid)}" data-m="gap">Lücken-Runde · ${gaps}</button>`:""}</div>`}
+async function ptStart(fid,m){const f=fach(fid);if(!f||!f.tour)return;
+  if(!TOURS[fid]){try{const T=await (await fetch("content/"+f.tour,{cache:"no-cache"})).json();T.flat=T.kapitel.flatMap((k,ki)=>k.stops.map(st=>({...st,ki})));TOURS[fid]=T}catch(e){toast("Tour konnte nicht geladen werden");return}}
+  const T=TOURS[fid],n=T.flat.length;let seq=[...Array(n).keys()],j=0;
+  if(m==="kap"){j=+(lsGet("ptour:"+fid)||0);if(!(j<n))j=0}
+  if(m==="sim"){for(let i=n-1;i>0;i--){const r=Math.floor(Math.random()*(i+1));[seq[i],seq[r]]=[seq[r],seq[i]]}seq=seq.slice(0,Math.min(12,n)).sort((a,b)=>a-b)}
+  if(m==="gap"){seq=ptGaps(fid);if(!seq.length){toast("Keine Lücken offen");return}}
+  const tot=seq.reduce((a,i)=>a+ptChecks(T.flat[i]).length,0);
+  view={tab:"faecher",fach:fid,tour:{fid,pm:m,seq,j,i:seq[j],ph:"q",ans:{},chk:{},log:{},t0:Date.now(),s0:Date.now(),tot}};render();window.scrollTo(0,0)}
+let ptTick=null;
+function ptTimer(){clearInterval(ptTick);ptTick=setInterval(()=>{const v=view.tour,e=$("#pttime");if(!v||!v.pm||!e){clearInterval(ptTick);return}
+  const sec=Math.floor((Date.now()-(v.pm==="sim"?v.s0:v.t0))/1000);
+  if(v.pm==="sim"){const left=v.tot*60-sec;e.textContent=(left<0?"−":"")+Math.floor(Math.abs(left)/60)+":"+String(Math.abs(left)%60).padStart(2,"0");e.style.color=left<0?"#C2410C":""}
+  else e.textContent=Math.floor(sec/60)+":"+String(sec%60).padStart(2,"0")},1000)}
+function renderPT(){
+  const v=view.tour,T=TOURS[v.fid],s=T.flat[v.i],K=T.kapitel,fid=v.fid,C=ptChecks(s),P=C.length,nr=ptNr(s);
+  const mode={kap:"Kapitelweise",sim:"Klausur-Simulation",gap:"Lücken-Runde"}[v.pm];
+  const R=ptRes(fid);
+  const ag=v.pm==="kap"?K.map((k,ki)=>{let b=0;for(let q=0;q<ki;q++)b+=K[q].stops.length;const idx=k.stops.map((x,j)=>b+j),done=idx.filter(i=>R[ptKey(T.flat[i])]);const g=done.reduce((a,i)=>a+R[ptKey(T.flat[i])].g,0),mx=done.reduce((a,i)=>a+R[ptKey(T.flat[i])].m,0);
+    return `<div class="tch ${ki<s.ki?"done":ki===s.ki?"cur":""}">${ki<K.length-1?'<i class="tln"></i>':""}<button class="tnb" data-act="ptjump" data-i="${b}" aria-label="Kapitel ${ki+1}">${ki+1}</button><div style="flex:1;min-width:0"><button class="ttt" data-act="ptjump" data-i="${b}">${esc(k.titel)}</button><div class="tss">${k.stops.length} Fragen${done.length?` · ${g}/${mx} Punkte`:""}</div></div></div>`}).join(""):`<div class="muted" style="font-size:13px;line-height:1.5">Frage ${v.j+1} von ${v.seq.length}<br>${v.pm==="sim"?`Zeitvorgabe: ${v.tot} Minuten (1 Minute je Prüfpunkt)`:"Nur Fragen, bei denen dir zuletzt Punkte gefehlt haben."}</div>`;
+  let card;
+  if(v.ph==="q"){
+    card=`<div class="card tcard ptbox"><div class="row between" style="gap:8px;flex-wrap:wrap"><div class="tql">${nr?esc(nr)+" · ":""}${esc(K[s.ki].titel)}</div><span class="ptpill">${P} ${P===1?"Punkt":"Punkte"} ≈ ${P} Min.</span></div>
+    <div class="ptq">${abk(esc(ptQ(s)),fid)}</div>
+    <label for="ptans" class="muted" style="font-weight:600;font-size:13px">Deine Antwort in Stichpunkten</label>
+    <textarea id="ptans" class="ptta" placeholder="Stichpunkte – erst schreiben, dann aufdecken. Am iPhone reicht es auch im Kopf.">${esc(v.ans[v.i]||"")}</textarea>
+    ${abkBox(ptQ(s),fid)}
+    <div class="row" style="gap:8px"><button style="flex:1" data-act="ptskip">Überspringen</button><button class="btn-p" style="flex:2" data-act="ptshow">Aufdecken und vergleichen</button></div></div>`;
+  }else{
+    const ck=v.chk[v.i]||[],g=ck.filter(Boolean).length;
+    card=`<div class="card tcard ptbox"><div class="row between" style="gap:8px;flex-wrap:wrap"><div class="tql">Checkliste · was der Prüfer sehen will</div><span class="ptscore">${g} von ${P} Punkten</span></div>
+    <div class="ptq" style="font-size:16px">${abk(esc(ptQ(s)),fid)}</div>
+    ${v.ans[v.i]?`<div class="ptmine"><b style="font-size:12px;color:var(--sub)">DEINE ANTWORT</b><br>${esc(v.ans[v.i])}</div>`:""}
+    <div class="muted" style="font-size:13px">Tippe an, was du genannt hast:</div>
+    ${C.map((c,k)=>`<button class="ptchk ${ck[k]?"on":""}" data-act="ptchk" data-k="${k}" aria-pressed="${ck[k]?"true":"false"}"><span class="bx">${ck[k]?"✓":""}</span><span class="tx">${abk(rt(c),fid)}</span></button>`).join("")}
+    <div class="ptmine" style="background:#EEF3FD;color:#141a26"><b style="font-size:12px;color:var(--blue)">MUSTERANTWORT</b><br>${abk(rt(s.text),fid)}</div>
+    ${abkBox(s.titel+" "+s.text,fid)}
+    <div class="row" style="gap:8px"><button style="flex:1" data-act="tourthema" data-tid="${esc(s.tid)}">Thema öffnen</button><button class="btn-p" style="flex:2" data-act="ptnext">${v.j>=v.seq.length-1?"Ergebnis ansehen":g<P?`Weiter · ${P-g} ${P-g===1?"Lücke":"Lücken"} merken`:"Weiter"}</button></div></div>`;
+  }
+  app.innerHTML=`<div class="tgrid"><aside class="tagenda"><div class="tat">Prüfungs-Tour · ${esc(fach(fid).name.split(" · ")[0])}</div>${ag}</aside><div class="tmain">
+  <div class="row between" style="gap:10px"><div class="row" style="min-width:0"><button class="back" data-act="ptclose" aria-label="Prüfungs-Tour schließen">${IC.back}</button><div style="min-width:0"><div class="muted" style="font-size:12px;font-weight:600">${mode} · Frage ${v.j+1} von ${v.seq.length}</div><div class="ttitle">${esc(K[s.ki].titel)}</div></div></div><div class="row" style="gap:8px"><span class="pill tpill" id="pttime" aria-label="Zeit">0:00</span></div></div>
+  <div class="tslide" id="tsl"><div class="tzl" id="tzl"><img src="content/${esc(s.img)}" alt="Folie ${s.folie}" draggable="false"><div class="tspot" id="tspot"></div></div><svg class="tarr" id="tarr" width="44" height="54" viewBox="0 0 44 54" aria-hidden="true"><path d="M22 50 L22 10 M9 22 L22 6 L35 22" fill="none" stroke="#1F2328" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity=".35"/><path d="M22 50 L22 10 M9 22 L22 6 L35 22" fill="none" stroke="#FFD84D" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="tmini" id="tmini"><img src="content/${esc(s.img)}" alt=""><b style="left:${s.spot[0]}%;top:${s.spot[1]}%;width:${s.spot[2]}%;height:${s.spot[3]}%"></b></div></div>
+  ${card}</div></div>`;
+  tourLayout(true);ptTimer();
+}
+function ptSaveAns(){const v=view.tour,e=$("#ptans");if(v&&e)v.ans[v.i]=e.value}
+function ptNext(){const v=view.tour,T=TOURS[v.fid],s=T.flat[v.i],P=ptChecks(s).length,ck=v.chk[v.i]||[],g=ck.filter(Boolean).length;
+  const R=ptRes(v.fid);R[ptKey(s)]={g,m:P,t:Date.now()};lsSet("ptres:"+v.fid,JSON.stringify(R));v.log[v.i]={g,m:P};
+  ptAdvance()}
+function ptAdvance(){const v=view.tour;
+  if(v.j>=v.seq.length-1){if(v.pm==="kap")lsSet("ptour:"+v.fid,0);clearInterval(ptTick);view={tab:"faecher",fach:v.fid,tour:{fid:v.fid,res:true,log:v.log,pm:null,mode:v.pm,i:v.seq[0],secs:Math.round((Date.now()-v.s0)/1000)}};render();window.scrollTo(0,0);return}
+  v.j++;v.i=v.seq[v.j];v.ph="q";v.t0=Date.now();if(v.pm==="kap")lsSet("ptour:"+v.fid,v.j);render();window.scrollTo(0,0)}
+function renderPTres(){const v=view.tour,T=TOURS[v.fid],K=T.kapitel,L=v.log,ix=Object.keys(L).map(Number);
+  const g=ix.reduce((a,i)=>a+L[i].g,0),m=ix.reduce((a,i)=>a+L[i].m,0),pc=m?Math.round(g/m*100):0;
+  const rows=K.map((k,ki)=>{const ii=ix.filter(i=>T.flat[i].ki===ki);if(!ii.length)return "";const a=ii.reduce((x,i)=>x+L[i].g,0),b=ii.reduce((x,i)=>x+L[i].m,0),q=a/b;
+    return `<div style="display:flex;flex-direction:column;gap:4px"><div class="row between" style="font-size:14px"><b style="font-weight:600">${esc(k.titel)}</b><span class="muted" style="white-space:nowrap">${a} / ${b}</span></div><div class="ptbar"><b style="width:${Math.round(q*100)}%;background:${q>=.75?"var(--blue)":"#F59E0B"}"></b></div></div>`}).join("");
+  const gaps=ix.filter(i=>L[i].g<L[i].m);
+  app.innerHTML=`<div style="max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:14px">
+  <div class="row" style="gap:10px"><button class="back" data-act="ptclose" aria-label="Schließen">${IC.back}</button><div><div class="muted" style="font-size:12px;font-weight:600">${{kap:"Prüfungs-Tour",sim:"Klausur-Simulation",gap:"Lücken-Runde"}[v.mode]} · ${esc(fach(v.fid).name)}</div><div class="ttitle">Ergebnis: ${g} von ${m} Punkten (${pc} %)</div></div></div>
+  <div class="card" style="display:flex;flex-direction:column;gap:12px"><div class="tql">Punkte je Kapitel</div>${rows||'<div class="muted">Keine Fragen beantwortet.</div>'}<div class="muted" style="font-size:12.5px">Blau = sicher (ab 75 %), Orange = Lücken · Zeit ${Math.floor(v.secs/60)} Min.${v.mode==="sim"?` · ${pc>=50?"Bestanden-Niveau erreicht":"Noch unter 50 %"}`:""}</div></div>
+  ${gaps.length?`<div class="card" style="display:flex;flex-direction:column;gap:8px"><div class="tql" style="color:#C2410C">Deine Lücken · ${gaps.length} Fragen</div>${gaps.map(i=>`<div class="ptgap"><i>${L[i].g}/${L[i].m}</i><span>${esc(ptQ(T.flat[i]))}</span></div>`).join("")}
+  <button class="btn-p" data-act="ptstart" data-fid="${esc(v.fid)}" data-m="gap">Lücken-Runde starten</button></div>`:`<div class="card"><b>Keine Lücken – stark!</b></div>`}
+  <button data-act="ptclose">Fertig</button></div>`}
+document.addEventListener("input",e=>{if(e.target.id==="ptans")ptSaveAns()});
 addEventListener("resize",()=>{if(view.tour)tourLayout(false)});
-document.addEventListener("keydown",e=>{if(!view.tour||S||e.target.matches("input,textarea"))return;
+document.addEventListener("keydown",e=>{if(!view.tour||S||e.target.matches("input,textarea"))return;if((view.tour.pm||view.tour.res)&&e.key!=="Escape")return;
   if(e.key==="ArrowRight"||e.key===" "){e.preventDefault();tourStep(1)}else if(e.key==="ArrowLeft"){e.preventDefault();tourStep(-1)}else if(e.key==="Escape"){const fid=view.tour.fid;view={tab:"faecher",fach:fid};render()}});
 /* Touch auf der Folie: Wischen = blättern, zwei Finger = zoomen, Doppeltipp = Zoom an/aus */
 let tg=null,tlast=0;
@@ -671,7 +778,7 @@ document.addEventListener("gesturestart",e=>{if(view.tour)e.preventDefault()});
 
 
 /* Robust für iOS: Wischen zusätzlich über Pointer-Events, Zahlenstrahl als Schieberegler */
-let tnavT=0;function tourNav(d){const now=Date.now();if(now-tnavT<450)return;tnavT=now;tourStep(d)}
+let tnavT=0;function tourNav(d){if(view.tour&&(view.tour.pm||view.tour.res))return;const now=Date.now();if(now-tnavT<450)return;tnavT=now;tourStep(d)}
 let ps=null;
 document.addEventListener("pointerdown",e=>{if(!view.tour||e.pointerType==="mouse")return;
   if(ps&&ps.id!==e.pointerId){ps.multi=true;return}
@@ -1019,6 +1126,14 @@ function act(e,b){
   if(a==="revealfall"){const tgt=view.fall||S.ui;tgt.ans=($("#ans")||{}).value||"";tgt.revealed=true;render();return}
   if(a==="puzzle"){startPuzzle(d.fid,0);return}
   if(a==="tour"){openTour(d.fid);return}
+  if(a==="ptstart"){ptStart(d.fid,d.m);return}
+  if(a==="ptshow"){ptSaveAns();const v=view.tour;v.ph="a";if(!v.chk[v.i])v.chk[v.i]=[];render();return}
+  if(a==="ptskip"){ptSaveAns();ptAdvance();return}
+  if(a==="ptchk"){const v=view.tour,c=v.chk[v.i]||(v.chk[v.i]=[]);c[+d.k]=!c[+d.k];const y=window.scrollY;render();window.scrollTo(0,y);return}
+  if(a==="ptnext"){ptNext();return}
+  if(a==="ptjump"){ptSaveAns();const v=view.tour;v.j=+d.i;v.i=v.seq[v.j];v.ph="q";v.t0=Date.now();lsSet("ptour:"+v.fid,v.j);render();return}
+  if(a==="ptclose"){clearInterval(ptTick);const fid=view.tour.fid;view={tab:"faecher",fach:fid};render();window.scrollTo(0,0);return}
+  if(a==="abk"){toast(d.t);return}
   if(a==="tournext"){tourStep(1);return}
   if(a==="tourprev"){tourStep(-1);return}
   if(a==="tourjump"){tourGo(+d.i);return}
