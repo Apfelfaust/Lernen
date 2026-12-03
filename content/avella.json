@@ -1272,5 +1272,98 @@
    ]
   }
  ],
- "aufgaben": []
+ "aufgaben": [
+  {
+   "id": "fall1",
+   "thema": "av",
+   "titel": "Fall 1: Maschine und Schreibtisch",
+   "klausur": "Fälle aus den Verständnisfragen",
+   "offen": true,
+   "punkte": 10,
+   "text": "Die X-GmbH (vorsteuerabzugsberechtigt) hat am 2.1.01 angeschafft: Maschine, Anschaffungskosten netto 20.000 €, geschätzte Nutzungsdauer 10 Jahre; Schreibtisch, Anschaffungskosten netto 2.000 €, Nutzungsdauer 10 Jahre. Der vorläufige Jahresüberschuss beträgt 100.000 €. Unterschiede zur Steuerbilanz soll es laut Geschäftsführung nicht geben. Die geschätzte Nutzungsdauer entspricht der steuerlichen AfA-Tabelle.\n\na) Begründen Sie, warum die X-GmbH nach Handels- und Steuerrecht bilanzierungspflichtig ist.\nb) Muss der Geschäftsführer zwingend die steuerliche AfA-Tabelle anwenden?\nc) Erläutern Sie die Erst- und Folgebewertung beider Posten nach HGB.\nd) Berechnen Sie die Werte zum 31.12.01.\ne) Berechnen Sie den endgültigen Jahresüberschuss.",
+   "erklaerung": [
+    [
+     "Was will er wissen?",
+     "In a) bis c) will Avella Begründungen mit Paragrafen hören, in d) und e) zwei einfache Rechnungen. Das ist genau das Schema „Ansatz – Erstbewertung – Folgebewertung“."
+    ],
+    [
+     "Was brauchst du?",
+     "Kaufmannsbegriff (§ 6 HGB, § 13 GmbHG), §§ 238, 242 HGB, § 140 AO; § 247 Abs. 2 HGB (Anlagevermögen); § 253 Abs. 1 und 3 HGB."
+    ],
+    [
+     "So fängst du an",
+     "Frag dich zuerst: Was für ein Kaufmann ist eine GmbH? Dann: Gehören Maschine und Schreibtisch ins Anlage- oder Umlaufvermögen?"
+    ]
+   ],
+   "weg": [
+    "a) Die GmbH ist **Formkaufmann** (§ 6 HGB, § 13 GmbHG) und damit buchführungspflichtig (**§ 238 HGB**) und bilanzierungspflichtig (**§ 242 HGB**). Über **§ 140 AO** gilt das auch fürs Steuerrecht.",
+    "b) Nein. Die AfA-Tabellen sind nur **Vorschläge**; für die Handelsbilanz sind sie unverbindlich. Weil hier aber **keine Unterschiede** zur Steuerbilanz gewünscht sind, wird einheitlich **linear** abgeschrieben (degressiv ist steuerlich nicht mehr möglich).",
+    "c) Beide gehören zum **Anlagevermögen** (§ 247 Abs. 2 HGB). Erstbewertung mit den **Anschaffungskosten netto** (§ 253 Abs. 1 HGB), Folgebewertung **planmäßig linear** über 10 Jahre (§ 253 Abs. 3 HGB).",
+    "d) Maschine: 20.000 € − 2.000 € = **18.000 €**; Schreibtisch: 2.000 € − 200 € = **1.800 €**.",
+    "e) 100.000 € − 2.000 € − 200 € = **97.800 €** endgültiger Jahresüberschuss."
+   ],
+   "achtung": "Netto-Anschaffungskosten ansetzen: Die Vorsteuer gehört nicht dazu, weil die GmbH vorsteuerabzugsberechtigt ist."
+  },
+  {
+   "id": "fall2",
+   "thema": "av",
+   "titel": "Fall 2: Prototyp „Haushaltshilfe“ (Grundzüge)",
+   "klausur": "Fälle aus den Verständnisfragen",
+   "offen": true,
+   "punkte": 8,
+   "text": "Die Innovation GmbH forscht an Minirobotern. Bis 31.12.01 fallen 200.000 € Kosten an; Ende Dezember 01 startet der Prototyp erfolgreich. Ab 2.1.02 beginnt die Entwicklung (§ 255 Abs. 2a HGB). In der Entwicklungsphase fallen 1.500.000 € an (Gehälter, Material, Patentanmeldung, anteilige Abschreibungen). Nutzungsdauer laut Gutachten: 3 Jahre. Der Geschäftsführer will Aktivierungswahlrechte nutzen.\n\nErläutern Sie in Grundzügen die Behandlung in Handels- und Steuerbilanz zum Dezember 01 und zum 2.1.02 sowie die Folgen.",
+   "erklaerung": [
+    [
+     "Was will er wissen?",
+     "Er will das Schema für selbst geschaffene immaterielle Vermögensgegenstände: Was ist Forschung, was Entwicklung, was passiert in Handels- und Steuerbilanz? Laut Kommilitonin nicht ausführlich, also ohne die komplette Buchung über vier Jahre."
+    ],
+    [
+     "Was brauchst du?",
+     "§ 248 Abs. 2 HGB, § 255 Abs. 2 Satz 4 und Abs. 2a HGB, § 5 Abs. 2 EStG, § 274 HGB, § 268 Abs. 8 HGB."
+    ],
+    [
+     "So fängst du an",
+     "Teile die Kosten zuerst in zwei Töpfe: vor dem 2.1.02 (Forschung) und ab dem 2.1.02 (Entwicklung)."
+    ]
+   ],
+   "weg": [
+    "Die **200.000 € bis Dezember 01** sind **Forschungskosten** → **Aktivierungsverbot** (§ 255 Abs. 2 Satz 4 HGB), sie bleiben Aufwand.",
+    "Die **1.500.000 € ab 2.1.02** sind **Entwicklungskosten** → **Aktivierungswahlrecht** (§ 248 Abs. 2 HGB); der Geschäftsführer nutzt es → Ansatz mit Herstellungskosten.",
+    "Folgebewertung: planmäßig über **3 Jahre** → 500.000 € Abschreibung pro Jahr.",
+    "**Steuerbilanz**: **Aktivierungsverbot** (§ 5 Abs. 2 EStG) → Unterschied zur Handelsbilanz → **passive latente Steuern**: 1.500.000 € × 30 % = **450.000 €**; sie sinken jedes Jahr um 150.000 €.",
+    "Weitere Folgen: **Ansatzstetigkeit** (Ansatzfalle), **Ausschüttungssperre** (§ 268 Abs. 8 HGB), **Anhangangaben** (§ 285 Nr. 22, 28, 30 HGB)."
+   ],
+   "achtung": "Die Patentanmeldung gehört hier zu den Entwicklungskosten. Forschungskosten dürfen nie aktiviert werden, auch nicht nachträglich."
+  },
+  {
+   "id": "gof24",
+   "thema": "av",
+   "titel": "Geschäfts- oder Firmenwert (Verständnisfrage 24)",
+   "klausur": "Fälle aus den Verständnisfragen",
+   "offen": true,
+   "punkte": 6,
+   "text": "Die mittelgroße X-GmbH erwirbt am 2.1.01 ein Unternehmen. Der Zeitwert des gekauften Unternehmens beträgt 1 Mio. €, der Kaufpreis 1,15 Mio. €. Gehen Sie auf Erst- und Folgebewertung der Jahre 1 und 2 ein, mit den Werten in Handels- und Steuerbilanz sowie den latenten Steuern (Steuersatz 30 %).",
+   "erklaerung": [
+    [
+     "Was will er wissen?",
+     "Den Geschäfts- oder Firmenwert ermitteln, dann zwei Jahre fortschreiben – einmal nach HGB, einmal nach Steuerrecht – und die Differenz mit 30 % bewerten."
+    ],
+    [
+     "Was brauchst du?",
+     "§ 246 Abs. 1 Satz 4 HGB, § 253 Abs. 3 HGB (10 Jahre), § 7 Abs. 1 Satz 3 EStG (15 Jahre), § 274 HGB."
+    ],
+    [
+     "So fängst du an",
+     "Erst: Kaufpreis minus Zeitwert. Dann für jede Bilanz die jährliche Abschreibung ausrechnen."
+    ]
+   ],
+   "weg": [
+    "Geschäfts- oder Firmenwert = 1.150.000 € − 1.000.000 € = **150.000 €** (Ansatzpflicht, § 246 Abs. 1 Satz 4 HGB).",
+    "**Handelsbilanz** (10 Jahre, 15.000 € p. a.): 31.12.01 **135.000 €**, 31.12.02 **120.000 €**.",
+    "**Steuerbilanz** (15 Jahre, 10.000 € p. a.): 31.12.01 **140.000 €**, 31.12.02 **130.000 €**.",
+    "Differenz: 31.12.01 **5.000 €**, 31.12.02 **10.000 €** – Handelsbilanz niedriger → **aktive latente Steuern**: **1.500 €** bzw. **3.000 €** (Ansatzwahlrecht)."
+   ],
+   "achtung": "Hier ist der Handelsbilanz-Wert niedriger als der Steuerbilanz-Wert – das führt zu aktiven, nicht passiven latenten Steuern."
+  }
+ ]
 }

@@ -6,14 +6,16 @@
    "name": "Steuerlehre · Ertel",
    "klausur": "2026-12-14",
    "datei": "steuerlehre.json",
-   "tour": "tour_steuer.json"
+   "tour": "tour_steuer.json",
+   "pt": true
   },
   {
    "id": "bilanzierung",
    "name": "Bilanzierung · Avella",
    "klausur": "2026-12-14",
    "datei": "avella.json",
-   "tour": "tour_avella.json"
+   "tour": "tour_avella.json",
+   "pt": true
   },
   {
    "id": "finanzprodukte",
@@ -27,21 +29,24 @@
    "name": "Personenversicherung · Ritter",
    "klausur": "2026-12-16",
    "datei": "personenversicherung.json",
-   "tour": "tour_ritter.json"
+   "tour": "tour_ritter.json",
+   "pt": true
   },
   {
    "id": "personenversicherung-geiger",
    "name": "Personenversicherung · Geiger",
    "klausur": "2026-12-16",
    "datei": "geiger.json",
-   "tour": "tour_geiger.json"
+   "tour": "tour_geiger.json",
+   "pt": true
   },
   {
    "id": "vt-gent-emmert",
    "name": "Versicherungstheorie · Gent-Emmert",
    "klausur": "2026-12-18",
    "datei": "gent-emmert.json",
-   "tour": "tour_gent.json"
+   "tour": "tour_gent.json",
+   "pt": true
   },
   {
    "id": "vt-becker",
@@ -55,7 +60,8 @@
    "name": "Versicherungstheorie · Käseborn",
    "klausur": "2026-12-18",
    "datei": "kaeseborn.json",
-   "tour": "tour_kaeseborn.json"
+   "tour": "tour_kaeseborn.json",
+   "pt": true
   }
  ]
 }

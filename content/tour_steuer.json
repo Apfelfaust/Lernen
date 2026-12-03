@@ -18,7 +18,12 @@
      ],
      "titel": "Steuerplanungslehre: Wie sollte man handeln?",
      "text": "Die **Steuerplanungslehre** fragt, wie man sich mit Blick auf die Steuern verhalten **sollte**. Ihr Werkzeug ist das **Kapitalwertkriterium**: Investiere, wenn der Kapitalwert auch nach Steuern positiv ist.",
-     "tid": "planung-wirkung"
+     "tid": "planung-wirkung",
+     "pfrage": "Was ist Gegenstand der Steuerplanungslehre, und welches Instrument nutzt sie?",
+     "check": [
+      "Die Steuerplanungslehre gibt **Handlungsempfehlungen**: Sie sagt, wie man sich mit Blick auf die Steuern verhalten soll (normative Aussage).",
+      "Ihr Instrument ist das **Kapitalwertkriterium**: Investiere, wenn der Kapitalwert auch nach Steuern positiv ist."
+     ]
     },
     {
      "img": "tour/steuer/s33.jpg",
@@ -31,7 +36,13 @@
      ],
      "titel": "Steuerwirkungslehre: Wie handeln Menschen tatsächlich?",
      "text": "Die **Steuerwirkungslehre** beobachtet, wie die Besteuerung das Handeln **tatsächlich** verändert. Man ermittelt das entweder rechnerisch (entscheidungslogisch) oder empirisch, zum Beispiel in Experimenten.",
-     "tid": "planung-wirkung"
+     "tid": "planung-wirkung",
+     "pfrage": "Was untersucht die Steuerwirkungslehre, und wie werden Steuerwirkungen ermittelt?",
+     "check": [
+      "Die Steuerwirkungslehre fragt, wie die Besteuerung das Handeln der Menschen **tatsächlich** verändert (beschreibende Aussage).",
+      "Steuerwirkungen werden **entscheidungslogisch** ermittelt, also rechnerisch, zum Beispiel mit dem Kapitalwertkriterium.",
+      "Oder sie werden **empirisch** beobachtet, zum Beispiel in Experimenten."
+     ]
     },
     {
      "img": "tour/steuer/s36.jpg",
@@ -44,7 +55,13 @@
      ],
      "titel": "Beispiel: die Fenstersteuer",
      "text": "In England wurde früher nach der **Zahl der Fenster** besteuert. Die Menschen bauten daraufhin „Blindfenster“ ein, um Steuern zu sparen. Genau das meint Steuerwirkung: Jede Steuernorm löst ein **Ausweichverhalten** aus.",
-     "tid": "planung-wirkung"
+     "tid": "planung-wirkung",
+     "pfrage": "Erläutern Sie am Beispiel der Fenstersteuer, was mit Steuerwirkung gemeint ist.",
+     "check": [
+      "In England wurde früher nach der **Zahl der Fenster** besteuert.",
+      "Die Menschen haben daraufhin Fenster zugemauert (**Blindfenster**), um Steuern zu sparen.",
+      "Jede Steuernorm löst also ein **Ausweichverhalten** aus – das ist Steuerwirkung."
+     ]
     }
    ]
   },
@@ -62,7 +79,13 @@
      ],
      "titel": "Die Kapitalwertformel",
      "text": "Der **Kapitalwert (KW)** zieht von der Anfangsauszahlung I_0 alle abgezinsten Rückflüsse Z_t ab. Abgezinst wird mit dem Zins i der **Alternativanlage am Kapitalmarkt**. Ist der KW größer als 0, ist die Investition besser als diese Anlage.",
-     "tid": "kapitalwert"
+     "tid": "kapitalwert",
+     "pfrage": "Wie berechnet man den Kapitalwert, und wann ist eine Investition vorteilhaft?",
+     "check": [
+      "Vom Kapitalwert wird die **Anfangsauszahlung I₀** abgezogen und alle **abgezinsten Rückflüsse Z_t** werden addiert.",
+      "Abgezinst wird mit dem Zins i der **Alternativanlage am Kapitalmarkt**.",
+      "Ist der **Kapitalwert größer als 0**, ist die Investition besser als die Alternativanlage."
+     ]
     },
     {
      "img": "tour/steuer/s57.jpg",
@@ -75,7 +98,13 @@
      ],
      "titel": "Entscheidungsneutralität",
      "text": "Steuern können eine Investition besser oder schlechter machen. Der Grundsatz der **Entscheidungsneutralität** verlangt aber, dass die Steuer die Wahl **nicht verzerrt**, zum Beispiel bei Rechtsform, Finanzierung oder Standort.",
-     "tid": "neutralitaet"
+     "tid": "neutralitaet",
+     "pfrage": "Was verlangt der Grundsatz der Entscheidungsneutralität der Besteuerung?",
+     "check": [
+      "Steuern können eine Investition **besser oder schlechter** machen als ohne Steuern.",
+      "Entscheidungsneutralität heißt: Die Steuer soll die Wahl **nicht verzerren** – die Rangfolge der Alternativen bleibt gleich.",
+      "Beispiele für Entscheidungen, die nicht verzerrt werden sollen: **Rechtsform, Finanzierung, Standort**."
+     ]
     },
     {
      "img": "tour/steuer/s63.jpg",
@@ -88,7 +117,13 @@
      ],
      "titel": "Standardmodell: Zins nach Steuern",
      "text": "Im **Standardmodell** wird der Kapitalwert um Steuern erweitert. Entscheidend ist diese Zeile: Auch die Alternativanlage wird besteuert. Deshalb rechnet man mit dem **Zins nach Steuern i_s = i · (1 − s)**.",
-     "tid": "kapitalwert"
+     "tid": "kapitalwert",
+     "pfrage": "Wie wird das Kapitalwertmodell im Standardmodell um Steuern erweitert?",
+     "check": [
+      "Die **Rückflüsse** werden um die darauf zu zahlenden Steuern gekürzt.",
+      "Auch die **Alternativanlage wird besteuert**, deshalb wird mit dem **Zins nach Steuern** abgezinst.",
+      "Formel: **i_s = i · (1 − s)**, wobei s der Steuersatz ist."
+     ]
     },
     {
      "img": "tour/steuer/s65.jpg",
@@ -101,7 +136,13 @@
      ],
      "titel": "Beispiel ohne Steuern",
      "text": "Die Maschine kostet 15.000 € und bringt drei Jahre lang je 6.100 €. Abgezinst mit 10 % ergibt sich ein **Kapitalwert von +169,79 €**. Die Investition lohnt sich.",
-     "tid": "kapitalwert"
+     "tid": "kapitalwert",
+     "pfrage": "Berechnen Sie den Kapitalwert der Maschine ohne Steuern (Anschaffung 15.000 €, drei Jahre je 6.100 € Rückfluss, Zins 10 %).",
+     "check": [
+      "Die drei Rückflüsse von je **6.100 € werden mit 10 % abgezinst** und addiert.",
+      "Davon wird die **Anschaffungsauszahlung von 15.000 €** abgezogen.",
+      "Ergebnis: **Kapitalwert = +169,79 €** – die Investition lohnt sich."
+     ]
     },
     {
      "img": "tour/steuer/s66.jpg",
@@ -114,7 +155,13 @@
      ],
      "titel": "Beispiel mit Steuern: die Rückflüsse",
      "text": "Mit Steuern wird zuerst die **AfA** von 5.000 € pro Jahr abgezogen. Nur 1.100 € sind Bemessungsgrundlage, darauf 30 % Steuer = 330 €. Die Rückflüsse nach Steuern sinken auf **5.770 €**.",
-     "tid": "kapitalwert"
+     "tid": "kapitalwert",
+     "pfrage": "Ermitteln Sie die Rückflüsse nach Steuern für die Maschine (Steuersatz 30 %).",
+     "check": [
+      "Zuerst wird die **Absetzung für Abnutzung (AfA)** abgezogen: 15.000 € ÷ 3 Jahre = 5.000 € pro Jahr.",
+      "Bemessungsgrundlage: 6.100 € − 5.000 € = **1.100 €**, darauf 30 % Steuer = **330 €**.",
+      "Rückfluss nach Steuern: 6.100 € − 330 € = **5.770 €** pro Jahr."
+     ]
     },
     {
      "img": "tour/steuer/s66.jpg",
@@ -127,7 +174,13 @@
      ],
      "titel": "Beispiel mit Steuern: das Ergebnis",
      "text": "Abgezinst wird jetzt mit **i_s = 10 % · (1 − 0,3) = 7 %**. Der **Kapitalwert sinkt auf +142,30 €**, bleibt aber positiv. Die Investition lohnt sich also auch mit Steuern.",
-     "tid": "kapitalwert"
+     "tid": "kapitalwert",
+     "pfrage": "Berechnen Sie den Kapitalwert der Maschine nach Steuern, und beurteilen Sie das Ergebnis.",
+     "check": [
+      "Abgezinst wird mit dem **Zins nach Steuern**: i_s = 10 % · (1 − 0,3) = **7 %**.",
+      "Die Rückflüsse von 5.770 € abgezinst mit 7 % minus 15.000 € ergeben **Kapitalwert = +142,30 €**.",
+      "Der Kapitalwert sinkt, bleibt aber **positiv** – die Investition lohnt sich auch mit Steuern."
+     ]
     },
     {
      "img": "tour/steuer/s73.jpg",
@@ -140,7 +193,13 @@
      ],
      "titel": "Steuern im Zähler und im Nenner",
      "text": "Steuern stehen im **Zähler** (Rückflüsse) und im **Nenner** (Zins). Das ist **keine doppelte Berücksichtigung**: Realinvestition und Alternativanlage werden beide besteuert, also passt man beide an.",
-     "tid": "kapitalwert"
+     "tid": "kapitalwert",
+     "pfrage": "Werden Steuern im Standardmodell doppelt berücksichtigt, weil sie im Zähler und im Nenner stehen? Begründen Sie.",
+     "check": [
+      "Steuern stehen im **Zähler** (sie kürzen die Rückflüsse) und im **Nenner** (sie senken den Zins).",
+      "Das ist **keine doppelte Berücksichtigung**.",
+      "Grund: **Realinvestition und Alternativanlage werden beide besteuert**, also müssen auch beide Seiten angepasst werden."
+     ]
     }
    ]
   },
@@ -158,7 +217,13 @@
      ],
      "titel": "Warum überhaupt Steuern?",
      "text": "Nach der **Äquivalenztheorie** (links) zahlt man für eine konkrete Leistung des Staates. Deutschland folgt aber der **Opfertheorie** (hier hell): Steuern finanzieren den Staat allgemein, und jeder zahlt nach seiner **Leistungsfähigkeit**.",
-     "tid": "steuerbegriff"
+     "tid": "steuerbegriff",
+     "pfrage": "Welche Rechtfertigungstheorien für Steuern gibt es, und welcher folgt Deutschland?",
+     "check": [
+      "Nach der **Äquivalenztheorie** zahlt man Steuern für eine konkrete Leistung des Staates.",
+      "Deutschland folgt der **Opfertheorie**: Steuern finanzieren den Staat allgemein, ohne konkrete Gegenleistung.",
+      "Jeder zahlt nach seiner **Leistungsfähigkeit**."
+     ]
     },
     {
      "img": "tour/steuer/s85.jpg",
@@ -171,7 +236,13 @@
      ],
      "titel": "Der Steuerbegriff nach § 3 Abs. 1 AO",
      "text": "Steuern sind **Geldleistungen ohne Gegenleistung**, die ein öffentlich-rechtliches Gemeinwesen zur Erzielung von Einnahmen erhebt. Genau das unterscheidet sie von **Gebühren und Beiträgen**, denen eine Gegenleistung gegenübersteht.",
-     "tid": "steuerbegriff"
+     "tid": "steuerbegriff",
+     "pfrage": "Wie definiert § 3 Abs. 1 der Abgabenordnung (AO) den Begriff „Steuern“, und wie grenzen sich Steuern von Gebühren und Beiträgen ab?",
+     "check": [
+      "Steuern sind **Geldleistungen**, die ein öffentlich-rechtliches Gemeinwesen zur **Erzielung von Einnahmen** erhebt.",
+      "Für Steuern gibt es **keine Gegenleistung** des Staates.",
+      "**Gebühren und Beiträgen** steht dagegen eine konkrete Gegenleistung gegenüber, zum Beispiel die Ausstellung eines Ausweises."
+     ]
     },
     {
      "img": "tour/steuer/s86.jpg",
@@ -184,7 +255,12 @@
      ],
      "titel": "Zwei Funktionen der Besteuerung",
      "text": "Die **Fiskalfunktion** bringt dem Staat Einnahmen, um seine Ausgaben zu finanzieren. Die **Ordnungs- und Lenkungsfunktion** setzt Rahmenbedingungen und beeinflusst damit das Verhalten der Bürger.",
-     "tid": "funktionen"
+     "tid": "funktionen",
+     "pfrage": "Nennen und erläutern Sie zwei Funktionen der Besteuerung.",
+     "check": [
+      "Die **Fiskalfunktion**: Steuern bringen dem Staat Einnahmen, um seine Ausgaben zu finanzieren.",
+      "Die **Ordnungs- und Lenkungsfunktion**: Steuern setzen Rahmenbedingungen und beeinflussen das Verhalten der Bürger, zum Beispiel die Tabaksteuer."
+     ]
     },
     {
      "img": "tour/steuer/s86.jpg",
@@ -197,7 +273,13 @@
      ],
      "titel": "Drei Grundsätze der Besteuerung",
      "text": "Eine gute Steuer soll **neutral**, **einfach** und **gerecht** sein. Gerecht heißt **horizontal**: Gleiche Leistungsfähigkeit führt zu gleicher Steuer. **Vertikal** heißt: Wer mehr leisten kann, zahlt mehr.",
-     "tid": "funktionen"
+     "tid": "funktionen",
+     "pfrage": "Welche Grundsätze soll eine gute Besteuerung erfüllen? Erläutern Sie die Steuergerechtigkeit.",
+     "check": [
+      "Eine gute Steuer soll **neutral**, **einfach** und **gerecht** sein.",
+      "**Horizontale Gerechtigkeit**: Gleiche Leistungsfähigkeit führt zu gleicher Steuer.",
+      "**Vertikale Gerechtigkeit**: Wer mehr leisten kann, zahlt mehr Steuern."
+     ]
     },
     {
      "img": "tour/steuer/s97.jpg",
@@ -210,7 +292,12 @@
      ],
      "titel": "Personensteuern und Objektsteuern",
      "text": "Bei **Personensteuern** wie der Einkommensteuer zählt die persönliche Leistungsfähigkeit. **Objektsteuern** wie die Gewerbesteuer knüpfen dagegen an eine Sache an, etwa an Ertrag oder Umsatz, egal wem sie gehört.",
-     "tid": "steuerarten"
+     "tid": "steuerarten",
+     "pfrage": "Grenzen Sie Personensteuern von Objektsteuern ab, jeweils mit Beispiel.",
+     "check": [
+      "Bei **Personensteuern** zählt die persönliche Leistungsfähigkeit – Beispiel: **Einkommensteuer**.",
+      "**Objektsteuern** knüpfen an eine Sache an, zum Beispiel an Ertrag oder Umsatz, egal wem sie gehört – Beispiel: **Gewerbesteuer**."
+     ]
     },
     {
      "img": "tour/steuer/s80.jpg",
@@ -223,7 +310,14 @@
      ],
      "titel": "Dualismus der Einkunftsarten",
      "text": "Die sieben Einkunftsarten teilen sich in zwei Gruppen. Bei den **Gewinneinkünften** (Nr. 1–3) gilt die **Reinvermögenszugangstheorie**: Auch Wertänderungen des Vermögens zählen. Bei den **Überschusseinkünften** (Nr. 4–7) gilt die **Quellentheorie**: Besteuert werden nur die „Früchte“.",
-     "tid": "einkunftsarten"
+     "tid": "einkunftsarten",
+     "pfrage": "Was versteht man unter dem Dualismus der Einkunftsarten? Erläutern Sie beide Gruppen und die jeweilige Theorie.",
+     "check": [
+      "Die sieben Einkunftsarten teilen sich in **Gewinneinkünfte** (Nr. 1–3) und **Überschusseinkünfte** (Nr. 4–7).",
+      "Bei den Gewinneinkünften gilt die **Reinvermögenszugangstheorie**: Auch Wertänderungen des Vermögens werden besteuert.",
+      "Bei den Überschusseinkünften gilt die **Quellentheorie**: Besteuert werden nur die „Früchte“ der Quelle.",
+      "Der Verkauf von Vermögen ist bei Überschusseinkünften nur steuerpflichtig, **wenn das Gesetz es anordnet**, zum Beispiel bei Aktien."
+     ]
     },
     {
      "img": "tour/steuer/s80.jpg",
@@ -236,7 +330,12 @@
      ],
      "titel": "Was aus dem Dualismus folgt",
      "text": "Gewinne ermittelt man in der Regel per **Betriebsvermögensvergleich**, Überschüsse nach dem **Zufluss-Abfluss-Prinzip** (§ 11 EStG). Der Verkauf von Vermögen ist bei Überschusseinkünften nur steuerpflichtig, wenn das Gesetz es anordnet, etwa bei Aktien.",
-     "tid": "einkunftsarten"
+     "tid": "einkunftsarten",
+     "pfrage": "Wie werden Gewinne und Überschüsse jeweils ermittelt?",
+     "check": [
+      "Gewinne ermittelt man in der Regel per **Betriebsvermögensvergleich** (Bilanz).",
+      "Überschüsse ermittelt man nach dem **Zufluss-Abfluss-Prinzip** (§ 11 Einkommensteuergesetz, EStG)."
+     ]
     },
     {
      "img": "tour/steuer/s98.jpg",
@@ -249,7 +348,14 @@
      ],
      "titel": "Welcher Tarif gilt wo?",
      "text": "Hier steht, welcher Tarif greift: der **Einkommensteuertarif** nach § 32a EStG, die **Abgeltungsteuer** von 25 % nach § 32d EStG, die **Körperschaftsteuer** von 15 % nach § 23 KStG und die **Gewerbesteuer** mit 3,5 % mal Hebesatz.",
-     "tid": "steuerarten"
+     "tid": "steuerarten",
+     "pfrage": "Welcher Steuertarif gilt für welche Einkünfte bzw. Steuer?",
+     "check": [
+      "Einkommensteuer: **progressiver Tarif** nach § 32a EStG.",
+      "Kapitalerträge: **Abgeltungsteuer 25 %** nach § 32d EStG.",
+      "Körperschaftsteuer: **15 %** nach § 23 Körperschaftsteuergesetz (KStG).",
+      "Gewerbesteuer: **3,5 % × Hebesatz** der Gemeinde."
+     ]
     },
     {
      "img": "tour/steuer/s131.jpg",
@@ -262,7 +368,13 @@
      ],
      "titel": "Transparenz- oder Trennungssystem?",
      "text": "Bei den Ertragsteuern gibt es zwei Systeme. Im **Transparenzsystem** (Personengesellschaften) wird der Gewinn direkt den Gesellschaftern zugerechnet. Im **Trennungssystem** (Kapitalgesellschaften) zahlt die Gesellschaft selbst Steuern.",
-     "tid": "rechtsformen"
+     "tid": "rechtsformen",
+     "pfrage": "Grenzen Sie bei den Ertragsteuern das Transparenzsystem vom Trennungssystem ab.",
+     "check": [
+      "**Transparenzsystem** (Personengesellschaften): Der Gewinn wird direkt den Gesellschaftern zugerechnet und bei ihnen besteuert.",
+      "**Trennungssystem** (Kapitalgesellschaften): Die Gesellschaft ist selbst steuerpflichtig und zahlt Körperschaftsteuer.",
+      "Beim Trennungssystem wird erst die **Ausschüttung** beim Gesellschafter besteuert."
+     ]
     },
     {
      "img": "tour/steuer/s132.jpg",
@@ -275,7 +387,13 @@
      ],
      "titel": "Die Rechtsformen im Überblick",
      "text": "Links stehen die **Personenunternehmen** (Einzelunternehmen, GbR, oHG, KG) im Transparenzsystem, rechts die **Körperschaften** wie GmbH und AG im Trennungssystem. Eine **GmbH & Co. KG** bleibt trotz GmbH eine Personengesellschaft.",
-     "tid": "rechtsformen"
+     "tid": "rechtsformen",
+     "pfrage": "Ordnen Sie die Rechtsformen dem Transparenz- bzw. Trennungssystem zu.",
+     "check": [
+      "**Personenunternehmen** (Einzelunternehmen, GbR, oHG, KG) → Transparenzsystem.",
+      "**Körperschaften** (GmbH, AG) → Trennungssystem.",
+      "Die **GmbH & Co. KG** ist trotz GmbH eine Personengesellschaft → Transparenzsystem."
+     ]
     }
    ]
   },
@@ -293,7 +411,14 @@
      ],
      "titel": "Merkmale der Einkommensteuer",
      "text": "Die Einkommensteuer ist eine **Personensteuer** für natürliche Personen, eine **direkte Steuer** (wer sie schuldet, trägt sie auch) und eine **Jahressteuer**. Erhoben wird sie per Veranlagung oder als Abzugsteuer, zum Beispiel als Lohnsteuer.",
-     "tid": "est-merkmale"
+     "tid": "est-merkmale",
+     "pfrage": "Nennen Sie die Merkmale der Einkommensteuer.",
+     "check": [
+      "Sie ist eine **Personensteuer** für natürliche Personen.",
+      "Sie ist eine **direkte Steuer**: Wer sie schuldet, trägt sie auch.",
+      "Sie ist eine **Jahressteuer**.",
+      "Sie wird per **Veranlagung** oder als **Abzugsteuer** (zum Beispiel Lohnsteuer) erhoben."
+     ]
     },
     {
      "img": "tour/steuer/s145.jpg",
@@ -306,7 +431,12 @@
      ],
      "titel": "Wer zahlt – und was wird besteuert?",
      "text": "Die **persönliche Steuerpflicht** (§ 1 EStG) klärt, **wer** Einkommensteuer zahlt. Die **sachliche Steuerpflicht** (§ 2 EStG) klärt, **was** besteuert wird, nämlich die Einkünfte aus den sieben Einkunftsarten.",
-     "tid": "steuerpflicht"
+     "tid": "steuerpflicht",
+     "pfrage": "Grenzen Sie die persönliche von der sachlichen Steuerpflicht ab.",
+     "check": [
+      "Die **persönliche Steuerpflicht** (§ 1 EStG) klärt, **wer** Einkommensteuer zahlt.",
+      "Die **sachliche Steuerpflicht** (§ 2 EStG) klärt, **was** besteuert wird: die Einkünfte aus den sieben Einkunftsarten."
+     ]
     },
     {
      "img": "tour/steuer/s146.jpg",
@@ -319,7 +449,13 @@
      ],
      "titel": "Unbeschränkt steuerpflichtig",
      "text": "Wer im Inland einen **Wohnsitz** (§ 8 AO) oder seinen **gewöhnlichen Aufenthalt** (§ 9 AO, mehr als sechs Monate) hat, ist unbeschränkt steuerpflichtig. Dann gilt das **Welteinkommensprinzip**: Alle Einkünfte weltweit werden erfasst.",
-     "tid": "steuerpflicht"
+     "tid": "steuerpflicht",
+     "pfrage": "Wann ist eine Person unbeschränkt einkommensteuerpflichtig, und was folgt daraus?",
+     "check": [
+      "Wer im Inland einen **Wohnsitz** (§ 8 AO) hat …",
+      "… oder seinen **gewöhnlichen Aufenthalt** (§ 9 AO, mehr als sechs Monate) hat, ist unbeschränkt steuerpflichtig.",
+      "Folge: **Welteinkommensprinzip** – alle Einkünfte weltweit werden erfasst."
+     ]
     },
     {
      "img": "tour/steuer/s181.jpg",
@@ -332,7 +468,14 @@
      ],
      "titel": "Das Schema zum zu versteuernden Einkommen",
      "text": "Merk dir die Stufen: **Summe der Einkünfte → Gesamtbetrag der Einkünfte → Einkommen → zu versteuerndes Einkommen (zvE)**. Zwischen den Stufen werden Beträge wie Sonderausgaben und außergewöhnliche Belastungen abgezogen.",
-     "tid": "zve-schema"
+     "tid": "zve-schema",
+     "pfrage": "Stellen Sie das Schema zur Ermittlung des zu versteuernden Einkommens in den Grundstufen dar.",
+     "check": [
+      "**Summe der Einkünfte**",
+      "→ **Gesamtbetrag der Einkünfte**",
+      "→ **Einkommen** (nach Abzug von Sonderausgaben und außergewöhnlichen Belastungen)",
+      "→ **zu versteuerndes Einkommen (zvE)**"
+     ]
     },
     {
      "img": "tour/steuer/s186.jpg",
@@ -345,7 +488,13 @@
      ],
      "titel": "Zusammenveranlagung von Ehegatten",
      "text": "Ehegatten dürfen zusammen veranlagt werden, wenn **beide unbeschränkt steuerpflichtig** sind und **nicht dauernd getrennt** leben. Wählen sie nichts anderes, gilt automatisch die **Zusammenveranlagung**.",
-     "tid": "veranlagung"
+     "tid": "veranlagung",
+     "pfrage": "Unter welchen Voraussetzungen dürfen Ehegatten zusammen veranlagt werden?",
+     "check": [
+      "**Beide** Ehegatten sind **unbeschränkt steuerpflichtig**.",
+      "Sie leben **nicht dauernd getrennt**.",
+      "Wählen sie nichts anderes, gilt **automatisch die Zusammenveranlagung**."
+     ]
     },
     {
      "img": "tour/steuer/s193.jpg",
@@ -358,7 +507,14 @@
      ],
      "titel": "Die fünf Tarifzonen",
      "text": "Der Tarif hat fünf Zonen: den **Grundfreibetrag** bis 12.348 € (0 %), zwei Progressionszonen von **14 % bis 42 %**, dann **42 %** und ab 277.826 € die **„Reichensteuer“ mit 45 %**.",
-     "tid": "tarif"
+     "tid": "tarif",
+     "pfrage": "Beschreiben Sie die fünf Zonen des Einkommensteuertarifs.",
+     "check": [
+      "**Grundfreibetrag** bis 12.348 €: 0 % Steuer.",
+      "Zwei **Progressionszonen** mit steigendem Steuersatz von **14 % bis 42 %**.",
+      "**Proportionalzone** mit 42 %.",
+      "Ab 277.826 € die **„Reichensteuer“ mit 45 %**."
+     ]
     },
     {
      "img": "tour/steuer/s203.jpg",
@@ -371,7 +527,13 @@
      ],
      "titel": "Grenz- und Durchschnittsteuersatz",
      "text": "Der **Grenzsteuersatz** zeigt, wie stark der **nächste verdiente Euro** belastet wird. Der **Durchschnittsteuersatz** ist die gesamte Steuer geteilt durch das zvE. Im Beispiel liegt der Grenzsteuersatz bei 45 %, der Durchschnitt nur bei 38,69 %.",
-     "tid": "tarif"
+     "tid": "tarif",
+     "pfrage": "Grenzen Sie Grenzsteuersatz und Durchschnittsteuersatz ab.",
+     "check": [
+      "Der **Grenzsteuersatz** zeigt, wie stark der **nächste verdiente Euro** belastet wird.",
+      "Der **Durchschnittsteuersatz** ist die gesamte Steuer geteilt durch das zu versteuernde Einkommen.",
+      "Wegen der Progression ist der Durchschnittsteuersatz **niedriger** als der Grenzsteuersatz (im Beispiel 38,69 % statt 45 %)."
+     ]
     },
     {
      "img": "tour/steuer/s212.jpg",
@@ -384,7 +546,13 @@
      ],
      "titel": "Ehegattensplitting",
      "text": "Beim **Splittingtarif** werden die Einkünfte beider Ehegatten **zusammengerechnet** und halbiert. Die Steuer auf die Hälfte wird dann **verdoppelt**. Das lohnt sich vor allem, wenn die Einkommen sehr unterschiedlich hoch sind.",
-     "tid": "splitting"
+     "tid": "splitting",
+     "pfrage": "Wie funktioniert das Ehegattensplitting, und wann lohnt es sich besonders?",
+     "check": [
+      "Die Einkünfte beider Ehegatten werden **zusammengerechnet und halbiert**.",
+      "Die Steuer auf die Hälfte wird dann **verdoppelt**.",
+      "Es lohnt sich vor allem bei **sehr unterschiedlich hohen Einkommen**, weil die Progression abgeflacht wird."
+     ]
     }
    ]
   },
@@ -402,7 +570,12 @@
      ],
      "titel": "Überschuss = Einnahmen − Werbungskosten",
      "text": "Bei den Überschusseinkünften (Nr. 4–7) gilt immer dasselbe Schema: **Einnahmen (§ 8 EStG) minus Werbungskosten (§ 9 EStG) = Überschuss**.",
-     "tid": "werbungskosten-zufluss"
+     "tid": "werbungskosten-zufluss",
+     "pfrage": "Wie ermittelt man die Einkünfte bei den Überschusseinkünften?",
+     "check": [
+      "Die Überschusseinkünfte sind die Einkunftsarten **Nr. 4 bis 7**.",
+      "Schema: **Einnahmen (§ 8 EStG) − Werbungskosten (§ 9 EStG) = Überschuss**."
+     ]
     },
     {
      "img": "tour/steuer/s238.jpg",
@@ -415,7 +588,13 @@
      ],
      "titel": "Werbungskosten oder Betriebsausgaben?",
      "text": "Beruflich veranlasste Ausgaben heißen bei Überschusseinkünften **Werbungskosten**, bei Gewinneinkünften **Betriebsausgaben**. Beide sind grundsätzlich abzugsfähig. **Privat veranlasste** Kosten sind nach § 12 EStG nicht abziehbar.",
-     "tid": "werbungskosten-zufluss"
+     "tid": "werbungskosten-zufluss",
+     "pfrage": "Grenzen Sie Werbungskosten, Betriebsausgaben und private Kosten ab.",
+     "check": [
+      "Beruflich veranlasste Ausgaben bei Überschusseinkünften heißen **Werbungskosten**.",
+      "Bei Gewinneinkünften heißen sie **Betriebsausgaben**; beide sind grundsätzlich abziehbar.",
+      "**Privat veranlasste** Kosten sind nach **§ 12 EStG nicht abziehbar**."
+     ]
     },
     {
      "img": "tour/steuer/s240.jpg",
@@ -428,7 +607,13 @@
      ],
      "titel": "Typische Werbungskosten nach § 9 EStG",
      "text": "Werbungskosten sind Aufwendungen zur **Erzielung, Sicherung und Erhaltung** der Einnahmen. Satz 3 nennt Beispiele, etwa **Schuldzinsen, Fahrten zur Arbeit, Arbeitsmittel und AfA**. Die Liste ist **nicht abschließend**.",
-     "tid": "werbungskosten-zufluss"
+     "tid": "werbungskosten-zufluss",
+     "pfrage": "Was sind Werbungskosten nach § 9 EStG? Nennen Sie Beispiele.",
+     "check": [
+      "Werbungskosten sind Aufwendungen zur **Erwerbung, Sicherung und Erhaltung** der Einnahmen.",
+      "Beispiele: **Schuldzinsen, Fahrten zur Arbeit, Arbeitsmittel, AfA**.",
+      "Die Aufzählung in Satz 3 ist **nicht abschließend**."
+     ]
     },
     {
      "img": "tour/steuer/s242.jpg",
@@ -441,7 +626,13 @@
      ],
      "titel": "Das Zuflussprinzip nach § 11 EStG",
      "text": "Einnahmen zählen in dem Jahr, in dem sie **zufließen**, Ausgaben in dem Jahr, in dem sie **geleistet** werden. Zu welchem Jahr sie wirtschaftlich gehören, ist grundsätzlich egal.",
-     "tid": "werbungskosten-zufluss"
+     "tid": "werbungskosten-zufluss",
+     "pfrage": "Erläutern Sie das Zufluss-Abfluss-Prinzip nach § 11 EStG.",
+     "check": [
+      "Einnahmen zählen in dem Jahr, in dem sie **zufließen**.",
+      "Ausgaben zählen in dem Jahr, in dem sie **geleistet** werden.",
+      "Zu welchem Jahr sie **wirtschaftlich gehören, ist grundsätzlich egal**."
+     ]
     },
     {
      "img": "tour/steuer/s244.jpg",
@@ -454,7 +645,13 @@
      ],
      "titel": "Ausnahme: die „kurze Zeit“",
      "text": "Bei **regelmäßig wiederkehrenden** Zahlungen wie Miete oder Zinsen gibt es eine Ausnahme. Liegen **Zahlung und Fälligkeit beide** zwischen dem **22.12. und dem 10.1.**, zählt die Zahlung zu dem Jahr, zu dem sie wirtschaftlich gehört.",
-     "tid": "werbungskosten-zufluss"
+     "tid": "werbungskosten-zufluss",
+     "pfrage": "Welche Ausnahme gilt beim Zuflussprinzip für regelmäßig wiederkehrende Zahlungen?",
+     "check": [
+      "Die Ausnahme gilt für **regelmäßig wiederkehrende** Zahlungen wie Miete oder Zinsen.",
+      "**Zahlung und Fälligkeit** liegen **beide** in der „kurzen Zeit“ vom **22.12. bis 10.1.**",
+      "Dann zählt die Zahlung zu dem Jahr, zu dem sie **wirtschaftlich gehört**."
+     ]
     },
     {
      "img": "tour/steuer/s251.jpg",
@@ -467,7 +664,13 @@
      ],
      "titel": "Einkünfte aus nichtselbständiger Arbeit",
      "text": "Zu den Einkünften nach § 19 EStG gehören **Gehälter, Löhne und andere Vorteile** aus einem Dienstverhältnis, egal ob laufend oder einmalig. Wer sie bezieht, ist **Arbeitnehmer**.",
-     "tid": "nichtselbstaendig"
+     "tid": "nichtselbstaendig",
+     "pfrage": "Was gehört zu den Einkünften aus nichtselbständiger Arbeit (§ 19 EStG)?",
+     "check": [
+      "**Gehälter, Löhne und andere Vorteile** aus einem Dienstverhältnis.",
+      "Egal ob **laufend oder einmalig** gezahlt.",
+      "Wer sie bezieht, ist **Arbeitnehmer**."
+     ]
     },
     {
      "img": "tour/steuer/s262.jpg",
@@ -480,7 +683,13 @@
      ],
      "titel": "Abschlussbeispiel Arbeitnehmer (VZ 2026)",
      "text": "Vom Arbeitslohn (60.000 €) gehen die Werbungskosten ab. Die **tatsächlichen Werbungskosten** von 1.645 € (Tagespauschale plus Entfernungspauschale) liegen über dem **Pauschbetrag von 1.230 €**, also werden sie angesetzt. Ergebnis: **58.355 €**.",
-     "tid": "nichtselbstaendig"
+     "tid": "nichtselbstaendig",
+     "pfrage": "Ermitteln Sie die Einkünfte aus nichtselbständiger Arbeit des Arbeitnehmers (Veranlagungszeitraum 2026).",
+     "check": [
+      "Ausgangspunkt ist der **Arbeitslohn von 60.000 €** (Einnahmen nach § 8 EStG).",
+      "Die **tatsächlichen Werbungskosten von 1.645 €** liegen über dem **Arbeitnehmer-Pauschbetrag von 1.230 €**, also werden die tatsächlichen angesetzt.",
+      "Ergebnis: 60.000 € − 1.645 € = **58.355 €**."
+     ]
     },
     {
      "img": "tour/steuer/s268.jpg",
@@ -493,7 +702,13 @@
      ],
      "titel": "Dividenden: Abgeltungsteuer oder Teileinkünfteverfahren?",
      "text": "Im **Regelfall** (rechts) wird die Dividende zu 100 % mit **25 % Abgeltungsteuer** besteuert, statt Werbungskosten gibt es nur den Sparer-Pauschbetrag. Auf **Antrag** (links) gilt das **Teileinkünfteverfahren**: 60 % sind steuerpflichtig, zum persönlichen Steuersatz.",
-     "tid": "kapitaleinkuenfte"
+     "tid": "kapitaleinkuenfte",
+     "pfrage": "Wie werden Dividenden beim Privatanleger besteuert? Grenzen Sie Regelfall und Antragsfall ab.",
+     "check": [
+      "**Regelfall**: Die Dividende wird zu 100 % mit **25 % Abgeltungsteuer** besteuert.",
+      "Statt Werbungskosten gibt es nur den **Sparer-Pauschbetrag**.",
+      "**Auf Antrag**: **Teileinkünfteverfahren** – 60 % sind steuerpflichtig, zum persönlichen Steuersatz."
+     ]
     },
     {
      "img": "tour/steuer/s277.jpg",
@@ -506,7 +721,12 @@
      ],
      "titel": "Vermietung und Verpachtung",
      "text": "Im Fokus steht **§ 21 Abs. 1 Nr. 1 EStG**: die Vermietung von **unbeweglichem Vermögen** wie Wohnungen und Grundstücken. Auch hier gilt: Mieteinnahmen minus Werbungskosten = Überschuss.",
-     "tid": "vermietung"
+     "tid": "vermietung",
+     "pfrage": "Was erfasst § 21 Abs. 1 Nr. 1 EStG, und wie werden die Einkünfte ermittelt?",
+     "check": [
+      "Erfasst wird die Vermietung von **unbeweglichem Vermögen**, zum Beispiel Wohnungen und Grundstücke.",
+      "Ermittlung: **Mieteinnahmen − Werbungskosten = Überschuss**."
+     ]
     },
     {
      "img": "tour/steuer/s287.jpg",
@@ -519,7 +739,13 @@
      ],
      "titel": "Achtung: die Tilgung",
      "text": "**Schuldzinsen** sind Werbungskosten, die **Tilgung** des Kredits aber nicht. Denn umgekehrt ist auch der erhaltene Kredit keine Einnahme. Im Beispiel ergibt sich 20.000 € − 3.000 € = **17.000 € Überschuss**.",
-     "tid": "vermietung"
+     "tid": "vermietung",
+     "pfrage": "Sind Schuldzinsen und Tilgung bei Vermietung und Verpachtung Werbungskosten? Begründen Sie.",
+     "check": [
+      "**Schuldzinsen** sind Werbungskosten.",
+      "Die **Tilgung** ist **keine** Werbungskosten.",
+      "Grund: Umgekehrt ist auch der **erhaltene Kredit keine Einnahme**. Im Beispiel: 20.000 € − 3.000 € = **17.000 € Überschuss**."
+     ]
     }
    ]
   },
@@ -537,7 +763,13 @@
      ],
      "titel": "Drei Besteuerungssysteme",
      "text": "Der **Einzelunternehmer** zahlt ESt und GewSt. Bei der **Personengesellschaft** (Transparenz) zahlt die Gesellschaft nur GewSt, die ESt zahlen die Gesellschafter. Bei der **Kapitalgesellschaft** (Trennung) folgt auf die **Vorbelastung** mit KSt und GewSt eine **Nachbelastung** beim Anteilseigner.",
-     "tid": "rechtsformen"
+     "tid": "rechtsformen",
+     "pfrage": "Vergleichen Sie die Besteuerung von Einzelunternehmen, Personengesellschaft und Kapitalgesellschaft.",
+     "check": [
+      "**Einzelunternehmer**: zahlt Einkommensteuer und Gewerbesteuer.",
+      "**Personengesellschaft** (Transparenz): zahlt nur Gewerbesteuer; die Einkommensteuer zahlen die Gesellschafter.",
+      "**Kapitalgesellschaft** (Trennung): **Vorbelastung** mit Körperschaft- und Gewerbesteuer, dann **Nachbelastung** der Ausschüttung beim Anteilseigner."
+     ]
     },
     {
      "img": "tour/steuer/s294.jpg",
@@ -550,7 +782,13 @@
      ],
      "titel": "Was unterliegt der Gewerbesteuer?",
      "text": "Gewerbesteuerpflichtig ist jeder **im Inland betriebene stehende Gewerbebetrieb** (§ 2 GewStG). Eine eigene Regel gilt für das Reisegewerbe, zum Beispiel für Schausteller.",
-     "tid": "gewst-grundlagen"
+     "tid": "gewst-grundlagen",
+     "pfrage": "Was unterliegt der Gewerbesteuer nach § 2 Gewerbesteuergesetz (GewStG)?",
+     "check": [
+      "Jeder **stehende Gewerbebetrieb**, …",
+      "… der **im Inland betrieben** wird.",
+      "Für das **Reisegewerbe** (zum Beispiel Schausteller) gilt eine eigene Regel."
+     ]
     },
     {
      "img": "tour/steuer/s306.jpg",
@@ -563,7 +801,13 @@
      ],
      "titel": "Die Gewerbesteuer berechnen",
      "text": "Vom Gewinn kommt man über **Hinzurechnungen und Kürzungen** zum Gewerbeertrag. Einzelunternehmer und Personengesellschaften haben einen **Freibetrag von 24.500 €**. Dann gilt: **Gewerbeertrag × 3,5 % × Hebesatz** (mindestens 280 %).",
-     "tid": "gewst-berechnen"
+     "tid": "gewst-berechnen",
+     "pfrage": "Wie berechnet man die Gewerbesteuer?",
+     "check": [
+      "Vom Gewinn kommt man über **Hinzurechnungen und Kürzungen** zum Gewerbeertrag.",
+      "Einzelunternehmer und Personengesellschaften erhalten einen **Freibetrag von 24.500 €**.",
+      "**Gewerbeertrag × 3,5 % (Steuermesszahl) × Hebesatz** (mindestens 280 %)."
+     ]
     },
     {
      "img": "tour/steuer/s306.jpg",
@@ -576,7 +820,13 @@
      ],
      "titel": "Die Gewerbesteueranrechnung (§ 35 EStG)",
      "text": "Damit der Einzelunternehmer nicht doppelt belastet wird, wird die Gewerbesteuer auf seine Einkommensteuer **angerechnet**: mit dem **Faktor 4,0** auf den Messbetrag, höchstens bis zur tatsächlich gezahlten Gewerbesteuer.",
-     "tid": "gewst-berechnen"
+     "tid": "gewst-berechnen",
+     "pfrage": "Wie funktioniert die Gewerbesteueranrechnung nach § 35 EStG, und welchen Zweck hat sie?",
+     "check": [
+      "Zweck: Der Einzelunternehmer soll **nicht doppelt belastet** werden.",
+      "Die Gewerbesteuer wird mit dem **Faktor 4,0 auf den Messbetrag** auf die Einkommensteuer angerechnet.",
+      "Höchstens bis zur **tatsächlich gezahlten Gewerbesteuer**."
+     ]
     },
     {
      "img": "tour/steuer/s308.jpg",
@@ -589,7 +839,13 @@
      ],
      "titel": "Beispiel: Einzelunternehmer vs. Freiberufler",
      "text": "Bei 100.000 € Gewinn und Hebesatz 400 % fallen 14.000 € Gewerbesteuer an. Durch die Anrechnung (4,0 × 3,5 % × 100) kommen sie voll zurück. Der Unternehmer steht also **genauso da wie ein Freiberufler**. Über 400 % Hebesatz wird nicht mehr alles angerechnet.",
-     "tid": "gewst-berechnen"
+     "tid": "gewst-berechnen",
+     "pfrage": "Vergleichen Sie Einzelunternehmer und Freiberufler bei 100.000 € Gewinn und 400 % Hebesatz.",
+     "check": [
+      "Der Einzelunternehmer zahlt **14.000 € Gewerbesteuer** (100.000 × 3,5 % × 400 %).",
+      "Durch die Anrechnung (4,0 × 3.500 € = 14.000 €) bekommt er sie **voll zurück** – er steht **wie ein Freiberufler** da.",
+      "Liegt der Hebesatz **über 400 %**, wird nicht mehr alles angerechnet."
+     ]
     },
     {
      "img": "tour/steuer/s332.jpg",
@@ -602,7 +858,13 @@
      ],
      "titel": "Das Transparenzprinzip",
      "text": "Eine Personengesellschaft ist für die Einkommensteuer **kein eigenes Steuersubjekt**. Ihr Gewinn wird auf die **Gesellschafter aufgeteilt** und dort besteuert. Nur die **Gewerbesteuer** zahlt die Gesellschaft selbst.",
-     "tid": "personengesellschaft"
+     "tid": "personengesellschaft",
+     "pfrage": "Was besagt das Transparenzprinzip bei Personengesellschaften?",
+     "check": [
+      "Die Personengesellschaft ist für die Einkommensteuer **kein eigenes Steuersubjekt**.",
+      "Ihr Gewinn wird auf die **Gesellschafter aufgeteilt** und dort besteuert.",
+      "Nur die **Gewerbesteuer** zahlt die Gesellschaft selbst."
+     ]
     },
     {
      "img": "tour/steuer/s335.jpg",
@@ -615,7 +877,13 @@
      ],
      "titel": "Die zweistufige Gewinnermittlung",
      "text": "**Stufe 1** ist das Steuerbilanzergebnis der Gesellschaft, einschließlich Ergänzungsbilanzen. In **Stufe 2** kommen die Ergebnisse der einzelnen Gesellschafter aus ihrem **Sonderbetriebsvermögen** hinzu, zum Beispiel Vergütungen, die sie von der Gesellschaft erhalten.",
-     "tid": "personengesellschaft"
+     "tid": "personengesellschaft",
+     "pfrage": "Erläutern Sie die zweistufige Gewinnermittlung bei Personengesellschaften.",
+     "check": [
+      "**Stufe 1**: Steuerbilanzergebnis der Gesellschaft, einschließlich **Ergänzungsbilanzen**.",
+      "**Stufe 2**: Ergebnisse der einzelnen Gesellschafter aus ihrem **Sonderbetriebsvermögen** kommen hinzu.",
+      "Beispiel für Stufe 2: **Vergütungen**, die ein Gesellschafter von der Gesellschaft erhält."
+     ]
     },
     {
      "img": "tour/steuer/s358.jpg",
@@ -628,7 +896,13 @@
      ],
      "titel": "Der Körperschaftsteuersatz",
      "text": "Die Körperschaftsteuer beträgt **15 %** des zu versteuernden Einkommens, dazu **5,5 % Solidaritätszuschlag** auf die KSt. Ab 2028 sinkt der Satz schrittweise bis auf 10 % im Jahr 2032.",
-     "tid": "kst"
+     "tid": "kst",
+     "pfrage": "Wie hoch ist die Körperschaftsteuer, und was ändert sich ab 2028?",
+     "check": [
+      "Die Körperschaftsteuer beträgt **15 %** des zu versteuernden Einkommens.",
+      "Dazu kommt der **Solidaritätszuschlag von 5,5 %** auf die Körperschaftsteuer.",
+      "Ab 2028 **sinkt der Satz schrittweise bis auf 10 %** im Jahr 2032."
+     ]
     },
     {
      "img": "tour/steuer/s366.jpg",
@@ -641,7 +915,13 @@
      ],
      "titel": "Nicht abziehbare Aufwendungen (§ 10 KStG)",
      "text": "Manche Ausgaben mindern zwar den Bilanzgewinn, aber **nicht das zu versteuernde Einkommen**, zum Beispiel **die KSt und GewSt selbst**, Geldstrafen und die Hälfte der **Aufsichtsratsvergütungen**. Sie werden außerhalb der Bilanz wieder **hinzugerechnet**.",
-     "tid": "kst"
+     "tid": "kst",
+     "pfrage": "Was sind nicht abziehbare Aufwendungen nach § 10 KStG? Nennen Sie Beispiele.",
+     "check": [
+      "Sie mindern den **Bilanzgewinn**, aber **nicht das zu versteuernde Einkommen**.",
+      "Beispiele: **Körperschaft- und Gewerbesteuer selbst**, **Geldstrafen**, die **Hälfte der Aufsichtsratsvergütungen**.",
+      "Sie werden **außerhalb der Bilanz wieder hinzugerechnet**."
+     ]
     },
     {
      "img": "tour/steuer/s377.jpg",
@@ -654,7 +934,12 @@
      ],
      "titel": "Steuern auf Ebene der GmbH",
      "text": "Auf 100.000 € Gewinn zahlt die GmbH **15 % KSt + 0,825 % SolZ + 14 % GewSt = 29,825 %**. Übrig bleiben **70.175 €** für Thesaurierung oder Ausschüttung.",
-     "tid": "kapg-ausschuettung"
+     "tid": "kapg-ausschuettung",
+     "pfrage": "Berechnen Sie die Steuerbelastung auf Ebene der GmbH bei 100.000 € Gewinn.",
+     "check": [
+      "**15 % Körperschaftsteuer + 0,825 % Solidaritätszuschlag + 14 % Gewerbesteuer = 29,825 %**.",
+      "Übrig bleiben **70.175 €** für Thesaurierung oder Ausschüttung."
+     ]
     },
     {
      "img": "tour/steuer/s382.jpg",
@@ -667,7 +952,12 @@
      ],
      "titel": "Ausschüttung an die Gesellschafterin",
      "text": "Schüttet die GmbH alles aus, zahlt die Gesellschafterin darauf **25 % Abgeltungsteuer plus SolZ = 18.509 €**. Zusammen mit der Vorbelastung ergibt sich eine **Gesamtbelastung von 48,334 %**.",
-     "tid": "kapg-ausschuettung"
+     "tid": "kapg-ausschuettung",
+     "pfrage": "Berechnen Sie die Steuer bei Vollausschüttung an die Gesellschafterin und die Gesamtbelastung.",
+     "check": [
+      "Auf die Ausschüttung von 70.175 € zahlt sie **25 % Abgeltungsteuer plus Solidaritätszuschlag = 18.509 €**.",
+      "Zusammen mit der Vorbelastung der GmbH ergibt sich eine **Gesamtbelastung von 48,334 %**."
+     ]
     },
     {
      "img": "tour/steuer/s389.jpg",
@@ -680,7 +970,13 @@
      ],
      "titel": "Der Belastungsvergleich",
      "text": "Zum Schluss der Vergleich: Einzelunternehmen und Freiberufler tragen **44,31 %**, die voll ausschüttende Kapitalgesellschaft **48,33 %**. Dank der Gewerbesteueranrechnung stehen Einzelunternehmer und Freiberufler gleich da.",
-     "tid": "belastungsvergleich"
+     "tid": "belastungsvergleich",
+     "pfrage": "Vergleichen Sie die Steuerbelastung von Einzelunternehmen, Freiberufler und voll ausschüttender Kapitalgesellschaft.",
+     "check": [
+      "Einzelunternehmen und Freiberufler tragen **44,31 %**.",
+      "Die voll ausschüttende Kapitalgesellschaft trägt **48,33 %**.",
+      "Einzelunternehmer und Freiberufler stehen **dank der Gewerbesteueranrechnung gleich** da."
+     ]
     }
    ]
   }

@@ -665,22 +665,19 @@ function abkBox(txt,fid){const f=abkFound(txt,fid);return f.length?`<details cla
 function ptQ(s){if(s.pfrage)return s.pfrage;let t=s.titel.replace(/^(BA )?Frag(e|en) [\d,und ]+:\s*/,"").replace(/\s*\(Folie [^)]*\)\s*$/,"");
   if(/\?$/.test(t))return t;if(/^(Was|Wie|Wer|Wann|Warum|Wo|Welche)/.test(t))return t+"?";return "Erläutern Sie: "+t}
 function ptNr(s){const m=s.titel.match(/^((BA )?Frag(e|en) [\d,und ]+):/);return m?m[1]:""}
-function ptChecks(s){if(s.check)return s.check;
-  const seen=new Set(),out=[];(s.text.match(/\*\*(.+?)\*\*/g)||[]).forEach(x=>{const t=x.slice(2,-2).trim(),k=t.toLowerCase();if(t.length>1&&!seen.has(k)){seen.add(k);out.push("**"+t+"**")}});
-  if(out.length>=2)return out.slice(0,8);
-  return s.text.split(/(?<=[.!])\s+(?=[A-ZÄÖÜ*„(0-9])/).map(x=>x.trim()).filter(x=>x.length>2).slice(0,6)}
-const ptKey=s=>s.img+"|"+s.titel;
-function ptRes(fid){try{return JSON.parse(lsGet("ptres:"+fid)||"{}")}catch(e){return {}}}
+function ptChecks(s){return s.check||[]}
+const ptKey=s=>s.img+"|"+s.titel;const ptHas=s=>!!(s.check&&s.check.length);
+function ptRes(fid){try{return JSON.parse(lsGet("ptres2:"+fid)||"{}")}catch(e){return {}}}
 function ptGaps(fid){const T=TOURS[fid],R=ptRes(fid);if(!T)return [];return T.flat.map((s,i)=>i).filter(i=>{const r=R[ptKey(T.flat[i])];return r&&r.g<r.m})}
-function ptButtons(fid){const R=ptRes(fid),vals=Object.values(R),gaps=vals.filter(r=>r.g<r.m).length,pp=+(lsGet("ptour:"+fid)||0);
+function ptButtons(fid){if(!fach(fid).pt)return "";const R=ptRes(fid),vals=Object.values(R),gaps=vals.filter(r=>r.g<r.m).length,pp=+(lsGet("ptour2:"+fid)||0);
   return `<button class="tourc" data-act="ptstart" data-fid="${esc(fid)}" data-m="kap"><span class="tico on">${IC.slides}</span><span style="flex:1;text-align:left"><b>Prüfungs-Tour · Kapitelweise</b><span class="muted" style="display:block;margin-top:2px;font-weight:500">${pp>0?`Weiter bei Frage ${pp+1}`:"Frage beantworten, aufdecken, mit Checkliste abhaken"}${vals.length?` · ${vals.length} beantwortet`:""}</span></span>${IC.chev}</button>
   <div class="row" style="gap:8px"><button style="flex:1" data-act="ptstart" data-fid="${esc(fid)}" data-m="sim">Klausur-Simulation · 12 Fragen</button>${gaps?`<button style="flex:1" data-act="ptstart" data-fid="${esc(fid)}" data-m="gap">Lücken-Runde · ${gaps}</button>`:""}</div>`}
 async function ptStart(fid,m){const f=fach(fid);if(!f||!f.tour)return;
   if(!TOURS[fid]){try{const T=await (await fetch("content/"+f.tour,{cache:"no-cache"})).json();T.flat=T.kapitel.flatMap((k,ki)=>k.stops.map(st=>({...st,ki})));TOURS[fid]=T}catch(e){toast("Tour konnte nicht geladen werden");return}}
-  const T=TOURS[fid],n=T.flat.length;let seq=[...Array(n).keys()],j=0;
-  if(m==="kap"){j=+(lsGet("ptour:"+fid)||0);if(!(j<n))j=0}
-  if(m==="sim"){for(let i=n-1;i>0;i--){const r=Math.floor(Math.random()*(i+1));[seq[i],seq[r]]=[seq[r],seq[i]]}seq=seq.slice(0,Math.min(12,n)).sort((a,b)=>a-b)}
-  if(m==="gap"){seq=ptGaps(fid);if(!seq.length){toast("Keine Lücken offen");return}}
+  const T=TOURS[fid];let seq=T.flat.map((x,i)=>i).filter(i=>ptHas(T.flat[i])),j=0;const n=seq.length;if(!n){toast("Für dieses Fach gibt es noch keine Prüfungs-Tour");return}
+  if(m==="kap"){j=+(lsGet("ptour2:"+fid)||0);if(!(j<n))j=0}
+  if(m==="sim"){for(let i=seq.length-1;i>0;i--){const r=Math.floor(Math.random()*(i+1));[seq[i],seq[r]]=[seq[r],seq[i]]}seq=seq.slice(0,Math.min(12,n)).sort((a,b)=>a-b)}
+  if(m==="gap"){seq=ptGaps(fid).filter(i=>ptHas(T.flat[i]));if(!seq.length){toast("Keine Lücken offen");return}}
   const tot=seq.reduce((a,i)=>a+ptChecks(T.flat[i]).length,0);
   view={tab:"faecher",fach:fid,tour:{fid,pm:m,seq,j,i:seq[j],ph:"q",ans:{},chk:{},log:{},t0:Date.now(),s0:Date.now(),tot}};render();window.scrollTo(0,0)}
 let ptTick=null;
@@ -692,14 +689,15 @@ function renderPT(){
   const v=view.tour,T=TOURS[v.fid],s=T.flat[v.i],K=T.kapitel,fid=v.fid,C=ptChecks(s),P=C.length,nr=ptNr(s);
   const mode={kap:"Kapitelweise",sim:"Klausur-Simulation",gap:"Lücken-Runde"}[v.pm];
   const R=ptRes(fid);
-  const ag=v.pm==="kap"?K.map((k,ki)=>{let b=0;for(let q=0;q<ki;q++)b+=K[q].stops.length;const idx=k.stops.map((x,j)=>b+j),done=idx.filter(i=>R[ptKey(T.flat[i])]);const g=done.reduce((a,i)=>a+R[ptKey(T.flat[i])].g,0),mx=done.reduce((a,i)=>a+R[ptKey(T.flat[i])].m,0);
-    return `<div class="tch ${ki<s.ki?"done":ki===s.ki?"cur":""}">${ki<K.length-1?'<i class="tln"></i>':""}<button class="tnb" data-act="ptjump" data-i="${b}" aria-label="Kapitel ${ki+1}">${ki+1}</button><div style="flex:1;min-width:0"><button class="ttt" data-act="ptjump" data-i="${b}">${esc(k.titel)}</button><div class="tss">${k.stops.length} Fragen${done.length?` · ${g}/${mx} Punkte`:""}</div></div></div>`}).join(""):`<div class="muted" style="font-size:13px;line-height:1.5">Frage ${v.j+1} von ${v.seq.length}<br>${v.pm==="sim"?`Zeitvorgabe: ${v.tot} Minuten (1 Minute je Prüfpunkt)`:"Nur Fragen, bei denen dir zuletzt Punkte gefehlt haben."}</div>`;
+  const ag=v.pm==="kap"?K.map((k,ki)=>{let b=0;for(let q=0;q<ki;q++)b+=K[q].stops.length;const idx=k.stops.map((x,j)=>b+j).filter(i=>ptHas(T.flat[i])),done=idx.filter(i=>R[ptKey(T.flat[i])]);const g=done.reduce((a,i)=>a+R[ptKey(T.flat[i])].g,0),mx=done.reduce((a,i)=>a+R[ptKey(T.flat[i])].m,0);
+    return `<div class="tch ${ki<s.ki?"done":ki===s.ki?"cur":""}">${ki<K.length-1?'<i class="tln"></i>':""}<button class="tnb" data-act="ptjump" data-i="${b}" aria-label="Kapitel ${ki+1}">${ki+1}</button><div style="flex:1;min-width:0"><button class="ttt" data-act="ptjump" data-i="${b}">${esc(k.titel)}</button><div class="tss">${idx.length} Fragen${done.length?` · ${g}/${mx} Punkte`:""}</div></div></div>`}).join(""):`<div class="muted" style="font-size:13px;line-height:1.5">Frage ${v.j+1} von ${v.seq.length}<br>${v.pm==="sim"?`Zeitvorgabe: ${v.tot} Minuten (1 Minute je Prüfpunkt)`:"Nur Fragen, bei denen dir zuletzt Punkte gefehlt haben."}</div>`;
   let card;
   if(v.ph==="q"){
     card=`<div class="card tcard ptbox"><div class="row between" style="gap:8px;flex-wrap:wrap"><div class="tql">${nr?esc(nr)+" · ":""}${esc(K[s.ki].titel)}</div><span class="ptpill">${P} ${P===1?"Punkt":"Punkte"} ≈ ${P} Min.</span></div>
     <div class="ptq">${abk(esc(ptQ(s)),fid)}</div>
     <label for="ptans" class="muted" style="font-weight:600;font-size:13px">Deine Antwort in Stichpunkten</label>
     <textarea id="ptans" class="ptta" placeholder="Stichpunkte – erst schreiben, dann aufdecken. Am iPhone reicht es auch im Kopf.">${esc(v.ans[v.i]||"")}</textarea>
+    ${v.help&&v.help[v.i]?`<div class="ptmine" style="background:#FFF8E6;color:#5A4300"><b style="font-size:12px">HILFE · DIESE STICHWORTE GEHÖREN IN DEINE ANTWORT</b><br>${C.map(c=>(c.match(/\*\*(.+?)\*\*/)||[,""])[1]).filter(Boolean).map(x=>"• "+abk(esc(x),fid)).join("<br>")}<div style="margin-top:6px;font-size:12.5px">Bilde daraus ganze Sätze. Mit Hilfe zählt jeder Haken trotzdem, aber merk dir die Frage für die nächste Runde.</div></div>`:`<button data-act="pthelp" style="background:#FFF8E6;color:#5A4300;box-shadow:inset 0 0 0 1.5px #F1DCA6">Hilfe: Stichworte zeigen</button>`}
     ${abkBox(ptQ(s),fid)}
     <div class="row" style="gap:8px"><button style="flex:1" data-act="ptskip">Überspringen</button><button class="btn-p" style="flex:2" data-act="ptshow">Aufdecken und vergleichen</button></div></div>`;
   }else{
@@ -709,7 +707,7 @@ function renderPT(){
     ${v.ans[v.i]?`<div class="ptmine"><b style="font-size:12px;color:var(--sub)">DEINE ANTWORT</b><br>${esc(v.ans[v.i])}</div>`:""}
     <div class="muted" style="font-size:13px">Tippe an, was du genannt hast:</div>
     ${C.map((c,k)=>`<button class="ptchk ${ck[k]?"on":""}" data-act="ptchk" data-k="${k}" aria-pressed="${ck[k]?"true":"false"}"><span class="bx">${ck[k]?"✓":""}</span><span class="tx">${abk(rt(c),fid)}</span></button>`).join("")}
-    <div class="ptmine" style="background:#EEF3FD;color:#141a26"><b style="font-size:12px;color:var(--blue)">MUSTERANTWORT</b><br>${abk(rt(s.text),fid)}</div>
+    <div class="ptmine" style="background:#EEF3FD;color:#141a26"><b style="font-size:12px;color:var(--blue)">ERKLÄRUNG AUS DER FOLIEN-TOUR</b><br>${abk(rt(s.text),fid)}</div>
     ${abkBox(s.titel+" "+s.text,fid)}
     <div class="row" style="gap:8px"><button style="flex:1" data-act="tourthema" data-tid="${esc(s.tid)}">Thema öffnen</button><button class="btn-p" style="flex:2" data-act="ptnext">${v.j>=v.seq.length-1?"Ergebnis ansehen":g<P?`Weiter · ${P-g} ${P-g===1?"Lücke":"Lücken"} merken`:"Weiter"}</button></div></div>`;
   }
@@ -721,11 +719,11 @@ function renderPT(){
 }
 function ptSaveAns(){const v=view.tour,e=$("#ptans");if(v&&e)v.ans[v.i]=e.value}
 function ptNext(){const v=view.tour,T=TOURS[v.fid],s=T.flat[v.i],P=ptChecks(s).length,ck=v.chk[v.i]||[],g=ck.filter(Boolean).length;
-  const R=ptRes(v.fid);R[ptKey(s)]={g,m:P,t:Date.now()};lsSet("ptres:"+v.fid,JSON.stringify(R));v.log[v.i]={g,m:P};
+  const R=ptRes(v.fid);R[ptKey(s)]={g,m:P,t:Date.now()};lsSet("ptres2:"+v.fid,JSON.stringify(R));v.log[v.i]={g,m:P};
   ptAdvance()}
 function ptAdvance(){const v=view.tour;
-  if(v.j>=v.seq.length-1){if(v.pm==="kap")lsSet("ptour:"+v.fid,0);clearInterval(ptTick);view={tab:"faecher",fach:v.fid,tour:{fid:v.fid,res:true,log:v.log,pm:null,mode:v.pm,i:v.seq[0],secs:Math.round((Date.now()-v.s0)/1000)}};render();window.scrollTo(0,0);return}
-  v.j++;v.i=v.seq[v.j];v.ph="q";v.t0=Date.now();if(v.pm==="kap")lsSet("ptour:"+v.fid,v.j);render();window.scrollTo(0,0)}
+  if(v.j>=v.seq.length-1){if(v.pm==="kap")lsSet("ptour2:"+v.fid,0);clearInterval(ptTick);view={tab:"faecher",fach:v.fid,tour:{fid:v.fid,res:true,log:v.log,pm:null,mode:v.pm,i:v.seq[0],secs:Math.round((Date.now()-v.s0)/1000)}};render();window.scrollTo(0,0);return}
+  v.j++;v.i=v.seq[v.j];v.ph="q";v.t0=Date.now();if(v.pm==="kap")lsSet("ptour2:"+v.fid,v.j);render();window.scrollTo(0,0)}
 function renderPTres(){const v=view.tour,T=TOURS[v.fid],K=T.kapitel,L=v.log,ix=Object.keys(L).map(Number);
   const g=ix.reduce((a,i)=>a+L[i].g,0),m=ix.reduce((a,i)=>a+L[i].m,0),pc=m?Math.round(g/m*100):0;
   const rows=K.map((k,ki)=>{const ii=ix.filter(i=>T.flat[i].ki===ki);if(!ii.length)return "";const a=ii.reduce((x,i)=>x+L[i].g,0),b=ii.reduce((x,i)=>x+L[i].m,0),q=a/b;
@@ -1131,7 +1129,8 @@ function act(e,b){
   if(a==="ptskip"){ptSaveAns();ptAdvance();return}
   if(a==="ptchk"){const v=view.tour,c=v.chk[v.i]||(v.chk[v.i]=[]);c[+d.k]=!c[+d.k];const y=window.scrollY;render();window.scrollTo(0,y);return}
   if(a==="ptnext"){ptNext();return}
-  if(a==="ptjump"){ptSaveAns();const v=view.tour;v.j=+d.i;v.i=v.seq[v.j];v.ph="q";v.t0=Date.now();lsSet("ptour:"+v.fid,v.j);render();return}
+  if(a==="pthelp"){ptSaveAns();const v=view.tour;(v.help||(v.help={}))[v.i]=1;render();return}
+  if(a==="ptjump"){ptSaveAns();const v=view.tour;let jj=v.seq.findIndex(x=>x>=+d.i);if(jj<0)return;v.j=jj;v.i=v.seq[v.j];v.ph="q";v.t0=Date.now();lsSet("ptour2:"+v.fid,v.j);render();return}
   if(a==="ptclose"){clearInterval(ptTick);const fid=view.tour.fid;view={tab:"faecher",fach:fid};render();window.scrollTo(0,0);return}
   if(a==="abk"){toast(d.t);return}
   if(a==="tournext"){tourStep(1);return}

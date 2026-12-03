@@ -18,7 +18,14 @@
      ],
      "titel": "Aufgabe 1: Die Kennzahlen im Überblick",
      "text": "**Schadenquote** = Schadenaufwand ÷ Beiträge, **Kostenquote** = Kosten ÷ Beiträge. Die **Combined Ratio** ist die Ergebniskennzahl der **Versicherungstechnik**: Welcher Anteil bleibt nach Leistung und Kosten vom Beitrag übrig? **Nettoverzinsung** misst die Kapitalanlage – die ist **nicht** Teil der CR.",
-     "tid": "cr"
+     "tid": "cr",
+     "pfrage": "Welche Kennzahlen gehören zur Versicherungstechnik, und welche nicht?",
+     "check": [
+      "Die **Schadenquote** = Schadenaufwand ÷ Beiträge.",
+      "Die **Kostenquote** = Kosten ÷ Beiträge.",
+      "Die **Combined Ratio** ist die Ergebniskennzahl der Versicherungstechnik.",
+      "Die **Nettoverzinsung** misst die **Kapitalanlage** – sie gehört **nicht** zur Combined Ratio."
+     ]
     },
     {
      "img": "tour/kaeseborn/s40.jpg",
@@ -31,7 +38,14 @@
      ],
      "titel": "Aufgabe 1 und 2: Combined Ratio",
      "text": "**CR = Schadenquote + Kostenquote** („Schaden-Kosten-Quote“). **Unter 100 %** → Gewinn aus dem Versicherungsgeschäft. Probleme: über **Schadenreservierung** beeinflussbar, das **Kapitalanlageergebnis fehlt**. Käseborn: Die CR misst **ausschließlich**, ob die Versicherungslösung funktioniert.",
-     "tid": "cr"
+     "tid": "cr",
+     "pfrage": "Was ist die Combined Ratio, wie wird sie berechnet, und was sagt sie aus?",
+     "check": [
+      "**Combined Ratio = Schadenquote + Kostenquote** (Schaden-Kosten-Quote).",
+      "**Unter 100 %** → Gewinn aus dem Versicherungsgeschäft selbst.",
+      "Sie misst **ausschließlich**, ob die **Versicherungslösung funktioniert** – ohne Kapitalanlage und Steuern.",
+      "Kritik: über die **Schadenreservierung** beeinflussbar, das **Kapitalanlageergebnis fehlt**."
+     ]
     },
     {
      "img": "tour/kaeseborn/s42.jpg",
@@ -44,7 +58,13 @@
      ],
      "titel": "Aufgabe 1: Was verbessert die CR?",
      "text": "Für jede Maßnahme prüfen: Senkt sie **Schäden, Abschlusskosten oder Verwaltungskosten** – oder erhöht sie die **Beiträge**? Dann wirkt sie. **Achtung Falle**: Asset Management outsourcen, Bankgebühren der Kapitalanlage, Kunstsammlung verkaufen → das ist **Kapitalanlage**, wirkt **nicht** auf die CR.",
-     "tid": "cr-wirkung"
+     "tid": "cr-wirkung",
+     "pfrage": "Mit welchen Maßnahmen lässt sich die Combined Ratio verbessern, und welche wirken nicht?",
+     "check": [
+      "Wirkt: **Schäden senken**, zum Beispiel durch strengere Schadenregulierung.",
+      "Wirkt: **Abschluss- und Verwaltungskosten senken** oder **Beiträge erhöhen**.",
+      "Wirkt **nicht**: Maßnahmen in der **Kapitalanlage**, zum Beispiel Asset Management outsourcen oder Bankgebühren nachverhandeln."
+     ]
     },
     {
      "img": "tour/kaeseborn/s43.jpg",
@@ -57,7 +77,13 @@
      ],
      "titel": "Aufgabe 1: Was verschlechtert die CR?",
      "text": "Wirkt: Inflation, Klimaschäden, Rabatte, Heiz- und Stromkosten, Brand im Rechenzentrum, Fehlzeiten, **Maklercourtage**, **Werbung**. Wirkt **nicht**: Personal im **Beteiligungsmanagement und Kapitalanlagecontrolling**. Sonderfall **Umsatzsteuer auf 25 %**: wirkt doch, weil Versicherer keine Vorsteuer abziehen können und die Steuer zu Kosten wird. **Ertragsteuern** wirken dagegen nicht. Und: 12 % Tariflohnsteigerung erhöht die Personalkosten.",
-     "tid": "cr-wirkung"
+     "tid": "cr-wirkung",
+     "pfrage": "Welche Entwicklungen verschlechtern die Combined Ratio, und welche nicht?",
+     "check": [
+      "Verschlechtert: **Inflation, Klimaschäden, Rabatte**.",
+      "Verschlechtert: höhere **Maklercourtage, Werbung, Personal- und Sachkosten** (auch Umsatzsteuer, weil kein Vorsteuerabzug).",
+      "Wirkt **nicht**: Personal im **Kapitalanlagecontrolling** und Beteiligungsmanagement sowie **Ertragsteuern**."
+     ]
     }
    ]
   },
@@ -75,7 +101,13 @@
      ],
      "titel": "Frage 3–5: Wachstumstreiberbaum",
      "text": "Die Spitzenkennzahl **Ø Erlös je AD-Mitarbeiter** wird in ihre Treiber zerlegt: **Anzahl Kunden × Ø Erlös je Kunde ÷ Anzahl AD-Mitarbeiter**. Nicht zeichnen, sondern die Zusammenhänge erklären und die Treiber auflisten.",
-     "tid": "vertrieb"
+     "tid": "vertrieb",
+     "pfrage": "Erklären Sie den Wachstumstreiberbaum im Vertrieb (Folie 14): Was ist die Spitzenkennzahl?",
+     "check": [
+      "Spitzenkennzahl: **Ø Erlös je Außendienstmitarbeiter**.",
+      "Sie ergibt sich aus **Anzahl Kunden × Ø Erlös je Kunde ÷ Anzahl Außendienstmitarbeiter**.",
+      "Nutzen: Man erkennt die **Stellhebel**, an denen man gezielt drehen kann."
+     ]
     },
     {
      "img": "tour/kaeseborn/d14.jpg",
@@ -88,7 +120,13 @@
      ],
      "titel": "Oberer Ast: Anzahl Kunden",
      "text": "**Kunden = Bestandskunden + Neukunden**. **Neukunden = Kundentermine × Kundengewinnungsquote**. **Kundentermine = Kundenansprachen × Terminquote**. Stellhebel: mehr ansprechen, besser terminieren, besser abschließen.",
-     "tid": "vertrieb"
+     "tid": "vertrieb",
+     "pfrage": "Wie setzt sich die Anzahl der Kunden im Wachstumstreiberbaum zusammen?",
+     "check": [
+      "**Anzahl Kunden = Bestandskunden + Neukunden**.",
+      "**Neukunden = Kundentermine × Kundengewinnungsquote**.",
+      "**Kundentermine = Kundenansprachen × Terminquote**."
+     ]
     },
     {
      "img": "tour/kaeseborn/d14.jpg",
@@ -101,7 +139,13 @@
      ],
      "titel": "Unterer Ast: Ø Erlös je Kunde",
      "text": "**Ø Erlös je Kunde = Verträge je Kunde × Ø Erlös je Vertrag**. **Verträge = Bestand + Neuabschlüsse − Stornierungen**. Stellhebel: Cross-Selling, höherwertige Verträge, weniger Storno.",
-     "tid": "vertrieb"
+     "tid": "vertrieb",
+     "pfrage": "Wie setzt sich der Ø Erlös je Kunde im Wachstumstreiberbaum zusammen?",
+     "check": [
+      "**Ø Erlös je Kunde = Verträge je Kunde × Ø Erlös je Vertrag**.",
+      "**Verträge je Kunde = Verträge ÷ Anzahl Kunden**.",
+      "**Verträge = Bestand + Neuabschlüsse − Stornierungen**."
+     ]
     }
    ]
   },
@@ -119,7 +163,13 @@
      ],
      "titel": "Frage 3–5: Kennzahlen-Cockpit (roter Kasten)",
      "text": "Nur der rote Kasten zählt: **7 Kategorien** mit ihren Kennzahlen. Eselsbrücke: **Geld – Kunde – Prozesse (ESAV) – Mitarbeiter**.",
-     "tid": "betrieb"
+     "tid": "betrieb",
+     "pfrage": "Nennen Sie die Kennzahlenkategorien zur Steuerung des Versicherungsbetriebs (Folie 22).",
+     "check": [
+      "**Finanzen/Kosten** und **Kunde/Vertriebspartner**.",
+      "Vier Prozess-Kategorien: **Effizienz, Service, Automatisierung/Digitalisierung, Vertriebssupport**.",
+      "**Mitarbeiter**."
+     ]
     },
     {
      "img": "tour/kaeseborn/d22.jpg",
@@ -132,7 +182,13 @@
      ],
      "titel": "Finanzen, Kunde, Effizienz",
      "text": "**Finanzen/Kosten**: Betriebskostenquote, Stückkosten je Bestandsvertrag. **Kunde/V-Partner**: Kunden- und Vertriebspartnerzufriedenheit. **Prozesse/Effizienz**: Calls und Arbeitsvolumen je verfügbarer AK, Weiterleitungsquote intern, Abgabequote Backoffice.",
-     "tid": "betrieb"
+     "tid": "betrieb",
+     "pfrage": "Nennen Sie Kennzahlen der Kategorien Finanzen, Kunde und Prozesse/Effizienz.",
+     "check": [
+      "**Finanzen/Kosten**: Betriebskostenquote, Stückkosten je Bestandsvertrag.",
+      "**Kunde/Vertriebspartner**: Kundenzufriedenheit, Vertriebspartnerzufriedenheit.",
+      "**Prozesse/Effizienz**: eingehende Calls und Arbeitsvolumen je verfügbarer Arbeitskraft, Weiterleitungsquote intern, Abgabequote Backoffice."
+     ]
     },
     {
      "img": "tour/kaeseborn/d22.jpg",
@@ -145,7 +201,14 @@
      ],
      "titel": "Service, Automatisierung, Vertriebssupport, Mitarbeiter",
      "text": "**Prozesse/Service**: fachliche Qualität, Beschwerden, SLA-Erreichung. **Prozesse/Autom.-Digit.**: Dunkelverarbeitungsquote, Self-Service-Quote, Einwilligungsquote Datennutzung. **Prozesse/Vertriebssupport**: Cross-/Upselling-Quote, Angebotsquote. **Mitarbeiter**: Fluktuation, Anwesenheit.",
-     "tid": "betrieb"
+     "tid": "betrieb",
+     "pfrage": "Nennen Sie Kennzahlen der Kategorien Service, Automatisierung, Vertriebssupport und Mitarbeiter.",
+     "check": [
+      "**Prozesse/Service**: fachliche Qualität, Beschwerden, Service-Level-Agreement-Erreichung.",
+      "**Prozesse/Automatisierung**: Dunkelverarbeitungsquote, Self-Service-Quote, Einwilligungsquote Datennutzung.",
+      "**Prozesse/Vertriebssupport**: Cross-/Upselling-Quote, Angebotsquote.",
+      "**Mitarbeiter**: Fluktuation, Anwesenheit."
+     ]
     }
    ]
   },
@@ -163,7 +226,12 @@
      ],
      "titel": "1. Optimierung der Schadenbearbeitung",
      "text": "Schneller und effizienter regulieren. Kennzahlen: **Schadenabschlussquote**, **Durchlaufzeiten**, **Anzahl Wiedereröffnungen**.",
-     "tid": "schaden"
+     "tid": "schaden",
+     "pfrage": "Nennen Sie die erste Stoßrichtung der Schadenperformance mit Kennzahlen (Folie 39).",
+     "check": [
+      "**Optimierung der Schadenbearbeitung** (schneller, effizienter).",
+      "Kennzahlen: **Schadenabschlussquote**, **Durchlaufzeiten**, **Anzahl Wiedereröffnungen**."
+     ]
     },
     {
      "img": "tour/kaeseborn/d39.jpg",
@@ -176,7 +244,13 @@
      ],
      "titel": "2. Reduzierung des Schadenaufwands",
      "text": "Weniger auszahlen. Kennzahlen: **Schadendurchschnitt**, **Schadenfrequenz**, **Betrugsfälle**. Senkt direkt die Schadenquote – und damit die **Combined Ratio**.",
-     "tid": "schaden"
+     "tid": "schaden",
+     "pfrage": "Nennen Sie die zweite Stoßrichtung der Schadenperformance mit Kennzahlen.",
+     "check": [
+      "**Reduzierung des Schadenaufwands** (weniger auszahlen).",
+      "Kennzahlen: **Schadendurchschnitt**, **Schadenfrequenz**, **Betrugsfälle**.",
+      "Sie senkt direkt die **Schadenquote** und damit die **Combined Ratio**."
+     ]
     },
     {
      "img": "tour/kaeseborn/d39.jpg",
@@ -189,7 +263,12 @@
      ],
      "titel": "3. Performanceanalyse von Partnernetzwerken",
      "text": "Werkstätten, Handwerker, Gutachter steuern. Kennzahlen: **Einhaltung von Service Levels**, **Kundenzufriedenheit**, **Kosten pro Schaden**.",
-     "tid": "schaden"
+     "tid": "schaden",
+     "pfrage": "Nennen Sie die dritte Stoßrichtung der Schadenperformance mit Kennzahlen.",
+     "check": [
+      "**Performanceanalyse von Partnernetzwerken** (Werkstätten, Handwerker, Gutachter).",
+      "Kennzahlen: **Einhaltung von Service Levels**, **Kundenzufriedenheit**, **Kosten pro Schaden**."
+     ]
     }
    ]
   }
