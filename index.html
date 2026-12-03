@@ -528,6 +528,7 @@ function renderThema(){
   app.innerHTML=h;
 }
 function renderDaten(){
+  if(!OFF.info&&!OFF.busy)offStatus().then(offRender);
   const n=Object.keys(store.p).length;
   app.innerHTML=`<h1>Lernstand</h1>
   ${!FS&&store.dirty>0?`<div class="fb bad" style="display:flex;flex-direction:column;gap:8px"><b>${store.dirty} Karte${store.dirty>1?"n":""} noch nicht in iCloud gesichert</b><span>Im Teilen-Menü „In Dateien sichern“ wählen, iCloud-Ordner, vorhandene lernstand.json ersetzen.</span><button class="btn-p" data-act="export">Jetzt sichern</button></div>`:""}
@@ -538,6 +539,7 @@ function renderDaten(){
    <div class="row" style="gap:8px"><button class="btn-p" style="flex:1" data-act="export">Exportieren</button><button style="flex:1" data-act="import">Importieren</button></div>
    <div class="muted">${n} Einträge gespeichert${store.lastExport?" · zuletzt gesichert "+esc(new Date(store.lastExport).toLocaleString("de-DE")):""}</div>
   </div>
+  ${offCard()}
   <div class="card" style="display:flex;flex-direction:column;gap:10px"><b>Inhalte</b><div class="muted">${F.map(f=>esc(f.name)+": "+(f.data?themen(f).length+" Themen, "+allCards(f).length+" Karten, "+aufgaben(f).length+" Aufgaben (Stand "+esc(f.data.stand||"–")+")":"keine Datei")).join("<br>")}</div><button data-act="reload">Inhalte neu laden</button></div>
   <div class="card"><button data-act="reset" style="width:100%;color:var(--red-d)">Lernstand auf diesem Gerät löschen</button></div>`;
   $("#dev").addEventListener("change",e=>{store.device=e.target.value.trim();save()});
@@ -1124,6 +1126,7 @@ function act(e,b){
   if(a==="revealfall"){const tgt=view.fall||S.ui;tgt.ans=($("#ans")||{}).value||"";tgt.revealed=true;render();return}
   if(a==="puzzle"){startPuzzle(d.fid,0);return}
   if(a==="tour"){openTour(d.fid);return}
+  if(a==="offall"){offAll();return}
   if(a==="ptstart"){ptStart(d.fid,d.m);return}
   if(a==="ptshow"){ptSaveAns();const v=view.tour;v.ph="a";if(!v.chk[v.i])v.chk[v.i]=[];render();return}
   if(a==="ptskip"){ptSaveAns();ptAdvance();return}
@@ -1293,9 +1296,50 @@ function closeBubble(){if(FS)SY.bclosed=true;else{SY.loaded=true;store.loadDay=t
 
 
 
+/* ============ Offline-Paket ============ */
+const OFF={DATA:"lernapp-data",busy:false,prog:null,remote:null,info:null,reload:false};
+const offAbs=p=>new URL(p,location.href).href;
+function offMap(){try{return JSON.parse(localStorage.getItem("offmap")||"{}")}catch(e){return {}}}
+function offSave(m){try{localStorage.setItem("offmap",JSON.stringify(m))}catch(e){}}
+async function offRemote(ms=4000){const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),ms);
+  try{const r=await fetch("content/files.json?fresh="+Date.now(),{cache:"no-store",signal:ctl.signal});clearTimeout(t);if(!r.ok)throw 0;const j=await r.json();OFF.remote=j;try{(await caches.open(OFF.DATA)).put(offAbs("content/files.json"),new Response(JSON.stringify(j),{headers:{"Content-Type":"application/json"}}))}catch(e){}return j}
+  catch(e){clearTimeout(t);try{const h=await (await caches.open(OFF.DATA)).match(offAbs("content/files.json"));if(h){OFF.remote=await h.json();OFF.remote.offline=true;return OFF.remote}}catch(e2){}return null}}
+async function offStatus(){const R=OFF.remote||await offRemote();if(!R)return null;const m=offMap(),c=await caches.open(OFF.DATA);
+  let have=0,haveB=0,tot=0,totB=0;const changed=[],missing=[],unknown=[];
+  for(const [p,v] of Object.entries(R.files)){tot++;totB+=v.s;
+    if(m[p]){if(m[p]===v.h){have++;haveB+=v.s}else changed.push(p)}
+    else if(await c.match(offAbs(p)))unknown.push(p);else missing.push(p)}
+  OFF.info={have,haveB,tot,totB,changed,missing,unknown,stand:R.stand,offline:!!R.offline,full:localStorage.getItem("offfull")==="1"};return OFF.info}
+async function offFetch(paths,label){if(OFF.busy||!paths.length)return 0;OFF.busy=true;const R=OFF.remote,m=offMap(),c=await caches.open(OFF.DATA);
+  let done=0,fail=0;OFF.prog={n:0,of:paths.length,label};offRender();
+  const q=paths.slice();const work=async()=>{while(q.length){const p=q.shift();
+    try{const r=await fetch(p+"?fresh="+(R.files[p]?.h||Date.now()),{cache:"no-store"});if(!r.ok)throw 0;await c.put(offAbs(p),r);m[p]=R.files[p].h}catch(e){fail++}
+    done++;OFF.prog.n=done;if(done%5===0||!q.length){offSave(m);offRender()}}};
+  await Promise.all([work(),work(),work(),work()]);offSave(m);OFF.busy=false;OFF.prog=null;await offStatus();offRender();return fail}
+async function offAll(){try{if(navigator.storage&&navigator.storage.persist)await navigator.storage.persist()}catch(e){}
+  localStorage.setItem("offfull","1");const I=await offStatus();if(!I){toast("Keine Verbindung – bitte im WLAN starten");return}
+  const fail=await offFetch([...I.changed,...I.unknown,...I.missing],"Lade Inhalte");toast(fail?`${fail} Dateien fehlen noch – später nochmal tippen`:"Alles offline verfügbar")}
+// Beim Start: Änderungen erkennen und nachladen (JSON zuerst, damit die App gleich aktuell ist)
+async function offBoot(){if(!navigator.onLine)return;const R=await offRemote(2500);if(!R||R.offline)return;const I=await offStatus();if(!I)return;
+  const upd=[...I.changed,...I.unknown],json=upd.filter(p=>p.endsWith(".json")),rest=upd.filter(p=>!p.endsWith(".json"));
+  if(json.length)await offFetch(json,"Aktualisiere Inhalte");
+  const more=I.full?[...rest,...I.missing]:rest;
+  if(more.length)offFetch(more,"Lade neue Folien").then(()=>{if(I.full&&!OFF.busy)offRender()});
+  if(json.length)OFF.updated=json.length}
+function offCard(){const I=OFF.info,P=OFF.prog;
+  if(!I)return `<div class="card" id="offcard"><b>Offline lernen</b><div class="muted">Status wird geprüft …</div></div>`;
+  const mb=b=>(b/1e6).toFixed(0)+" MB",ok=I.have===I.tot&&!I.changed.length;
+  return `<div class="card" id="offcard" style="display:flex;flex-direction:column;gap:10px"><b>Offline lernen (Zug, Funkloch)</b>
+  <div class="ptbar"><b style="width:${Math.round(I.haveB/I.totB*100)}%;background:${ok?"#16A34A":"var(--blue)"}"></b></div>
+  <div class="txt">${ok?"<b>Alles offline verfügbar.</b> Du kannst ohne Netz lernen – auch Folien-Touren und Prüfungs-Touren.":`<b>${I.have} von ${I.tot} Dateien</b> offline (${mb(I.haveB)} von ${mb(I.totB)}).`}
+  ${I.changed.length?`<br><b style="color:#C2410C">${I.changed.length} Dateien wurden geändert</b> – werden beim nächsten Start mit Netz automatisch aktualisiert.`:""}</div>
+  ${P?`<div class="muted">${esc(P.label)} … ${P.n} / ${P.of}</div>`:`<button class="btn-p" data-act="offall" ${ok?"style=\"display:none\"":""}>${I.have?"Fehlende und geänderte Dateien laden":"Alles für offline laden ("+mb(I.totB)+")"}</button>`}
+  <div class="muted" style="font-size:12.5px">Inhaltsstand: ${esc(I.stand||"–")}${I.offline?" · gerade offline":""}. Mit Netz prüft die App bei jedem Start, ob sich etwas geändert hat, und lädt es nach. Tipp: Lade vor der Fahrt im WLAN alles einmal und öffne die App über das Symbol auf dem Home-Bildschirm.</div></div>`}
+function offRender(){const el=$("#offcard");if(el)el.outerHTML=offCard();const b=$("#offpill");if(b&&OFF.prog)b.textContent=`${OFF.prog.label} ${OFF.prog.n}/${OFF.prog.of}`;else if(b)b.remove()}
+
 /* ============ Start ============ */
 $("#file").addEventListener("change",importFile);
-loadContent().then(render).catch(()=>{app.innerHTML=`<div class="card"><b>Inhalte konnten nicht geladen werden.</b><p class="txt muted">Die App muss über GitHub Pages (oder einen Webserver) geöffnet werden, nicht als Datei. Offline funktioniert sie, sobald sie einmal online geladen wurde.</p></div>`});
+offBoot().catch(()=>{}).finally(()=>{}).then(()=>loadContent()).then(()=>{render();if(OFF.updated)toast(`${OFF.updated} Inhaltsdateien aktualisiert`)}).catch(()=>{app.innerHTML=`<div class="card"><b>Inhalte konnten nicht geladen werden.</b><p class="txt muted">Die App muss über GitHub Pages (oder einen Webserver) geöffnet werden, nicht als Datei. Offline funktioniert sie, sobald sie einmal online geladen wurde.</p></div>`});
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 
 /* Lücken hinter der (durchsichtigen) iOS-Tastatur ausblenden */
