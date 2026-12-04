@@ -43,6 +43,7 @@ nav button.on{color:var(--blue);font-weight:600}
 .head{position:sticky;top:var(--safe);z-index:10;background:var(--bg);margin:-6px -14px 0;padding:2px 14px 0;display:flex;flex-direction:column;gap:6px}
 .head .back{width:34px;height:34px;min-height:34px;background:none;margin-left:-8px}
 .head .bar,.head .bar>div{height:3px}
+.mq{font-size:15px;font-weight:400;line-height:1.45;color:var(--ink);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.mq.open{display:block}
 .htitle{background:#fff;border-radius:16px 16px 0 0;border-bottom:1px solid var(--line);padding:12px 14px 9px;margin-top:2px}
 .head:has(.htitle)+.card,.head:has(.htitle)+details.card{border-top-left-radius:0;border-top-right-radius:0;margin-top:-12px}
 .stages .wide{flex:2.2}
@@ -947,15 +948,15 @@ function mAnsHTML(k,fid){
 function mTab(t){return `<div class="mxw"><table class="mx"><tr>${t.kopf.map(c=>`<th>${rt(c)}</th>`).join("")}</tr>${t.zeilen.map(r=>`<tr>${r.map(c=>`<td>${rt(c)}</td>`).join("")}</tr>`).join("")}</table></div>`}
 function mFrage(k,fid){return `<div class="card" style="display:flex;flex-direction:column;gap:8px"><div class="lab" style="margin:0">${esc(k.nr.startsWith("Fall")||k.nr==="K"?"Avella":"Verständnisfrage "+k.nr)}</div><b style="font-size:16px;line-height:1.4">${abk(esc(k.frage),fid)}</b></div>`}
 function renderMuster(it,f,h,H){
-  const k=it.k,u=S.ui,fid=it.fid;
+  const k=it.k,u=S.ui,fid=it.fid,lang=k.frage.length>200;
+  H=`<div class="lab" style="margin:0 0 4px">${esc(k.nr.startsWith("Fall")?"Avella · "+k.nr:k.nr==="K"?"Avella · Zusatzfrage":"Klausurfrage "+k.nr)}</div><div class="mq${u.qx?" open":""}" ${lang?`data-act="qexp"`:""}>${abk(esc(k.frage),fid)}</div>${lang?`<div class="muted" style="font-size:12px;margin-top:3px">${u.qx?"Antippen zum Einklappen":"Ganze Frage: antippen"}</div>`:""}`;
   if(it.stage===1){
-    h+=mFrage(k,fid);
     if(k.bild)h+=`<div class="bsp"><div class="bh">Zum Vorstellen</div>${abk(rt(k.bild),fid)}</div>`;
     if(k.hinweis)h+=`<div class="acht"><div class="bh">Achtung</div>${abk(rt(k.hinweis),fid)}</div>`;
     h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px">${mAnsHTML(k,fid)}</div><button class="btn-p" data-act="seen">Verstanden – weiter zu den Lücken</button>`;
   }else if(it.stage===2){
     let gi=0;const sols=[];
-    h+=mFrage(k,fid)+`<div class="card" style="display:flex;flex-direction:column;gap:12px"><b style="font-size:15px">Fülle die Lücken in der Klausurantwort.</b>`;
+    h+=`<div class="card" style="display:flex;flex-direction:column;gap:12px"><b style="font-size:15px">Fülle die Lücken in der Klausurantwort.</b>`;
     k.s.forEach(x=>{
       h+=`<div class="cloze">`+x.split(/\{\{(.*?)\}\}/).map((p,j)=>{
         if(j%2===0)return abk(rt(p),fid);
@@ -972,7 +973,7 @@ function renderMuster(it,f,h,H){
       h+=`<div class="fb ${nOk===n?"ok":"bad"}">${nOk} von ${n} Lücken richtig.</div>`+rateBar(nOk===n?"good":nOk>=n/2?"hard":"again");}
   }else if(it.stage===3){
     const done=u.ord.length===k.s.length;
-    h+=mFrage(k,fid)+`<div class="card" style="display:flex;flex-direction:column;gap:8px"><b style="font-size:15px">Bring die Sätze der Klausurantwort in die richtige Reihenfolge.</b><span class="muted">Tippe die Sätze nacheinander an.</span>`;
+    h+=`<div class="card" style="display:flex;flex-direction:column;gap:8px"><b style="font-size:15px">Bring die Sätze der Klausurantwort in die richtige Reihenfolge.</b><span class="muted">Tippe die Sätze nacheinander an.</span>`;
     k.s.forEach((x,i)=>{const ok=i<u.ord.length;
       h+=`<div class="row" style="gap:10px;align-items:flex-start"><span style="flex:none;width:26px;height:26px;border-radius:13px;background:${ok?"#2E9E5B":"var(--line)"};color:${ok?"#fff":"var(--sub)"};font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:6px">${i+1}</span><div style="flex:1;border:1.5px ${ok?"solid #2E9E5B":"dashed var(--line)"};background:${ok?"#EEF8F2":"transparent"};border-radius:12px;padding:8px 11px;min-height:38px;font-size:14px;line-height:1.45">${ok?abk(rt(mPlain(x)),fid):""}</div></div>`});
     h+=`</div>`;
@@ -981,7 +982,7 @@ function renderMuster(it,f,h,H){
       if(u.bad!=null)h+=`<div class="muted" style="text-align:center">Dieser Satz kommt später. Welcher Satz ist jetzt dran?</div>`;
     }else h+=`<div class="fb ${u.err?"bad":"ok"}">${u.err?u.err+" Fehlversuch"+(u.err>1?"e":"")+" – schau dir die Reihenfolge nochmal an.":"Reihenfolge stimmt."}</div>`+rateBar(u.err>2?"again":u.err?"hard":"good");
   }else{
-    h+=mFrage(k,fid)+`<div class="card" style="display:flex;flex-direction:column;gap:10px"><label class="muted" style="display:flex;flex-direction:column;gap:6px">Deine Antwort (tippen oder diktieren)<textarea id="ans" ${u.revealed?"readonly":""}>${esc(u.ans||"")}</textarea></label>`;
+    h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px"><label class="muted" style="display:flex;flex-direction:column;gap:6px">Deine Antwort (tippen oder diktieren)<textarea id="ans" ${u.revealed?"readonly":""}>${esc(u.ans||"")}</textarea></label>`;
     if(!u.revealed)h+=`<button data-act="mhelp">${u.help?"Satzanfänge ausblenden":"Hilfe: Satzanfänge zeigen"}</button>`;
     if(u.help&&!u.revealed)h+=`<div class="bsp">${k.kernpunkte.map(x=>`<div style="margin:3px 0">${esc(x.replace(/\*\*/g,"").split(/\s+/).slice(0,4).join(" "))} …</div>`).join("")}</div>`;
     h+=`</div>`;
@@ -1267,6 +1268,7 @@ function act(e,b){
     u.vals={}; document.querySelectorAll("[data-gap]").forEach(inp=>u.vals[inp.dataset.gap]=inp.value);
     u.res=sols.map((alts,i)=>a==="check3"&&norm(u.vals[i]||"")!==""&&alts.some(x=>norm(x)===norm(u.vals[i]||"")));
     u.checked=true;render();return}
+  if(a==="qexp"){if(!u.checked)document.querySelectorAll("[data-gap]").forEach(inp=>{u.vals=u.vals||{};u.vals[inp.dataset.gap]=inp.value});const ta=$("#ans");if(ta&&!u.revealed)u.ans=ta.value;u.qx=!u.qx;render();return}
   if(a==="bau"){const i=+d.i;if(i===u.ord.length){u.ord.push(i);u.bad=null}else{u.bad=i;u.err++}render();return}
   if(a==="mhelp"){u.ans=($("#ans")||{}).value||"";u.help=!u.help;render();return}
   if(a==="reveal4"){u.ans=$("#ans").value;u.revealed=true;u.kp=[];render();return}
@@ -1412,7 +1414,7 @@ async function offAll(){try{if(navigator.storage&&navigator.storage.persist)awai
   localStorage.setItem("offfull","1");const I=await offStatus();if(!I){toast("Keine Verbindung – bitte im WLAN starten");return}
   const fail=await offFetch([...I.changed,...I.unknown,...I.missing],"Lade Inhalte");toast(fail?`${fail} Dateien fehlen noch – später nochmal tippen`:"Alles offline verfügbar")}
 // Beim Start: Änderungen erkennen und nachladen (JSON zuerst, damit die App gleich aktuell ist)
-const APPV="v51";
+const APPV="v52";
 async function appStale(R){ // Inhalte sind neuer als die App: App frisch laden statt mit altem Code weiterzumachen
   if(!R||!R.app||R.app===APPV||R.offline)return false;
   if(sessionStorage.getItem("appreload")===R.app){toast("App-Update wird gerade noch verteilt – in ein paar Minuten neu öffnen");return false}
