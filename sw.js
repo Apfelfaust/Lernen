@@ -1,6 +1,6 @@
-const V="v50",SHELL_C="shell-"+V,DATA="lernapp-data";
+const V="v51",SHELL_C="shell-"+V,DATA="lernapp-data";
 const SHELL=["./","index.html","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png"];
-self.addEventListener("install",e=>{e.waitUntil(caches.open(SHELL_C).then(c=>c.addAll(SHELL)));self.skipWaiting()});
+self.addEventListener("install",e=>{e.waitUntil(caches.open(SHELL_C).then(c=>c.addAll(SHELL.map(u=>new Request(u,{cache:"reload"})))));self.skipWaiting()});
 // alte Shell-Caches löschen, Inhalte (lernapp-data) bleiben erhalten
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==SHELL_C&&k!==DATA).map(k=>caches.delete(k)))));self.clients.claim()});
 const timeout=(p,ms)=>Promise.race([p,new Promise((_,j)=>setTimeout(()=>j(new Error("timeout")),ms))]);
@@ -16,6 +16,6 @@ self.addEventListener("fetch",e=>{
     return;
   }
   // App selbst und files.json: Netz zuerst (max. 4 s), sonst Cache
-  e.respondWith(timeout(fetch(r),4000).then(res=>{if(res.ok){const cp=res.clone();caches.open(u.pathname.endsWith("/files.json")?DATA:SHELL_C).then(c=>c.put(u.origin+u.pathname,cp))}return res})
+  e.respondWith(timeout(fetch(u.href,{cache:"no-cache",credentials:"same-origin"}),4000).then(res=>{if(res.ok){const cp=res.clone();caches.open(u.pathname.endsWith("/files.json")?DATA:SHELL_C).then(c=>c.put(u.origin+u.pathname,cp))}return res})
     .catch(()=>caches.match(u.origin+u.pathname,{ignoreSearch:true}).then(h=>h||caches.match(r,{ignoreSearch:true}))));
 });
