@@ -19,11 +19,11 @@
      "titel": "Frage 1: Bilanz und Jahresabschluss",
      "text": "**Bilanz i. e. S.** = Gegenüberstellung von **Vermögen und Schulden** eines Kaufmanns zum Stichtag. **Bilanz i. w. S.** wird oft als Synonym für den ganzen **Jahresabschluss** benutzt (Bilanz, GuV, Anhang). Bilanzierung = die Erstellung dieses Abschlusses nach HGB.",
      "tid": "grundlagen",
-     "pfrage": "Definieren Sie den Begriff Bilanzierung, und grenzen Sie ihn vom Jahresabschluss ab.",
+     "pfrage": "Definieren Sie den Begriff Bilanzierung und grenzen Sie diesen vom Begriff Jahresabschluss ab.",
      "check": [
-      "Eine **Bilanz im engeren Sinn** stellt **Vermögen und Schulden** eines Kaufmanns zum Stichtag gegenüber.",
-      "Der Begriff Bilanz wird oft auch für den ganzen **Jahresabschluss** benutzt (Bilanz im weiteren Sinn: Bilanz, GuV, Anhang).",
-      "**Bilanzierung** ist die Erstellung dieses Abschlusses nach den Regeln des Handelsgesetzbuchs (HGB)."
+      "**Bilanzierung** bedeutet, dass ein Kaufmann zum Stichtag sein Vermögen und seine Schulden in der Bilanz gegenüberstellt.",
+      "Der **Jahresabschluss** umfasst mehr als die Bilanz. Der Jahresabschluss besteht aus Bilanz und Gewinn- und Verlustrechnung, bei Kapitalgesellschaften zusätzlich aus dem Anhang (§ 242 Abs. 3 und § 264 Abs. 1 HGB).",
+      "Deshalb ist die Bilanz nur ein **Teil** des Jahresabschlusses. Wird das Wort „Bilanz“ für den ganzen Jahresabschluss benutzt, spricht man von der Bilanz im weiteren Sinn."
      ]
     },
     {
@@ -79,9 +79,8 @@
      "tid": "grundlagen",
      "pfrage": "Nennen Sie zwei Adressaten der Bilanzierung mit ihren möglichen Motiven.",
      "check": [
-      "**Eigentümer** wollen wissen, wie viel **Rendite und Ausschüttung** möglich ist.",
-      "**Banken** wollen wissen, ob das Unternehmen **kreditwürdig** ist und den Kredit zurückzahlen kann.",
-      "Weitere: **Finanzamt** (Steuern), Mitarbeiter, Lieferanten, Kunden."
+      "Ein Adressat sind die **Eigentümer**. Die Eigentümer wollen wissen, wie rentabel ihr Kapital ist und wie viel ausgeschüttet werden kann.",
+      "Ein zweiter Adressat sind die **Banken** als Kreditgeber. Die Banken prüfen die Bonität, also ob Zins und Tilgung künftig gezahlt werden können."
      ]
     },
     {
@@ -96,13 +95,13 @@
      "titel": "Kaufmannsbegriff – wer muss bilanzieren?",
      "text": "**Ist-Kaufmann (§ 1 HGB)**: Gewerbebetrieb mit kaufmännischer Organisation. **Kann-Kaufmann (§ 2 HGB)**: Kleingewerbe, erst durch freiwillige Eintragung. **Form-Kaufmann (§ 6 HGB)**: GmbH, AG – Kaufmann kraft Rechtsform. Wer Kaufmann ist, muss Bücher führen (**§ 238 HGB**) und bilanzieren (**§ 242 HGB**); über **§ 140 AO** gilt das auch fürs Steuerrecht. **Freiberufler** (Arzt, Anwalt) sind **keine** Kaufleute.",
      "tid": "grundlagen",
-     "pfrage": "Welche Arten von Kaufleuten gibt es, und was folgt aus der Kaufmannseigenschaft?",
+     "pfrage": "Zusatzfrage (laut Avella klausurrelevant): Wer ist Kaufmann und muss deshalb Bücher führen und bilanzieren?",
      "check": [
-      "**Ist-Kaufmann (§ 1 HGB)**: Gewerbebetrieb mit kaufmännischer Organisation.",
-      "**Kann-Kaufmann (§ 2 HGB)**: Kleingewerbe, erst durch **freiwillige Eintragung** ins Handelsregister.",
-      "**Form-Kaufmann (§ 6 HGB)**: GmbH und AG sind Kaufmann **kraft Rechtsform**.",
-      "Folge: **Buchführungspflicht (§ 238 HGB)** und **Bilanzierungspflicht (§ 242 HGB)**; über **§ 140 AO** auch fürs Steuerrecht.",
-      "**Freiberufler** wie Ärzte oder Anwälte sind **keine** Kaufleute."
+      "Kaufmann ist, wer ein **Handelsgewerbe** betreibt. Ein Kaufmann muss Bücher führen (§ 238 HGB) und einen Jahresabschluss aufstellen (§ 242 HGB).",
+      "Der **Istkaufmann** betreibt ein Gewerbe, das einen kaufmännisch eingerichteten Geschäftsbetrieb erfordert (§ 1 HGB). Der Istkaufmann ist Kaufmann auch ohne Eintragung ins Handelsregister.",
+      "Der **Kannkaufmann** betreibt ein Kleingewerbe und wird erst durch freiwillige Eintragung ins Handelsregister Kaufmann (§ 2 HGB).",
+      "Der **Formkaufmann** ist Kaufmann kraft Rechtsform, zum Beispiel GmbH oder Aktiengesellschaft (§ 6 HGB).",
+      "Freiberufler wie Ärzte oder Anwälte sind **keine** Kaufleute. Über § 140 AO gilt die Buchführungspflicht auch für das Steuerrecht."
      ]
     }
    ]
@@ -161,11 +160,11 @@
      "titel": "Frage 5: Inventar – und was in die Bilanz geht",
      "text": "Das **Inventar** ist das **Ergebnis** der Inventur: ein Verzeichnis aller Vermögens- und Schuldposten mit **Menge, Art und Wert** (Vermögen – Schulden = Reinvermögen). Kette: **Inventur → Inventar → Bilanz**. In die Bilanz werden die **Werte zusammengefasst** übernommen, nicht die Mengen.",
      "tid": "inventur",
-     "pfrage": "Beschreiben Sie die Verbindung zwischen Inventur, Inventar und Bilanz.",
+     "pfrage": "Beschreiben Sie die Verbindung zwischen Inventur, Inventar und Bilanz. Was wird letztlich in die Bilanz übernommen?",
      "check": [
-      "Die **Inventur** ist die Tätigkeit, das **Inventar** ihr Ergebnis.",
-      "Das Inventar ist ein **Verzeichnis** aller Vermögens- und Schuldposten mit **Menge, Art und Wert**.",
-      "In die **Bilanz** werden die **Werte zusammengefasst** übernommen, nicht die Mengen."
+      "Die **Inventur** ist die Tätigkeit: Alle Vermögensgegenstände und Schulden werden durch Zählen, Messen und Wiegen erfasst (§ 240 HGB).",
+      "Das **Inventar** ist das Ergebnis der Inventur. Das Inventar ist ein Verzeichnis aller Vermögensgegenstände und Schulden mit Menge, Art und Wert.",
+      "Das Inventar ist der Ausgangspunkt für die **Bilanz**. In die Bilanz werden nur die zusammengefassten Werte übernommen, nicht die Mengen."
      ]
     }
    ]
@@ -185,11 +184,11 @@
      "titel": "Frage 8: Grunde nach vs. Höhe nach",
      "text": "**Ansatz dem Grunde nach**: **Ob** ein Posten in die Bilanz darf/muss (ist es ein Vermögensgegenstand oder eine Schuld? gibt es ein Verbot/Wahlrecht?). **Ansatz der Höhe nach** (Bewertung): **Mit welchem Wert** – Erstbewertung (AK/HK) und Folgebewertung (Abschreibungen). Das ist das Prüfschema für **jede** Bilanzposten-Aufgabe.",
      "tid": "ansatz",
-     "pfrage": "Unterscheiden Sie „Bilanzierung dem Grunde nach“ und „Bilanzierung der Höhe nach“.",
+     "pfrage": "Unterscheiden Sie die Begriffe „Bilanzierung dem Grunde nach“ und „Bilanzierung der Höhe nach“.",
      "check": [
-      "**Dem Grunde nach**: **Ob** ein Posten in die Bilanz darf oder muss (Vermögensgegenstand? Pflicht, Wahlrecht oder Verbot?).",
-      "**Der Höhe nach**: **Mit welchem Wert** der Posten angesetzt wird.",
-      "Bewertung in zwei Schritten: **Erstbewertung** (Anschaffungs- oder Herstellungskosten) und **Folgebewertung** (Abschreibungen)."
+      "Die **Bilanzierung dem Grunde nach** klärt, ob ein Posten in die Bilanz aufgenommen werden muss, darf oder nicht darf. Dafür wird geprüft, ob ein Vermögensgegenstand oder eine Schuld vorliegt und ob ein Gebot, Wahlrecht oder Verbot besteht.",
+      "Die **Bilanzierung der Höhe nach** klärt, mit welchem Wert der Posten angesetzt wird. Dazu gehören die Erstbewertung mit Anschaffungs- oder Herstellungskosten und die Folgebewertung, zum Beispiel durch Abschreibungen.",
+      "Deshalb wird immer zuerst der Ansatz dem Grunde nach geprüft und erst danach die Bewertung (Folie 52)."
      ]
     },
     {
@@ -206,10 +205,9 @@
      "tid": "ansatz",
      "pfrage": "Erläutern Sie die Bilanzierungsfähigkeit von Forschungsaufwendungen anhand der Kriterien für einen Vermögensgegenstand.",
      "check": [
-      "Ein Vermögensgegenstand muss **werthaltig** sein, also einen wirtschaftlichen Nutzen haben.",
-      "Er muss **greifbar** und **selbständig bewertbar bzw. einzeln veräußerbar** sein.",
-      "Bei **Forschung** ist offen, ob je ein verwertbarer Gegenstand entsteht – die Kriterien sind **nicht erfüllt**.",
-      "Folge: **Aktivierungsverbot** (§ 255 Abs. 2 Satz 4 HGB), die Kosten bleiben Aufwand."
+      "Forschungsaufwendungen dürfen **nicht aktiviert** werden (§ 255 Abs. 2 Satz 4 HGB).",
+      "Ein Vermögensgegenstand muss werthaltig sein, also einen künftigen wirtschaftlichen Nutzen haben. Außerdem muss ein Vermögensgegenstand greifbar und selbständig bewertbar beziehungsweise einzeln veräußerbar sein.",
+      "Bei der Forschung ist noch völlig offen, ob jemals ein verwertbares Ergebnis entsteht. Das bedeutet, der Nutzen ist unsicher und es gibt noch keinen einzeln veräußerbaren Gegenstand. Deshalb erfüllen Forschungsaufwendungen die Kriterien nicht und bleiben Aufwand."
      ]
     },
     {
@@ -261,11 +259,12 @@
      "titel": "Frage 22: Ansatzstetigkeit – die „Ansatzfalle“",
      "text": "**Ansatzstetigkeit (§ 246 Abs. 3 HGB)**: Einmal gewählte **Ansatzwahlrechte** müssen beibehalten werden. Wer z. B. einmal Entwicklungskosten aktiviert, muss es künftig weiter tun (**Ansatzfalle**). Nicht verwechseln mit der **Bewertungsstetigkeit (§ 252 Abs. 1 Nr. 6 HGB)**: Die betrifft die **Bewertungsmethoden** (z. B. Abschreibungsmethode).",
      "tid": "ansatz",
-     "pfrage": "Unterscheiden Sie Ansatzstetigkeit (§ 246 Abs. 3 HGB) und Bewertungsstetigkeit (§ 252 Abs. 1 Nr. 6 HGB).",
+     "pfrage": "Unterscheiden Sie die Begriffe Ansatzstetigkeit (§ 246 Abs. 3 HGB) und Bewertungsstetigkeit (§ 252 Abs. 1 Nr. 6 HGB).",
      "check": [
-      "**Ansatzstetigkeit**: Einmal ausgeübte **Ansatzwahlrechte** müssen beibehalten werden.",
-      "Beispiel: Wer einmal Entwicklungskosten aktiviert, muss es künftig weiter tun (**„Ansatzfalle“**).",
-      "**Bewertungsstetigkeit**: Einmal gewählte **Bewertungsmethoden** (zum Beispiel Abschreibungsmethode) müssen beibehalten werden."
+      "Die **Ansatzstetigkeit** bedeutet, dass einmal ausgeübte Ansatzwahlrechte beibehalten werden müssen (§ 246 Abs. 3 HGB). Die Ansatzstetigkeit betrifft also die Frage, ob ein Posten in die Bilanz kommt.",
+      "Ein Beispiel ist die Aktivierung von Entwicklungskosten: Wer das Wahlrecht einmal nutzt, muss auch künftige Entwicklungskosten aktivieren (Ansatzfalle).",
+      "Die **Bewertungsstetigkeit** bedeutet, dass einmal gewählte Bewertungsmethoden beibehalten werden müssen (§ 252 Abs. 1 Nr. 6 HGB). Die Bewertungsstetigkeit betrifft also die Frage, mit welchem Wert ein Posten angesetzt wird, zum Beispiel die Abschreibungsmethode.",
+      "Beide Grundsätze sichern die Vergleichbarkeit der Jahresabschlüsse und verhindern, dass Wahlrechte jedes Jahr neu für Bilanzpolitik genutzt werden."
      ]
     }
    ]
@@ -285,12 +284,10 @@
      "titel": "Frage 10: Die GoB im Überblick (§ 252 Abs. 1 HGB)",
      "text": "Nr. 1 **Bilanzidentität** (Schlussbilanz = Eröffnungsbilanz), Nr. 2 **Going Concern** (Fortführung), Nr. 3 **Einzelbewertung** + Stichtagsprinzip, Nr. 4 **Vorsichtsprinzip** mit **Realisations-** und **Imparitätsprinzip**, Nr. 5 **Periodisierung**, Nr. 6 **Bewertungsstetigkeit**. Für Frage 10: zwei davon mit Norm und Beispiel – das NWB hilft beim Finden.",
      "tid": "gob",
-     "pfrage": "Erläutern Sie zwei Grundsätze ordnungsmäßiger Buchführung (GoB) mit Rechtsnorm und Beispiel.",
+     "pfrage": "Erläutern Sie zwei selbst ausgewählte GoB unter Angabe der Rechtsnorm sowie eines Beispiels.",
      "check": [
-      "**Bilanzidentität** (§ 252 Abs. 1 Nr. 1 HGB): Die Schlussbilanz eines Jahres ist die Eröffnungsbilanz des nächsten.",
-      "**Unternehmensfortführung / Going Concern** (Nr. 2): Bewertet wird so, als ob das Unternehmen weiterläuft.",
-      "**Einzelbewertung** (Nr. 3): Jeder Vermögensgegenstand wird einzeln bewertet.",
-      "**Vorsichtsprinzip** (Nr. 4), **Periodisierung** (Nr. 5), **Bewertungsstetigkeit** (Nr. 6) – zwei davon mit Beispiel genügen."
+      "Ein Grundsatz ist das **Vorsichtsprinzip** (§ 252 Abs. 1 Nr. 4 HGB). Das bedeutet, dass vorsichtig bewertet wird, zum Beispiel muss ein drohender Verlust aus einem Auftrag schon jetzt als Rückstellung erfasst werden.",
+      "Ein zweiter Grundsatz ist die **Einzelbewertung** (§ 252 Abs. 1 Nr. 3 HGB). Das bedeutet, dass jeder Vermögensgegenstand und jede Schuld einzeln bewertet wird, zum Beispiel darf der Kursverlust einer Aktie nicht mit dem Kursgewinn einer anderen Aktie verrechnet werden."
      ]
     },
     {
@@ -307,10 +304,10 @@
      "tid": "gob",
      "pfrage": "Erläutern Sie das Vorsichtsprinzip.",
      "check": [
-      "**§ 252 Abs. 1 Nr. 4 HGB**: Es ist **vorsichtig** zu bewerten.",
-      "Daraus folgt das **Realisationsprinzip**: Nur **tatsächlich entstandene Gewinne** werden ausgewiesen.",
-      "Und das **Imparitätsprinzip**: **Drohende Verluste** werden schon erfasst, bevor sie eintreten.",
-      "Ergebnis: Im Zweifel rechnet sich der Kaufmann **ärmer** – das schützt die Gläubiger."
+      "Das **Vorsichtsprinzip** bedeutet, dass der Kaufmann vorsichtig bewerten muss (§ 252 Abs. 1 Nr. 4 HGB).",
+      "Deshalb darf sich der Kaufmann nicht reicher rechnen, als er ist, und die Gläubiger werden geschützt.",
+      "Aus dem Vorsichtsprinzip folgt das **Realisationsprinzip**: Gewinne werden erst ausgewiesen, wenn sie realisiert sind.",
+      "Außerdem folgt daraus das **Imparitätsprinzip**: Drohende Verluste werden schon erfasst, sobald sie absehbar sind."
      ]
     },
     {
@@ -325,11 +322,12 @@
      "titel": "Frage 12: Realisationsprinzip – wann ist ein Umsatz da?",
      "text": "Mögliche Zeitpunkte: **Vertragsabschluss**, **Lieferung/Leistung**, **Zahlung**. Der Gesetzgeber hat sich für die **Lieferung bzw. Leistungserbringung** entschieden (Gefahrübergang). Deshalb werden **Kundenanzahlungen** passiviert und erst bei Lieferung zum Ertrag.",
      "tid": "gob",
-     "pfrage": "Erläutern Sie das Realisationsprinzip: Welche Realisationszeitpunkte sind möglich, und für welchen hat sich der Gesetzgeber entschieden?",
+     "pfrage": "Erläutern Sie das Realisationsprinzip in Bezug auf die zeitliche Realisation von Umsatzvorgängen. Welche Realisationszeitpunkte sind möglich und für welchen Zeitpunkt hat sich der Gesetzgeber entschieden?",
      "check": [
-      "Mögliche Zeitpunkte: **Vertragsabschluss**, **Lieferung bzw. Leistung**, **Zahlung**.",
-      "Der Gesetzgeber hat sich für die **Lieferung bzw. Leistungserbringung** entschieden.",
-      "Deshalb werden **Kundenanzahlungen** zuerst passiviert und erst bei Lieferung zum Ertrag."
+      "Das **Realisationsprinzip** bedeutet, dass ein Umsatz und damit ein Gewinn erst ausgewiesen werden darf, wenn er realisiert ist (§ 252 Abs. 1 Nr. 4 HGB).",
+      "Mögliche Realisationszeitpunkte sind der Vertragsabschluss, die Lieferung beziehungsweise Leistung und der Zahlungseingang.",
+      "Der Gesetzgeber hat sich für die Lieferung beziehungsweise **Leistungserbringung** entschieden, weil dann der Anspruch auf die Gegenleistung so gut wie sicher ist.",
+      "Deshalb wird eine Kundenanzahlung vor der Lieferung passiviert und erst bei Lieferung zum Ertrag."
      ]
     },
     {
@@ -346,10 +344,8 @@
      "tid": "gob",
      "pfrage": "Erläutern Sie die Funktion des Imparitätsprinzips bei einem schwebenden Vertrag.",
      "check": [
-      "Ein **schwebendes Geschäft** ist ein Vertrag, den noch **keine Seite erfüllt** hat.",
-      "Schwebende Geschäfte werden **grundsätzlich nicht bilanziert**.",
-      "**Ausnahme**: Droht ein **Verlust**, muss er nach dem Imparitätsprinzip **schon jetzt** erfasst werden.",
-      "Funktion: **Überwachung** möglicher Gefahren während des Schwebezustands."
+      "Ein **schwebender Vertrag** ist ein Vertrag, den noch keine Seite erfüllt hat. Ein schwebender Vertrag wird deshalb grundsätzlich nicht bilanziert.",
+      "Das **Imparitätsprinzip** hat die Funktion, Risiken aus dem schwebenden Vertrag trotzdem zu erfassen. Das bedeutet, dass ein drohender Verlust schon vor der Erfüllung gezeigt werden muss, ein Gewinn aber erst nach der Erfüllung."
      ]
     },
     {
@@ -366,9 +362,8 @@
      "tid": "gob",
      "pfrage": "Welche zwei Folgen kann das Imparitätsprinzip für Aktiva und Passiva haben?",
      "check": [
-      "Zuerst direkt beim Posten: **Niederstwertprinzip** bei Aktiva → **außerplanmäßige Abschreibung** (§ 253 Abs. 3 und 4 HGB).",
-      "Bei Verbindlichkeiten das **Höchstwertprinzip** (§ 253 Abs. 1 HGB).",
-      "Geht das nicht, wird eine **Drohverlustrückstellung** gebildet (§ 249 Abs. 1 HGB)."
+      "Erste Folge auf der **Aktivseite**: Ist ein Vermögensgegenstand weniger wert, wird nach dem Niederstwertprinzip außerplanmäßig abgeschrieben (§ 253 Abs. 3 und 4 HGB).",
+      "Zweite Folge auf der **Passivseite**: Für den drohenden Verlust wird eine Drohverlustrückstellung gebildet (§ 249 Abs. 1 Satz 1 HGB). Für Verbindlichkeiten gilt entsprechend das Höchstwertprinzip."
      ]
     },
     {
@@ -383,12 +378,11 @@
      "titel": "Frage 14: Periodisierung – RAP",
      "text": "**§ 252 Abs. 1 Nr. 5 HGB**: Aufwand und Ertrag gehören in das Jahr, **zu dem sie wirtschaftlich gehören**, nicht ins Jahr der Zahlung. Bilanzposten daraus: **aktiver RAP** (Auszahlung jetzt, Aufwand später, z. B. Miete im Voraus bezahlt), **passiver RAP** (Einzahlung jetzt, Ertrag später), außerdem **Rückstellungen**, sonstige Forderungen/Verbindlichkeiten.",
      "tid": "gob",
-     "pfrage": "Nennen Sie zwei Bilanzposten, die sich aus dem Periodisierungsgrundsatz (§ 252 Abs. 1 Nr. 5 HGB) ergeben.",
+     "pfrage": "Nennen Sie zwei mögliche Bilanzposten, die sich aus dem Periodisierungsgrundsatz nach § 252 Abs. 1 Nr. 5 HGB ergeben.",
      "check": [
-      "Grundsatz: Aufwand und Ertrag gehören in das Jahr, **zu dem sie wirtschaftlich gehören**, nicht ins Jahr der Zahlung.",
-      "**Aktiver Rechnungsabgrenzungsposten**: Auszahlung jetzt, Aufwand später (zum Beispiel Miete im Voraus bezahlt).",
-      "**Passiver Rechnungsabgrenzungsposten**: Einzahlung jetzt, Ertrag später.",
-      "Außerdem **Rückstellungen** sowie sonstige Forderungen und Verbindlichkeiten."
+      "Der **Periodisierungsgrundsatz** bedeutet, dass Aufwendungen und Erträge dem Jahr zugeordnet werden, zu dem sie wirtschaftlich gehören, unabhängig von der Zahlung (§ 252 Abs. 1 Nr. 5 HGB).",
+      "Ein Bilanzposten daraus ist der **aktive Rechnungsabgrenzungsposten**, zum Beispiel für Miete, die im Dezember für Januar vorausbezahlt wird.",
+      "Ein zweiter Bilanzposten ist der **passive Rechnungsabgrenzungsposten**, zum Beispiel für Miete, die im Dezember für Januar im Voraus erhalten wird. Auch Rückstellungen ergeben sich aus der Periodisierung."
      ]
     },
     {
@@ -487,9 +481,9 @@
      "tid": "akhk",
      "pfrage": "Wann wirken sich Investitionen in Form von Anschaffungs- und Herstellungskosten erfolgswirksam aus?",
      "check": [
-      "**Beim Kauf** wirkt die Investition **nicht** auf den Gewinn – es ist nur ein **Aktivtausch** (Bank gegen Maschine).",
-      "Erfolgswirksam wird sie **über die Abschreibungen** in den Jahren der Nutzung.",
-      "Grund: **Periodisierungsprinzip** – die Anschaffungskosten werden auf die Nutzungsdauer verteilt."
+      "Beim Kauf wirkt eine Investition noch **nicht** auf den Gewinn, weil nur ein Aktivtausch stattfindet, zum Beispiel Bank gegen Maschine.",
+      "Erfolgswirksam wird die Investition erst über die **Abschreibungen** in den Jahren der Nutzung. Das bedeutet, die Anschaffungs- oder Herstellungskosten werden als Aufwand auf die Nutzungsdauer verteilt.",
+      "Bei nicht abnutzbaren Vermögensgegenständen wie Grundstücken wirkt die Investition erst beim Verkauf oder bei einer außerplanmäßigen Abschreibung auf den Gewinn."
      ]
     },
     {
@@ -549,13 +543,14 @@
      "titel": "Frage 20: Selbst geschaffene immaterielle VG (§ 248 Abs. 2 HGB)",
      "text": "**HGB**: **Ansatzwahlrecht** für Entwicklungskosten – danach **Ansatzstetigkeit** (Ansatzfalle). **Verbot** für Forschung, Marken, Drucktitel, Kundenlisten. **Erstbewertung**: HK nach § 255 Abs. 2a HGB. **Folgebewertung**: planmäßig über die Nutzungsdauer (ohne verlässliche Schätzung **10 Jahre**). **Steuerrecht**: **Aktivierungsverbot** (§ 5 Abs. 2 EStG) → passive latente Steuern. Dazu **Ausschüttungssperre** (§ 268 Abs. 8 HGB) und Anhangangaben (§ 285 Nr. 22, 28 HGB).",
      "tid": "av",
-     "pfrage": "Erläutern Sie die Bilanzierung selbst geschaffener immaterieller Vermögensgegenstände des Anlagevermögens (§ 248 Abs. 2 HGB) nach Handels- und Steuerrecht.",
+     "pfrage": "Erläutern Sie die Bilanzierungsgrundsätze (Ansatz dem Grunde nach, Erst- und Folgebewertung, mögliche Angabepflichten im Anhang bzw. weitere Besonderheiten) für die Bilanzposition „selbst geschaffene immaterielle VG des AV“ (§ 248 Abs. 2 HGB) nach Handels- und Steuerrecht.",
      "check": [
-      "**Handelsrecht**: **Ansatzwahlrecht** für Entwicklungskosten, danach **Ansatzstetigkeit**.",
-      "**Verbot** für Forschungskosten, Marken, Drucktitel und Kundenlisten.",
-      "**Erstbewertung** mit **Herstellungskosten** (§ 255 Abs. 2a HGB), **Folgebewertung** planmäßig über die Nutzungsdauer (sonst **10 Jahre**).",
-      "**Steuerrecht**: **Aktivierungsverbot** (§ 5 Abs. 2 EStG) → **passive latente Steuern**.",
-      "Besonderheiten: **Ausschüttungssperre** (§ 268 Abs. 8 HGB) und **Anhangangaben** (§ 285 Nr. 22 und 28 HGB)."
+      "**Ansatz dem Grunde nach:** Für selbst geschaffene immaterielle Vermögensgegenstände des Anlagevermögens besteht handelsrechtlich ein Wahlrecht (§ 248 Abs. 2 Satz 1 HGB). Für Marken, Drucktitel, Verlagsrechte und Kundenlisten besteht ein Verbot (§ 248 Abs. 2 Satz 2 HGB).",
+      "Aktiviert werden dürfen nur Kosten der Entwicklungsphase. Kosten der Forschungsphase sind verboten, und lassen sich Forschung und Entwicklung nicht trennen, darf nichts aktiviert werden (§ 255 Abs. 2a HGB).",
+      "**Erstbewertung:** Bewertet wird mit den Herstellungskosten der Entwicklung (§ 255 Abs. 2a HGB).",
+      "**Folgebewertung:** Planmäßige Abschreibung über die Nutzungsdauer, ist sie nicht verlässlich schätzbar über 10 Jahre (§ 253 Abs. 3 Satz 3 HGB). Bei dauernder Wertminderung wird außerplanmäßig abgeschrieben.",
+      "**Anhang und Besonderheiten:** Es gilt eine Ausschüttungssperre in Höhe des aktivierten Betrags abzüglich passiver latenter Steuern (§ 268 Abs. 8 HGB). Im Anhang sind die Forschungs- und Entwicklungskosten anzugeben (§ 285 Nr. 22 HGB). Wer das Wahlrecht einmal nutzt, muss es beibehalten (Ansatzstetigkeit, § 246 Abs. 3 HGB).",
+      "**Steuerrecht:** Steuerlich besteht ein Aktivierungsverbot (§ 5 Abs. 2 EStG). Das bedeutet, die Handelsbilanz rechnet sich reicher als die Steuerbilanz, deshalb entstehen passive latente Steuern."
      ]
     },
     {
@@ -570,12 +565,12 @@
      "titel": "Frage 21: Forschung vs. Entwicklung",
      "text": "**Forschungsphase** → Aktivierungs**verbot**. **Entwicklungsphase** → Aktivierungs**wahlrecht**, und zwar ab dem Zeitpunkt, ab dem **mit hoher Wahrscheinlichkeit** ein VG entsteht. Lassen sich beide nicht verlässlich trennen, darf nichts aktiviert werden. Im Fall Frage 21: 100.000 € Forschung bleiben Aufwand, **30.000 €** Entwicklung dürfen aktiviert werden → Gewinn **+30.000 €** (reicher rechnen), aber Steuer passiv latent.",
      "tid": "av",
-     "pfrage": "Welche Folgen hat die Aktivierung von 30.000 € Entwicklungskosten für die Ertragslage (Forschungskosten 100.000 €)?",
+     "pfrage": "Erläutern Sie die Folgen auf die Ertragslage aus der Aktivierung von „Entwicklungskosten“ (selbst geschaffene immaterielle VG des AV nach § 248 Abs. 2 HGB). Lt. Unternehmensangaben betragen für das Geschäftsjahr die Summe der Forschungskosten 100.000 €, die Entwicklungskosten aus der Entwicklung eines Prototypen betragen 30.000 €. Der Geschäftsführer möchte sich im HGB-Jahresabschluss unbedingt reicher rechnen.",
      "check": [
-      "Die **100.000 € Forschungskosten** dürfen **nicht aktiviert** werden und bleiben Aufwand.",
-      "Die **30.000 € Entwicklungskosten** dürfen aktiviert werden (Aktivierung ab Beginn der Entwicklungsphase).",
-      "Der Gewinn ist dadurch **um 30.000 € höher** – das Unternehmen rechnet sich **reicher**.",
-      "In der **Steuerbilanz** ist die Aktivierung verboten → **passive latente Steuern** (30.000 € × 30 % = 9.000 €)."
+      "Die **Forschungskosten** von 100.000 € dürfen nicht aktiviert werden und mindern als Aufwand den Jahresüberschuss (§ 255 Abs. 2 Satz 4 HGB).",
+      "Die **Entwicklungskosten** von 30.000 € dürfen aktiviert werden (§ 248 Abs. 2 HGB). Das bedeutet, der Jahresüberschuss steigt im Vergleich zur Nichtaktivierung um 30.000 €, deshalb rechnet sich die Gesellschaft reicher.",
+      "Steuerlich ist die Aktivierung verboten (§ 5 Abs. 2 EStG). Deshalb entstehen passive latente Steuern von 30 % × 30.000 € = 9.000 €, die den Jahresüberschuss wieder mindern. Der Gewinn steigt also netto um 21.000 €.",
+      "In den Folgejahren kehrt sich der Effekt um, weil die aktivierten Entwicklungskosten **abgeschrieben** werden. Außerdem gilt für 21.000 € eine Ausschüttungssperre (§ 268 Abs. 8 HGB), und das Wahlrecht muss künftig beibehalten werden (Ansatzstetigkeit)."
      ]
     },
     {
@@ -590,13 +585,14 @@
      "titel": "Frage 23: Geschäfts- oder Firmenwert",
      "text": "**Entgeltlich erworben**: **Ansatzpflicht** (gilt als VG, § 246 Abs. 1 Satz 4 HGB). **Selbst geschaffen**: **Verbot** (§ 248 Abs. 2 Satz 2). **HGB**: planmäßig über die erwartete Nutzungsdauer, sonst **10 Jahre**, Begründung im Anhang (§ 285 Nr. 13); außerplanmäßig Pflicht, **keine Zuschreibung**. **Steuer**: **15 Jahre** (§ 7 Abs. 1 Satz 3 EStG).",
      "tid": "av",
-     "pfrage": "Erläutern Sie die Bilanzierung des Geschäfts- oder Firmenwerts nach Handels- und Steuerrecht.",
+     "pfrage": "Erläutern Sie die Bilanzierungsgrundsätze (Ansatz dem Grunde nach, Erst- und Folgebewertung bzw. mögliche Angabepflichten im Anhang) für die Bilanzposition „Geschäfts- oder Firmenwert“ nach Handels- und Steuerrecht.",
      "check": [
-      "**Entgeltlich erworben**: **Ansatzpflicht** – er gilt als Vermögensgegenstand (§ 246 Abs. 1 Satz 4 HGB).",
-      "**Selbst geschaffen**: **Aktivierungsverbot** (§ 248 Abs. 2 Satz 2 HGB).",
-      "**Handelsrecht**: planmäßig über die erwartete Nutzungsdauer, sonst **10 Jahre**; Begründung im **Anhang** (§ 285 Nr. 13 HGB).",
-      "Außerplanmäßige Abschreibung ist Pflicht, eine **Zuschreibung ist verboten**.",
-      "**Steuerrecht**: Abschreibung über **15 Jahre** (§ 7 Abs. 1 Satz 3 EStG)."
+      "Der **Firmenwert** ist der Betrag, den ein Käufer beim Unternehmenskauf über das Reinvermögen hinaus zahlt.",
+      "**Ansatz dem Grunde nach:** Ein gekaufter Firmenwert gilt als Vermögensgegenstand, deshalb muss der Firmenwert aktiviert werden (§ 246 Abs. 1 Satz 4 HGB). Ein selbst geschaffener Firmenwert ist nicht einzeln verwertbar, deshalb darf er nicht aktiviert werden.",
+      "**Erstbewertung:** Der Firmenwert wird mit den Anschaffungskosten angesetzt. Das bedeutet: Kaufpreis minus Zeitwert der Vermögensgegenstände abzüglich der Schulden.",
+      "**Folgebewertung:** Der Firmenwert nutzt sich ab, deshalb wird er planmäßig über die Nutzungsdauer abgeschrieben. Lässt sich die Nutzungsdauer nicht verlässlich schätzen, sind es 10 Jahre (§ 253 Abs. 3 HGB). Bei dauernder Wertminderung wird außerplanmäßig abgeschrieben, eine spätere Zuschreibung ist verboten (§ 253 Abs. 5 Satz 2 HGB).",
+      "**Anhang:** Der Abschreibungszeitraum muss im Anhang erläutert werden (§ 285 Nr. 13 HGB).",
+      "**Steuerrecht:** Steuerlich wird der Firmenwert über 15 Jahre abgeschrieben (§ 7 Abs. 1 Satz 3 EStG). Ist die Nutzungsdauer in der Handelsbilanz kürzer, zum Beispiel 10 Jahre, ist der Wert in der Handelsbilanz niedriger als in der Steuerbilanz. Deshalb entstehen aktive latente Steuern."
      ]
     },
     {
@@ -611,12 +607,13 @@
      "titel": "Frage 24: Wie berechnet man den GoF?",
      "text": "**GoF = Kaufpreis − (Zeitwerte aller VG − Schulden)**. Im Fall Frage 24: 1,15 Mio. − 1,0 Mio. = **150.000 €**. HGB über 10 Jahre (15.000 € p. a.), Steuer über 15 Jahre (10.000 € p. a.) → HB-Wert niedriger als StB-Wert → **aktive latente Steuern**.",
      "tid": "av",
-     "pfrage": "Die X-GmbH kauft ein Unternehmen (Zeitwert 1 Mio. €, Kaufpreis 1,15 Mio. €). Ermitteln Sie den Geschäfts- oder Firmenwert und gehen Sie auf die Folgebewertung ein.",
+     "pfrage": "Die mittelgroße X-GmbH erwirbt am 02.01.01 ein anderes Unternehmen. Der Zeitwert des gekauften Unternehmens beträgt 1 Mio. €, der Kaufpreis 1,15 Mio. €. Gehen Sie auf die Erst- und Folgebewertung der Jahre 1 und 2 ein, wobei auch die steuerlichen Werte zu ermitteln sind.",
      "check": [
-      "**Geschäfts- oder Firmenwert = Kaufpreis − Zeitwert** (Vermögensgegenstände minus Schulden): 1,15 Mio. € − 1,0 Mio. € = **150.000 €**.",
-      "**Handelsbilanz**: über **10 Jahre** → **15.000 €** pro Jahr.",
-      "**Steuerbilanz**: über **15 Jahre** → **10.000 €** pro Jahr.",
-      "Der Wert in der Handelsbilanz ist **niedriger** als in der Steuerbilanz → **aktive latente Steuern**."
+      "Der Firmenwert beträgt Kaufpreis minus Zeitwert: 1.150.000 € − 1.000.000 € = 150.000 €. Der Firmenwert muss aktiviert werden (§ 246 Abs. 1 Satz 4 HGB).",
+      "**Handelsbilanz:** Die Nutzungsdauer ist nicht bekannt, deshalb wird über 10 Jahre abgeschrieben (§ 253 Abs. 3 Satz 3 und 4 HGB). Das bedeutet 15.000 € Abschreibung pro Jahr, Restbuchwert zum 31.12.01 = 135.000 € und zum 31.12.02 = 120.000 €.",
+      "**Steuerbilanz:** Steuerlich wird über 15 Jahre abgeschrieben (§ 7 Abs. 1 Satz 3 EStG). Das bedeutet 10.000 € pro Jahr, Restbuchwert zum 31.12.01 = 140.000 € und zum 31.12.02 = 130.000 €.",
+      "**Latente Steuern:** Der Wert in der Handelsbilanz ist niedriger, deshalb können aktive latente Steuern angesetzt werden (Wahlrecht, § 274 Abs. 1 Satz 2 HGB): 30 % × 5.000 € = 1.500 € zum 31.12.01 und 30 % × 10.000 € = 3.000 € zum 31.12.02.",
+      "Im Anhang ist der Abschreibungszeitraum zu erläutern (§ 285 Nr. 13 HGB)."
      ]
     },
     {
@@ -650,12 +647,12 @@
      "titel": "Fragen 17 und 18: Außerplanmäßige Abschreibung",
      "text": "GoB-Bezug: **Vorsichts-/Imparitätsprinzip** über das **Niederstwertprinzip**. Im AV: bei **dauernder** Wertminderung **Pflicht** (§ 253 Abs. 3 Satz 5 HGB). Kriterien: technische Überalterung, **mangelnde Auslastung**. Frage 18: Maschine steht seit einem Jahr ungenutzt, Produkte unverkäuflich → dauernde Wertminderung → **außerplanmäßig abschreiben**, nicht einfach mit 5.000 € stehen lassen.",
      "tid": "av",
-     "pfrage": "Eine Maschine (Restbuchwert 5.000 €) steht seit einem Jahr ungenutzt, ihre Produkte sind unverkäuflich. Der Geschäftsführer findet das in Ordnung. Klären Sie ihn auf.",
+     "pfrage": "Eine Maschine mit RBW 5.000 € steht seit einem Jahr ungenutzt in einem Lager, da deren produzierte Artikel nicht mehr verkäuflich sind. Der Geschäftsführer ist der Meinung, dass das so in Ordnung sei. Klären Sie ihn auf.",
      "check": [
-      "Die außerplanmäßige Abschreibung beruht auf dem **Vorsichts- und Imparitätsprinzip** (Niederstwertprinzip).",
-      "Im Anlagevermögen ist bei **dauernder Wertminderung** eine außerplanmäßige Abschreibung **Pflicht** (§ 253 Abs. 3 Satz 5 HGB).",
-      "Hier liegt eine **dauernde Wertminderung** vor: **mangelnde Auslastung** und unverkäufliche Produkte.",
-      "Die Maschine darf **nicht mit 5.000 €** stehen bleiben, sie muss auf den **niedrigeren Wert abgeschrieben** werden."
+      "Die Meinung des Geschäftsführers ist falsch, die Maschine muss außerplanmäßig abgeschrieben werden.",
+      "Die Maschine steht seit einem Jahr ungenutzt und ihre Artikel sind nicht mehr verkäuflich. Das bedeutet, der Wert der Maschine ist voraussichtlich dauerhaft gesunken.",
+      "Bei voraussichtlich dauernder Wertminderung besteht im Anlagevermögen eine **Pflicht** zur außerplanmäßigen Abschreibung auf den niedrigeren beizulegenden Wert (§ 253 Abs. 3 Satz 5 HGB).",
+      "Deshalb darf die Maschine nicht mit 5.000 € stehen bleiben, sondern wird auf den Schrottwert abgeschrieben."
      ]
     },
     {
@@ -732,11 +729,11 @@
      "titel": "Frage 19: Strenges Niederstwertprinzip im UV",
      "text": "Im UV gibt es **keine planmäßigen Abschreibungen**, weil die Gegenstände nicht dauernd genutzt, sondern **verbraucht oder verkauft** werden – es gibt keine Nutzungsdauer. Stattdessen gilt das **strenge Niederstwertprinzip** (§ 253 Abs. 4 HGB): Ist der Börsen-/Marktwert am Stichtag niedriger, **muss** abgewertet werden, auch wenn die Minderung nur vorübergehend ist.",
      "tid": "uv",
-     "pfrage": "Warum sind planmäßige Abschreibungen für das Umlaufvermögen nicht möglich?",
+     "pfrage": "Warum sind planmäßige Abschreibungen für das UV nicht möglich?",
      "check": [
-      "Umlaufvermögen wird **nicht dauernd genutzt**, sondern **verbraucht oder verkauft** – es gibt keine Nutzungsdauer.",
-      "Stattdessen gilt das **strenge Niederstwertprinzip** (§ 253 Abs. 4 HGB).",
-      "Ist der Markt- oder Börsenwert am Stichtag niedriger, **muss** abgewertet werden, **auch bei vorübergehender** Wertminderung."
+      "Planmäßige Abschreibungen setzen eine Nutzungsdauer voraus, über die ein Vermögensgegenstand dauerhaft genutzt wird.",
+      "Gegenstände des Umlaufvermögens werden nicht dauerhaft genutzt, sondern verbraucht oder verkauft. Deshalb gibt es im Umlaufvermögen keine Nutzungsdauer und keine planmäßigen Abschreibungen.",
+      "Stattdessen gilt das **strenge Niederstwertprinzip**: Ist der Wert am Stichtag niedriger, muss abgeschrieben werden, auch wenn die Wertminderung nur vorübergehend ist (§ 253 Abs. 4 HGB)."
      ]
     },
     {
@@ -771,11 +768,12 @@
      "titel": "Frage 26: LIFO vs. FIFO",
      "text": "**FIFO** (first in, first out, „Silo“): Die **zuerst** gekauften Waren gelten als zuerst verbraucht → im Bestand bleiben die **neuesten Preise**. **LIFO** (last in, first out, „Stapel“): Die **zuletzt** gekauften gelten als zuerst verbraucht → im Bestand bleiben die **alten Preise**. Bei **steigenden Preisen**: LIFO → niedriger Bestandswert, höherer Aufwand, **niedrigerer Gewinn** (stille Reserven). **Nicht rechnen.**",
      "tid": "uv",
-     "pfrage": "Unterscheiden Sie LIFO und FIFO hinsichtlich der Annahmen und der Folgen für die Bilanzierung.",
+     "pfrage": "Unterscheiden Sie die Bewertungsvereinfachungsverfahren LIFO und FIFO hinsichtlich der unterstellten Annahmen und die Folgen für die Bilanzierung.",
      "check": [
-      "**FIFO** (first in, first out): Die **zuerst** gekauften Waren gelten als zuerst verbraucht → im Bestand bleiben die **neuesten Preise**.",
-      "**LIFO** (last in, first out): Die **zuletzt** gekauften gelten als zuerst verbraucht → im Bestand bleiben die **alten Preise**.",
-      "Bei **steigenden Preisen** führt LIFO zu einem **niedrigeren Bestandswert**, höherem Aufwand und **niedrigerem Gewinn** (stille Reserven)."
+      "**FIFO** (first in, first out) unterstellt, dass die zuerst gekauften Waren zuerst verbraucht werden. Deshalb bleiben im Endbestand die neuesten Preise.",
+      "**LIFO** (last in, first out) unterstellt, dass die zuletzt gekauften Waren zuerst verbraucht werden. Deshalb bleiben im Endbestand die ältesten Preise.",
+      "Bei steigenden Preisen bedeutet LIFO einen niedrigeren Bestandswert, einen höheren Materialaufwand und einen niedrigeren Gewinn. Deshalb entstehen stille Reserven; bei FIFO ist es umgekehrt.",
+      "Bei beiden Verfahren muss zusätzlich das Niederstwertprinzip beachtet werden (§ 253 Abs. 4 HGB)."
      ]
     }
    ]
@@ -795,11 +793,12 @@
      "titel": "Frage 27: EK, Rückstellungen, Verbindlichkeiten",
      "text": "**Verbindlichkeiten**: nach **Grund und Höhe gewiss** (z. B. Lieferantenrechnung). **Rückstellungen**: nach Grund und/oder Höhe **ungewiss**, müssen geschätzt werden (z. B. Prozess, Steuernachzahlung). **Eigenkapital**: kein Gläubiger, **haftend**, **unbefristet**, Vergütung ergebnisabhängig.",
      "tid": "schulden",
-     "pfrage": "Grenzen Sie Eigenkapital, Rückstellungen und Verbindlichkeiten voneinander ab.",
+     "pfrage": "Grenzen Sie folgende Passivposten voneinander ab: Eigenkapital, Rückstellungen, Verbindlichkeiten.",
      "check": [
-      "**Verbindlichkeiten**: Verpflichtung nach **Grund und Höhe gewiss**, zum Beispiel eine Lieferantenrechnung.",
-      "**Rückstellungen**: nach Grund und/oder Höhe **ungewiss**, sie müssen **geschätzt** werden.",
-      "**Eigenkapital**: kein Gläubiger, **haftend**, **unbefristet**, Vergütung **ergebnisabhängig**."
+      "Das **Eigenkapital** stammt von den Eigentümern. Das Eigenkapital ist unbefristet, haftet für Verluste und wird nur ergebnisabhängig vergütet. Deshalb ist das Eigenkapital keine Schuld gegenüber Dritten.",
+      "**Verbindlichkeiten** sind Schulden, die dem Grunde und der Höhe nach gewiss sind, zum Beispiel eine Lieferantenrechnung.",
+      "**Rückstellungen** sind Schulden, die dem Grunde und/oder der Höhe nach ungewiss sind und deshalb geschätzt werden müssen, zum Beispiel eine erwartete Steuernachzahlung (§ 249 HGB).",
+      "Deshalb gehören Verbindlichkeiten und Rückstellungen zum Fremdkapital, das Eigenkapital nicht."
      ]
     },
     {
@@ -814,11 +813,11 @@
      "titel": "Frage 28: Warum stehen Rückstellungen zwischen EK und FK?",
      "text": "In § 266 HGB stehen sie **nach dem Eigenkapital und vor den Verbindlichkeiten**, weil sie eine **Zwischenstellung** haben: Wie FK sind sie eine Verpflichtung gegenüber Dritten, aber **ungewiss** in Höhe/Fälligkeit; teils (Aufwandsrückstellungen) sind es sogar reine Innenverpflichtungen. Sie stehen also zwischen sicherem EK und sicherem FK.",
      "tid": "schulden",
-     "pfrage": "Warum sind in § 266 HGB Rückstellungen zwischen Eigen- und Fremdkapital aufgeführt?",
+     "pfrage": "Warum sind in § 266 HGB Rückstellungen zwischen dem Eigen- und Fremdkapital aufgeführt?",
      "check": [
-      "Rückstellungen haben eine **Zwischenstellung**.",
-      "Wie Fremdkapital sind sie meist **Verpflichtungen gegenüber Dritten**.",
-      "Aber sie sind in **Höhe oder Fälligkeit ungewiss**; Aufwandsrückstellungen sind sogar reine **Innenverpflichtungen**."
+      "In § 266 HGB stehen die Rückstellungen zwischen Eigenkapital und Verbindlichkeiten, weil die Rückstellungen eine Zwischenstellung haben.",
+      "Wie Verbindlichkeiten sind Rückstellungen meist Verpflichtungen gegenüber Dritten. Anders als Verbindlichkeiten sind Rückstellungen aber nach Grund oder Höhe ungewiss.",
+      "Aufwandsrückstellungen, zum Beispiel für unterlassene Instandhaltung, sind sogar reine Innenverpflichtungen des Kaufmanns gegenüber sich selbst. Deshalb liegen Rückstellungen zwischen dem Eigenkapital und den sicheren Verbindlichkeiten."
      ]
     },
     {
@@ -833,12 +832,12 @@
      "titel": "Frage 29: Drohverlustrückstellung – HB vs. StB",
      "text": "Begründet durch das **Imparitätsprinzip** und **§ 249 Abs. 1 Satz 1 HGB** (drohende Verluste aus schwebenden Geschäften). **Handelsbilanz: Pflicht**. **Steuerbilanz: Verbot** (§ 5 Abs. 4a EStG). Folge: Unterschied HB/StB → **aktive latente Steuern** (Fall 3 der Verständnisfragen).",
      "tid": "schulden",
-     "pfrage": "Nach welchen Vorschriften sind Drohverlustrückstellungen begründet, und wie werden sie in Handels- und Steuerbilanz behandelt?",
+     "pfrage": "Erläutern Sie, nach welchen Vorschriften bzw. GoB Drohverlustrückstellungen begründet sind und stellen Sie die bilanzielle Handhabung nach Handels- u. Steuerrecht dar.",
      "check": [
-      "Begründet durch das **Imparitätsprinzip** und **§ 249 Abs. 1 Satz 1 HGB** (drohende Verluste aus schwebenden Geschäften).",
-      "**Handelsbilanz: Pflicht.**",
-      "**Steuerbilanz: Verbot** (§ 5 Abs. 4a EStG).",
-      "Folge: Unterschied zwischen Handels- und Steuerbilanz → **aktive latente Steuern**."
+      "Drohverlustrückstellungen sind durch das Imparitätsprinzip begründet: Drohende Verluste aus schwebenden Geschäften müssen schon erfasst werden, bevor sie realisiert sind (§ 252 Abs. 1 Nr. 4 HGB).",
+      "**Handelsrecht:** Es besteht eine Passivierungspflicht (§ 249 Abs. 1 Satz 1 HGB). Bewertet wird mit dem notwendigen Erfüllungsbetrag, also dem erwarteten Verlust (§ 253 Abs. 1 Satz 2 HGB).",
+      "**Steuerrecht:** Es besteht ein Passivierungsverbot (§ 5 Abs. 4a EStG).",
+      "Das bedeutet, die Handelsbilanz rechnet sich ärmer als die Steuerbilanz. Deshalb können aktive latente Steuern angesetzt werden (Wahlrecht, § 274 Abs. 1 Satz 2 HGB)."
      ]
     },
     {
@@ -873,12 +872,12 @@
      "titel": "Frage 31: Prozessrückstellung",
      "text": "Liegt die Klage vor und rechnet der Anwalt damit, dass gezahlt werden muss, sprechen **mehr Gründe dafür als dagegen** → **Pflicht** zur Rückstellung für **ungewisse Verbindlichkeiten** (§ 249 Abs. 1 HGB, Vorsichts-/Imparitätsprinzip, Vollständigkeit). Der Geschäftsführer **darf nicht verzichten** – sonst ist der Abschluss falsch.",
      "tid": "schulden",
-     "pfrage": "Der Geschäftsführer möchte eine Rückstellung für einen Rechtsstreit nicht passivieren, obwohl der Anwalt mit Schadenersatz rechnet. Was raten Sie?",
+     "pfrage": "Der Geschäftsführer der X GmbH möchte eine Rückstellung für einen Rechtsstreit nicht passivieren. Die Klageschrift liegt bereits dem Anwalt A der X GmbH vor. A rechnet damit, dass die X GmbH Schadenersatz leisten muss. Was raten Sie dem Geschäftsführer?",
      "check": [
-      "Es sprechen **mehr Gründe für als gegen** eine Inanspruchnahme.",
-      "Daher besteht eine **Pflicht** zur Rückstellung für **ungewisse Verbindlichkeiten** (§ 249 Abs. 1 HGB).",
-      "Begründung: **Vorsichts- und Imparitätsprinzip** sowie **Vollständigkeitsgebot**.",
-      "Der Geschäftsführer **darf nicht verzichten**, sonst ist der Jahresabschluss falsch."
+      "Ich rate dem Geschäftsführer, die Rückstellung zu bilden.",
+      "Eine Prozessrückstellung ist eine Rückstellung für ungewisse Verbindlichkeiten, für die eine Passivierungspflicht gilt (§ 249 Abs. 1 Satz 1 HGB).",
+      "Die Klage liegt vor und der Anwalt rechnet mit Schadenersatz. Das bedeutet, dass eine Zahlung wahrscheinlich ist.",
+      "Deshalb muss die Rückstellung in Höhe des erwarteten Schadenersatzes und der Prozesskosten gebildet werden (§ 253 Abs. 1 Satz 2 HGB)."
      ]
     },
     {
@@ -920,10 +919,10 @@
      "tid": "latente",
      "pfrage": "Erläutern Sie das Konzept der latenten Steuerabgrenzung.",
      "check": [
-      "Handels- und Steuerbilanz zeigen wegen der Durchbrechungen **unterschiedliche Werte**.",
-      "Der Steueraufwand in der Handelsbilanz soll trotzdem zum **Handelsbilanz-Ergebnis passen**.",
-      "Abgegrenzt werden nur **temporäre Differenzen**, die sich später ausgleichen, mit dem Steuersatz von etwa **30 %** (§ 274 HGB).",
-      "**Permanente Differenzen** führen zu **keinen** latenten Steuern; Pflicht erst ab **mittelgroßer** Kapitalgesellschaft."
+      "Handelsbilanz und Steuerbilanz weichen wegen unterschiedlicher Ansatz- und Bewertungsvorschriften voneinander ab, zum Beispiel bei Entwicklungskosten oder Drohverlustrückstellungen.",
+      "Der tatsächliche Steueraufwand richtet sich nach der Steuerbilanz. Das bedeutet, der Steueraufwand passt dann nicht zum Ergebnis der Handelsbilanz.",
+      "Deshalb werden temporäre Differenzen, die sich später wieder ausgleichen, mit dem Steuersatz von etwa 30 % abgegrenzt (§ 274 HGB). Dauerhafte Differenzen bleiben unberücksichtigt.",
+      "Rechnet sich die Handelsbilanz **reicher**, entstehen passive latente Steuern (Pflicht). Rechnet sich die Handelsbilanz **ärmer**, entstehen aktive latente Steuern (Wahlrecht)."
      ]
     },
     {
@@ -982,12 +981,11 @@
      "titel": "Frage 35: Gesamtkosten- vs. Umsatzkostenverfahren",
      "text": "**GKV**: zeigt **alle Aufwendungen der Periode nach Arten** (Material, Personal, Abschreibungen), auch für Produkte auf Lager → Bestandsveränderungen werden als Ertrag/Aufwand korrigiert. **UKV**: zeigt nur die Aufwendungen der **verkauften** Produkte, **nach Funktionen** (Herstellungskosten des Umsatzes, Vertrieb, Verwaltung). Gleiches Ergebnis, andere Darstellung.",
      "tid": "anhang",
-     "pfrage": "Unterscheiden Sie das Gesamtkostenverfahren vom Umsatzkostenverfahren der GuV.",
+     "pfrage": "Unterscheiden Sie das für die GuVR mögliche Gesamtkostenverfahren vom Umsatzkostenverfahren.",
      "check": [
-      "**Gesamtkostenverfahren**: zeigt **alle Aufwendungen der Periode nach Arten** (Material, Personal, Abschreibungen).",
-      "Dabei werden auch Produkte auf Lager erfasst → **Bestandsveränderungen** werden korrigiert.",
-      "**Umsatzkostenverfahren**: zeigt nur die Aufwendungen der **verkauften** Produkte, gegliedert **nach Funktionen** (Herstellung, Vertrieb, Verwaltung).",
-      "Beide führen zum **gleichen Ergebnis**."
+      "Beide Verfahren führen zum gleichen Jahresergebnis, gliedern die Aufwendungen aber unterschiedlich (§ 275 HGB).",
+      "Das **Gesamtkostenverfahren** zeigt alle Aufwendungen der Periode nach **Arten**, zum Beispiel Material, Personal und Abschreibungen. Deshalb werden auch Aufwendungen für Produkte auf Lager gezeigt und über die Bestandsveränderungen korrigiert.",
+      "Das **Umsatzkostenverfahren** zeigt nur die Aufwendungen der verkauften Produkte, gegliedert nach **Funktionen** wie Herstellung, Vertrieb und Verwaltung."
      ]
     },
     {
@@ -1004,10 +1002,10 @@
      "tid": "anhang",
      "pfrage": "Welche Funktionen hat der Anhang?",
      "check": [
-      "**Erläuterungsfunktion**: erklärt Posten von Bilanz und GuV, zum Beispiel die Bewertungsmethoden.",
-      "**Entlastungsfunktion**: Bestimmte Angaben dürfen wahlweise im Anhang statt in der Bilanz stehen.",
-      "**Ergänzungsfunktion**: liefert zusätzliche Informationen, zum Beispiel Haftungsverhältnisse.",
-      "**Korrekturfunktion**: wenn Bilanz und GuV allein kein zutreffendes Bild geben."
+      "Der Anhang ist bei Kapitalgesellschaften ein Pflichtbestandteil des Jahresabschlusses (§ 264 Abs. 1 HGB) und hat vier Funktionen.",
+      "Die **Erläuterungsfunktion** bedeutet, dass Posten der Bilanz und der Gewinn- und Verlustrechnung erklärt werden, zum Beispiel die Bewertungsmethoden.",
+      "Die **Ergänzungsfunktion** bedeutet, dass zusätzliche Informationen gegeben werden, die nicht in der Bilanz stehen, zum Beispiel Haftungsverhältnisse.",
+      "Die **Entlastungsfunktion** bedeutet, dass bestimmte Angaben wahlweise im Anhang statt in der Bilanz gemacht werden dürfen. Die Korrekturfunktion bedeutet, dass zusätzliche Angaben nötig sind, wenn der Jahresabschluss sonst kein zutreffendes Bild vermittelt (§ 264 Abs. 2 Satz 2 HGB)."
      ]
     },
     {
@@ -1024,9 +1022,9 @@
      "tid": "anhang",
      "pfrage": "Welche Funktionen hat der Lagebericht?",
      "check": [
-      "Er ist ein eigenständiger Teil **neben** dem Jahresabschluss, Pflicht für **mittelgroße und große** Kapitalgesellschaften.",
-      "Er informiert über **Geschäftsverlauf und Lage** des Unternehmens.",
-      "Er zeigt die **voraussichtliche Entwicklung** mit **Chancen und Risiken** – er ist also **zukunftsorientiert**."
+      "Der Lagebericht ist ein eigenständiger Bericht neben dem Jahresabschluss und ist für mittelgroße und große Kapitalgesellschaften Pflicht (§ 264 Abs. 1 und § 289 HGB).",
+      "Die **Informationsfunktion** bedeutet, dass der Lagebericht über den Geschäftsverlauf und die Lage des Unternehmens berichtet.",
+      "Die **Prognosefunktion** bedeutet, dass der Lagebericht die voraussichtliche Entwicklung mit wesentlichen Chancen und Risiken beschreibt. Deshalb ist der Lagebericht zukunftsorientiert, während der Jahresabschluss vergangenheitsbezogen ist."
      ]
     },
     {
@@ -1043,9 +1041,10 @@
      "tid": "anhang",
      "pfrage": "Warum müssen die Jahresabschlüsse bestimmter Rechtsformen durch einen Wirtschaftsprüfer geprüft werden?",
      "check": [
-      "Eine **sachkundige, unabhängige** Stelle prüft, ob der Abschluss den **GoB** entspricht.",
-      "Das dient dem **Gläubiger- und Anlegerschutz** und schafft Vertrauen in die Zahlen.",
-      "Pflicht für **mittelgroße und große Kapitalgesellschaften** (§ 316 HGB); ohne Prüfung kann der Abschluss nicht festgestellt werden."
+      "Mittelgroße und große Kapitalgesellschaften müssen ihren Jahresabschluss prüfen lassen (§ 316 HGB).",
+      "Bei Kapitalgesellschaften haftet nur das Gesellschaftsvermögen. Deshalb sind Gläubiger und Anleger darauf angewiesen, dass die Zahlen stimmen.",
+      "Ein unabhängiger, sachkundiger Wirtschaftsprüfer prüft, ob der Jahresabschluss den gesetzlichen Vorschriften entspricht. Das schafft Vertrauen in die Zahlen und dient dem Gläubiger- und Anlegerschutz.",
+      "Ohne Prüfung kann der Jahresabschluss nicht festgestellt werden (§ 316 Abs. 1 Satz 2 HGB)."
      ]
     },
     {
@@ -1062,9 +1061,9 @@
      "tid": "anhang",
      "pfrage": "Warum müssen bestimmte Unternehmen ihren Jahresabschluss offenlegen?",
      "check": [
-      "Gläubiger, Lieferanten und Öffentlichkeit sollen **Einsicht** in die Rechnungslegung bekommen.",
-      "Das dient dem **Gläubigerschutz**, denn bei Kapitalgesellschaften haftet **nur das Gesellschaftsvermögen**.",
-      "Pflicht für **Kapitalgesellschaften** (§ 325 HGB); bei Verstoß droht ein **Ordnungsgeld**."
+      "Kapitalgesellschaften müssen ihren Jahresabschluss im Unternehmensregister offenlegen (§ 325 HGB).",
+      "Bei Kapitalgesellschaften haftet nur das Gesellschaftsvermögen. Deshalb sollen Gläubiger, Lieferanten und die Öffentlichkeit die wirtschaftliche Lage einsehen können (Gläubigerschutz).",
+      "Kleine Kapitalgesellschaften haben Erleichterungen, Kleinstkapitalgesellschaften dürfen die Bilanz nur hinterlegen. Bei Verstößen setzt das Bundesamt für Justiz ein Ordnungsgeld fest."
      ]
     }
    ]
@@ -1086,9 +1085,9 @@
      "tid": "analyse",
      "pfrage": "Definieren Sie den Begriff Bilanzanalyse.",
      "check": [
-      "Bilanzanalyse ist die **Aufbereitung und Auswertung** der Informationen aus **Jahresabschluss und Lagebericht**.",
-      "Ziel ist ein **Urteil über die wirtschaftliche Lage** und die künftige Entwicklung des Unternehmens.",
-      "Dazu werden Bilanz und GuV **zerlegt und vereinheitlicht** und mit **Kennzahlen** ausgewertet."
+      "Bilanzanalyse bedeutet, die Informationen aus Jahresabschluss und Lagebericht aufzubereiten und auszuwerten.",
+      "Ziel ist ein Urteil über die wirtschaftliche Lage, also die Vermögens-, Finanz- und Ertragslage, und über die künftige Entwicklung des Unternehmens.",
+      "Dazu wird die Bilanz zu einer Strukturbilanz umgebaut und mit Kennzahlen ausgewertet."
      ]
     },
     {
@@ -1125,9 +1124,9 @@
      "tid": "analyse",
      "pfrage": "Welche Funktion hat die Erstellung einer Strukturbilanz?",
      "check": [
-      "Die Bilanz wird **umgebaut**: Aktiva nach **Liquidierbarkeit**, Passiva nach **Fristigkeit**.",
-      "Es entsteht ein **bilanzanalytisches Eigenkapital** sowie **lang- und kurzfristiges Fremdkapital**.",
-      "Funktion: **Vergleichbarkeit** herstellen und **Grundlage für die Kennzahlenanalyse** schaffen."
+      "Die Strukturbilanz ist eine für die Analyse aufbereitete Bilanz: Die Aktiva werden nach Liquidierbarkeit und die Passiva nach Fristigkeit geordnet.",
+      "Unsichere Posten werden gestrichen oder umgegliedert, deshalb wird die Bilanzpolitik neutralisiert.",
+      "Die Funktion der Strukturbilanz ist es, Jahresabschlüsse vergleichbar zu machen und eine Grundlage für die Kennzahlenanalyse zu schaffen."
      ]
     },
     {
@@ -1142,12 +1141,11 @@
      "titel": "BA Frage 4: Was die Bank streicht",
      "text": "**Entwicklungskosten**, **GoF**, **aktive latente Steuern** sind **unsichere** Werte → sie werden **gestrichen und mit dem EK verrechnet** (Bilanzsumme und EK sinken). **Passive latente Steuern** werden **zum EK umgegliedert** (Passivtausch, EK steigt). Der Analyst unterstellt, dass diese Posten nicht existieren.",
      "tid": "analyse",
-     "pfrage": "Nennen Sie ein Aktivierungswahlrecht der Handelsbilanz, das eine Bank bei der Bilanzanalyse „streicht“, und begründen Sie dies.",
+     "pfrage": "Nennen Sie ein mögliches Aktivierungswahlrecht für die Handelsbilanz, welches im Rahmen der Vorbereitungsarbeiten für die Bilanzanalyse durch eine Bank „gestrichen“ wird (also nicht als VG übernommen wird). Begründen Sie dies.",
      "check": [
-      "Beispiel: **aktivierte Entwicklungskosten** (§ 248 Abs. 2 HGB), ebenso **aktive latente Steuern**.",
-      "Begründung: Es sind **unsichere Werte** – ob die künftigen Umsätze kommen, ist offen; im Ernstfall nicht verwertbar.",
-      "Sie werden **gestrichen und mit dem Eigenkapital verrechnet** → Bilanzsumme und Eigenkapital **sinken**.",
-      "**Passive latente Steuern** werden dagegen **zum Eigenkapital umgegliedert** → das Eigenkapital **steigt**."
+      "Die Bank streicht zum Beispiel aktivierte Entwicklungskosten, also selbst geschaffene immaterielle Vermögensgegenstände (Wahlrecht nach § 248 Abs. 2 HGB).",
+      "Ob aus der Entwicklung künftig Umsätze entstehen, ist unsicher, und im Insolvenzfall lässt sich der Wert kaum verkaufen.",
+      "Deshalb werden die Entwicklungskosten mit dem Eigenkapital verrechnet. Das bedeutet, Bilanzsumme und Eigenkapital sinken."
      ]
     },
     {
@@ -1182,12 +1180,11 @@
      "titel": "BA Frage 8: Zielkonflikt am Beispiel",
      "text": "Das Unternehmen aktiviert Entwicklungskosten (Prototyp), um sich **reicher** zu rechnen. Die Bank **streicht** sie wieder – künftige Umsätze sind unsicher. Beispiel auf der Folie: bilanzielles EK 92 → nach Korrekturen (+13 passive lat. St., −10 aktive lat. St., −20 Entwicklungskosten) wirtschaftliches EK **75**. Bilanzsumme, EK und EK-Quote ändern sich.",
      "tid": "analyse",
-     "pfrage": "Stellen Sie den Zielkonflikt von Bilanzpolitik und Bilanzanalyse an einem Beispiel dar.",
+     "pfrage": "Stellen Sie den Zielkonflikt von Bilanzpolitik und Bilanzanalyse anhand eines Beispiels dar.",
      "check": [
-      "Das Unternehmen aktiviert **Entwicklungskosten** (Prototyp), um sich **reicher** zu rechnen.",
-      "Die Bank **streicht** sie wieder, weil die künftigen Umsätze **unsicher** sind.",
-      "Im Folienbeispiel: bilanzielles Eigenkapital **92** → +13 passive, −10 aktive latente Steuern, −20 Entwicklungskosten → wirtschaftliches Eigenkapital **75**.",
-      "Dadurch ändern sich **Bilanzsumme, Eigenkapital und Eigenkapitalquote**."
+      "Die **Bilanzpolitik** will das Unternehmen möglichst gut darstellen, die **Bilanzanalyse** will die tatsächliche Lage zeigen. Deshalb stehen beide in einem Zielkonflikt.",
+      "Beispiel: Das Unternehmen aktiviert Entwicklungskosten für einen Prototyp, um Gewinn und Eigenkapital zu erhöhen.",
+      "Die Bank streicht die Entwicklungskosten in der Strukturbilanz wieder, weil künftige Umsätze unsicher sind. Das bedeutet, Eigenkapital und Eigenkapitalquote sinken, und der Effekt der Bilanzpolitik wird rückgängig gemacht."
      ]
     },
     {
@@ -1202,12 +1199,12 @@
      "titel": "BA Frage 9: Cashflow – direkt vs. indirekt",
      "text": "**Direkt**: zahlungswirksame Erträge (Einzahlungen) − zahlungswirksame Aufwendungen (Auszahlungen), z. B. Barumsätze, Löhne – in der Praxis schwer. **Indirekt**: **Jahresüberschuss** + nicht auszahlungswirksame Aufwendungen (z. B. **Abschreibungen**, Zuführung Rückstellungen) − nicht einzahlungswirksame Erträge (z. B. Auflösung von Rückstellungen).",
      "tid": "analyse",
-     "pfrage": "Unterscheiden Sie die Methoden zur Ermittlung des Cashflows.",
+     "pfrage": "Unterscheiden Sie mögliche Methoden zur Ermittlung des Cash Flow.",
      "check": [
-      "**Direkte Methode**: **Einzahlungen − Auszahlungen**, also zahlungswirksame Erträge minus zahlungswirksame Aufwendungen.",
-      "Sie ist in der Praxis schwer, weil die Zahlen nicht direkt in Bilanz und GuV stehen.",
-      "**Indirekte Methode**: **Jahresüberschuss** + nicht auszahlungswirksame Aufwendungen (zum Beispiel **Abschreibungen**) …",
-      "… − nicht einzahlungswirksame Erträge (zum Beispiel **Auflösung von Rückstellungen**)."
+      "Der Cashflow kann **direkt** oder **indirekt** ermittelt werden.",
+      "Die **direkte Methode** bedeutet: zahlungswirksame Erträge minus zahlungswirksame Aufwendungen, also Einzahlungen minus Auszahlungen. Diese Methode ist für externe Analysten schwer, weil sie die Zahlungen nicht kennen.",
+      "Die **indirekte Methode** bedeutet: Jahresüberschuss plus nicht auszahlungswirksame Aufwendungen, zum Beispiel Abschreibungen und Zuführungen zu Rückstellungen, minus nicht einzahlungswirksame Erträge, zum Beispiel Auflösungen von Rückstellungen.",
+      "Deshalb wird in der Bilanzanalyse meist die indirekte Methode verwendet."
      ]
     },
     {
@@ -1222,11 +1219,11 @@
      "titel": "BA Frage 10: Funktion des Cashflows",
      "text": "Der Cashflow ist der **Zahlungsüberschuss** aus dem laufenden Geschäft. Er gibt Auskunft über **Ertragskraft, Kreditwürdigkeit und Expansionsfähigkeit**: Wie viel Geld erwirtschaftet das Unternehmen selbst, um zu investieren, zu tilgen und auszuschütten? Er ist **verlässlicher** als der Gewinn, weil Bilanzpolitik ihn nicht verändert (Folie 7: „nur ein Ergebnis“).",
      "tid": "analyse",
-     "pfrage": "Welche Funktion hat der Cashflow?",
+     "pfrage": "Welche Funktion hat der Cash Flow?",
      "check": [
-      "Der Cashflow ist der **Zahlungsüberschuss** aus dem laufenden Geschäft.",
-      "Er zeigt **Ertragskraft, Kreditwürdigkeit und Expansionsfähigkeit**: Wie viel Geld erwirtschaftet das Unternehmen selbst?",
-      "Er ist **verlässlicher als der Gewinn**, weil **Bilanzpolitik** ihn nicht verändert."
+      "Der Cashflow ist der Zahlungsüberschuss aus der laufenden Geschäftstätigkeit.",
+      "Der Cashflow zeigt, wie viel Geld das Unternehmen selbst erwirtschaftet, um zu investieren, Schulden zu tilgen und Gewinne auszuschütten.",
+      "Deshalb ist der Cashflow ein Maßstab für Ertragskraft, Kreditwürdigkeit und Innenfinanzierung. Der Cashflow ist weniger anfällig für Bilanzpolitik als der Gewinn, weil Abschreibungen und Rückstellungen herausgerechnet werden (Folie 7: „nur ein Ergebnis“)."
      ]
     },
     {
@@ -1260,12 +1257,10 @@
      "titel": "BA Frage 11: Kennzahlen Vermögenslage (Folie 108)",
      "text": "Zwei auswählen, je **Formel + Zweck**: **Anlagenintensität** = AV ÷ Gesamtvermögen (wie anlageintensiv/flexibel?), **Vorräte ÷ Umsatz** (Lagerumschlag), **kum. Abschreibungen ÷ AHK** (Alter der Anlagen), **EK-Quote** (wie viel ist eigenfinanziert?).",
      "tid": "analyse",
-     "pfrage": "Erläutern Sie zwei quantitative Kennzahlen zur Vermögensanalyse mit ihrem Ziel.",
+     "pfrage": "Erläutern Sie zwei mögliche quantitative Kennzahlen zur Vermögensanalyse mit ihrem jeweiligen Ziel.",
      "check": [
-      "**Anlagenintensität** = Anlagevermögen ÷ Gesamtvermögen.",
-      "Ziel: Wie **anlageintensiv** und damit wie **flexibel** ist das Unternehmen?",
-      "**Eigenkapitalquote** = Eigenkapital ÷ Gesamtkapital (alternativ: Vorräte ÷ Umsatz).",
-      "Ziel: Wie viel Vermögen ist **eigenfinanziert**? (bzw. wie schnell schlägt sich das Lager um?)"
+      "Eine Kennzahl ist die **Anlagenintensität** = Anlagevermögen ÷ Gesamtvermögen × 100. Ziel ist zu zeigen, wie anlageintensiv und damit wie flexibel das Unternehmen ist. Eine hohe Anlagenintensität bedeutet viel langfristig gebundenes Kapital und hohe Fixkosten.",
+      "Eine zweite Kennzahl ist die **Eigenkapitalquote** = Eigenkapital ÷ Gesamtkapital × 100. Ziel ist zu zeigen, wie viel Vermögen eigenfinanziert ist. Eine hohe Eigenkapitalquote bedeutet mehr Sicherheit in Krisen."
      ]
     },
     {
@@ -1280,12 +1275,10 @@
      "titel": "BA Frage 12: Kennzahlen Finanzlage (Folie 109)",
      "text": "**Anlagendeckungsgrad II** = (EK + langfr. FK) ÷ AV → goldene Bilanzregel. **Liquiditätsgrad 2** = (Kasse + kurzfr. Forderungen + Wertpapiere) ÷ kurzfr. Verbindlichkeiten → kurzfristige Zahlungsfähigkeit. **Dynamischer Verschuldungsgrad** = FK ÷ Cashflow → in wie vielen Jahren schuldenfrei?",
      "tid": "analyse",
-     "pfrage": "Erläutern Sie zwei quantitative Kennzahlen zur Finanzanalyse mit ihrem Ziel.",
+     "pfrage": "Erläutern Sie zwei mögliche quantitative Kennzahlen zur Finanzanalyse mit ihrem jeweiligen Ziel.",
      "check": [
-      "**Anlagendeckungsgrad II** = (Eigenkapital + langfristiges Fremdkapital) ÷ Anlagevermögen.",
-      "Ziel: Ist langfristiges Vermögen langfristig finanziert? (**goldene Bilanzregel**)",
-      "**Liquiditätsgrad 2** = (Kasse + kurzfristige Forderungen + Wertpapiere) ÷ kurzfristige Verbindlichkeiten.",
-      "Ziel: Kann das Unternehmen seine **kurzfristigen Schulden bezahlen**?"
+      "Eine Kennzahl ist der **Anlagendeckungsgrad II** = (Eigenkapital + langfristiges Fremdkapital) ÷ Anlagevermögen × 100. Ziel ist zu prüfen, ob das langfristige Vermögen langfristig finanziert ist (**goldene Bilanzregel**). Deshalb sollte der Wert mindestens 100 % betragen.",
+      "Eine zweite Kennzahl ist der **Liquiditätsgrad 2** = (liquide Mittel, also Kasse und Bank, + kurzfristige Forderungen + Wertpapiere) ÷ kurzfristige Verbindlichkeiten × 100. Ziel ist zu prüfen, ob das Unternehmen seine kurzfristigen Schulden bezahlen kann."
      ]
     },
     {
@@ -1300,12 +1293,10 @@
      "titel": "BA Frage 13: Kennzahlen Ertragslage (Folie 110)",
      "text": "**EK-Rendite** = Jahresüberschuss ÷ EK → wie rentabel ist das Eigenkapital? **Gesamtkapitalrendite** = (JÜ + Zinsaufwand) ÷ Gesamtkapital → Leverage-Effekt. **Umsatzrendite** = JÜ ÷ Umsatz → wie viel vom Umsatz bleibt als Gewinn?",
      "tid": "analyse",
-     "pfrage": "Erläutern Sie zwei quantitative Kennzahlen zur Ertragsanalyse mit ihrem Ziel.",
+     "pfrage": "Erläutern Sie zwei mögliche quantitative Kennzahlen zur Ertragsanalyse mit ihrem jeweiligen Ziel.",
      "check": [
-      "**Eigenkapitalrendite** = Jahresüberschuss ÷ Eigenkapital.",
-      "Ziel: Wie **rentabel** wurde das **Eigenkapital** eingesetzt?",
-      "**Umsatzrendite** = Jahresüberschuss ÷ Umsatz.",
-      "Ziel: Welcher Anteil vom **Umsatz bleibt als Gewinn** übrig?"
+      "Eine Kennzahl ist die **Eigenkapitalrendite** = Jahresüberschuss ÷ Eigenkapital × 100. Ziel ist zu zeigen, wie rentabel das Eigenkapital der Eigentümer eingesetzt wurde.",
+      "Eine zweite Kennzahl ist die **Umsatzrendite** = Jahresüberschuss ÷ Umsatz × 100. Ziel ist zu zeigen, welcher Anteil vom Umsatz als Gewinn übrig bleibt."
      ]
     },
     {
@@ -1322,9 +1313,9 @@
      "tid": "analyse",
      "pfrage": "Warum sind qualitative Kriterien genauso wichtig für eine Bilanzanalyse wie quantitative Kriterien?",
      "check": [
-      "Kennzahlen stammen aus der **Vergangenheit** und sagen **künftige Gefährdungen** kaum voraus.",
-      "Junge Unternehmen und die „New Economy“ haben **keine langen Zahlenreihen**.",
-      "Die Bank will aber wissen, ob **künftig** Zins und Tilgung fließen – dafür braucht sie auch **weiche Faktoren**."
+      "Quantitative Kennzahlen stammen aus der Vergangenheit. Deshalb lassen sich aus ihnen künftige Gefährdungen kaum vorhersagen.",
+      "Junge Unternehmen und Unternehmen der „New Economy“ haben noch keine langen Zahlenreihen, deshalb versagt die klassische Kennzahlenanalyse dort.",
+      "Kreditgeber wollen aber wissen, ob Zins und Tilgung künftig fristgerecht gezahlt werden. Deshalb braucht die Bilanzanalyse zusätzlich qualitative Kriterien, also „weiche“ Erfolgsfaktoren."
      ]
     },
     {

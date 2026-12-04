@@ -313,6 +313,8 @@ abbr.ab{text-decoration:underline dotted 1.5px;text-underline-offset:3px;cursor:
 /* ============ Grundlagen ============ */
 const KEY="lernapp.v1";
 const STAGES=["Ansehen","Zuordnen","Lückentext","Erklären"];
+const STM=["Verstehen","Lücken","Bauen","Frei"];const stl=k=>k&&k.typ==="muster"?STM:STAGES;
+const mPlain=u=>String(u).replace(/\{\{(.*?)\}\}/g,(x,y)=>y.split("|")[0]);
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pad=n=>String(n).padStart(2,"0");
@@ -351,7 +353,7 @@ async function loadContent(){
 function normalize(f){
   (f.data.themen||[]).forEach(t=>{
     if(!t.karten){t.karten=[{id:"k",titel:t.titel,frage:t.erklaeren?.frage||"",kernpunkte:t.erklaeren?.kernpunkte||[],zuordnen:t.zuordnen,luecken:t.luecken}]}
-    t.karten.forEach(k=>{k._t=t});
+    t.karten.forEach(k=>{k._t=t;if(k.typ==="muster"){k.luecken=k.s;k.kernpunkte=k.s.map(mPlain)}});
     if(store.p[f.id+":"+t.id])store.seen[f.id+":"+t.id]=1; // alter Lernstand v1
   });
 }
@@ -363,12 +365,12 @@ const thema=(fid,tid)=>themen(fach(fid)).find(t=>t.id===tid);
 const karte=(fid,tid,cid)=>thema(fid,tid)?.karten.find(k=>k.id===cid);
 const cKey=(fid,tid,cid)=>fid+":"+tid+":"+cid;
 const aKey=(fid,aid)=>fid+":a:"+aid;
-function avail(k){if(k.typ==="fall")return[4];const s=[1];if(k.zuordnen&&k.zuordnen.length)s.push(2);if(k.luecken&&k.luecken.length)s.push(3);s.push(4);return s}
+function avail(k){if(k.typ==="fall")return[4];if(k.typ==="muster"){const m=[1,2];if(k.s.length>=3)m.push(3);m.push(4);return m}const s=[1];if(k.zuordnen&&k.zuordnen.length)s.push(2);if(k.luecken&&k.luecken.length)s.push(3);s.push(4);return s}
 function stageOf(fid,t,k){
   const p=store.p[cKey(fid,t.id,k.id)], av=avail(k);
   if(p&&av.includes(p.stage))return p.stage;
   if(p){return av.find(s=>s>=p.stage)||av[av.length-1]}
-  if(store.seen[fid+":"+t.id]&&av.length>1)return av[1];
+  if(store.seen[fid+":"+t.id]&&av.length>1&&k.typ!=="muster")return av[1];
   return av[0];
 }
 function P(k){return store.p[k]||{stage:null,streak:0,ivl:0,due:null,reps:0,lapses:0,last:null}}
@@ -479,7 +481,7 @@ function renderFach(){
   ${f.data.hinweis?`<div class="muted" style="font-size:12px">${esc(f.data.hinweis)}</div>`:""}</div>`;
   h+=`<button class="btn-p" data-act="start" data-what="fach" data-fid="${esc(fid)}" ${dK?"":"disabled style='opacity:.5'"}>${dK>HAP?`Häppchen lernen · ${HAP} von ${dK} fälligen`:`${dK} fällige Karten lernen`}</button>
   ${[...new Set(aufgaben(f).map(a=>a.klausur).filter(Boolean))].map(k=>`<button data-act="start" data-what="klausur" data-fid="${esc(fid)}" data-tid="${esc(k)}">${esc(k)} durchklicken · ${seqLabel("klausur:"+fid+":"+k,aufgaben(f).filter(a=>a.klausur===k))}</button>`).join("")}
-  <div class="row" style="gap:8px"><button style="flex:1" data-act="start" data-what="rechnen" data-fid="${esc(fid)}">Rechnen</button><button style="flex:1" data-act="puzzle" data-fid="${esc(fid)}">Mindmap-Puzzle</button></div>`;
+  ${nA||themen(f).some(t=>t.puzzle&&t.puzzle.length)?`<div class="row" style="gap:8px">${nA?`<button style="flex:1" data-act="start" data-what="rechnen" data-fid="${esc(fid)}">Rechnen</button>`:""}${themen(f).some(t=>t.puzzle&&t.puzzle.length)?`<button style="flex:1" data-act="puzzle" data-fid="${esc(fid)}">Mindmap-Puzzle</button>`:""}</div>`:""}`;
   {const tp=+(lsGet("tour:"+fid)||0);
   h+=f.tour?`<button class="tourc" data-act="tour" data-fid="${esc(fid)}"><span class="tico on">${IC.slides}</span><span style="flex:1;text-align:left"><b>Folien-Tour · Einführung</b><span class="muted" style="display:block;margin-top:2px;font-weight:500">${tp>0?`Weiter bei Stopp ${tp+1}`:"Einmal geführt durch die wichtigsten Folien"}${lsGet("tourdone:"+fid)?" · ✓ schon durch":""}</span></span>${IC.chev}</button>
   ${ptButtons(fid)}`
@@ -524,7 +526,7 @@ function renderThema(){
   h+=`<div class="lab" style="margin:6px 0 -4px">Karten</div><div class="card list" style="padding:2px 14px">`;
   t.karten.forEach(k=>{
     const st=stageOf(fid,t,k), fall=k.typ==="fall";
-    h+=`<div class="item" data-act="${fall?"openfall":"startcard"}" data-fid="${esc(fid)}" data-tid="${esc(t.id)}" data-cid="${esc(k.id)}"><div class="row between"><span style="font-size:14px;font-weight:600">${esc(k.titel)}</span><span class="badge ${fall?"grey":""}">${fall?"Fall":st+" · "+STAGES[st-1]}</span></div></div>`;
+    h+=`<div class="item" data-act="${fall?"openfall":"startcard"}" data-fid="${esc(fid)}" data-tid="${esc(t.id)}" data-cid="${esc(k.id)}"><div class="row between"><span style="font-size:14px;font-weight:600">${esc(k.titel)}</span><span class="badge ${fall?"grey":""}">${fall?"Fall":st+" · "+stl(k)[st-1]}</span></div></div>`;
   });
   h+=`</div>`;
   if(auf.length>1)h+=`<button data-act="start" data-what="themaauf" data-fid="${esc(fid)}" data-tid="${esc(t.id)}">Alle Aufgaben der Reihe nach · ${seqLabel("themaauf:"+fid+":"+t.id,auf)}</button>`;
@@ -658,7 +660,7 @@ function tourLayout(anim){
   ar.classList.remove("bob");ar.offsetWidth;ar.classList.add("bob");
 }
 /* ============ Prüfungs-Tour ============ */
-const ABK={HGB:"Handelsgesetzbuch",EStG:"Einkommensteuergesetz",AO:"Abgabenordnung",VAG:"Versicherungsaufsichtsgesetz",VVG:"Versicherungsvertragsgesetz",SGB:"Sozialgesetzbuch",GG:"Grundgesetz",BetrAVG:"Betriebsrentengesetz",BRSG:"Betriebsrentenstärkungsgesetz",PublG:"Publizitätsgesetz",AktG:"Aktiengesetz",KStG:"Körperschaftsteuergesetz",GewStG:"Gewerbesteuergesetz",UStG:"Umsatzsteuergesetz",ZPO:"Zivilprozessordnung",
+const ABK={"i.w.S.":"im weiteren Sinne","i.e.S.":"im engeren Sinne",HGB:"Handelsgesetzbuch",EStG:"Einkommensteuergesetz",AO:"Abgabenordnung",VAG:"Versicherungsaufsichtsgesetz",VVG:"Versicherungsvertragsgesetz",SGB:"Sozialgesetzbuch",GG:"Grundgesetz",BetrAVG:"Betriebsrentengesetz",BRSG:"Betriebsrentenstärkungsgesetz",PublG:"Publizitätsgesetz",AktG:"Aktiengesetz",KStG:"Körperschaftsteuergesetz",GewStG:"Gewerbesteuergesetz",UStG:"Umsatzsteuergesetz",ZPO:"Zivilprozessordnung",
 HB:"Handelsbilanz",StB:"Steuerbilanz",VG:"Vermögensgegenstand",AV:"Anlagevermögen",UV:"Umlaufvermögen",SAV:"Sachanlagevermögen",AK:"Anschaffungskosten",HK:"Herstellungskosten",AHK:"Anschaffungs- oder Herstellungskosten",GoB:"Grundsätze ordnungsmäßiger Buchführung",GoF:"Geschäfts- oder Firmenwert",EK:"Eigenkapital",FK:"Fremdkapital",RAP:"Rechnungsabgrenzungsposten",ARAP:"aktiver Rechnungsabgrenzungsposten",PRAP:"passiver Rechnungsabgrenzungsposten",KapG:"Kapitalgesellschaft",PersG:"Personengesellschaft",GuV:"Gewinn- und Verlustrechnung",GuVR:"Gewinn- und Verlustrechnung","JÜ":"Jahresüberschuss",JA:"Jahresabschluss",KFR:"Kapitalflussrechnung",CF:"Cashflow",NWP:"Niederstwertprinzip",ND:"Nutzungsdauer",RBW:"Restbuchwert",RLZ:"Restlaufzeit",GKV:"Gesamtkostenverfahren",UKV:"Umsatzkostenverfahren",RP:"Realisationsprinzip",IP:"Imparitätsprinzip",VP:"Vorsichtsprinzip",PP:"Periodisierungsprinzip",AWP:"Anschaffungswertprinzip",LB:"Lagebericht",WP:"Wirtschaftsprüfer",VFE:"Vermögens-, Finanz- und Ertragslage",BA:"Bilanzanalyse",FiBu:"Finanzbuchführung",Fibu:"Finanzbuchführung",Rst:"Rückstellung",LuL:"Lieferungen und Leistungen",RHB:"Roh-, Hilfs- und Betriebsstoffe",GWG:"geringwertiges Wirtschaftsgut",AfA:"Absetzung für Abnutzung",FIFO:"first in, first out",LIFO:"last in, first out",FiFo:"first in, first out",LiFo:"last in, first out",IFRS:"International Financial Reporting Standards",RoE:"Return on Equity (Eigenkapitalrendite)",ROI:"Return on Investment",EBIT:"Gewinn vor Zinsen und Steuern",
 ESt:"Einkommensteuer",KSt:"Körperschaftsteuer",GewSt:"Gewerbesteuer",SolZ:"Solidaritätszuschlag",USt:"Umsatzsteuer",zvE:"zu versteuerndes Einkommen",
 BBG:"Beitragsbemessungsgrenze",GRV:"gesetzliche Rentenversicherung",DRV:"Deutsche Rentenversicherung",EP:"Entgeltpunkte",EM:"Erwerbsminderung",ARW:"aktueller Rentenwert",ZF:"Zugangsfaktor",RAF:"Rentenartfaktor",LV:"Lebensversicherung",RV:"Rentenversicherung",VN:"Versicherungsnehmer",VU:"Versicherungsunternehmen",AVD:"Altersvorsorgedepot",bAV:"betriebliche Altersversorgung",AN:"Arbeitnehmer",BU:"Berufsunfähigkeit",EU:"Erwerbsunfähigkeit",KV:"Krankenversicherung",PV:"Pflegeversicherung",SV:"Sozialversicherung",PKV:"private Krankenversicherung",GKV_:"",ZfA:"Zentrale Zulagenstelle für Altersvermögen",MindZV:"Mindestzuführungsverordnung",RfB:"Rückstellung für Beitragsrückerstattung",GDV:"Gesamtverband der Deutschen Versicherungswirtschaft",KMU:"kleine und mittlere Unternehmen",ETF:"börsengehandelter Indexfonds",
@@ -909,7 +911,8 @@ function prepItem(){
   const it=cur(); S.ui={};
   if(it.kind==="k"){
     it.t=thema(it.fid,it.tid); it.k=karte(it.fid,it.tid,it.cid); it.stage=stageOf(it.fid,it.t,it.k);
-    if(it.stage===2){S.ui.right=shuffle(it.k.zuordnen.map((p,i)=>i));S.ui.order=shuffle(it.k.zuordnen.map((p,i)=>i));S.ui.pos=0;S.ui.matched={};S.ui.err=0;S.ui.bad=null}
+    if(it.k.typ==="muster"){if(it.stage===3){S.ui.pool=shuffle(it.k.s.map((x,i)=>i));S.ui.ord=[];S.ui.err=0;S.ui.bad=null}}
+    else if(it.stage===2){S.ui.right=shuffle(it.k.zuordnen.map((p,i)=>i));S.ui.order=shuffle(it.k.zuordnen.map((p,i)=>i));S.ui.pos=0;S.ui.matched={};S.ui.err=0;S.ui.bad=null}
   }else it.a=aufgaben(fach(it.fid)).find(x=>x.id===it.id);
 }
 function next(requeue){
@@ -925,18 +928,71 @@ const bh=(t,sub)=>`<div><div style="font-size:17px;font-weight:700;line-height:1
 function inject(h,H){return h.replace("<!--T-->",`<div class="htitle">${H}</div>`)}
 function restMin(){let m=0;for(let j=S.i;j<S.q.length;j++)m+=S.q[j].kind==='a'?3:1.5;return Math.max(1,Math.round(m))}
 function ringHTML(p,t){const r=19,c=2*Math.PI*r;return `<div class="ring" aria-label="noch etwa ${t} Minuten"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="${r}" fill="none" stroke="var(--line)" stroke-width="4"/><circle cx="22" cy="22" r="${r}" fill="none" stroke="var(--blue)" stroke-width="4" stroke-linecap="round" stroke-dasharray="${(c*p).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 22 22)"/></svg><b>${t<100?t:(t/60).toFixed(1).replace('.',',')}<small>${t<100?'min':'Std'}</small></b></div>`}
-function stName(k,s){const pk=S&&S.ui.peek;return `Stufe ${pk?1:s} · ${STAGES[(pk?1:s)-1]}`}
+function stName(k,s){const pk=S&&S.ui.peek;return `Stufe ${pk?1:s} · ${stl(k)[(pk?1:s)-1]}`}
 function sessHead(sub,sub2,right){
   const pr=Math.min(100,Math.round(100*S.i/S.q.length));
   return `<div class="row"><button class="back" data-act="endsession" aria-label="Sitzung beenden">${IC.back}</button><div class="muted" style="flex:1;min-width:0;font-size:12px;line-height:1.35"><b style="color:var(--ink)">${esc(sub)}</b><br>${S.seq?"Aufgabe":"Karte"} ${S.i+1} von ${S.q.length}${sub2?" · "+esc(sub2):""}</div>${S.seq?`<button data-act="seqnav" style="padding:7px 12px;font-size:13px;white-space:nowrap">Übersicht</button>`:""}${rdBtn()}${ringHTML(pr/100,restMin())}</div>`;
 }
 function stagesBar(k,s){const av=avail(k),pk=S&&S.ui.peek;return `<div class="stages">${[1,2,3,4].map(i=>{
-    if(i===1&&s>1)return `<button class="stg ${pk?"cur wide":"done"}" data-act="peek" aria-label="Stufe 1 nachlesen">${pk?"1 · "+STAGES[0]:1}</button>`;
+    if(i===1&&s>1)return `<button class="stg ${pk?"cur wide":"done"}" data-act="peek" aria-label="Stufe 1 nachlesen">${pk?"1 · "+stl(k)[0]:1}</button>`;
     if(i===s&&pk)return `<button class="stg done" data-act="peekback" aria-label="Zurück zu Stufe ${s}">${i}</button>`;
-    return `<span class="${!av.includes(i)?"na":i<s?"na":i===s&&!pk?"cur wide":""}">${i===s&&!pk?i+" · "+STAGES[i-1]:i}</span>`}).join("")}</div>`}
+    return `<span class="${!av.includes(i)?"na":i<s?"na":i===s&&!pk?"cur wide":""}">${i===s&&!pk?i+" · "+stl(k)[i-1]:i}</span>`}).join("")}</div>`}
 function rateBar(sug){
   const L=[["again","Nochmal","heute"],["hard","Schwer","morgen"],["good","Gut","bald"],["easy","Leicht","später"]];
   return `<div class="muted" style="text-align:center;font-size:12px">Wie gut saß es?</div><div class="rate">${L.map(([k,n,s])=>`<button class="${k==="again"?"again":""} ${k===sug?"sug":""}" data-act="rate" data-r="${k}">${n}<small>${s}</small></button>`).join("")}</div>`;
+}
+function mAnsHTML(k,fid){
+  return `<div class="lab">Klausurantwort</div>${k.s.map(x=>`<p class="txt">${abk(rt(mPlain(x)),fid)}</p>`).join("")}${k.tab?mTab(k.tab):""}`;
+}
+function mTab(t){return `<div class="mxw"><table class="mx"><tr>${t.kopf.map(c=>`<th>${rt(c)}</th>`).join("")}</tr>${t.zeilen.map(r=>`<tr>${r.map(c=>`<td>${rt(c)}</td>`).join("")}</tr>`).join("")}</table></div>`}
+function mFrage(k,fid){return `<div class="card" style="display:flex;flex-direction:column;gap:8px"><div class="lab" style="margin:0">${esc(k.nr.startsWith("Fall")||k.nr==="K"?"Avella":"Verständnisfrage "+k.nr)}</div><b style="font-size:16px;line-height:1.4">${abk(esc(k.frage),fid)}</b></div>`}
+function renderMuster(it,f,h,H){
+  const k=it.k,u=S.ui,fid=it.fid;
+  if(it.stage===1){
+    h+=mFrage(k,fid);
+    if(k.bild)h+=`<div class="bsp"><div class="bh">Zum Vorstellen</div>${abk(rt(k.bild),fid)}</div>`;
+    if(k.hinweis)h+=`<div class="acht"><div class="bh">Achtung</div>${abk(rt(k.hinweis),fid)}</div>`;
+    h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px">${mAnsHTML(k,fid)}</div><button class="btn-p" data-act="seen">Verstanden – weiter zu den Lücken</button>`;
+  }else if(it.stage===2){
+    let gi=0;const sols=[];
+    h+=mFrage(k,fid)+`<div class="card" style="display:flex;flex-direction:column;gap:12px"><b style="font-size:15px">Fülle die Lücken in der Klausurantwort.</b>`;
+    k.s.forEach(x=>{
+      h+=`<div class="cloze">`+x.split(/\{\{(.*?)\}\}/).map((p,j)=>{
+        if(j%2===0)return abk(rt(p),fid);
+        const id=gi++;const sol=p.split("|")[0];sols.push(sol);const val=u.vals?.[id]??"";
+        const cls=u.checked&&!u.res[id]?"bad":"";
+        return `<input class="gap ${cls}" data-gap="${id}" value="${esc(val)}" size="${Math.max(6,sol.length+1)}" autocomplete="off" autocapitalize="off" spellcheck="false" ${u.checked?"readonly":""} aria-label="Lücke ${id+1}">`+(u.checked&&!u.res[id]?` <span style="color:var(--blue-d);font-weight:600;font-size:14px">→ ${esc(sol)}</span>`:"");
+      }).join("")+`</div>`;
+    });
+    h+=`</div>`;
+    if(!u.checked){
+      h+=`<details class="card"><summary>Bausteine anzeigen (nur falls du hängst)</summary><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px">${shuffle([...new Set(sols)]).map(x=>`<span class="badge grey" style="font-size:13px;padding:5px 9px">${esc(x)}</span>`).join("")}</div></details>`;
+      h+=`<div class="row" style="gap:8px"><button style="flex:1" data-act="reveal3">Lösung zeigen</button><button class="btn-p" style="flex:1" data-act="check3">Prüfen</button></div>`;
+    }else{const nOk=u.res.filter(Boolean).length,n=u.res.length;
+      h+=`<div class="fb ${nOk===n?"ok":"bad"}">${nOk} von ${n} Lücken richtig.</div>`+rateBar(nOk===n?"good":nOk>=n/2?"hard":"again");}
+  }else if(it.stage===3){
+    const done=u.ord.length===k.s.length;
+    h+=mFrage(k,fid)+`<div class="card" style="display:flex;flex-direction:column;gap:8px"><b style="font-size:15px">Bring die Sätze der Klausurantwort in die richtige Reihenfolge.</b><span class="muted">Tippe die Sätze nacheinander an.</span>`;
+    k.s.forEach((x,i)=>{const ok=i<u.ord.length;
+      h+=`<div class="row" style="gap:10px;align-items:flex-start"><span style="flex:none;width:26px;height:26px;border-radius:13px;background:${ok?"#2E9E5B":"var(--line)"};color:${ok?"#fff":"var(--sub)"};font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:6px">${i+1}</span><div style="flex:1;border:1.5px ${ok?"solid #2E9E5B":"dashed var(--line)"};background:${ok?"#EEF8F2":"transparent"};border-radius:12px;padding:8px 11px;min-height:38px;font-size:14px;line-height:1.45">${ok?abk(rt(mPlain(x)),fid):""}</div></div>`});
+    h+=`</div>`;
+    if(!done){
+      h+=`<div class="card" style="display:flex;flex-direction:column;gap:8px"><div class="lab" style="margin:0">Übrige Sätze</div>${u.pool.filter(i=>i>=u.ord.length).map(i=>`<button data-act="bau" data-i="${i}" style="text-align:left;font-weight:400;font-size:14px;line-height:1.45;padding:10px 12px;${u.bad===i?"border:2px solid var(--red-b);background:var(--red-l)":""}">${abk(rt(mPlain(k.s[i])),fid)}</button>`).join("")}</div>`;
+      if(u.bad!=null)h+=`<div class="muted" style="text-align:center">Dieser Satz kommt später. Welcher Satz ist jetzt dran?</div>`;
+    }else h+=`<div class="fb ${u.err?"bad":"ok"}">${u.err?u.err+" Fehlversuch"+(u.err>1?"e":"")+" – schau dir die Reihenfolge nochmal an.":"Reihenfolge stimmt."}</div>`+rateBar(u.err>2?"again":u.err?"hard":"good");
+  }else{
+    h+=mFrage(k,fid)+`<div class="card" style="display:flex;flex-direction:column;gap:10px"><label class="muted" style="display:flex;flex-direction:column;gap:6px">Deine Antwort (tippen oder diktieren)<textarea id="ans" ${u.revealed?"readonly":""}>${esc(u.ans||"")}</textarea></label>`;
+    if(!u.revealed)h+=`<button data-act="mhelp">${u.help?"Satzanfänge ausblenden":"Hilfe: Satzanfänge zeigen"}</button>`;
+    if(u.help&&!u.revealed)h+=`<div class="bsp">${k.kernpunkte.map(x=>`<div style="margin:3px 0">${esc(x.replace(/\*\*/g,"").split(/\s+/).slice(0,4).join(" "))} …</div>`).join("")}</div>`;
+    h+=`</div>`;
+    if(!u.revealed)h+=`<button class="btn-p" data-act="reveal4">Klausurantwort aufdecken</button>`;
+    else{
+      const kp=k.kernpunkte,c=u.kp||[];const nOk=c.filter(Boolean).length;
+      h+=`<div class="card"><b style="font-size:14px">Selbstabgleich: Was hast du genannt?</b>${kp.map((p,i)=>`<label class="kp"><input type="checkbox" data-kp="${i}" ${c[i]?"checked":""}><span>${abk(rt(p),fid)}</span></label>`).join("")}<div class="muted" style="border-top:1px solid var(--line);padding-top:8px;margin-top:4px">${nOk} von ${kp.length} Sätzen</div></div>${k.tab?`<div class="card">${mTab(k.tab)}</div>`:""}`;
+      const r=nOk/kp.length;h+=rateBar(r>=1?"easy":r>=.75?"good":r>=.5?"hard":"again");
+    }
+  }
+  app.innerHTML=inject(h,H);
 }
 function renderSession(){
   const it=cur(); const f=fach(it.fid);
@@ -950,6 +1006,8 @@ function renderSession(){
   }
   let h=`<div class="head">${sessHead(f.name,"",stName(k,it.stage))}${stagesBar(k,it.stage)}<!--T--></div>`;
   const H=bh(t.titel,t.karten.length>1&&k.titel!==t.titel?k.titel:"");
+  if(u.peek&&k.typ==="muster"){h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px">${mAnsHTML(k,it.fid)}</div>`;app.innerHTML=inject(h,H);return}
+  if(k.typ==="muster")return renderMuster(it,f,h,H);
   if(u.peek){
     h+=u.peekOpen?`<div class="card" style="display:flex;flex-direction:column;gap:10px"><div class="muted">${esc(fol(t.folien))}</div>${ansehenHTML(t,it.fid)}</div>`
       :`<div class="card" style="display:flex;flex-direction:column;gap:10px;align-items:flex-start"><span class="muted">Hier steht der komplette Inhalt des Themas. Erst aufdecken, wenn du wirklich nachschauen willst.</span><button data-act="peekopen" style="width:100%">Inhalte ansehen</button></div>`;
@@ -987,12 +1045,12 @@ function renderSession(){
     else{const nOk=u.res.filter(Boolean).length,n=u.res.length;
       h+=`<div class="fb ${nOk===n?"ok":"bad"}">${nOk} von ${n} Lücken richtig.</div>`+rateBar(nOk===n?"good":nOk>=n/2?"hard":"again");}
   }else{
-    h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px"><b style="font-size:16px;line-height:1.35">${esc(k.frage)}</b>
+    h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px"><b style="font-size:16px;line-height:1.35">${abk(esc(k.frage),it.fid)}</b>
     <label class="muted" style="display:flex;flex-direction:column;gap:6px">Deine Antwort (tippen oder diktieren)<textarea id="ans" ${u.revealed?"readonly":""}>${esc(u.ans||"")}</textarea></label></div>`;
     if(!u.revealed)h+=`<button class="btn-p" data-act="reveal4">Kernpunkte aufdecken</button>`;
     else{
       const kp=k.kernpunkte, c=u.kp||[]; const nOk=c.filter(Boolean).length;
-      h+=`<div class="card"><b style="font-size:14px">Selbstabgleich: Was hast du genannt?</b>${kp.map((p,i)=>`<label class="kp"><input type="checkbox" data-kp="${i}" ${c[i]?"checked":""}><span>${esc(p)}</span></label>`).join("")}<div class="muted" style="border-top:1px solid var(--line);padding-top:8px;margin-top:4px">${nOk} von ${kp.length} Kernpunkten</div></div>
+      h+=`<div class="card"><b style="font-size:14px">Selbstabgleich: Was hast du genannt?</b>${kp.map((p,i)=>`<label class="kp"><input type="checkbox" data-kp="${i}" ${c[i]?"checked":""}><span>${abk(rt(p),it.fid)}</span></label>`).join("")}<div class="muted" style="border-top:1px solid var(--line);padding-top:8px;margin-top:4px">${nOk} von ${kp.length} Kernpunkten</div></div>
       <details class="card"><summary>Ganzen Inhalt ansehen</summary>${ansehenHTML(t,it.fid)}</details>`;
       const r=nOk/kp.length; h+=rateBar(r>=1?"easy":r>=.75?"good":r>=.5?"hard":"again");
     }
@@ -1189,6 +1247,7 @@ function act(e,b){
   if(a==="reset"){if(confirm("Lernstand auf diesem Gerät wirklich löschen? Das lässt sich nicht rückgängig machen.")){store.p={};store.seen={};save();render()}return}
   if(!S)return;
   const it=cur(), u=S.ui;
+  if(a==="seen"&&it.k&&it.k.typ==="muster"){const key=cKey(it.fid,it.tid,it.cid);const p={...P(key)};p.stage=2;p.due=today();p.last=new Date().toISOString();store.p[key]=p;save();prepItem();render();window.scrollTo(0,0);return}
   if(a==="seen"){
     markSeen(it.fid,it.tid);
     it.t.karten.forEach(k=>{const key=cKey(it.fid,it.tid,k.id);const p=store.p[key];if(p&&p.stage===1){p.stage=avail(k)[1]||4}});
@@ -1208,6 +1267,8 @@ function act(e,b){
     u.vals={}; document.querySelectorAll("[data-gap]").forEach(inp=>u.vals[inp.dataset.gap]=inp.value);
     u.res=sols.map((alts,i)=>a==="check3"&&norm(u.vals[i]||"")!==""&&alts.some(x=>norm(x)===norm(u.vals[i]||"")));
     u.checked=true;render();return}
+  if(a==="bau"){const i=+d.i;if(i===u.ord.length){u.ord.push(i);u.bad=null}else{u.bad=i;u.err++}render();return}
+  if(a==="mhelp"){u.ans=($("#ans")||{}).value||"";u.help=!u.help;render();return}
   if(a==="reveal4"){u.ans=$("#ans").value;u.revealed=true;u.kp=[];render();return}
   if(a==="fq"){const o=$("#oans"),n=$("#num");if(o)u.val=o.value;if(n&&!u.checked)u.val=n.value;u.fq=!u.fq;render();return}
   if(a==="checko"){u.val=($("#oans")||{}).value||"";u.checked=true;render();return}

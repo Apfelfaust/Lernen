@@ -1,4 +1,4 @@
-const V="v49",SHELL_C="shell-"+V,DATA="lernapp-data";
+const V="v50",SHELL_C="shell-"+V,DATA="lernapp-data";
 const SHELL=["./","index.html","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(SHELL_C).then(c=>c.addAll(SHELL)));self.skipWaiting()});
 // alte Shell-Caches löschen, Inhalte (lernapp-data) bleiben erhalten
