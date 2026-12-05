@@ -1111,12 +1111,12 @@ const imgsHTML=(arr,cap)=>arr&&arr.length?`<div class="aimgs">${arr.map(src=>`<i
 function renderOffen(it,f){
   const a=it.a,u=S.ui;
   let h=`<div class="head">${sessHead(f.name,a.klausur||"Aufgabe")}<!--T--></div>`;
-  h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px">${a.punkte?`<span class="badge grey" style="align-self:flex-start">${esc(a.punkte)}</span>`:""}${imgsQ(a,u,"Original aus der Probeklausur")}${a.text?`<p class="txt">${inl(a.text)}</p>`:""}
+  h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px">${a.punkte?`<span class="badge grey" style="align-self:flex-start">${esc(a.punkte)}</span>`:""}${imgsQ(a,u,a.bildCap||"Original aus der Probeklausur")}${a.text?`<p class="txt">${inl(a.text)}</p>`:""}
   <label class="muted" style="display:flex;flex-direction:column;gap:6px">Deine Antwort in Stichpunkten (oder auf Papier rechnen/zeichnen)<textarea class="oans" id="oans" ${u.checked?"readonly":""}>${esc(u.val||"")}</textarea></label></div>`;
   if(!u.checked)h+=`<button class="btn-p" data-act="checko">Lösung zeigen</button>`;
   else{
     if(a.ergebnis)h+=`<div class="fb ok"><b>Ergebnis:</b> ${esc(a.ergebnis)}</div>`;
-    if(a.loesungBild)h+=`<div class="card">${imgsHTML(a.loesungBild,"Musterlösung – Zeichnung")}</div>`;
+    if(a.loesungBild)h+=`<div class="card">${imgsHTML(a.loesungBild,a.loesungCap||"Musterlösung – Zeichnung")}</div>`;
     h+=`<div class="card"><b style="font-size:14px">Lösungsweg Schritt für Schritt</b><ol class="steps">${wegHTML(a.weg)}</ol></div>`;
     if(a.tipps)h+=`<div class="fqbox"><b>Zeichentipps</b><ul>${a.tipps.map(t=>`<li style="margin:4px 0">${esc(t)}</li>`).join("")}</ul></div>`;
     if(a.achtung)h+=`<div class="fb bad"><b>Achtung:</b> ${esc(a.achtung)}</div>`;
@@ -1129,14 +1129,14 @@ function renderAufgabe(it,f){
   if(a.optionen)return renderWahl(it,f);
   if(a.offen)return renderOffen(it,f);
   let h=`<div class="head">${sessHead(f.name,"Rechnen")}<!--T--></div>`;
-  h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px">${(a.bild||a.erklaerung)?imgsQ(a,u,"Aufgabenfolie aus dem Skript"):""}<p class="txt">${inl(a.text)}</p>
+  h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px">${(a.bild||a.erklaerung)?imgsQ(a,u,a.bildCap||"Aufgabenfolie aus dem Skript"):""}<p class="txt">${inl(a.text)}</p>
   ${a.anlage?`<details><summary>Anlage (wie in der Klausur)</summary>${anlHTML(a.anlage)}</details>`:""}
   <label class="muted" style="display:flex;flex-direction:column;gap:6px">Dein Ergebnis${a.einheit?" in "+esc(a.einheit):""}<input class="numin" id="num" inputmode="decimal" value="${esc(u.val||"")}" ${u.checked?"readonly":""} autocomplete="off"></label></div>`;
   if(!u.checked)h+=`<div class="row" style="gap:8px"><button style="flex:1" data-act="checka" data-skip="1">Lösung zeigen</button><button class="btn-p" style="flex:1" data-act="checka">Prüfen</button></div>`;
   else{
     const sol=a.antwort.toLocaleString("de-DE",{maximumFractionDigits:2});
     h+=`<div class="fb ${u.ok?"ok":"bad"}">${u.ok?"Richtig: ":u.skip?"Lösung: ":"Nicht ganz. Richtig ist "}<b>${sol} ${esc(a.einheit||"")}</b></div>
-    ${a.loesungBild?`<div class="card">${imgsHTML(a.loesungBild,"Lösungsfolie")}</div>`:""}<div class="card"><b style="font-size:14px">Lösungsweg Schritt für Schritt</b><ol class="steps">${wegHTML(a.weg)}</ol></div>`+rateBar(u.ok?"good":"again");
+    ${a.loesungBild?`<div class="card">${imgsHTML(a.loesungBild,a.loesungCap||"Lösungsfolie")}</div>`:""}<div class="card"><b style="font-size:14px">Lösungsweg Schritt für Schritt</b><ol class="steps">${wegHTML(a.weg)}</ol></div>`+rateBar(u.ok?"good":"again");
   }
   app.innerHTML=inject(h,bh(a.titel,""));
 }
@@ -1438,7 +1438,7 @@ async function offAll(){try{if(navigator.storage&&navigator.storage.persist)awai
   localStorage.setItem("offfull","1");const I=await offStatus();if(!I){toast("Keine Verbindung – bitte im WLAN starten");return}
   const fail=await offFetch([...I.changed,...I.unknown,...I.missing],"Lade Inhalte");toast(fail?`${fail} Dateien fehlen noch – später nochmal tippen`:"Alles offline verfügbar")}
 // Beim Start: Änderungen erkennen und nachladen (JSON zuerst, damit die App gleich aktuell ist)
-const APPV="v53";
+const APPV="v54";
 async function appStale(R){ // Inhalte sind neuer als die App: App frisch laden statt mit altem Code weiterzumachen
   if(!R||!R.app||R.app===APPV||R.offline)return false;
   if(sessionStorage.getItem("appreload")===R.app){toast("App-Update wird gerade noch verteilt – in ein paar Minuten neu öffnen");return false}
