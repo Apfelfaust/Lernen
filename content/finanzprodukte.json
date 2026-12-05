@@ -4173,1068 +4173,2749 @@
    "id": "kgv-a",
    "thema": "kgv",
    "titel": "KGV berechnen",
-   "text": "80 Mio. Aktien, Kurs 25 €, Jahresgewinn 160 Mio. €. Wie hoch ist das KGV?",
+   "text": "Ein Unternehmen hat 80 Mio. Aktien ausgegeben, der Aktienkurs liegt bei 25 €. Der Jahresgewinn beträgt 160 Mio. €. Wie hoch ist das Kurs-Gewinn-Verhältnis (KGV)?",
    "antwort": 12.5,
    "toleranz": 0.01,
    "einheit": "",
    "weg": [
-    "Marktkapitalisierung = 80 Mio. × 25 € = 2.000 Mio. €",
-    "KGV = 2.000 ÷ 160 = 12,5"
+    {
+     "t": "Marktkapitalisierung berechnen.",
+     "f": "MK = 80 Mio. × 25 € = 2.000 Mio. €",
+     "l": "MK = Marktkapitalisierung, also der Börsenwert aller Aktien"
+    },
+    {
+     "t": "KGV berechnen.",
+     "f": "KGV = \\frac{MK}{Gewinn} = \\frac{2.000 Mio. €}{160 Mio. €} = 12,5"
+    },
+    "Das bedeutet: Der Anleger bezahlt für das Unternehmen das 12,5-Fache eines Jahresgewinns."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist das KGV, also wie viele Jahresgewinne man für das ganze Unternehmen bezahlt."
+    ],
+    [
+     "Was brauchst du?",
+     "Das KGV ist der Börsenwert des Unternehmens (Marktkapitalisierung) geteilt durch den Gewinn. Die Marktkapitalisierung ist Anzahl der Aktien mal Kurs."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne zuerst die Marktkapitalisierung und teile sie dann durch den Jahresgewinn."
+    ]
    ]
   },
   {
    "id": "peg-a",
    "thema": "kgv",
    "titel": "PEG berechnen",
-   "text": "KGV 12,5, erwartetes Gewinnwachstum 8 % p. a. Wie hoch ist das PEG (2 Nachkommastellen)?",
+   "text": "Eine Aktie hat ein Kurs-Gewinn-Verhältnis (KGV) von 12,5. Für die Zukunft wird ein Gewinnwachstum von 8 % pro Jahr erwartet. Wie hoch ist das PEG-Verhältnis (2 Nachkommastellen)?",
    "antwort": 1.56,
    "toleranz": 0.01,
    "einheit": "",
    "weg": [
-    "PEG = 12,5 ÷ 8 = 1,56 → über 1, eher teuer"
+    {
+     "t": "PEG berechnen. Das Wachstum wird als ganze Zahl eingesetzt.",
+     "f": "PEG = \\frac{KGV}{Wachstum} = \\frac{12,5}{8} = 1,56",
+     "l": "PEG = Price-Earnings-to-Growth-Verhältnis"
+    },
+    "Das bedeutet: Das PEG liegt über 1, die Aktie ist im Verhältnis zu ihrem Wachstum eher teuer bewertet."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist das PEG-Verhältnis. Es zeigt, ob das KGV im Verhältnis zum erwarteten Wachstum hoch oder niedrig ist."
+    ],
+    [
+     "Was brauchst du?",
+     "Die Formel: PEG = KGV geteilt durch das Gewinnwachstum in Prozentpunkten (also 8, nicht 0,08). Faustregel: Ein PEG unter 1 gilt als günstig, über 1 als eher teuer."
+    ],
+    [
+     "Wie fängst du an?",
+     "Teile das KGV durch die Wachstumszahl 8."
+    ]
    ]
   },
   {
    "id": "index-preis",
    "thema": "index",
    "titel": "Preisgewichteter Index",
-   "text": "Vier Aktien, Kurse in t=0: 30/10/20/60 €, in t=1: 36/12/25/58 €. Rendite des preisgewichteten Index in %?",
+   "text": "Ein Index besteht aus vier Aktien. Die Kurse in t = 0 sind 30 €, 10 €, 20 € und 60 €, in t = 1 sind es 36 €, 12 €, 25 € und 58 €. Wie hoch ist die Rendite des preisgewichteten Index (in %)?",
    "antwort": 9.17,
    "toleranz": 0.05,
    "einheit": "%",
    "weg": [
-    "t=0: 120 ÷ 4 = 30",
-    "t=1: 131 ÷ 4 = 32,75",
-    "32,75 ÷ 30 − 1 = 9,17 %"
+    {
+     "t": "Indexstand in t = 0 und t = 1 berechnen.",
+     "f": "I_0 = \\frac{30 + 10 + 20 + 60}{4} = 30          I_1 = \\frac{36 + 12 + 25 + 58}{4} = 32,75"
+    },
+    {
+     "t": "Rendite berechnen.",
+     "f": "r = \\frac{32,75}{30} − 1 = 9,17 %"
+    },
+    "Das bedeutet: Der Index steigt um 9,17 %. Die teure Aktie mit 60 € zieht ihn nach unten, obwohl die anderen stark steigen."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist, um wie viel Prozent ein preisgewichteter Index von t = 0 bis t = 1 steigt."
+    ],
+    [
+     "Was brauchst du?",
+     "Ein preisgewichteter Index ist der Durchschnitt der Aktienkurse. Teure Aktien haben dadurch mehr Gewicht als billige."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne den Durchschnittskurs in t = 0 und in t = 1 und vergleiche beide."
+    ]
    ]
   },
   {
    "id": "index-kap",
    "thema": "index",
    "titel": "Kapitalisierungsgewichteter Index",
-   "text": "Wie oben, Anzahl Aktien 1.000/2.000/1.500/500. Rendite des kapitalisierungsgewichteten Index in %?",
+   "text": "Ein Index besteht aus vier Aktien. Die Kurse in t = 0 sind 30 €, 10 €, 20 € und 60 €, in t = 1 sind es 36 €, 12 €, 25 € und 58 €. Von den Aktien gibt es 1.000, 2.000, 1.500 und 500 Stück. Wie hoch ist die Rendite des kapitalisierungsgewichteten Index (in %)?",
    "antwort": 15.0,
    "toleranz": 0.05,
    "einheit": "%",
    "weg": [
-    "t=0: 30·1.000 + 10·2.000 + 20·1.500 + 60·500 = 110.000",
-    "t=1: 36·1.000 + 12·2.000 + 25·1.500 + 58·500 = 126.500",
-    "126.500 ÷ 110.000 − 1 = 15,00 %"
+    {
+     "t": "Börsenwert in t = 0 berechnen.",
+     "f": "MK_0 = 30 × 1.000 + 10 × 2.000 + 20 × 1.500 + 60 × 500 = 110.000"
+    },
+    {
+     "t": "Börsenwert in t = 1 berechnen.",
+     "f": "MK_1 = 36 × 1.000 + 12 × 2.000 + 25 × 1.500 + 58 × 500 = 126.500"
+    },
+    {
+     "t": "Rendite berechnen.",
+     "f": "r = \\frac{126.500}{110.000} − 1 = 15,00 %"
+    },
+    "Das bedeutet: Gewichtet nach Börsenwert steigt der Index stärker als preisgewichtet, weil die teure, fallende Aktie nur wenige Stücke hat."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Rendite eines Index, der die Aktien nach ihrem Börsenwert gewichtet."
+    ],
+    [
+     "Was brauchst du?",
+     "Beim kapitalisierungsgewichteten Index zählt der Börsenwert jeder Aktie, also Kurs mal Anzahl der Aktien."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne den gesamten Börsenwert aller vier Aktien in t = 0 und in t = 1 und vergleiche beide."
+    ]
    ]
   },
   {
    "id": "capm-mp",
    "thema": "capm",
    "titel": "CAPM: Marktrisikoprämie",
-   "text": "Aktie A: erwartete Rendite 7 % bei β = 0,8. Aktie B: 13 % bei β = 1,8. Wie hoch ist die Marktrisikoprämie in %?",
+   "text": "Nach dem CAPM liegen alle Aktien auf der Wertpapiermarktlinie. Aktie A hat eine erwartete Rendite von 7 % bei einem Beta von 0,8, Aktie B eine erwartete Rendite von 13 % bei einem Beta von 1,8. Wie hoch ist die Marktrisikoprämie (in %)?",
    "antwort": 6,
    "toleranz": 0.01,
    "einheit": "%",
    "weg": [
-    "B − A: 13 % − 7 % = (1,8 − 0,8) · MP",
-    "MP = 6 %"
+    {
+     "t": "Für beide Aktien die Wertpapiermarktlinie aufstellen.",
+     "f": "13 % = r_f + 1,8 × MP          7 % = r_f + 0,8 × MP",
+     "l": "$r_f$ = risikoloser Zins, MP = Marktrisikoprämie"
+    },
+    {
+     "t": "Gleichungen voneinander abziehen, dabei fällt $r_f$ weg.",
+     "f": "6 % = 1,0 × MP"
+    },
+    {
+     "t": "Marktrisikoprämie ablesen.",
+     "f": "MP = \\frac{13 % − 7 %}{1,8 − 0,8} = 6 %"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Marktrisikoprämie, also die Steigung der Wertpapiermarktlinie."
+    ],
+    [
+     "Was brauchst du?",
+     "Die Formel der Wertpapiermarktlinie: $E(r) = r_f + β × MP$ (MP = Marktrisikoprämie). Für beide Aktien gilt dieselbe Linie."
+    ],
+    [
+     "Wie fängst du an?",
+     "Ziehe die Gleichung von Aktie A von der Gleichung von Aktie B ab. Dann fällt $r_f$ weg."
+    ]
    ]
   },
   {
    "id": "capm-rf",
    "thema": "capm",
    "titel": "CAPM: risikoloser Zins",
-   "text": "Wie oben (MP = 6 %, A: 7 % bei β = 0,8). Wie hoch ist r_f in %?",
+   "text": "Nach dem CAPM liegen alle Aktien auf der Wertpapiermarktlinie. Aktie A hat eine erwartete Rendite von 7 % bei einem Beta von 0,8, Aktie B eine erwartete Rendite von 13 % bei einem Beta von 1,8. Die Marktrisikoprämie beträgt 6 %. Wie hoch ist der risikolose Zins $r_f$ (in %)?",
    "antwort": 2.2,
    "toleranz": 0.01,
    "einheit": "%",
    "weg": [
-    "7 % = r_f + 0,8 · 6 %",
-    "r_f = 7 % − 4,8 % = 2,2 %"
+    {
+     "t": "Formel der Wertpapiermarktlinie aufstellen.",
+     "f": "E(r) = r_f + β × MP",
+     "l": "$E(r)$ = erwartete Rendite der Aktie, $r_f$ = risikoloser Zins, $β$ = Beta der Aktie, MP = Marktrisikoprämie"
+    },
+    {
+     "t": "Werte von Aktie A einsetzen.",
+     "f": "7 % = r_f + 0,8 × 6 %"
+    },
+    {
+     "t": "Nach $r_f$ umstellen.",
+     "f": "r_f = 7 % − 4,8 % = 2,2 %"
+    },
+    {
+     "t": "Probe mit Aktie B: Das Ergebnis passt.",
+     "f": "2,2 % + 1,8 × 6 % = 13 %"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der risikolose Zins $r_f$, also die Rendite bei einem Beta von 0. Dort beginnt die Wertpapiermarktlinie."
+    ],
+    [
+     "Was brauchst du?",
+     "Die Formel der Wertpapiermarktlinie: $E(r) = r_f + β × MP$ (MP = Marktrisikoprämie). Die Marktrisikoprämie von 6 % ist gegeben."
+    ],
+    [
+     "Wie fängst du an?",
+     "Setze die Werte von Aktie A in die Formel ein und stelle nach $r_f$ um. Mit Aktie B kannst du dein Ergebnis prüfen."
+    ]
    ]
   },
   {
    "id": "capm-markt",
    "thema": "capm",
    "titel": "CAPM: Marktrendite",
-   "text": "Wie oben (r_f = 2,2 %, MP = 6 %). Welche Rendite erwartet man für das Marktportfolio in %?",
+   "text": "Nach dem CAPM liegen alle Aktien auf der Wertpapiermarktlinie. Aus zwei Aktien ergeben sich ein risikoloser Zins von $r_f$ = 2,2 % und eine Marktrisikoprämie von 6 %. Welche Rendite erwartet man für das Marktportfolio (in %)?",
    "antwort": 8.2,
    "toleranz": 0.01,
    "einheit": "%",
    "weg": [
-    "Markt: β = 1",
-    "E(r_M) = 2,2 % + 6 % = 8,2 % – MP allein wäre falsch"
+    {
+     "t": "Beta des Marktportfolios einsetzen.",
+     "f": "E(r_M) = r_f + 1 × MP = 2,2 % + 6 % = 8,2 %"
+    },
+    "Achtung: Die Marktrisikoprämie allein (6 %) ist nicht die Marktrendite. Die Marktrendite ist risikoloser Zins plus Prämie."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die erwartete Rendite des gesamten Marktes."
+    ],
+    [
+     "Was brauchst du?",
+     "Die Formel der Wertpapiermarktlinie: $E(r) = r_f + β × MP$ (MP = Marktrisikoprämie). Das Marktportfolio hat immer ein Beta von 1."
+    ],
+    [
+     "Wie fängst du an?",
+     "Setze β = 1 in die Formel ein."
+    ]
    ]
   },
   {
    "id": "dcf-a",
    "thema": "dcf",
    "titel": "DCF-Unternehmenswert",
-   "text": "Cashflows 200 / 220 / 240 Mio. € in Jahr 1–3, danach ewiges Wachstum 2 %, Zins 8 %. Unternehmenswert in Mio. € (FW = CF₃ ÷ (i − w))?",
+   "text": "Ein Unternehmen erwirtschaftet in den Jahren 1 bis 3 freie Cashflows von 200, 220 und 240 Mio. €. Danach wächst es dauerhaft mit 2 % pro Jahr. Der Kapitalkostensatz beträgt 8 %. Wie hoch ist der Unternehmenswert (in Mio. €)? Rechne den Endwert wie im Skript mit $FW = \\frac{CF_3}{i − w}$.",
    "antwort": 3739.65,
    "toleranz": 0.5,
    "einheit": "Mio. €",
    "weg": [
-    "Detailphase: 200/1,08 + 220/1,08² + 240/1,08³ = 564,32",
-    "FW = 240 ÷ (0,08 − 0,02) = 4.000,00",
-    "FW abgezinst: 4.000,00 ÷ 1,08³ = 3.175,33",
-    "Summe = 3.739,65 Mio. €"
+    {
+     "t": "Cashflows der Detailphase abzinsen.",
+     "f": "\\frac{200}{1,08} + \\frac{220}{1,08^2} + \\frac{240}{1,08^3} = 564,32"
+    },
+    {
+     "t": "Endwert am Ende von Jahr 3 berechnen.",
+     "f": "FW = \\frac{CF_3}{i − w} = \\frac{240}{0,08 − 0,02} = 4.000",
+     "l": "FW = Endwert, $CF_3$ = Cashflow im Jahr 3, i = Kapitalkostensatz, w = Wachstumsrate"
+    },
+    {
+     "t": "Endwert auf heute abzinsen.",
+     "f": "\\frac{4.000}{1,08^3} = 3.175,33"
+    },
+    {
+     "t": "Unternehmenswert berechnen.",
+     "f": "UW = 564,32 + 3.175,33 = 3.739,65 Mio. €"
+    },
+    "Das bedeutet: Der größte Teil des Werts steckt im Endwert, also in der Zeit nach der Detailphase."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der heutige Wert des Unternehmens, also die Summe aller abgezinsten künftigen Cashflows."
+    ],
+    [
+     "Was brauchst du?",
+     "Die Cashflows der Detailphase werden einzeln abgezinst. Für die Zeit danach berechnest du einen Endwert mit der Formel für ewiges Wachstum und zinst ihn ebenfalls ab."
+    ],
+    [
+     "Wie fängst du an?",
+     "Zinse zuerst jeden Cashflow der Detailphase ab, berechne dann den Endwert und zinse ihn auf heute ab. Am Ende addierst du alles."
+    ]
    ]
   },
   {
    "id": "dcf-skript",
    "thema": "dcf",
    "titel": "DCF aus dem Kochrezept",
-   "text": "CF 100 / 110 / 120, i = 10 %, w = 2 %. Unternehmenswert (FW = CF₃ ÷ (i − w))?",
+   "text": "Ein Unternehmen erwirtschaftet in den Jahren 1 bis 3 freie Cashflows von 100, 110 und 120. Danach wächst es dauerhaft mit 2 % pro Jahr, der Kapitalkostensatz beträgt 10 %. Wie hoch ist der Unternehmenswert? Rechne den Endwert wie im Skript mit $FW = \\frac{CF_3}{i − w}$.",
    "antwort": 1398.95,
    "toleranz": 0.5,
    "einheit": "",
    "weg": [
-    "100/1,1 + 110/1,1² + 120/1,1³ = 271,98",
-    "FW = 120 ÷ 0,08 = 1.500 → ÷ 1,1³ = 1.126,97",
-    "PV = 1.398,95"
+    {
+     "t": "Cashflows der Detailphase abzinsen.",
+     "f": "\\frac{100}{1,1} + \\frac{110}{1,1^2} + \\frac{120}{1,1^3} = 271,98"
+    },
+    {
+     "t": "Endwert berechnen und abzinsen.",
+     "f": "FW = \\frac{120}{0,10 − 0,02} = 1.500          \\frac{1.500}{1,1^3} = 1.126,97"
+    },
+    {
+     "t": "Unternehmenswert berechnen.",
+     "f": "UW = 271,98 + 1.126,97 = 1.398,95"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der heutige Wert des Unternehmens, also die Summe aller abgezinsten künftigen Cashflows."
+    ],
+    [
+     "Was brauchst du?",
+     "Die Cashflows der Detailphase werden einzeln abgezinst. Für die Zeit danach berechnest du einen Endwert mit der Formel für ewiges Wachstum und zinst ihn ebenfalls ab."
+    ],
+    [
+     "Wie fängst du an?",
+     "Zinse zuerst jeden Cashflow der Detailphase ab, berechne dann den Endwert und zinse ihn auf heute ab. Am Ende addierst du alles."
+    ]
    ]
   },
   {
    "id": "kurs-a",
    "thema": "kurs",
    "titel": "Anleihekurs (Kochrezept)",
-   "text": "4 %-Anleihe, Restlaufzeit 5 Jahre, Marktzins 3 %, Nennwert 100. Kurs?",
+   "text": "Eine Anleihe zahlt jährlich 4 % Zinsen auf den Nennwert von 100 € und hat eine Restlaufzeit von 5 Jahren. Der Marktzins liegt bei 3 %. Wie hoch ist der Kurs der Anleihe (in €)?",
    "antwort": 104.58,
    "toleranz": 0.02,
    "einheit": "€",
    "weg": [
-    "Zinsen: 4 · (1,03⁵ − 1) ÷ (0,03 · 1,03⁵) = 18,32",
-    "Rückzahlung: 100 ÷ 1,03⁵ = 86,26",
-    "Kurs = 104,58 € (Kupon > Marktzins → über 100)"
+    {
+     "t": "Barwert der Kupons berechnen.",
+     "f": "4 × \\frac{1,03^5 − 1}{0,03 × 1,03^5} = 18,32"
+    },
+    {
+     "t": "Barwert der Rückzahlung berechnen.",
+     "f": "\\frac{100}{1,03^5} = 86,26"
+    },
+    {
+     "t": "Kurs berechnen.",
+     "f": "Kurs = 18,32 + 86,26 = 104,58 €"
+    },
+    "Das bedeutet: Der Kupon (4 %) liegt über dem Marktzins (3 %), deshalb notiert die Anleihe über 100."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der faire Kurs der Anleihe, also der heutige Wert aller künftigen Zahlungen."
+    ],
+    [
+     "Was brauchst du?",
+     "Der Kurs ist der Barwert der Kupons plus der Barwert der Rückzahlung. Abgezinst wird mit dem Marktzins."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne den Barwert der Kupons mit dem Rentenbarwertfaktor und den Barwert der Rückzahlung von 100. Addiere beides."
+    ]
    ]
   },
   {
    "id": "kurs-b",
    "thema": "kurs",
    "titel": "Anleihekurs unter pari",
-   "text": "3 %-Anleihe, Restlaufzeit 4 Jahre, Marktzins 5 %, Nennwert 100. Kurs?",
+   "text": "Eine Anleihe zahlt jährlich 3 % Zinsen auf den Nennwert von 100 € und hat eine Restlaufzeit von 4 Jahren. Der Marktzins liegt bei 5 %. Wie hoch ist der Kurs der Anleihe (in €)?",
    "antwort": 92.91,
    "toleranz": 0.02,
    "einheit": "€",
    "weg": [
-    "Zinsen: 3 · RBF(5 %, 4) = 3 · 3,5460 = 10,64",
-    "Rückzahlung: 100 ÷ 1,05⁴ = 82,27",
-    "Kurs = 92,91 € (Kupon < Marktzins → unter 100)"
+    {
+     "t": "Barwert der Kupons berechnen.",
+     "f": "3 × \\frac{1,05^4 − 1}{0,05 × 1,05^4} = 3 × 3,5460 = 10,64"
+    },
+    {
+     "t": "Barwert der Rückzahlung berechnen.",
+     "f": "\\frac{100}{1,05^4} = 82,27"
+    },
+    {
+     "t": "Kurs berechnen.",
+     "f": "Kurs = 10,64 + 82,27 = 92,91 €"
+    },
+    "Das bedeutet: Der Kupon (3 %) liegt unter dem Marktzins (5 %), deshalb notiert die Anleihe unter 100."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der faire Kurs der Anleihe, also der heutige Wert aller künftigen Zahlungen."
+    ],
+    [
+     "Was brauchst du?",
+     "Der Kurs ist der Barwert der Kupons plus der Barwert der Rückzahlung. Abgezinst wird mit dem Marktzins."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne den Barwert der Kupons mit dem Rentenbarwertfaktor und den Barwert der Rückzahlung von 100. Addiere beides."
+    ]
    ]
   },
   {
    "id": "sz-dp",
    "thema": "stueckzinsen",
    "titel": "Dirty Price",
-   "text": "5 %-Anleihe, Kupon am 1.10., Kauf am 1.7.00, fällig 1.10.03, Marktzins 4 %. Dirty Price?",
+   "text": "Eine Anleihe zahlt jährlich am 1.10. einen Kupon von 5 % auf den Nennwert von 100 € und ist am 1.10.03 fällig. Du kaufst sie am 1.7.00, der Marktzins liegt bei 4 %. Wie hoch ist der Dirty Price (in €)?",
    "antwort": 106.72,
    "toleranz": 0.03,
    "einheit": "€",
    "weg": [
-    "a = 3·30/360 = 0,25, b = 0,75, n = 4",
-    "Barwert am letzten Kupontermin = 103,63",
-    "DP = 1,04^0,75 · 103,63 = 106,72 €"
+    {
+     "t": "Zeit seit dem letzten Kupon (1.10.99) bestimmen.",
+     "f": "b = \\frac{9 × 30}{360} = 0,75",
+     "l": "b = Anteil des Jahres seit dem letzten Kupon; ab dem letzten Kupon folgen noch n = 4 Zahlungen"
+    },
+    {
+     "t": "Wert am letzten Kupontermin berechnen.",
+     "f": "\\frac{5}{1,04} + \\frac{5}{1,04^2} + \\frac{5}{1,04^3} + \\frac{105}{1,04^4} = 103,63"
+    },
+    {
+     "t": "Auf den Kauftag aufzinsen.",
+     "f": "DP = 103,63 × 1,04^{0,75} = 106,72 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Dirty Price, also der Preis einschließlich der aufgelaufenen Stückzinsen."
+    ],
+    [
+     "Was brauchst du?",
+     "Stückzinsen sind die Zinsen, die seit dem letzten Kupontermin aufgelaufen sind. Der Käufer zahlt sie dem Verkäufer. Dirty Price = Clean Price + Stückzinsen. Gerechnet wird mit 30/360 (jeder Monat 30 Tage)."
+    ],
+    [
+     "Wie fängst du an?",
+     "Bestimme zuerst, wie viele Monate seit dem letzten Kupon vergangen sind."
+    ]
    ]
   },
   {
    "id": "sz-cp",
    "thema": "stueckzinsen",
    "titel": "Clean Price",
-   "text": "Wie oben (Dirty Price 106,72 €, Kupon 5 €, b = 0,75). Clean Price?",
+   "text": "Eine Anleihe zahlt jährlich am 1.10. einen Kupon von 5 € und ist am 1.10.03 fällig. Du kaufst sie am 1.7.00 zu einem Dirty Price von 106,72 €. Seit dem letzten Kupon ist ein Dreivierteljahr vergangen (b = 0,75). Wie hoch ist der Clean Price (in €)?",
    "antwort": 102.97,
    "toleranz": 0.03,
    "einheit": "€",
    "weg": [
-    "SZ = 5 · 0,75 = 3,75 €",
-    "CP = 106,72 − 3,75 = 102,97 €"
+    {
+     "t": "Stückzinsen berechnen.",
+     "f": "SZ = 5 € × 0,75 = 3,75 €"
+    },
+    {
+     "t": "Clean Price berechnen.",
+     "f": "CP = DP − SZ = 106,72 € − 3,75 € = 102,97 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Clean Price, also der Kurs ohne Stückzinsen."
+    ],
+    [
+     "Was brauchst du?",
+     "Stückzinsen sind die Zinsen, die seit dem letzten Kupontermin aufgelaufen sind. Der Käufer zahlt sie dem Verkäufer. Dirty Price = Clean Price + Stückzinsen. Gerechnet wird mit 30/360 (jeder Monat 30 Tage)."
+    ],
+    [
+     "Wie fängst du an?",
+     "Bestimme zuerst, wie viele Monate seit dem letzten Kupon vergangen sind."
+    ]
    ]
   },
   {
    "id": "sz-b",
    "thema": "stueckzinsen",
    "titel": "Stückzinsen – neue Zahlen",
-   "text": "6 %-Anleihe, Kupon am 1.12., Kauf am 1.8.01, letzter Kupon 1.12.03, Marktzins 5 %. Wie hoch sind die Stückzinsen?",
+   "text": "Eine Anleihe zahlt jährlich am 1.12. einen Kupon von 6 % auf den Nennwert von 100 €, der letzte Kupon ist am 1.12.03. Du kaufst sie am 1.8.01, der Marktzins liegt bei 5 %. Wie hoch sind die Stückzinsen (in €)?",
    "antwort": 4.0,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "Bis zum Kupon 4 Monate → a = 4·30/360 = 0,333, b = 0,667",
-    "SZ = 6 · 0,667 = 4,00 €"
+    {
+     "t": "Zeit seit dem letzten Kupon (1.12.00) bestimmen: 8 Monate.",
+     "f": "b = \\frac{8 × 30}{360} = 0,667"
+    },
+    {
+     "t": "Stückzinsen berechnen.",
+     "f": "SZ = 6 € × 0,667 = 4,00 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt sind die Stückzinsen, die du beim Kauf an den Verkäufer zahlst."
+    ],
+    [
+     "Was brauchst du?",
+     "Stückzinsen sind die Zinsen, die seit dem letzten Kupontermin aufgelaufen sind. Der Käufer zahlt sie dem Verkäufer. Dirty Price = Clean Price + Stückzinsen. Gerechnet wird mit 30/360 (jeder Monat 30 Tage)."
+    ],
+    [
+     "Wie fängst du an?",
+     "Bestimme zuerst, wie viele Monate seit dem letzten Kupon vergangen sind."
+    ]
    ]
   },
   {
    "id": "sz-b-dp",
    "thema": "stueckzinsen",
    "titel": "Dirty Price – neue Zahlen",
-   "text": "Wie oben (6 %, Kauf 1.8.01, Kupons 1.12.01, 02, 03 → n = 3, Marktzins 5 %, b = 0,667). Dirty Price?",
+   "text": "Eine Anleihe zahlt jährlich am 1.12. einen Kupon von 6 % auf den Nennwert von 100 €. Du kaufst sie am 1.8.01, danach folgen noch die Kupons am 1.12.01, 1.12.02 und 1.12.03 (mit Rückzahlung). Der Marktzins liegt bei 5 %, seit dem letzten Kupon sind 8 Monate vergangen (b = 0,667). Wie hoch ist der Dirty Price (in €)?",
    "antwort": 106.12,
    "toleranz": 0.05,
    "einheit": "€",
    "weg": [
-    "Barwert am letzten Kupontermin: 6 · RBF(5 %, 3) + 100/1,05³ = 102,72",
-    "DP = 1,05^0,667 · 102,72 = 106,12 €",
-    "CP = 106,12 − 4,00 = 102,12 €"
+    {
+     "t": "Wert am letzten Kupontermin (1.12.00) berechnen.",
+     "f": "\\frac{6}{1,05} + \\frac{6}{1,05^2} + \\frac{106}{1,05^3} = 102,72"
+    },
+    {
+     "t": "Auf den Kauftag aufzinsen.",
+     "f": "DP = 102,72 × 1,05^{0,667} = 106,12 €"
+    },
+    "Zur Kontrolle: Clean Price = 106,12 € − 4,00 € Stückzinsen = 102,12 €."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Dirty Price am Kauftag."
+    ],
+    [
+     "Was brauchst du?",
+     "Stückzinsen sind die Zinsen, die seit dem letzten Kupontermin aufgelaufen sind. Der Käufer zahlt sie dem Verkäufer. Dirty Price = Clean Price + Stückzinsen. Gerechnet wird mit 30/360 (jeder Monat 30 Tage)."
+    ],
+    [
+     "Wie fängst du an?",
+     "Bestimme zuerst, wie viele Monate seit dem letzten Kupon vergangen sind."
+    ]
    ]
   },
   {
    "id": "disc-d",
    "thema": "discount",
    "titel": "Discount in %",
-   "text": "Aktie 40 €, Discount-Zertifikat Geld 34,90 € / Brief 35 €, Cap 42 €. Discount in %?",
+   "text": "Eine Aktie kostet 40 €. Ein Discount-Zertifikat auf diese Aktie wird mit Geld 34,90 € und Brief 35 € gehandelt, der Cap liegt bei 42 €. Wie hoch ist der Discount (in % des Aktienkurses)?",
    "antwort": 12.5,
    "toleranz": 0.01,
    "einheit": "%",
    "weg": [
-    "Kauf zum Briefkurs 35 €",
-    "Discount = 40 − 35 = 5 € → 5 ÷ 40 = 12,5 %"
+    {
+     "t": "Discount in Euro berechnen. Gekauft wird zum Briefkurs.",
+     "f": "40 € − 35 € = 5 €"
+    },
+    {
+     "t": "Discount in Prozent des Aktienkurses berechnen.",
+     "f": "\\frac{5 €}{40 €} = 12,5 %"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Rabatt gegenüber dem Direktkauf der Aktie, in Prozent des Aktienkurses."
+    ],
+    [
+     "Was brauchst du?",
+     "Beim Discount-Zertifikat kaufst du die Aktie mit Rabatt (zum Briefkurs), bekommst bei Fälligkeit aber höchstens den Cap. Liegt die Aktie unter dem Cap, bekommst du ihren Kurs."
+    ],
+    [
+     "Wie fängst du an?",
+     "Du kaufst zum Briefkurs. Ziehe ihn vom Aktienkurs ab und setze den Rabatt ins Verhältnis zum Aktienkurs."
+    ]
    ]
   },
   {
    "id": "disc-max",
    "thema": "discount",
    "titel": "Maximale Rendite",
-   "text": "Wie oben (Brief 35 €, Cap 42 €). Maximale Rendite in %?",
+   "text": "Eine Aktie kostet 40 €. Ein Discount-Zertifikat auf diese Aktie wird mit Geld 34,90 € und Brief 35 € gehandelt, der Cap liegt bei 42 €. Wie hoch ist die maximale Rendite des Zertifikats bis zur Fälligkeit (in %)?",
    "antwort": 20,
    "toleranz": 0.01,
    "einheit": "%",
    "weg": [
-    "max. Ertrag = 42 − 35 = 7 €",
-    "7 ÷ 35 = 20 % (Bezug: Zertifikatspreis)"
+    {
+     "t": "Formel für die maximale Rendite aufstellen.",
+     "f": "r_{max} = \\frac{Cap − Brief}{Brief}",
+     "l": "$r_{max}$ = maximale Rendite, Cap = Höchstbetrag bei Fälligkeit, Brief = Kaufpreis des Zertifikats"
+    },
+    {
+     "t": "Werte einsetzen.",
+     "f": "r_{max} = \\frac{42 € − 35 €}{35 €} = 0,20 = 20 %"
+    },
+    "Das bedeutet: Mehr als 20 % kann das Zertifikat nicht bringen, auch wenn die Aktie weit über 42 € steigt."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die höchste Rendite, die du mit dem Zertifikat erreichen kannst, egal wie stark die Aktie steigt."
+    ],
+    [
+     "Was brauchst du?",
+     "Du kaufst zum Briefkurs, denn das ist der Preis, zu dem die Bank verkauft. Bei Fälligkeit bekommst du höchstens den Cap ausgezahlt."
+    ],
+    [
+     "Wie fängst du an?",
+     "Setze Cap und Briefkurs in die Renditeformel ein: Gewinn geteilt durch Einsatz."
+    ]
    ]
   },
   {
    "id": "disc-ind",
    "thema": "discount",
    "titel": "Indifferenzkurs",
-   "text": "Wie oben (Aktie 40 €, r_max = 20 %). Ab welchem Aktienkurs ist die Aktie besser?",
+   "text": "Eine Aktie kostet 40 €. Ein Discount-Zertifikat auf diese Aktie kostet 35 € (Brief), der Cap liegt bei 42 €. Die maximale Rendite des Zertifikats beträgt damit 20 %. Ab welchem Aktienkurs bei Fälligkeit wäre der Direktkauf der Aktie besser (in €)?",
    "antwort": 48,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "x = 40 · (1 + 0,20) = 48 €"
+    {
+     "t": "Die Aktie muss die Maximalrendite des Zertifikats erreichen.",
+     "f": "x = 40 € × (1 + 0,20) = 48 €"
+    },
+    "Das bedeutet: Steigt die Aktie über 48 €, wäre der Direktkauf besser. Darunter ist das Zertifikat besser oder gleich gut."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Aktienkurs, bei dem Aktie und Zertifikat gleich viel Rendite bringen. Darüber ist die Aktie besser."
+    ],
+    [
+     "Was brauchst du?",
+     "Beim Discount-Zertifikat kaufst du die Aktie mit Rabatt (zum Briefkurs), bekommst bei Fälligkeit aber höchstens den Cap. Liegt die Aktie unter dem Cap, bekommst du ihren Kurs."
+    ],
+    [
+     "Wie fängst du an?",
+     "Das Zertifikat bringt höchstens 20 %. Suche den Kurs, bei dem die Aktie ebenfalls 20 % bringt."
+    ]
    ]
   },
   {
    "id": "disc-b",
    "thema": "discount",
    "titel": "Discount – neue Zahlen",
-   "text": "Aktie 60 €, Zertifikat Brief 52,50 €, Cap 63 €. Aktie steht bei Fälligkeit bei 70 €. Rendite des Zertifikats in %?",
+   "text": "Eine Aktie kostet 60 €. Ein Discount-Zertifikat auf diese Aktie kostet 52,50 € (Brief), der Cap liegt bei 63 €. Bei Fälligkeit steht die Aktie bei 70 €. Wie hoch ist die Rendite des Zertifikats (in %)?",
    "antwort": 20,
    "toleranz": 0.01,
    "einheit": "%",
    "weg": [
-    "min(70; 63) = 63",
-    "(63 − 52,50) ÷ 52,50 = 20 %",
-    "Aktie: (70 − 60) ÷ 60 = 16,67 % → Zertifikat besser (Indifferenz bei 60 · 1,2 = 72 €)"
+    {
+     "t": "Auszahlung bei Fälligkeit bestimmen: Die Aktie liegt über dem Cap.",
+     "f": "Auszahlung = min(70 €; 63 €) = 63 €"
+    },
+    {
+     "t": "Rendite berechnen.",
+     "f": "r = \\frac{63 € − 52,50 €}{52,50 €} = 20 %"
+    },
+    "Zum Vergleich: Die Aktie bringt (70 − 60) ÷ 60 = 16,67 %. Das Zertifikat ist hier besser, erst ab 72 € wäre die Aktie besser."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Rendite, die du mit dem Zertifikat bis zur Fälligkeit erzielst."
+    ],
+    [
+     "Was brauchst du?",
+     "Beim Discount-Zertifikat kaufst du die Aktie mit Rabatt (zum Briefkurs), bekommst bei Fälligkeit aber höchstens den Cap. Liegt die Aktie unter dem Cap, bekommst du ihren Kurs."
+    ],
+    [
+     "Wie fängst du an?",
+     "Prüfe zuerst, was du bei Fälligkeit ausgezahlt bekommst: den Aktienkurs, höchstens aber den Cap."
+    ]
    ]
   },
   {
    "id": "disc-b2",
    "thema": "discount",
    "titel": "Discount bei fallendem Kurs",
-   "text": "Wie oben (Aktie 60 €, Brief 52,50 €, Cap 63 €), aber die Aktie fällt auf 50 €. Rendite des Zertifikats in % (2 Nachkommastellen)?",
+   "text": "Eine Aktie kostet 60 €. Ein Discount-Zertifikat auf diese Aktie kostet 52,50 € (Brief), der Cap liegt bei 63 €. Bis zur Fälligkeit fällt die Aktie auf 50 €. Wie hoch ist die Rendite des Zertifikats (in %, 2 Nachkommastellen)?",
    "antwort": -4.76,
    "toleranz": 0.02,
    "einheit": "%",
    "weg": [
-    "min(50; 63) = 50",
-    "(50 − 52,50) ÷ 52,50 = -4,76 %",
-    "Aktie: (50 − 60) ÷ 60 = −16,67 % → Zertifikat verliert weniger"
+    {
+     "t": "Auszahlung bei Fälligkeit bestimmen: Die Aktie liegt unter dem Cap.",
+     "f": "Auszahlung = min(50 €; 63 €) = 50 €"
+    },
+    {
+     "t": "Rendite berechnen.",
+     "f": "r = \\frac{50 € − 52,50 €}{52,50 €} = −4,76 %"
+    },
+    "Das bedeutet: Die Aktie verliert 16,67 %, das Zertifikat nur 4,76 %. Der Discount wirkt wie ein Puffer."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Rendite des Zertifikats, wenn die Aktie fällt."
+    ],
+    [
+     "Was brauchst du?",
+     "Beim Discount-Zertifikat kaufst du die Aktie mit Rabatt (zum Briefkurs), bekommst bei Fälligkeit aber höchstens den Cap. Liegt die Aktie unter dem Cap, bekommst du ihren Kurs."
+    ],
+    [
+     "Wie fängst du an?",
+     "Liegt die Aktie unter dem Cap, bekommst du ihren Kurs ausgezahlt."
+    ]
    ]
   },
   {
    "id": "fp-ap",
    "thema": "fonds-preis",
    "titel": "Anteilspreis",
-   "text": "Ein Fonds hat Vermögen von 980 Mio. €, Bankguthaben 40 Mio. € und Verbindlichkeiten 20 Mio. €. Es sind 8 Mio. Anteile im Umlauf. Wie hoch ist der Rücknahmepreis?",
+   "text": "Ein Investmentfonds besitzt Wertpapiere im Wert von 980 Mio. € und Bankguthaben von 40 Mio. €. Er hat Verbindlichkeiten von 20 Mio. €. Es sind 8 Mio. Anteile im Umlauf. Wie hoch ist der Rücknahmepreis eines Anteils (in €)?",
    "antwort": 125,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "NIW = 980 + 40 − 20 = 1.000 Mio. €",
-    "1.000 ÷ 8 = 125 €"
+    {
+     "t": "Nettoinventarwert berechnen.",
+     "f": "NIW = 980 + 40 − 20 = 1.000 Mio. €",
+     "l": "NIW = Nettoinventarwert"
+    },
+    {
+     "t": "Wert je Anteil berechnen.",
+     "f": "\\frac{1.000 Mio. €}{8 Mio.} = 125 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Preis, zu dem die Fondsgesellschaft einen Anteil zurücknimmt. Das ist der Anteilswert ohne Aufschlag."
+    ],
+    [
+     "Was brauchst du?",
+     "Rücknahmepreis = Nettoinventarwert (Vermögen minus Verbindlichkeiten) geteilt durch die Anzahl der Anteile."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne zuerst den Nettoinventarwert und teile ihn durch 8 Mio. Anteile."
+    ]
    ]
   },
   {
    "id": "fp-ag",
    "thema": "fonds-preis",
    "titel": "Ausgabepreis",
-   "text": "Rücknahmepreis 126,33 €, Ausgabeaufschlag 5 %. Wie hoch ist der Ausgabepreis?",
+   "text": "Der Rücknahmepreis eines Fondsanteils beträgt 126,33 €. Der Fonds verlangt einen Ausgabeaufschlag von 5 %. Wie hoch ist der Ausgabepreis (in €)?",
    "antwort": 132.65,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "126,33 · 1,05 = 132,65 €"
+    {
+     "t": "Ausgabepreis berechnen.",
+     "f": "126,33 € × 1,05 = 132,65 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Preis, den du beim Kauf eines Anteils bezahlst."
+    ],
+    [
+     "Was brauchst du?",
+     "Der Ausgabeaufschlag wird auf den Rücknahmepreis aufgeschlagen."
+    ],
+    [
+     "Wie fängst du an?",
+     "Multipliziere den Rücknahmepreis mit 1,05."
+    ]
    ]
   },
   {
    "id": "fp-rp",
    "thema": "fonds-preis",
    "titel": "Rücknahmepreis aus Ausgabepreis",
-   "text": "Ausgabepreis 52,50 €, Ausgabeaufschlag 5 %. Wie hoch ist der Rücknahmepreis?",
+   "text": "Der Ausgabepreis eines Fondsanteils beträgt 52,50 €, darin ist ein Ausgabeaufschlag von 5 % enthalten. Wie hoch ist der Rücknahmepreis (in €)?",
    "antwort": 50,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "52,50 ÷ 1,05 = 50,00 €",
-    "Nicht 52,50 · 0,95!"
+    {
+     "t": "Rücknahmepreis berechnen.",
+     "f": "\\frac{52,50 €}{1,05} = 50,00 €"
+    },
+    "Achtung: 52,50 € × 0,95 = 49,88 € ist falsch, weil sich die 5 % auf den Rücknahmepreis beziehen."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Anteilswert ohne Ausgabeaufschlag."
+    ],
+    [
+     "Was brauchst du?",
+     "Der Aufschlag wurde auf den Rücknahmepreis gerechnet. Du musst also durch 1,05 teilen, nicht 5 % vom Ausgabepreis abziehen."
+    ],
+    [
+     "Wie fängst du an?",
+     "Teile den Ausgabepreis durch 1,05."
+    ]
    ]
   },
   {
    "id": "mo-coc",
    "thema": "motive",
    "titel": "Cost of Carry",
-   "text": "Kassapreis 2.000 €, Kredit 8 % p.a. für 180 Tage, Futter 500 €, Stall 400 €, Milchertrag 950 €. Cost of Carry?",
+   "text": "Ein Landwirt kann eine Kuh heute für 2.000 € kaufen. Für 180 Tage fallen an: Kreditzinsen von 8 % pro Jahr auf den Kaufpreis, Futter 500 € und Stall 400 €. Die Kuh bringt in dieser Zeit 950 € Milchertrag. Wie hoch sind die Cost of Carry (in €)?",
    "antwort": 30,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "2.000 · 8 % · 180/360 = 80",
-    "80 + 500 + 400 − 950 = 30 €"
+    {
+     "t": "Finanzierungskosten berechnen.",
+     "f": "2.000 € × 8 % × \\frac{180}{360} = 80 €"
+    },
+    {
+     "t": "Cost of Carry berechnen.",
+     "f": "CoC = 80 € + 500 € + 400 € − 950 € = 30 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt sind die Haltekosten der Kuh bis zum Termin, abzüglich der Erträge."
+    ],
+    [
+     "Was brauchst du?",
+     "Cost of Carry = Finanzierungskosten + Lager- und Haltekosten − Erträge. Zinsen für 180 Tage: Kaufpreis × Zins × 180/360."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne zuerst die Zinsen, addiere Futter und Stall und ziehe den Milchertrag ab."
+    ]
    ]
   },
   {
    "id": "mo-arb",
    "thema": "motive",
    "titel": "Arbitragegewinn",
-   "text": "Wie oben, Terminpreis 2.100 €. Arbitragegewinn je Kuh?",
+   "text": "Ein Landwirt kann eine Kuh heute für 2.000 € kaufen. Für 180 Tage fallen an: Kreditzinsen von 8 % pro Jahr auf den Kaufpreis, Futter 500 € und Stall 400 €. Die Kuh bringt in dieser Zeit 950 € Milchertrag. Die Cost of Carry betragen damit 30 €. Eine Kuh kann heute auch auf Termin in 180 Tagen für 2.100 € verkauft werden. Wie hoch ist der Arbitragegewinn je Kuh (in €)?",
    "antwort": 70,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "2.100 − 2.000 − 30 = 70 €"
+    {
+     "t": "Fairen Terminpreis berechnen.",
+     "f": "F^* = 2.000 € + 30 € = 2.030 €"
+    },
+    {
+     "t": "Arbitragegewinn berechnen.",
+     "f": "2.100 € − 2.030 € = 70 €"
+    },
+    "Das bedeutet: Heute kaufen und auf Termin für 2.100 € verkaufen bringt 70 € ohne Risiko."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der risikolose Gewinn, wenn man heute kauft, hält und gleichzeitig auf Termin verkauft."
+    ],
+    [
+     "Was brauchst du?",
+     "Fairer Terminpreis = Kassapreis + Cost of Carry. Liegt der Terminpreis darüber, lohnt sich Kaufen und auf Termin verkaufen."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne den fairen Terminpreis und vergleiche ihn mit 2.100 €."
+    ]
    ]
   },
   {
    "id": "mo-hedge",
    "thema": "motive",
    "titel": "Hedging mit Puts",
-   "text": "500 Aktien, Put mit Basispreis 125 € zu 6 € je Aktie. Mindestvermögen am Verfalltag nach Prämie?",
+   "text": "Du besitzt 500 Aktien und sicherst sie mit Puts ab. Der Basispreis beträgt 125 €, ein Put kostet 6 € je Aktie. Wie hoch ist dein Vermögen am Verfalltag mindestens, wenn du die Prämie abziehst (in €)?",
    "antwort": 59500,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "500 · 125 = 62.500 €",
-    "− Prämie 500 · 6 = 3.000 €",
-    "= 59.500 €"
+    {
+     "t": "Mindesterlös durch den Put.",
+     "f": "500 × 125 € = 62.500 €"
+    },
+    {
+     "t": "Gezahlte Prämie.",
+     "f": "500 × 6 € = 3.000 €"
+    },
+    {
+     "t": "Mindestvermögen.",
+     "f": "62.500 € − 3.000 € = 59.500 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist das schlechteste Ergebnis, das mit der Absicherung noch möglich ist."
+    ],
+    [
+     "Was brauchst du?",
+     "Mit dem Put kannst du jede Aktie mindestens zum Basispreis verkaufen. Die Prämie hast du aber vorher bezahlt."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne den Mindesterlös aus dem Basispreis und ziehe die gezahlte Prämie ab."
+    ]
    ]
   },
   {
    "id": "mo-call",
    "thema": "motive",
    "titel": "Hebel mit Calls",
-   "text": "10.000 € Kapital, Call auf E.ON mit Basispreis 103 € kostet 5 €. Kurs steigt auf 130 €. Nettogewinn mit Calls?",
+   "text": "Du hast 10.000 € und kaufst damit Calls auf die E.ON-Aktie. Ein Call kostet 5 € und hat einen Basispreis von 103 €. Am Verfalltag steht die Aktie bei 130 €. Wie hoch ist dein Nettogewinn (in €)?",
    "antwort": 44000,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "10.000 ÷ 5 = 2.000 Calls",
-    "2.000 · (130 − 103) = 54.000 € brutto",
-    "− 10.000 € = 44.000 €"
+    {
+     "t": "Anzahl der Calls.",
+     "f": "\\frac{10.000 €}{5 €} = 2.000 Calls"
+    },
+    {
+     "t": "Auszahlung am Verfalltag.",
+     "f": "2.000 × (130 € − 103 €) = 54.000 €"
+    },
+    {
+     "t": "Nettogewinn.",
+     "f": "54.000 € − 10.000 € = 44.000 €"
+    },
+    "Das bedeutet: Mit 10.000 € Einsatz verdienst du 440 %. Die Aktie selbst ist nur um gut 26 % gestiegen, das ist der Hebel."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Gewinn nach Abzug des eingesetzten Geldes."
+    ],
+    [
+     "Was brauchst du?",
+     "Ein Call gibt dir das Recht, die Aktie zum Basispreis zu kaufen. Pro Call verdienst du die Differenz zwischen Kurs und Basispreis."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne, wie viele Calls du kaufen kannst, dann den Bruttogewinn, und ziehe die 10.000 € ab."
+    ]
    ]
   },
   {
    "id": "fra-az8",
    "thema": "fra",
    "titel": "Moodle: Ausgleichszahlung am Ende",
-   "text": "FRA 5 gegen 8, 5 Mio. €, Forward Rate 2,3 %, 90 Tage, 3-M-Euribor 2 %. Ausgleichszahlung am Ende der Referenzperiode?",
+   "text": "Ein Forward Rate Agreement (FRA) 5 gegen 8 über 5 Mio. € hat eine Forward Rate von 2,3 %. Die Referenzperiode hat 90 Tage. Zu Beginn der Referenzperiode steht der 3-Monats-Euribor bei 2 %. Wie hoch ist die Ausgleichszahlung am Ende der Referenzperiode (in €)?",
    "antwort": 3750,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "(2,3 % − 2 %) · 90/360 · 5.000.000 = 3.750 €"
+    {
+     "t": "Ausgleichszahlung berechnen.",
+     "f": "AZ = (2,3 % − 2,0 %) × \\frac{90}{360} × 5.000.000 € = 3.750 €"
+    },
+    "Das bedeutet: Der Euribor liegt unter der Forward Rate, deshalb zahlt der Käufer die 3.750 € an den Verkäufer."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Betrag, der am Ende der Referenzperiode ausgeglichen wird."
+    ],
+    [
+     "Was brauchst du?",
+     "Bei einem Forward Rate Agreement (FRA) wird nur die Zinsdifferenz ausgeglichen: (Referenzzins − Forward Rate) × Tage/360 × Nominal. Liegt der Referenzzins über der Forward Rate, erhält der Käufer die Zahlung."
+    ],
+    [
+     "Wie fängst du an?",
+     "Setze die Zahlen in die Formel für die Ausgleichszahlung ein."
+    ]
    ]
   },
   {
    "id": "fra-az5",
    "thema": "fra",
    "titel": "Moodle: Ausgleichszahlung abgezinst",
-   "text": "Wie oben. Ausgleichszahlung zu Beginn der Referenzperiode (abgezinst)?",
+   "text": "Ein Forward Rate Agreement (FRA) 5 gegen 8 über 5 Mio. € hat eine Forward Rate von 2,3 %. Die Referenzperiode hat 90 Tage, der 3-Monats-Euribor steht bei 2 %. Die Ausgleichszahlung am Ende beträgt 3.750 €. Wie hoch ist die Ausgleichszahlung, wenn sie schon zu Beginn der Referenzperiode gezahlt wird (in €)?",
    "antwort": 3731.34,
    "toleranz": 0.02,
    "einheit": "€",
    "weg": [
-    "3.750 ÷ (1 + 0,02 · 90/360)",
-    "= 3.750 ÷ 1,005 = 3.731,34 €"
+    {
+     "t": "Mit dem Euribor für 90 Tage abzinsen.",
+     "f": "\\frac{3.750 €}{1 + 0,02 × \\frac{90}{360}} = \\frac{3.750 €}{1,005} = 3.731,34 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Ausgleichszahlung, abgezinst auf den Beginn der Referenzperiode."
+    ],
+    [
+     "Was brauchst du?",
+     "Bei einem Forward Rate Agreement (FRA) wird nur die Zinsdifferenz ausgeglichen: (Referenzzins − Forward Rate) × Tage/360 × Nominal. Liegt der Referenzzins über der Forward Rate, erhält der Käufer die Zahlung."
+    ],
+    [
+     "Wie fängst du an?",
+     "Setze die Zahlen in die Formel für die Ausgleichszahlung ein."
+    ]
    ]
   },
   {
    "id": "fra-v",
    "thema": "fra",
    "titel": "FRA-Variante",
-   "text": "FRA 3 gegen 9, 10 Mio. €, Forward Rate 3 %, 180 Tage. Der 6-M-Euribor steht bei Start auf 3,5 %. Ausgleichszahlung am Ende der Referenzperiode an den Käufer?",
+   "text": "Ein Forward Rate Agreement (FRA) 3 gegen 9 über 10 Mio. € hat eine Forward Rate von 3 %. Die Referenzperiode hat 180 Tage. Zu Beginn steht der 6-Monats-Euribor bei 3,5 %. Wie hoch ist die Ausgleichszahlung am Ende der Referenzperiode an den Käufer (in €)?",
    "antwort": 25000,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "(3,5 % − 3 %) · 180/360 · 10 Mio. = 25.000 €",
-    "RZ > FR → Käufer erhält"
+    {
+     "t": "Ausgleichszahlung berechnen.",
+     "f": "AZ = (3,5 % − 3,0 %) × \\frac{180}{360} × 10.000.000 € = 25.000 €"
+    },
+    "Das bedeutet: Der Euribor liegt über der Forward Rate, deshalb erhält der Käufer die Zahlung. Er hat sich gegen steigende Zinsen abgesichert."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Ausgleichszahlung, die der Käufer erhält."
+    ],
+    [
+     "Was brauchst du?",
+     "Bei einem Forward Rate Agreement (FRA) wird nur die Zinsdifferenz ausgeglichen: (Referenzzins − Forward Rate) × Tage/360 × Nominal. Liegt der Referenzzins über der Forward Rate, erhält der Käufer die Zahlung."
+    ],
+    [
+     "Wie fängst du an?",
+     "Setze die Zahlen in die Formel für die Ausgleichszahlung ein."
+    ]
    ]
   },
   {
    "id": "sw-ges",
    "thema": "swap",
    "titel": "Moodle: Gesamtvorteil Swap",
-   "text": "A: fest 11,75 %, variabel Libor + 1,0 %. B: fest 10,25 %, variabel Libor + 0,5 %. Gesamter Zinsvorteil in %?",
+   "text": "Unternehmen A kann sich zu 11,75 % fest oder zu Libor + 1,0 % variabel verschulden. Unternehmen B kann sich zu 10,25 % fest oder zu Libor + 0,5 % variabel verschulden. Wie hoch ist der gesamte Zinsvorteil, den beide durch einen Swap zusammen erzielen können (in %)?",
    "antwort": 1,
    "toleranz": 0.01,
    "einheit": "%",
    "weg": [
-    "Differenz fest: 11,75 − 10,25 = 1,5 %",
-    "Differenz variabel: 1,0 − 0,5 = 0,5 %",
-    "1,5 − 0,5 = 1 %"
+    {
+     "t": "Differenz bei den Festzinsen.",
+     "f": "11,75 % − 10,25 % = 1,5 %"
+    },
+    {
+     "t": "Differenz bei den variablen Zinsen.",
+     "f": "1,0 % − 0,5 % = 0,5 %"
+    },
+    {
+     "t": "Gesamtvorteil.",
+     "f": "1,5 % − 0,5 % = 1,0 %"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der gemeinsame Vorteil beider Unternehmen."
+    ],
+    [
+     "Was brauchst du?",
+     "Der Zinsvorteil aus einem Swap ist der Unterschied der Festzins-Differenz und der variablen Differenz. Jedes Unternehmen verschuldet sich dort, wo es relativ günstiger ist, und tauscht dann die Zinszahlungen."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne die Differenz bei den Festzinsen und bei den variablen Zinsen und ziehe beide voneinander ab."
+    ]
    ]
   },
   {
    "id": "sw-a",
    "thema": "swap",
    "titel": "Moodle: Zinslast A",
-   "text": "Wie oben. A zahlt am Kapitalmarkt Libor + 1 %, im Swap 10,25 % an B und erhält Libor. Wie hoch ist A's Zinslast in %?",
+   "text": "Unternehmen A kann sich zu 11,75 % fest oder zu Libor + 1,0 % variabel verschulden. Unternehmen B kann sich zu 10,25 % fest oder zu Libor + 0,5 % variabel verschulden. A verschuldet sich variabel zu Libor + 1 %. Im Swap zahlt A 10,25 % fest an B und erhält dafür Libor. Wie hoch ist die gesamte Zinslast von A (in %)?",
    "antwort": 11.25,
    "toleranz": 0.01,
    "einheit": "%",
    "weg": [
-    "−(L + 1 %) − 10,25 % + L = −11,25 %",
-    "Ersparnis gegenüber 11,75 %: 0,5 %"
+    {
+     "t": "Alle Zinszahlungen von A zusammenrechnen.",
+     "f": "(Libor + 1 %) + 10,25 % − Libor = 11,25 %"
+    },
+    "Das bedeutet: A zahlt 11,25 % statt 11,75 %, spart also 0,5 Prozentpunkte gegenüber dem eigenen Festzins."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist, wie viel Zins A nach dem Swap insgesamt zahlt."
+    ],
+    [
+     "Was brauchst du?",
+     "Der Zinsvorteil aus einem Swap ist der Unterschied der Festzins-Differenz und der variablen Differenz. Jedes Unternehmen verschuldet sich dort, wo es relativ günstiger ist, und tauscht dann die Zinszahlungen."
+    ],
+    [
+     "Wie fängst du an?",
+     "Addiere alle Zahlungen von A und ziehe die erhaltene Zahlung ab. Der Libor hebt sich dabei auf."
+    ]
    ]
   },
   {
    "id": "sw-abs",
    "thema": "swap",
    "titel": "Moodle: Ersparnis in €",
-   "text": "Wie oben, Nominal 150 Mio. €. Jährliche Ersparnis je Unternehmen in €?",
+   "text": "Unternehmen A kann sich zu 11,75 % fest oder zu Libor + 1,0 % variabel verschulden. Unternehmen B kann sich zu 10,25 % fest oder zu Libor + 0,5 % variabel verschulden. Der gesamte Zinsvorteil von 1 % wird gleich aufgeteilt. Das Nominal beträgt 150 Mio. €. Wie hoch ist die jährliche Ersparnis je Unternehmen (in €)?",
    "antwort": 750000,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "150 Mio. · 0,5 % = 750.000 €"
+    {
+     "t": "Ersparnis je Unternehmen berechnen.",
+     "f": "150.000.000 € × 0,5 % = 750.000 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Ersparnis in Euro pro Jahr für jedes Unternehmen."
+    ],
+    [
+     "Was brauchst du?",
+     "Der Zinsvorteil aus einem Swap ist der Unterschied der Festzins-Differenz und der variablen Differenz. Jedes Unternehmen verschuldet sich dort, wo es relativ günstiger ist, und tauscht dann die Zinszahlungen."
+    ],
+    [
+     "Wie fängst du an?",
+     "Bei gleicher Aufteilung bekommt jedes Unternehmen die Hälfte des Vorteils, also 0,5 %."
+    ]
    ]
   },
   {
    "id": "sw-skript",
    "thema": "swap",
    "titel": "Skript: Vorteil aufteilen",
-   "text": "A: Anleihe 10 %, Floater Euribor + 1 %. B: Anleihe 8 %, Floater Euribor. Der Vorteil wird 40 : 60 (A : B) geteilt. Wie viel % spart A?",
+   "text": "Unternehmen A kann eine Anleihe zu 10 % begeben oder einen Floater zu Euribor + 1 %. Unternehmen B kann eine Anleihe zu 8 % begeben oder einen Floater zu Euribor. Der Zinsvorteil aus dem Swap wird im Verhältnis 40 : 60 (A : B) aufgeteilt. Wie viele Prozentpunkte spart A?",
    "antwort": 0.4,
    "toleranz": 0.01,
    "einheit": "%",
    "weg": [
-    "Differenz fest 2 %, variabel 1 % → Vorteil 1 %",
-    "A: 40 % · 1 % = 0,4 % → zahlt 9,6 % statt 10 %"
+    {
+     "t": "Gesamtvorteil berechnen.",
+     "f": "(10 % − 8 %) − (1 % − 0 %) = 1 %"
+    },
+    {
+     "t": "Anteil von A berechnen.",
+     "f": "40 % × 1 % = 0,4 %"
+    },
+    "Das bedeutet: A zahlt effektiv 9,6 % statt 10 %."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Anteil von A am gemeinsamen Zinsvorteil."
+    ],
+    [
+     "Was brauchst du?",
+     "Der Zinsvorteil aus einem Swap ist der Unterschied der Festzins-Differenz und der variablen Differenz. Jedes Unternehmen verschuldet sich dort, wo es relativ günstiger ist, und tauscht dann die Zinszahlungen."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne zuerst den Gesamtvorteil und nimm davon 40 %."
+    ]
    ]
   },
   {
    "id": "fu-short",
    "thema": "future",
    "titel": "Short-Spekulation FDAX",
-   "text": "Verkauf eines DAX-Futures zu 6.649,50, Glattstellung zu 6.588. Gewinn (25 € je Punkt)?",
+   "text": "Du verkaufst einen DAX-Future (FDAX) zu 6.649,50 Punkten und stellst die Position später zu 6.588 Punkten glatt. Ein Indexpunkt ist 25 € wert. Wie hoch ist dein Gewinn (in €)?",
    "antwort": 1537.5,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "(6.649,50 − 6.588) · 25 € · 1 = 1.537,50 €"
+    {
+     "t": "Gewinn berechnen.",
+     "f": "(6.649,50 − 6.588) × 25 € × 1 = 1.537,50 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Gewinn aus einer Short-Position, also einer Wette auf fallende Kurse."
+    ],
+    [
+     "Was brauchst du?",
+     "Bei einer Short-Position verdienst du, wenn der Kurs fällt: (Verkaufskurs − Rückkaufkurs) × 25 € × Anzahl der Kontrakte."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne die Punktedifferenz und multipliziere mit 25 €."
+    ]
    ]
   },
   {
    "id": "fu-long",
    "thema": "future",
    "titel": "Long-Spekulation FDAX",
-   "text": "Kauf von 5 FDAX zu 6.730, Verkauf zu 6.772. Gewinn?",
+   "text": "Du kaufst 5 DAX-Futures (FDAX) zu 6.730 Punkten und verkaufst sie später zu 6.772 Punkten. Ein Indexpunkt ist 25 € wert. Wie hoch ist dein Gewinn (in €)?",
    "antwort": 5250,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "(6.772 − 6.730) · 25 · 5 = 5.250 €"
+    {
+     "t": "Gewinn berechnen.",
+     "f": "(6.772 − 6.730) × 25 € × 5 = 5.250 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Gewinn aus einer Long-Position über fünf Kontrakte."
+    ],
+    [
+     "Was brauchst du?",
+     "Gewinn = (Verkaufskurs − Kaufkurs) × 25 € × Anzahl der Kontrakte."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne die Punktedifferenz und multipliziere mit 25 € und mit 5."
+    ]
    ]
   },
   {
    "id": "fu-hebel",
    "thema": "future",
    "titel": "Hebel FDAX",
-   "text": "Wie oben, Initial Margin 10.250 € je Kontrakt. Hebel (2 Nachkommastellen)?",
+   "text": "Du kaufst 5 DAX-Futures (FDAX) zu 6.730 Punkten und verkaufst sie zu 6.772 Punkten. Ein Indexpunkt ist 25 € wert, dein Gewinn beträgt 5.250 €. Als Sicherheit (Initial Margin) hinterlegst du 10.250 € je Kontrakt. Wie hoch ist der Hebel (2 Nachkommastellen)?",
    "antwort": 16.41,
    "toleranz": 0.05,
    "einheit": "",
    "weg": [
-    "DAX-Rendite = 6.772 ÷ 6.730 − 1 = 0,624 %",
-    "Future-Rendite = 5.250 ÷ 51.250 = 10,24 %",
-    "Hebel = 10,24 ÷ 0,624 = 16,41"
+    {
+     "t": "Rendite des DAX.",
+     "f": "r_{DAX} = \\frac{6.772}{6.730} − 1 = 0,624 %"
+    },
+    {
+     "t": "Rendite auf die Margin.",
+     "f": "r_{Future} = \\frac{5.250 €}{5 × 10.250 €} = 10,24 %"
+    },
+    {
+     "t": "Hebel.",
+     "f": "Hebel = \\frac{10,24 %}{0,624 %} = 16,41"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist, wie viel stärker deine Rendite auf das eingesetzte Kapital ist als die Rendite des DAX."
+    ],
+    [
+     "Was brauchst du?",
+     "Hebel = Rendite auf die Margin geteilt durch die Rendite des DAX. Eingesetzt hast du nur die Margin."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne die DAX-Rendite und die Rendite auf die Margin und teile beide durcheinander."
+    ]
    ]
   },
   {
    "id": "fu-hr",
    "thema": "future",
    "titel": "Hedge Ratio",
-   "text": "Portfolio 1 Mio. €, Euro-Stoxx-50-Future bei 4.450 Punkten, 10 € je Punkt. Hedge Ratio (2 Nachkommastellen)?",
+   "text": "Du willst ein Aktienportfolio im Wert von 1 Mio. € mit Euro-Stoxx-50-Futures absichern. Der Future steht bei 4.450 Punkten, ein Punkt ist 10 € wert. Wie viele Kontrakte brauchst du (Hedge Ratio, 2 Nachkommastellen)?",
    "antwort": 22.47,
    "toleranz": 0.02,
    "einheit": "Kontrakte",
    "weg": [
-    "1.000.000 ÷ (4.450 · 10) = 22,47"
+    {
+     "t": "Wert eines Kontrakts.",
+     "f": "4.450 × 10 € = 44.500 €"
+    },
+    {
+     "t": "Hedge Ratio.",
+     "f": "HR = \\frac{1.000.000 €}{44.500 €} = 22,47 Kontrakte"
+    },
+    "Das bedeutet: Du verkaufst rund 22 Kontrakte."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Zahl der Future-Kontrakte, die den Wert des Portfolios abdecken."
+    ],
+    [
+     "Was brauchst du?",
+     "Ein Kontrakt hat den Wert Indexstand × 10 €. Hedge Ratio = Portfoliowert geteilt durch Kontraktwert."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne den Wert eines Kontrakts und teile den Portfoliowert dadurch."
+    ]
    ]
   },
   {
    "id": "bf-u1",
    "thema": "bund-future",
    "titel": "Moodle: Umrechnungskurs Anleihe 1",
-   "text": "Bund-Future 161,17, Konvertierungsfaktor 0,594455. Umrechnungskurs?",
+   "text": "Der Euro-Bund-Future steht bei 161,17. Anleihe 1 hat einen Konvertierungsfaktor von 0,594455. Wie hoch ist der Umrechnungskurs von Anleihe 1?",
    "antwort": 95.81,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "161,17 · 0,594455 = 95,81"
+    {
+     "t": "Umrechnungskurs berechnen.",
+     "f": "161,17 × 0,594455 = 95,81"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Betrag, den der Lieferant für Anleihe 1 bekommt."
+    ],
+    [
+     "Was brauchst du?",
+     "Wer einen Bund-Future liefern muss, bekommt den Umrechnungskurs: Future-Kurs × Konvertierungsfaktor. Er liefert die Anleihe, bei der Umrechnungskurs minus Marktkurs am wenigsten negativ ist (Cheapest to Deliver)."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne den Umrechnungskurs und ziehe den Marktkurs der Anleihe ab."
+    ]
    ]
   },
   {
    "id": "bf-d1",
    "thema": "bund-future",
    "titel": "Moodle: Differenz Anleihe 1",
-   "text": "Wie oben, Kurs der Anleihe 95,97. Differenz Umrechnungskurs − Kurs?",
+   "text": "Der Euro-Bund-Future steht bei 161,17. Anleihe 1 hat einen Konvertierungsfaktor von 0,594455 und kostet am Markt 95,97. Wie hoch ist die Differenz Umrechnungskurs minus Marktkurs?",
    "antwort": -0.16,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "95,81 − 95,97 = −0,16 → kleinster Verlust → CTD"
+    {
+     "t": "Umrechnungskurs.",
+     "f": "161,17 × 0,594455 = 95,81"
+    },
+    {
+     "t": "Differenz.",
+     "f": "95,81 − 95,97 = −0,16"
+    },
+    "Das bedeutet: Anleihe 1 hat den kleinsten Verlust und ist damit die Cheapest-to-Deliver-Anleihe."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist, wie viel der Lieferant bei Anleihe 1 verliert oder gewinnt."
+    ],
+    [
+     "Was brauchst du?",
+     "Wer einen Bund-Future liefern muss, bekommt den Umrechnungskurs: Future-Kurs × Konvertierungsfaktor. Er liefert die Anleihe, bei der Umrechnungskurs minus Marktkurs am wenigsten negativ ist (Cheapest to Deliver)."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne den Umrechnungskurs und ziehe den Marktkurs der Anleihe ab."
+    ]
    ]
   },
   {
    "id": "bf-d2",
    "thema": "bund-future",
    "titel": "Moodle: Differenz Anleihe 2",
-   "text": "Bund-Future 161,17, KF 0,594839, Kurs 97,41. Differenz Umrechnungskurs − Kurs?",
+   "text": "Der Euro-Bund-Future steht bei 161,17. Anleihe 2 hat einen Konvertierungsfaktor von 0,594839 und kostet am Markt 97,41. Wie hoch ist die Differenz Umrechnungskurs minus Marktkurs?",
    "antwort": -1.54,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "161,17 · 0,594839 = 95,87",
-    "95,87 − 97,41 = −1,54"
+    {
+     "t": "Umrechnungskurs.",
+     "f": "161,17 × 0,594839 = 95,87"
+    },
+    {
+     "t": "Differenz.",
+     "f": "95,87 − 97,41 = −1,54"
+    },
+    "Das bedeutet: Anleihe 2 zu liefern ist teurer als Anleihe 1 (−0,16)."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist, wie viel der Lieferant bei Anleihe 2 verliert oder gewinnt."
+    ],
+    [
+     "Was brauchst du?",
+     "Wer einen Bund-Future liefern muss, bekommt den Umrechnungskurs: Future-Kurs × Konvertierungsfaktor. Er liefert die Anleihe, bei der Umrechnungskurs minus Marktkurs am wenigsten negativ ist (Cheapest to Deliver)."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne den Umrechnungskurs und ziehe den Marktkurs der Anleihe ab."
+    ]
    ]
   },
   {
    "id": "op-be",
    "thema": "optionen",
    "titel": "Break-even Long Call",
-   "text": "Call mit Basispreis 47 €, Prämie 2,53 €. Break-even-Kurs?",
+   "text": "Du kaufst einen Call mit einem Basispreis von 47 € für eine Prämie von 2,53 €. Ab welchem Aktienkurs am Verfalltag machst du Gewinn (Break-even, in €)?",
    "antwort": 49.53,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "X + C = 47 + 2,53 = 49,53 €"
+    {
+     "t": "Break-even berechnen.",
+     "f": "S^* = X + C = 47 € + 2,53 € = 49,53 €",
+     "l": "X = Basispreis, C = Callprämie"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Kurs, ab dem der Call mehr bringt, als er gekostet hat."
+    ],
+    [
+     "Was brauchst du?",
+     "Der Call bringt am Verfalltag Kurs minus Basispreis. Davon musst du zuerst die Prämie zurückverdienen."
+    ],
+    [
+     "Wie fängst du an?",
+     "Addiere Basispreis und Prämie."
+    ]
    ]
   },
   {
    "id": "op-lc",
    "thema": "optionen",
    "titel": "Gewinn Long Call",
-   "text": "Wie oben, 1 Kontrakt = 100 Aktien, Kurs am Verfalltag 56 €. Gesamtgewinn?",
+   "text": "Du kaufst einen Call-Kontrakt über 100 Aktien mit einem Basispreis von 47 € für eine Prämie von 2,53 € je Aktie. Am Verfalltag steht die Aktie bei 56 €. Wie hoch ist dein Gesamtgewinn (in €)?",
    "antwort": 647,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "(56 − 47) · 100 = 900 €",
-    "− Prämie 253 € = 647 €"
+    {
+     "t": "Auszahlung.",
+     "f": "(56 € − 47 €) × 100 = 900 €"
+    },
+    {
+     "t": "Gezahlte Prämie.",
+     "f": "2,53 € × 100 = 253 €"
+    },
+    {
+     "t": "Gesamtgewinn.",
+     "f": "900 € − 253 € = 647 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Gewinn aus dem Call nach Abzug der Prämie."
+    ],
+    [
+     "Was brauchst du?",
+     "Du übst aus, kaufst also 100 Aktien zu 47 €, die 56 € wert sind. Die Prämie hast du für alle 100 Aktien bezahlt."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne die Auszahlung für 100 Aktien und ziehe die gesamte Prämie ab."
+    ]
    ]
   },
   {
    "id": "op-lp",
    "thema": "optionen",
    "titel": "Gewinn Long Put",
-   "text": "Put mit Basispreis 47 €, Prämie 1,72 €, 100 Aktien, Kurs am Verfalltag 40 €. Gesamtgewinn?",
+   "text": "Du kaufst einen Put-Kontrakt über 100 Aktien mit einem Basispreis von 47 € für eine Prämie von 1,72 € je Aktie. Am Verfalltag steht die Aktie bei 40 €. Wie hoch ist dein Gesamtgewinn (in €)?",
    "antwort": 528,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "(47 − 40) · 100 = 700 €",
-    "− 172 € = 528 €"
+    {
+     "t": "Auszahlung.",
+     "f": "(47 € − 40 €) × 100 = 700 €"
+    },
+    {
+     "t": "Gezahlte Prämie.",
+     "f": "1,72 € × 100 = 172 €"
+    },
+    {
+     "t": "Gesamtgewinn.",
+     "f": "700 € − 172 € = 528 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Gewinn aus dem Put nach Abzug der Prämie."
+    ],
+    [
+     "Was brauchst du?",
+     "Mit dem Put darfst du die Aktie zum Basispreis verkaufen, obwohl sie weniger wert ist."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne die Auszahlung für 100 Aktien und ziehe die gesamte Prämie ab."
+    ]
    ]
   },
   {
    "id": "op-sp",
    "thema": "optionen",
    "titel": "Short Put",
-   "text": "Wie oben, aber du bist Stillhalter (Short Put). Ergebnis bei Kurs 40 €?",
+   "text": "Du verkaufst einen Put-Kontrakt über 100 Aktien mit einem Basispreis von 47 € und erhältst eine Prämie von 1,72 € je Aktie (Short Put, du bist Stillhalter). Am Verfalltag steht die Aktie bei 40 €. Wie hoch ist dein Ergebnis (in €)?",
    "antwort": -528,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "Prämie +172 €",
-    "Lieferpflicht: −(47 − 40) · 100 = −700 €",
-    "= −528 € (Spiegelbild des Long Put)"
+    {
+     "t": "Erhaltene Prämie.",
+     "f": "1,72 € × 100 = +172 €"
+    },
+    {
+     "t": "Verlust aus der Abnahmepflicht.",
+     "f": "−(47 € − 40 €) × 100 = −700 €"
+    },
+    {
+     "t": "Ergebnis.",
+     "f": "172 € − 700 € = −528 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist dein Ergebnis als Verkäufer des Puts."
+    ],
+    [
+     "Was brauchst du?",
+     "Als Stillhalter musst du die Aktie zum Basispreis abnehmen, wenn der Käufer ausübt. Dafür hast du die Prämie bekommen. Dein Ergebnis ist das Spiegelbild des Long Put."
+    ],
+    [
+     "Wie fängst du an?",
+     "Rechne die erhaltene Prämie gegen den Verlust aus der Abnahmepflicht."
+    ]
    ]
   },
   {
    "id": "tk-cg",
    "thema": "optionen-tk",
    "titel": "Moodle: Call Gewinnschwelle",
-   "text": "Long Call X = 600 €, C = 45 €. Kosten: Option 0,64 € + 0,5 % des Optionspreises, Ausübung 0,34 € + 0,5 % des Basispreises, Aktienverkauf 1,1 %. Ab welchem Kurs Gewinn?",
+   "text": "Du kaufst einen Call mit Basispreis 600 € für 45 €. Transaktionskosten: beim Kauf der Option 0,64 € plus 0,5 % des Optionspreises, bei der Ausübung 0,34 € plus 0,5 % des Basispreises, beim Verkauf der Aktie 1,1 % des Kurses. Ab welchem Aktienkurs am Verfalltag macht der Käufer Gewinn (in €)?",
    "antwort": 656.43,
    "toleranz": 0.02,
    "einheit": "€",
    "weg": [
-    "TK_C = 0,865; TK_A = 3,34",
-    "S_T > (600 + 45 + 0,865 + 3,34) ÷ 0,989 = 656,43 €"
+    {
+     "t": "Kosten beim Optionskauf und bei der Ausübung.",
+     "f": "TK_C = 0,64 + 0,005 × 45 = 0,865          TK_A = 0,34 + 0,005 × 600 = 3,34",
+     "l": "$TK_C$ = Kosten beim Optionskauf, $TK_A$ = Kosten bei der Ausübung, $S_T$ = Aktienkurs am Verfalltag"
+    },
+    {
+     "t": "Gewinnschwelle: Verkaufserlös nach 1,1 % Kosten deckt alle Ausgaben.",
+     "f": "S_T × 0,989 > 600 + 45 + 0,865 + 3,34"
+    },
+    {
+     "t": "Nach $S_T$ auflösen.",
+     "f": "S_T > \\frac{649,205}{0,989} = 656,43 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Kurs, ab dem alle Kosten (Prämie, Ausübung, Aktienverkauf) gedeckt sind."
+    ],
+    [
+     "Was brauchst du?",
+     "Beim Ausüben kaufst du zum Basispreis und verkaufst die Aktie sofort am Markt. Vom Verkaufserlös gehen 1,1 % Kosten ab."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne die beiden festen Kostenblöcke. Setze dann Verkaufserlös nach Kosten gleich allen Ausgaben und löse nach dem Kurs auf."
+    ]
    ]
   },
   {
    "id": "tk-ca",
    "thema": "optionen-tk",
    "titel": "Moodle: Call Ausübungsschwelle",
-   "text": "Wie oben. Ab welchem Kurs übt der Inhaber zur Verlustminimierung aus?",
+   "text": "Du kaufst einen Call mit Basispreis 600 € für 45 €. Transaktionskosten: beim Kauf der Option 0,64 € plus 0,5 % des Optionspreises, bei der Ausübung 0,34 € plus 0,5 % des Basispreises, beim Verkauf der Aktie 1,1 % des Kurses. Ab welchem Aktienkurs am Verfalltag übt der Käufer aus, um seinen Verlust zu verringern (in €)?",
    "antwort": 610.05,
    "toleranz": 0.02,
    "einheit": "€",
    "weg": [
-    "S_T > (600 + 3,34) ÷ 0,989 = 610,05 €"
+    {
+     "t": "Ausübungskosten.",
+     "f": "TK_A = 0,34 + 0,005 × 600 = 3,34",
+     "l": "$TK_C$ = Kosten beim Optionskauf, $TK_A$ = Kosten bei der Ausübung, $S_T$ = Aktienkurs am Verfalltag"
+    },
+    {
+     "t": "Ausübungsschwelle.",
+     "f": "S_T > \\frac{600 + 3,34}{0,989} = 610,05 €"
+    },
+    "Das bedeutet: Zwischen 610,05 € und 656,43 € übt der Käufer aus, macht aber trotzdem noch Verlust. Er verliert nur weniger als ohne Ausübung."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Kurs, ab dem sich das Ausüben lohnt. Die Prämie ist dann schon bezahlt und spielt keine Rolle mehr."
+    ],
+    [
+     "Was brauchst du?",
+     "Ausüben lohnt sich, wenn der Verkaufserlös nach Kosten den Basispreis plus Ausübungskosten übersteigt."
+    ],
+    [
+     "Wie fängst du an?",
+     "Setze Verkaufserlös nach 1,1 % Kosten gleich Basispreis plus Ausübungskosten."
+    ]
    ]
   },
   {
    "id": "tk-pg",
    "thema": "optionen-tk",
    "titel": "Moodle: Put Gewinnschwelle",
-   "text": "Long Put X = 650 €, P = 28 €. Gleiche Kosten, Aktie muss gekauft werden (1,1 %). Unter welchem Kurs Gewinn?",
+   "text": "Du kaufst einen Put mit Basispreis 650 € für 28 €. Transaktionskosten: beim Kauf der Option 0,64 € plus 0,5 % des Optionspreises, bei der Ausübung 0,34 € plus 0,5 % des Basispreises, beim Kauf der Aktie 1,1 % des Kurses. Unter welchem Aktienkurs am Verfalltag macht der Käufer Gewinn (in €)?",
    "antwort": 610.91,
    "toleranz": 0.02,
    "einheit": "€",
    "weg": [
-    "TK_P = 0,78; TK_A = 3,59",
-    "S_T < (650 − 28 − 3,59 − 0,78) ÷ 1,011 = 610,91 €"
+    {
+     "t": "Kosten beim Optionskauf und bei der Ausübung.",
+     "f": "TK_P = 0,64 + 0,005 × 28 = 0,78          TK_A = 0,34 + 0,005 × 650 = 3,59",
+     "l": "$TK_P$ = Kosten beim Optionskauf, $TK_A$ = Kosten bei der Ausübung, $S_T$ = Aktienkurs am Verfalltag"
+    },
+    {
+     "t": "Gewinnschwelle: Aktienkauf mit Kosten ist günstiger als Basispreis minus alle Ausgaben.",
+     "f": "S_T × 1,011 < 650 − 28 − 3,59 − 0,78"
+    },
+    {
+     "t": "Nach $S_T$ auflösen.",
+     "f": "S_T < \\frac{617,63}{1,011} = 610,91 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Kurs, unter dem der Put nach allen Kosten Gewinn bringt."
+    ],
+    [
+     "Was brauchst du?",
+     "Beim Ausüben kaufst du die Aktie am Markt (plus 1,1 % Kosten) und verkaufst sie zum Basispreis."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne die beiden festen Kostenblöcke. Setze dann Basispreis minus alle Kosten gleich Kaufpreis der Aktie mit Kosten."
+    ]
    ]
   },
   {
    "id": "tk-pa",
    "thema": "optionen-tk",
    "titel": "Moodle: Put Ausübungsschwelle",
-   "text": "Wie oben. Bis zu welchem Kurs übt der Inhaber noch aus?",
+   "text": "Du kaufst einen Put mit Basispreis 650 € für 28 €. Transaktionskosten: beim Kauf der Option 0,64 € plus 0,5 % des Optionspreises, bei der Ausübung 0,34 € plus 0,5 % des Basispreises, beim Kauf der Aktie 1,1 % des Kurses. Bis zu welchem Aktienkurs am Verfalltag übt der Käufer noch aus (in €)?",
    "antwort": 639.38,
    "toleranz": 0.02,
    "einheit": "€",
    "weg": [
-    "S_T < (650 − 3,59) ÷ 1,011 = 639,38 €"
+    {
+     "t": "Ausübungskosten.",
+     "f": "TK_A = 0,34 + 0,005 × 650 = 3,59"
+    },
+    {
+     "t": "Ausübungsschwelle.",
+     "f": "S_T < \\frac{650 − 3,59}{1,011} = 639,38 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Kurs, bis zu dem sich das Ausüben lohnt. Die Prämie ist schon bezahlt."
+    ],
+    [
+     "Was brauchst du?",
+     "Ausüben lohnt sich, solange der Aktienkauf mit Kosten günstiger ist als Basispreis minus Ausübungskosten."
+    ],
+    [
+     "Wie fängst du an?",
+     "Setze Aktienkauf mit 1,1 % Kosten gleich Basispreis minus Ausübungskosten."
+    ]
    ]
   },
   {
    "id": "tk-cv",
    "thema": "optionen-tk",
    "titel": "Moodle: maximaler Verlust Call",
-   "text": "Wie oben beim Call (C = 45 €, TK_C = 0,865 €). Maximaler Verlust (negativ)?",
+   "text": "Du kaufst einen Call mit Basispreis 600 € für 45 €. Beim Kauf der Option fallen 0,64 € plus 0,5 % des Optionspreises an Kosten an. Wie hoch ist dein maximaler Verlust (als negative Zahl, in €)?",
    "antwort": -45.87,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "Verfallen lassen: −(45 + 0,865) = −45,87 €"
+    {
+     "t": "Kaufkosten.",
+     "f": "TK_C = 0,64 + 0,005 × 45 = 0,865"
+    },
+    {
+     "t": "Maximaler Verlust.",
+     "f": "−(45 + 0,865) = −45,87 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der schlimmste Fall für den Käufer des Calls."
+    ],
+    [
+     "Was brauchst du?",
+     "Im schlimmsten Fall lässt du den Call verfallen. Dann verlierst du die Prämie und die Kaufkosten, aber nicht mehr."
+    ],
+    [
+     "Wie fängst du an?",
+     "Addiere Prämie und Kaufkosten."
+    ]
    ]
   },
   {
    "id": "ga-z",
    "thema": "zertifikate",
    "titel": "Garantie-Zertifikat",
-   "text": "Ausgabepreis 100 €, Garantie 100 %, Partizipation 80 %. Index steigt von 4.000 auf 5.000. Rückzahlung?",
+   "text": "Ein Garantie-Zertifikat wird zu 100 € ausgegeben und garantiert 100 % Kapitalschutz. Der Anleger ist zu 80 % am Anstieg des Index beteiligt. Der Index steigt während der Laufzeit von 4.000 auf 5.000 Punkte. Wie hoch ist die Rückzahlung (in €)?",
    "antwort": 120,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "Indexanstieg 25 %",
-    "25 % · 80 % = 20 % → 120 €"
+    {
+     "t": "Indexanstieg berechnen.",
+     "f": "\\frac{5.000}{4.000} − 1 = 25 %"
+    },
+    {
+     "t": "Beteiligung berechnen.",
+     "f": "25 % × 80 % = 20 %"
+    },
+    {
+     "t": "Rückzahlung.",
+     "f": "100 € × 1,20 = 120 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Betrag, den der Anleger am Ende zurückbekommt."
+    ],
+    [
+     "Was brauchst du?",
+     "Der Anleger bekommt mindestens 100 € zurück und zusätzlich 80 % des Indexanstiegs."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne den Indexanstieg in Prozent und nimm davon 80 %."
+    ]
    ]
   },
   {
    "id": "ko-p",
    "thema": "knockout",
    "titel": "Preis Bull-Knock-out",
-   "text": "Index 1.000, Basispreis 700, Bezugsverhältnis 100:1, Zinsen 4 % p.a. (1 Jahr). Preis des Zertifikats?",
+   "text": "Ein Bull-Knock-out-Zertifikat auf einen Index (Stand 1.000 Punkte) hat einen Basispreis von 700 Punkten und ein Bezugsverhältnis von 100 : 1. Die Finanzierungskosten betragen 4 % pro Jahr, die Laufzeit 1 Jahr. Wie hoch ist der Preis des Zertifikats (in €)?",
    "antwort": 3.28,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "(1.000 − 700) · 0,01 = 3,00 €",
-    "+ 700 · 4 % · 0,01 = 0,28 €",
-    "= 3,28 €"
+    {
+     "t": "Innerer Wert.",
+     "f": "(1.000 − 700) × 0,01 = 3,00 €"
+    },
+    {
+     "t": "Finanzierungskosten auf den Basispreis.",
+     "f": "700 × 4 % × 0,01 = 0,28 €"
+    },
+    {
+     "t": "Preis.",
+     "f": "3,00 € + 0,28 € = 3,28 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der faire Preis des Knock-out-Zertifikats."
+    ],
+    [
+     "Was brauchst du?",
+     "Der Preis ist der innere Wert (Index minus Basispreis) plus die Finanzierungskosten auf den Basispreis, beides mal Bezugsverhältnis (100 : 1 = 0,01)."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne zuerst den inneren Wert, dann die Finanzierungskosten, und addiere beides."
+    ]
    ]
   },
   {
    "id": "ko-h",
    "thema": "knockout",
    "titel": "Hebel Bull-Knock-out",
-   "text": "Wie oben. Hebel (2 Nachkommastellen)?",
+   "text": "Ein Bull-Knock-out-Zertifikat auf einen Index (Stand 1.000 Punkte) kostet 3,28 € und hat ein Bezugsverhältnis von 100 : 1. Wie hoch ist der Hebel (2 Nachkommastellen)?",
    "antwort": 3.05,
    "toleranz": 0.01,
    "einheit": "",
    "weg": [
-    "1.000 · 0,01 ÷ 3,28 = 3,05"
+    {
+     "t": "Hebel berechnen.",
+     "f": "Hebel = \\frac{1.000 × 0,01}{3,28 €} = 3,05"
+    },
+    "Das bedeutet: Steigt der Index um 1 %, steigt das Zertifikat um etwa 3,05 %."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist, wie viel stärker das Zertifikat schwankt als der Index."
+    ],
+    [
+     "Was brauchst du?",
+     "Hebel = Indexstand × Bezugsverhältnis geteilt durch den Preis des Zertifikats."
+    ],
+    [
+     "Wie fängst du an?",
+     "Rechne den Indexstand mit dem Bezugsverhältnis um und teile durch den Preis."
+    ]
    ]
   },
   {
    "id": "ip-cap",
    "thema": "indexpolice",
    "titel": "Moodle: Cap 3,2 %",
-   "text": "Monatsrenditen: −5,41; 5,26; 4,39; 1,62; 4,86; −6,66; 5,89; −0,20; −1,16; 4,16; 0,98; 2,75 (%). Jahresrendite bei Cap 3,2 % (2 Nachkommastellen)?",
+   "text": "Eine Indexpolice beteiligt den Kunden an den Monatsrenditen des Euro Stoxx 50. Positive Monate zählen höchstens bis zu einem Cap von 3,2 %, negative Monate zählen voll. Die zwölf Monatsrenditen im Jahr waren: −5,41; 5,26; 4,39; 1,62; 4,86; −6,66; 5,89; −0,20; −1,16; 4,16; 0,98; 2,75 (in %). Welche Jahresrendite wird dem Kunden gutgeschrieben (in %, 2 Nachkommastellen)?",
    "antwort": 7.92,
    "toleranz": 0.02,
    "einheit": "%",
    "weg": [
-    "Positive gekappt: 3,2+3,2+1,62+3,2+3,2+3,2+0,98+2,75 = 21,35",
-    "Negative voll: −13,43",
-    "21,35 − 13,43 = 7,92 %"
+    {
+     "t": "Positive Monate auf den Cap kürzen und addieren.",
+     "f": "3,2 + 3,2 + 1,62 + 3,2 + 3,2 + 3,2 + 0,98 + 2,75 = 21,35 %"
+    },
+    {
+     "t": "Negative Monate voll abziehen.",
+     "f": "−5,41 − 6,66 − 0,20 − 1,16 = −13,43 %"
+    },
+    {
+     "t": "Jahresrendite.",
+     "f": "21,35 % − 13,43 % = 7,92 %"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Jahresrendite, die die Indexpolice mit Cap gutschreibt."
+    ],
+    [
+     "Was brauchst du?",
+     "Die Cap-Regel: Jeder positive Monat zählt höchstens mit 3,2 %, jeder negative Monat zählt voll. Die Monatswerte werden addiert."
+    ],
+    [
+     "Wie fängst du an?",
+     "Kürze alle positiven Monate über 3,2 % auf 3,2 % und addiere sie. Ziehe dann die negativen Monate voll ab."
+    ]
    ]
   },
   {
    "id": "ip-iq",
    "thema": "indexpolice",
    "titel": "Moodle: Indexquote 70 %",
-   "text": "Gleiche Monatsrenditen. Jahresrendite bei Indexquote 70 % (2 Nachkommastellen)?",
+   "text": "Eine Indexpolice beteiligt den Kunden mit einer Indexquote von 70 % an den Monatsrenditen des Euro Stoxx 50. Die zwölf Monatsrenditen im Jahr waren: −5,41; 5,26; 4,39; 1,62; 4,86; −6,66; 5,89; −0,20; −1,16; 4,16; 0,98; 2,75 (in %). Welche Jahresrendite wird dem Kunden gutgeschrieben (in %, 2 Nachkommastellen)?",
    "antwort": 7.52,
    "toleranz": 0.03,
    "einheit": "%",
    "weg": [
-    "Summe positive 29,91 · 0,7 = 20,94",
-    "Negative voll −13,43",
-    "= 7,52 % (exakt mit ungerundeten Monatsrenditen)"
+    {
+     "t": "Positive Monate addieren.",
+     "f": "5,26 + 4,39 + 1,62 + 4,86 + 5,89 + 4,16 + 0,98 + 2,75 = 29,91 %"
+    },
+    {
+     "t": "Mit der Indexquote gewichten.",
+     "f": "29,91 % × 0,7 = 20,94 %"
+    },
+    {
+     "t": "Negative Monate voll abziehen.",
+     "f": "−5,41 − 6,66 − 0,20 − 1,16 = −13,43 %"
+    },
+    {
+     "t": "Jahresrendite.",
+     "f": "20,94 % − 13,43 % = 7,51 %"
+    },
+    "Die Moodle-Lösung rechnet mit ungerundeten Werten und kommt auf 7,52 %. Beides wird als richtig gewertet."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Jahresrendite, die die Indexpolice mit Indexquote gutschreibt."
+    ],
+    [
+     "Was brauchst du?",
+     "Die Indexquote-Regel: Positive Monate zählen nur zu 70 %, negative Monate zählen voll."
+    ],
+    [
+     "Wie fängst du an?",
+     "Addiere alle positiven Monatsrenditen und nimm die Summe mal 0,7. Addiere dann alle negativen Monatsrenditen und ziehe sie voll ab."
+    ]
    ]
   },
   {
    "id": "ip-pq",
    "thema": "indexpolice",
    "titel": "Moodle: Partizipationsquote 50 %",
-   "text": "Index von 3.173,13 auf 3.703,58. Jahresrendite bei Partizipationsquote 50 % (2 Nachkommastellen)?",
+   "text": "Eine Indexpolice beteiligt den Kunden mit einer Partizipationsquote von 50 % an der Jahresveränderung des Euro Stoxx 50. Der Index steigt im Jahr von 3.173,13 auf 3.703,58 Punkte. Welche Jahresrendite wird dem Kunden gutgeschrieben (in %, 2 Nachkommastellen)?",
    "antwort": 8.36,
    "toleranz": 0.02,
    "einheit": "%",
    "weg": [
-    "3.703,58 ÷ 3.173,13 − 1 = 16,72 %",
-    "· 50 % = 8,36 %"
+    {
+     "t": "Jahresrendite des Index.",
+     "f": "\\frac{3.703,58}{3.173,13} − 1 = 16,72 %"
+    },
+    {
+     "t": "Mit der Partizipationsquote gewichten.",
+     "f": "16,72 % × 50 % = 8,36 %"
+    },
+    "Das bedeutet: In diesem Jahr wäre die Partizipationsquote besser gewesen als Cap (7,92 %) und Indexquote (7,52 %)."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Jahresrendite bei Partizipationsquote."
+    ],
+    [
+     "Was brauchst du?",
+     "Anders als bei Cap und Indexquote zählt hier nicht jeder Monat, sondern nur die Veränderung über das ganze Jahr. Davon bekommt der Kunde 50 %."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne die Jahresrendite des Index und nimm davon die Hälfte."
+    ]
    ]
   },
   {
    "id": "ip-neg",
    "thema": "indexpolice",
    "titel": "Lock-in bei schlechtem Jahr",
-   "text": "Cap 3 %. Monatsrenditen: 6 × +4 % und 6 × −3 %. Gutgeschriebene Jahresrendite?",
+   "text": "Eine Indexpolice beteiligt den Kunden monatlich am Euro Stoxx 50. Positive Monate zählen dabei höchstens bis zu einem Cap von 3 %, negative Monate zählen voll. In einem Jahr steigt der Index in sechs Monaten um je 4 % und fällt in sechs Monaten um je 3 %. Welche Jahresrendite wird dem Kunden gutgeschrieben (in %)?",
    "antwort": 0,
    "toleranz": 0.01,
    "einheit": "%",
    "weg": [
-    "Positive: 6 · 3 % = 18 %",
-    "Negative: 6 · −3 % = −18 %",
-    "max(0; 0 %) = 0 %"
+    {
+     "t": "Positive Monate auf den Cap kürzen und addieren.",
+     "f": "6 × 3 % = 18 %"
+    },
+    {
+     "t": "Negative Monate voll abziehen.",
+     "f": "6 × (−3 %) = −18 %"
+    },
+    {
+     "t": "Jahresrendite berechnen. Das Lock-in greift nicht, weil das Ergebnis nicht negativ ist.",
+     "f": "18 % − 18 % = 0 %"
+    },
+    "Das bedeutet: Obwohl der Index im Jahr insgesamt gestiegen ist, bekommt der Kunde 0 %, weil der Cap die guten Monate kappt."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Rendite, die der Versicherer dem Kunden für dieses eine Jahr gutschreibt. Das ist nicht dasselbe wie die Rendite des Index."
+    ],
+    [
+     "Was brauchst du?",
+     "Die Cap-Regel: Jeder positive Monat zählt höchstens mit dem Cap, jeder negative Monat zählt voll. Dazu das Lock-in: Die gutgeschriebene Jahresrendite kann nie unter 0 % fallen."
+    ],
+    [
+     "Wie fängst du an?",
+     "Kürze zuerst die sechs positiven Monate auf den Cap und addiere sie. Ziehe dann die sechs negativen Monate voll ab. Prüfe am Ende, ob das Lock-in greift."
+    ]
    ]
   },
   {
    "id": "ip-bq",
    "thema": "indexpolice",
    "titel": "Cap mit Beteiligungsquote",
-   "text": "Cap-Variante ergibt 7,92 %. Zusätzlich gilt eine Beteiligungsquote von 75 %. Gutgeschriebene Jahresrendite in % (2 Nachkommastellen)?",
+   "text": "Eine Indexpolice mit Cap ergibt in einem Jahr eine Rendite von 7,92 %. Zusätzlich gilt eine Beteiligungsquote von 75 %. Welche Jahresrendite wird dem Kunden gutgeschrieben (in %, 2 Nachkommastellen)?",
    "antwort": 5.94,
    "toleranz": 0.01,
    "einheit": "%",
    "weg": [
-    "7,92 % · 0,75 = 5,94 %"
+    {
+     "t": "Rendite mit Beteiligungsquote.",
+     "f": "7,92 % × 0,75 = 5,94 %"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Rendite nach Anwendung der Beteiligungsquote."
+    ],
+    [
+     "Was brauchst du?",
+     "Die Beteiligungsquote kürzt das Ergebnis der Cap-Variante noch einmal."
+    ],
+    [
+     "Wie fängst du an?",
+     "Multipliziere 7,92 % mit 0,75."
+    ]
    ]
   },
   {
    "id": "m-kgv-mk",
    "thema": "kgv",
    "titel": "Moodle 1: Marktkapitalisierung",
-   "text": "Ein Unternehmen hat 200 Mio. Aktien ausgegeben, Kurs 49,50 €. Wie hoch ist die Marktkapitalisierung in Mrd. €?",
+   "text": "Ein Unternehmen hat 200 Mio. Aktien ausgegeben, der Aktienkurs liegt bei 49,50 €. Wie hoch ist die Marktkapitalisierung (in Mrd. €)?",
    "antwort": 9.9,
    "toleranz": 0.01,
    "einheit": "Mrd. €",
    "weg": [
-    "200 Mio. · 49,50 € = 9.900 Mio. € = 9,9 Mrd. €"
+    {
+     "t": "Marktkapitalisierung berechnen.",
+     "f": "MK = 200 Mio. × 49,50 € = 9.900 Mio. € = 9,9 Mrd. €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Marktkapitalisierung, also der Börsenwert aller Aktien zusammen."
+    ],
+    [
+     "Was brauchst du?",
+     "Marktkapitalisierung = Anzahl der Aktien mal Aktienkurs."
+    ],
+    [
+     "Wie fängst du an?",
+     "Multipliziere 200 Mio. mit 49,50 € und rechne das Ergebnis in Mrd. € um."
+    ]
    ]
   },
   {
    "id": "m-kgv",
    "thema": "kgv",
    "titel": "Moodle 1: KGV",
-   "text": "Wie oben (200 Mio. Aktien, Kurs 49,50 €). Für nächstes Jahr wird ein Gewinn von 1,2 Mrd. € geschätzt. Wie hoch ist das KGV?",
+   "text": "Ein Unternehmen hat 200 Mio. Aktien ausgegeben, der Aktienkurs liegt bei 49,50 €. Für das nächste Jahr wird ein Gewinn von 1,2 Mrd. € geschätzt. Wie hoch ist das Kurs-Gewinn-Verhältnis (KGV)?",
    "antwort": 8.25,
    "toleranz": 0.01,
    "einheit": "",
    "weg": [
-    "Marktkapitalisierung = 9,9 Mrd. €",
-    "KGV = 9,9 ÷ 1,2 = 8,25"
+    {
+     "t": "Marktkapitalisierung berechnen.",
+     "f": "MK = 200 Mio. × 49,50 € = 9,9 Mrd. €"
+    },
+    {
+     "t": "KGV berechnen.",
+     "f": "KGV = \\frac{9,9 Mrd. €}{1,2 Mrd. €} = 8,25"
+    },
+    "Das bedeutet: Der Anleger bezahlt das 8,25-Fache des erwarteten Jahresgewinns."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist das KGV auf Basis des geschätzten Gewinns."
+    ],
+    [
+     "Was brauchst du?",
+     "KGV = Marktkapitalisierung geteilt durch Gewinn. Die Marktkapitalisierung ist Anzahl der Aktien mal Kurs."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne zuerst die Marktkapitalisierung in Mrd. € und teile sie durch 1,2 Mrd. €."
+    ]
    ]
   },
   {
    "id": "m-capm-mp",
    "thema": "capm",
    "titel": "Moodle 2a: Marktrisikoprämie",
-   "text": "CAPM: Aktie A hat 15 % erwartete Rendite bei Beta 0,5, Aktie B 25 % bei Beta 1,5. Wie hoch ist die Marktrisikoprämie (Steigung der Wertpapiermarktlinie) in %?",
+   "text": "Nach dem CAPM liegen alle Aktien auf der Wertpapiermarktlinie. Aktie A hat eine erwartete Rendite von 15 % bei einem Beta von 0,5, Aktie B eine erwartete Rendite von 25 % bei einem Beta von 1,5. Wie hoch ist die Marktrisikoprämie, also die Steigung der Wertpapiermarktlinie (in %)?",
    "antwort": 10,
    "toleranz": 0.01,
    "einheit": "%",
    "weg": [
-    "(25 % − 15 %) ÷ (1,5 − 0,5) = 10 %",
-    "SML: E(r) = 10 % + 10 % · β"
+    {
+     "t": "Steigung aus den beiden Punkten berechnen.",
+     "f": "MP = \\frac{25 % − 15 %}{1,5 − 0,5} = 10 %"
+    },
+    "Das bedeutet: Pro Einheit Beta verlangt der Markt 10 Prozentpunkte mehr Rendite."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Steigung der Wertpapiermarktlinie, also die Marktrisikoprämie."
+    ],
+    [
+     "Was brauchst du?",
+     "Die Formel der Wertpapiermarktlinie: $E(r) = r_f + β × MP$ (MP = Marktrisikoprämie)."
+    ],
+    [
+     "Wie fängst du an?",
+     "Teile den Renditeunterschied der beiden Aktien durch ihren Beta-Unterschied."
+    ]
    ]
   },
   {
    "id": "m-capm-rf",
    "thema": "capm",
    "titel": "Moodle 2a: risikoloser Zins",
-   "text": "Wie oben (A: 15 %, β 0,5; B: 25 %, β 1,5). Wie hoch ist der risikolose Zins r_f in %?",
+   "text": "Nach dem CAPM liegen alle Aktien auf der Wertpapiermarktlinie. Aktie A hat eine erwartete Rendite von 15 % bei einem Beta von 0,5, Aktie B eine erwartete Rendite von 25 % bei einem Beta von 1,5. Wie hoch ist der risikolose Zins $r_f$ (in %)?",
    "antwort": 10,
    "toleranz": 0.01,
    "einheit": "%",
    "weg": [
-    "15 % = r_f + 0,5 · 10 %",
-    "r_f = 15 % − 5 % = 10 %"
+    {
+     "t": "Marktrisikoprämie berechnen.",
+     "f": "MP = \\frac{25 % − 15 %}{1,5 − 0,5} = 10 %"
+    },
+    {
+     "t": "Aktie A einsetzen und nach $r_f$ umstellen.",
+     "f": "15 % = r_f + 0,5 × 10 %   ⇒   r_f = 10 %"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der risikolose Zins, also die Rendite bei einem Beta von 0."
+    ],
+    [
+     "Was brauchst du?",
+     "Die Formel der Wertpapiermarktlinie: $E(r) = r_f + β × MP$ (MP = Marktrisikoprämie)."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne zuerst die Marktrisikoprämie aus beiden Aktien. Setze dann Aktie A ein und stelle nach $r_f$ um."
+    ]
    ]
   },
   {
    "id": "m-capm-m",
    "thema": "capm",
    "titel": "Moodle 2b: Rendite Marktportfolio",
-   "text": "Wie oben, SML E(r) = 10 % + 10 % · β. Rendite des Marktportfolios in %?",
+   "text": "Nach dem CAPM gilt hier die Wertpapiermarktlinie $E(r) = 10 % + 10 % × β$. Sie ergibt sich aus Aktie A (15 % bei Beta 0,5) und Aktie B (25 % bei Beta 1,5). Wie hoch ist die erwartete Rendite des Marktportfolios (in %)?",
    "antwort": 20,
    "toleranz": 0.01,
    "einheit": "%",
    "weg": [
-    "Marktportfolio hat β = 1",
-    "E(r_M) = 10 % + 10 % · 1 = 20 %"
+    {
+     "t": "Beta des Marktes einsetzen.",
+     "f": "E(r_M) = 10 % + 10 % × 1 = 20 %"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die erwartete Rendite des gesamten Marktes."
+    ],
+    [
+     "Was brauchst du?",
+     "Das Marktportfolio hat immer ein Beta von 1."
+    ],
+    [
+     "Wie fängst du an?",
+     "Setze β = 1 in die Wertpapiermarktlinie ein."
+    ]
    ]
   },
   {
    "id": "m-capm-3",
    "thema": "capm",
    "titel": "Moodle 2c: Beta 3",
-   "text": "Wie oben. Erwartete Rendite einer Aktie mit β = 3 in %?",
+   "text": "Nach dem CAPM gilt hier die Wertpapiermarktlinie $E(r) = 10 % + 10 % × β$. Sie ergibt sich aus Aktie A (15 % bei Beta 0,5) und Aktie B (25 % bei Beta 1,5). Wie hoch ist die erwartete Rendite einer Aktie mit einem Beta von 3 (in %)?",
    "antwort": 40,
    "toleranz": 0.01,
    "einheit": "%",
    "weg": [
-    "E(r) = 10 % + 10 % · 3 = 40 %"
+    {
+     "t": "Beta einsetzen.",
+     "f": "E(r) = 10 % + 10 % × 3 = 40 %"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Rendite, die nach dem CAPM für eine sehr riskante Aktie (Beta 3) angemessen ist."
+    ],
+    [
+     "Was brauchst du?",
+     "Die Wertpapiermarktlinie ist gegeben, du musst nur einsetzen."
+    ],
+    [
+     "Wie fängst du an?",
+     "Setze β = 3 in die Formel ein."
+    ]
    ]
   },
   {
    "id": "m-capm-d",
    "thema": "capm",
    "titel": "Moodle 2d: Aktie beurteilen",
-   "text": "Wie oben. Eine Aktie hat β = 1,2 und eine erwartete Rendite von 15 %. Um wie viele Prozentpunkte liegt sie unter der CAPM-Rendite (als negative Zahl)?",
+   "text": "Nach dem CAPM gilt hier die Wertpapiermarktlinie $E(r) = 10 % + 10 % × β$. Eine weitere Aktie hat ein Beta von 1,2, Analysten erwarten für sie aber nur eine Rendite von 15 %. Um wie viele Prozentpunkte liegt die erwartete Rendite unter der CAPM-Rendite (als negative Zahl)?",
    "antwort": -7,
    "toleranz": 0.01,
    "einheit": "%-Punkte",
    "weg": [
-    "CAPM: 10 % + 10 % · 1,2 = 22 %",
-    "15 % − 22 % = −7 %-Punkte",
-    "Erwartet 15 % < gefordert 22 % → überbewertet, verkaufen"
+    {
+     "t": "CAPM-Rendite für β = 1,2 berechnen.",
+     "f": "E(r) = 10 % + 10 % × 1,2 = 22 %"
+    },
+    {
+     "t": "Abstand berechnen.",
+     "f": "15 % − 22 % = −7 Prozentpunkte"
+    },
+    "Das bedeutet: Die Aktie bringt weniger, als ihr Risiko verlangt. Sie liegt unter der Wertpapiermarktlinie, ist also überbewertet und sollte verkauft werden."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Abstand zwischen der erwarteten Rendite und der Rendite, die das CAPM für dieses Risiko verlangt."
+    ],
+    [
+     "Was brauchst du?",
+     "Die CAPM-Rendite bekommst du, wenn du das Beta in die Wertpapiermarktlinie einsetzt."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne die CAPM-Rendite und ziehe sie von den erwarteten 15 % ab."
+    ]
    ]
   },
   {
    "id": "m-dcf",
    "thema": "dcf",
    "titel": "Moodle 3a: Unternehmenswert",
-   "text": "Freie Cashflows: 100, 120, 140, 160 Mio. € in Jahr 1–4, ab Jahr 4 Wachstum 2 %, Diskontrate 9 %. Unternehmenswert in Mio. € (wie in der Musterlösung: Endwert = 160 ÷ (0,09 − 0,02))?",
+   "text": "Ein Unternehmen erwirtschaftet in den Jahren 1 bis 4 freie Cashflows von 100, 120, 140 und 160 Mio. €. Ab Jahr 4 wächst es dauerhaft mit 2 % pro Jahr. Die Diskontrate beträgt 9 %. Wie hoch ist der Unternehmenswert (in Mio. €)? Rechne den Endwert wie in der Musterlösung mit $FW = \\frac{CF_4}{i − w}$.",
    "antwort": 2033.46,
    "toleranz": 0.5,
    "einheit": "Mio. €",
    "weg": [
-    "Endwert in t = 4: 160 ÷ 0,07 = 2.285,71",
-    "100/1,09 + 120/1,09² + 140/1,09³ + (160 + 2.285,71)/1,09⁴",
-    "= 2.033,46 Mio. €"
+    {
+     "t": "Endwert am Ende von Jahr 4 berechnen.",
+     "f": "FW = \\frac{160}{0,09 − 0,02} = 2.285,71"
+    },
+    {
+     "t": "Alle Cashflows und den Endwert abzinsen und addieren.",
+     "f": "UW = \\frac{100}{1,09} + \\frac{120}{1,09^2} + \\frac{140}{1,09^3} + \\frac{160 + 2.285,71}{1,09^4} = 2.033,46 Mio. €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der heutige Wert des Unternehmens, also die Summe aller abgezinsten künftigen Cashflows."
+    ],
+    [
+     "Was brauchst du?",
+     "Die Cashflows der Detailphase werden einzeln abgezinst. Für die Zeit danach berechnest du einen Endwert mit der Formel für ewiges Wachstum und zinst ihn ebenfalls ab."
+    ],
+    [
+     "Wie fängst du an?",
+     "Zinse zuerst jeden Cashflow der Detailphase ab, berechne dann den Endwert und zinse ihn auf heute ab. Am Ende addierst du alles."
+    ]
    ]
   },
   {
    "id": "m-dcf-8",
    "thema": "dcf",
    "titel": "Moodle 3b: Diskontrate 8 %",
-   "text": "Wie oben, aber Diskontrate 8 %. Unternehmenswert in Mio. €?",
+   "text": "Ein Unternehmen erwirtschaftet in den Jahren 1 bis 4 freie Cashflows von 100, 120, 140 und 160 Mio. €. Ab Jahr 4 wächst es dauerhaft mit 2 % pro Jahr. Die Diskontrate beträgt jetzt 8 % statt 9 %. Wie hoch ist der Unternehmenswert (in Mio. €)? Rechne den Endwert wie in der Musterlösung mit $FW = \\frac{CF_4}{i − w}$.",
    "antwort": 2384.29,
    "toleranz": 0.5,
    "einheit": "Mio. €",
    "weg": [
-    "Endwert = 160 ÷ 0,06 = 2.666,67",
-    "100/1,08 + 120/1,08² + 140/1,08³ + (160 + 2.666,67)/1,08⁴ = 2.384,29",
-    "+17,3 % gegenüber 9 %"
+    {
+     "t": "Endwert berechnen.",
+     "f": "FW = \\frac{160}{0,08 − 0,02} = 2.666,67"
+    },
+    {
+     "t": "Abzinsen und addieren.",
+     "f": "UW = \\frac{100}{1,08} + \\frac{120}{1,08^2} + \\frac{140}{1,08^3} + \\frac{160 + 2.666,67}{1,08^4} = 2.384,29 Mio. €"
+    },
+    "Das bedeutet: Ein Prozentpunkt weniger Diskontrate erhöht den Wert um gut 17 %. Der Unternehmenswert reagiert sehr empfindlich auf den Zins."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der heutige Wert des Unternehmens, also die Summe aller abgezinsten künftigen Cashflows."
+    ],
+    [
+     "Was brauchst du?",
+     "Die Cashflows der Detailphase werden einzeln abgezinst. Für die Zeit danach berechnest du einen Endwert mit der Formel für ewiges Wachstum und zinst ihn ebenfalls ab."
+    ],
+    [
+     "Wie fängst du an?",
+     "Zinse zuerst jeden Cashflow der Detailphase ab, berechne dann den Endwert und zinse ihn auf heute ab. Am Ende addierst du alles."
+    ]
    ]
   },
   {
    "id": "m-dcf-10",
    "thema": "dcf",
    "titel": "Moodle 3b: Diskontrate 10 %",
-   "text": "Wie oben, aber Diskontrate 10 %. Unternehmenswert in Mio. €?",
+   "text": "Ein Unternehmen erwirtschaftet in den Jahren 1 bis 4 freie Cashflows von 100, 120, 140 und 160 Mio. €. Ab Jahr 4 wächst es dauerhaft mit 2 % pro Jahr. Die Diskontrate beträgt jetzt 10 % statt 9 %. Wie hoch ist der Unternehmenswert (in Mio. €)? Rechne den Endwert wie in der Musterlösung mit $FW = \\frac{CF_4}{i − w}$.",
    "antwort": 1770.58,
    "toleranz": 0.5,
    "einheit": "Mio. €",
    "weg": [
-    "Endwert = 160 ÷ 0,08 = 2.000",
-    "100/1,1 + 120/1,1² + 140/1,1³ + 2.160/1,1⁴ = 1.770,58",
-    "−12,9 % gegenüber 9 % → sehr empfindlich"
+    {
+     "t": "Endwert berechnen.",
+     "f": "FW = \\frac{160}{0,10 − 0,02} = 2.000"
+    },
+    {
+     "t": "Abzinsen und addieren.",
+     "f": "UW = \\frac{100}{1,1} + \\frac{120}{1,1^2} + \\frac{140}{1,1^3} + \\frac{160 + 2.000}{1,1^4} = 1.770,58 Mio. €"
+    },
+    "Das bedeutet: Ein Prozentpunkt mehr Diskontrate senkt den Wert um knapp 13 %."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der heutige Wert des Unternehmens, also die Summe aller abgezinsten künftigen Cashflows."
+    ],
+    [
+     "Was brauchst du?",
+     "Die Cashflows der Detailphase werden einzeln abgezinst. Für die Zeit danach berechnest du einen Endwert mit der Formel für ewiges Wachstum und zinst ihn ebenfalls ab."
+    ],
+    [
+     "Wie fängst du an?",
+     "Zinse zuerst jeden Cashflow der Detailphase ab, berechne dann den Endwert und zinse ihn auf heute ab. Am Ende addierst du alles."
+    ]
    ]
   },
   {
    "id": "m-idx-p",
    "thema": "index",
    "titel": "Moodle 4a: preisgewichteter Index",
-   "text": "Kurse t0 → t1: A 100 → 90, B 50 → 60, C 20 → 25, D 30 → 40. Rendite eines preisgewichteten Index in %?",
+   "text": "Ein Index besteht aus vier Aktien. Die Kurse ändern sich von t0 nach t1 so: Aktie A von 100 € auf 90 €, B von 50 € auf 60 €, C von 20 € auf 25 € und D von 30 € auf 40 €. Wie hoch ist die Rendite eines preisgewichteten Index (in %)?",
    "antwort": 7.5,
    "toleranz": 0.01,
    "einheit": "%",
    "weg": [
-    "Summe t0 = 200, Summe t1 = 215",
-    "215 ÷ 200 − 1 = 7,5 %"
+    {
+     "t": "Kurssummen berechnen.",
+     "f": "Σ_{t0} = 100 + 50 + 20 + 30 = 200          Σ_{t1} = 90 + 60 + 25 + 40 = 215"
+    },
+    {
+     "t": "Rendite berechnen.",
+     "f": "r = \\frac{215}{200} − 1 = 7,5 %"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Rendite eines Index, in dem jede Aktie nach ihrem Kurs gewichtet ist."
+    ],
+    [
+     "Was brauchst du?",
+     "Beim preisgewichteten Index genügt die Summe der Kurse, weil die Anzahl der Aktien gleich bleibt."
+    ],
+    [
+     "Wie fängst du an?",
+     "Addiere die Kurse in t0 und in t1 und vergleiche die beiden Summen."
+    ]
    ]
   },
   {
    "id": "m-idx-k",
    "thema": "index",
    "titel": "Moodle 4b: kapitalisierungsgewichteter Index",
-   "text": "Wie oben, Aktienanzahl A 2.000, B 1.000, C 5.000, D 4.000. Rendite eines kapitalisierungsgewichteten Index in % (2 Nachkommastellen)?",
+   "text": "Ein Index besteht aus vier Aktien. Die Kurse ändern sich von t0 nach t1 so: Aktie A von 100 € auf 90 €, B von 50 € auf 60 €, C von 20 € auf 25 € und D von 30 € auf 40 €. Von A gibt es 2.000 Aktien, von B 1.000, von C 5.000 und von D 4.000. Wie hoch ist die Rendite eines kapitalisierungsgewichteten Index (in %, 2 Nachkommastellen)?",
    "antwort": 11.7,
    "toleranz": 0.02,
    "einheit": "%",
    "weg": [
-    "t0: 200.000 + 50.000 + 100.000 + 120.000 = 470.000",
-    "t1: 180.000 + 60.000 + 125.000 + 160.000 = 525.000",
-    "525.000 ÷ 470.000 − 1 = 11,70 %"
+    {
+     "t": "Börsenwert in t0 berechnen.",
+     "f": "MK_{t0} = 200.000 + 50.000 + 100.000 + 120.000 = 470.000"
+    },
+    {
+     "t": "Börsenwert in t1 berechnen.",
+     "f": "MK_{t1} = 180.000 + 60.000 + 125.000 + 160.000 = 525.000"
+    },
+    {
+     "t": "Rendite berechnen.",
+     "f": "r = \\frac{525.000}{470.000} − 1 = 11,70 %"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Rendite eines Index, der die Aktien nach ihrem Börsenwert gewichtet."
+    ],
+    [
+     "Was brauchst du?",
+     "Börsenwert je Aktie = Kurs mal Anzahl. Der Index vergleicht die Summe aller Börsenwerte."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne die Summe der Börsenwerte in t0 und in t1 und vergleiche sie."
+    ]
    ]
   },
   {
    "id": "m-anl-sz",
    "thema": "stueckzinsen",
    "titel": "Moodle Anleihe 1: Stückzinsen",
-   "text": "Kauf am 1. April 00: 6,25 %-Bundesanleihe, Zinstermin 1. Juni, Fälligkeit 06, Nennwert 100 €, Marktrendite 5,8 %. Wie hoch sind die Stückzinsen (Musterlösung: 30/360)?",
+   "text": "Du kaufst am 1. April 00 eine Bundesanleihe mit 6,25 % Kupon, Zinstermin 1. Juni, Fälligkeit Juni 06 und Nennwert 100 €. Die Marktrendite liegt bei 5,8 %. Wie hoch sind die Stückzinsen (in €, Musterlösung mit 30/360)?",
    "antwort": 5.21,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "Letzter Kupon am 1. Juni 99 → 10 Monate aufgelaufen",
-    "5/6 · 6,25 € = 5,21 €"
+    {
+     "t": "Zeit seit dem letzten Kupon bestimmen: 1. Juni 99 bis 1. April 00 sind 10 Monate.",
+     "f": "b = \\frac{10}{12} = \\frac{5}{6}"
+    },
+    {
+     "t": "Stückzinsen berechnen.",
+     "f": "SZ = 6,25 € × \\frac{5}{6} = 5,21 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt sind die Zinsen, die seit dem letzten Kupon am 1. Juni 99 aufgelaufen sind."
+    ],
+    [
+     "Was brauchst du?",
+     "Stückzinsen sind die Zinsen, die seit dem letzten Kupontermin aufgelaufen sind. Der Käufer zahlt sie dem Verkäufer. Dirty Price = Clean Price + Stückzinsen. Gerechnet wird mit 30/360 (jeder Monat 30 Tage)."
+    ],
+    [
+     "Wie fängst du an?",
+     "Bestimme zuerst, wie viele Monate seit dem letzten Kupon vergangen sind."
+    ]
    ]
   },
   {
    "id": "m-anl-dp",
    "thema": "stueckzinsen",
    "titel": "Moodle Anleihe 1: Dirty Price",
-   "text": "Wie oben. Bis zum nächsten Kupon sind es 2 Monate (1/6 Jahr), danach noch 7 Kupons (Juni 00 bis Juni 06). Wie hoch ist der Dirty Price?",
+   "text": "Du kaufst am 1. April 00 eine Bundesanleihe mit 6,25 % Kupon, Zinstermin 1. Juni, Fälligkeit Juni 06 und Nennwert 100 €. Die Marktrendite liegt bei 5,8 %. Bis zum nächsten Kupon sind es 2 Monate, danach folgen noch 7 Kupons (Juni 00 bis Juni 06). Wie hoch ist der Dirty Price (in €)?",
    "antwort": 107.46,
    "toleranz": 0.03,
    "einheit": "€",
    "weg": [
-    "Wert am 1. Juni 99 (= 7 Zahlungen ab Juni 00, eine Periode vorher): 6,25 · (1,058⁷ − 1)/(0,058 · 1,058⁷) + 100/1,058⁷ = 102,53",
-    "Aufzinsen um 5/6 Jahr: 102,53 · 1,058^(5/6) = 107,46"
+    {
+     "t": "Wert am letzten Kupontermin (1. Juni 99) berechnen: sieben Zahlungen ab Juni 00.",
+     "f": "6,25 × \\frac{1,058^7 − 1}{0,058 × 1,058^7} + \\frac{100}{1,058^7} = 102,53"
+    },
+    {
+     "t": "Um 10 Monate (5/6 Jahr) auf den Kauftag aufzinsen.",
+     "f": "DP = 102,53 × 1,058^{5/6} = 107,46 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Dirty Price am Kauftag."
+    ],
+    [
+     "Was brauchst du?",
+     "Stückzinsen sind die Zinsen, die seit dem letzten Kupontermin aufgelaufen sind. Der Käufer zahlt sie dem Verkäufer. Dirty Price = Clean Price + Stückzinsen. Gerechnet wird mit 30/360 (jeder Monat 30 Tage)."
+    ],
+    [
+     "Wie fängst du an?",
+     "Bestimme zuerst, wie viele Monate seit dem letzten Kupon vergangen sind."
+    ]
    ]
   },
   {
    "id": "m-anl-cp",
    "thema": "stueckzinsen",
    "titel": "Moodle Anleihe 1: Clean Price",
-   "text": "Wie oben. Clean Price der Anleihe?",
+   "text": "Du kaufst am 1. April 00 eine Bundesanleihe mit 6,25 % Kupon, Zinstermin 1. Juni, Fälligkeit Juni 06 und Nennwert 100 €. Die Marktrendite liegt bei 5,8 %. Der Dirty Price am Kauftag beträgt 107,46 €, die Stückzinsen 5,21 €. Wie hoch ist der Clean Price (in €)?",
    "antwort": 102.25,
    "toleranz": 0.03,
    "einheit": "€",
    "weg": [
-    "Clean Price = Dirty Price − Stückzinsen",
-    "107,46 − 5,21 = 102,25 €"
+    {
+     "t": "Clean Price berechnen.",
+     "f": "CP = DP − SZ = 107,46 € − 5,21 € = 102,25 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Kurs ohne Stückzinsen."
+    ],
+    [
+     "Was brauchst du?",
+     "Stückzinsen sind die Zinsen, die seit dem letzten Kupontermin aufgelaufen sind. Der Käufer zahlt sie dem Verkäufer. Dirty Price = Clean Price + Stückzinsen. Gerechnet wird mit 30/360 (jeder Monat 30 Tage)."
+    ],
+    [
+     "Wie fängst du an?",
+     "Bestimme zuerst, wie viele Monate seit dem letzten Kupon vergangen sind."
+    ]
    ]
   },
   {
    "id": "m-anl-pv",
    "thema": "kurs",
    "titel": "Moodle Anleihe 2: Kurs mit NBW",
-   "text": "6 %-Anleihe, Restlaufzeit genau 7 Jahre, Marktzins 4,5 %. Kurs mit NBW() in Excel?",
+   "text": "Eine Anleihe zahlt jährlich 6 % Zinsen auf den Nennwert von 100 € und hat eine Restlaufzeit von genau 7 Jahren. Der Marktzins liegt bei 4,5 %. Wie hoch ist der Kurs der Anleihe (in €)? In Excel kannst du die Funktion NBW (Nettobarwert) nutzen.",
    "antwort": 108.84,
    "toleranz": 0.02,
    "einheit": "€",
    "weg": [
-    "=NBW(4,5 %; 6; 6; 6; 6; 6; 6; 106)",
-    "= 108,84 €"
+    {
+     "t": "In Excel: Zins und alle sieben Zahlungen eingeben, im letzten Jahr Kupon plus Rückzahlung.",
+     "f": "=NBW(4,5 %; 6; 6; 6; 6; 6; 6; 106)"
+    },
+    {
+     "t": "Von Hand: Kupons und Rückzahlung abzinsen.",
+     "f": "6 × \\frac{1,045^7 − 1}{0,045 × 1,045^7} + \\frac{100}{1,045^7} = 108,84 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der faire Kurs der Anleihe, also der heutige Wert aller künftigen Zahlungen."
+    ],
+    [
+     "Was brauchst du?",
+     "Der Kurs ist der Barwert der Kupons plus der Barwert der Rückzahlung. Abgezinst wird mit dem Marktzins."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne den Barwert der Kupons mit dem Rentenbarwertfaktor und den Barwert der Rückzahlung von 100. Addiere beides."
+    ]
    ]
   },
   {
    "id": "m-dc-d",
    "thema": "discount",
    "titel": "Moodle: Discount absolut",
-   "text": "Discount-Zertifikat auf RWE: Brief 50,16 €, Aktie 57,79 €, Cap 60 €. Discount in €?",
+   "text": "Ein Discount-Zertifikat auf die RWE-Aktie kostet 50,16 € (Brief), die Aktie selbst 57,79 €. Der Cap liegt bei 60 €. Wie hoch ist der Discount (in €)?",
    "antwort": 7.63,
    "toleranz": 0.01,
    "einheit": "€",
    "weg": [
-    "57,79 − 50,16 = 7,63 € (Kauf zum Briefkurs)"
+    {
+     "t": "Discount berechnen.",
+     "f": "57,79 € − 50,16 € = 7,63 €"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Rabatt in Euro gegenüber dem Direktkauf."
+    ],
+    [
+     "Was brauchst du?",
+     "Beim Discount-Zertifikat kaufst du die Aktie mit Rabatt (zum Briefkurs), bekommst bei Fälligkeit aber höchstens den Cap. Liegt die Aktie unter dem Cap, bekommst du ihren Kurs."
+    ],
+    [
+     "Wie fängst du an?",
+     "Ziehe den Briefkurs des Zertifikats vom Aktienkurs ab."
+    ]
    ]
   },
   {
    "id": "m-dc-dp",
    "thema": "discount",
    "titel": "Moodle: Discount in %",
-   "text": "Wie oben. Discount in % des Aktienkurses (1 Nachkommastelle)?",
+   "text": "Ein Discount-Zertifikat auf die RWE-Aktie kostet 50,16 € (Brief), die Aktie selbst 57,79 €. Der Cap liegt bei 60 €. Wie hoch ist der Discount in % des Aktienkurses (1 Nachkommastelle)?",
    "antwort": 13.2,
    "toleranz": 0.05,
    "einheit": "%",
    "weg": [
-    "7,63 ÷ 57,79 = 13,2 %"
+    {
+     "t": "Discount in Euro.",
+     "f": "57,79 € − 50,16 € = 7,63 €"
+    },
+    {
+     "t": "Discount in Prozent.",
+     "f": "\\frac{7,63 €}{57,79 €} = 13,2 %"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Rabatt in Prozent des Aktienkurses."
+    ],
+    [
+     "Was brauchst du?",
+     "Beim Discount-Zertifikat kaufst du die Aktie mit Rabatt (zum Briefkurs), bekommst bei Fälligkeit aber höchstens den Cap. Liegt die Aktie unter dem Cap, bekommst du ihren Kurs."
+    ],
+    [
+     "Wie fängst du an?",
+     "Berechne zuerst den Discount in Euro und teile ihn dann durch den Aktienkurs."
+    ]
    ]
   },
   {
    "id": "m-dc-max",
    "thema": "discount",
    "titel": "Moodle: Maximalrendite",
-   "text": "Wie oben. Maximale Rendite in % (1 Nachkommastelle)?",
+   "text": "Ein Discount-Zertifikat auf die RWE-Aktie kostet 50,16 € (Brief), die Aktie selbst 57,79 €. Der Cap liegt bei 60 €. Wie hoch ist die maximale Rendite des Zertifikats (in %, 1 Nachkommastelle)?",
    "antwort": 19.6,
    "toleranz": 0.05,
    "einheit": "%",
    "weg": [
-    "Max. Ertrag = 60 − 50,16 = 9,84 €",
-    "9,84 ÷ 50,16 = 19,6 %"
+    {
+     "t": "Maximale Rendite berechnen.",
+     "f": "r_{max} = \\frac{Cap − Brief}{Brief} = \\frac{60 € − 50,16 €}{50,16 €} = 19,6 %"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die höchste Rendite, die das Zertifikat bringen kann."
+    ],
+    [
+     "Was brauchst du?",
+     "Beim Discount-Zertifikat kaufst du die Aktie mit Rabatt (zum Briefkurs), bekommst bei Fälligkeit aber höchstens den Cap. Liegt die Aktie unter dem Cap, bekommst du ihren Kurs."
+    ],
+    [
+     "Wie fängst du an?",
+     "Mehr als den Cap bekommst du nicht. Gekauft wird zum Briefkurs."
+    ]
    ]
   },
   {
    "id": "m-dc-dir",
    "thema": "discount",
    "titel": "Moodle: Direktkauf bei 66 €",
-   "text": "Wie oben, Aktie am Fälligkeitstag 66 €. Rendite des Direktkaufs in % (1 Nachkommastelle)?",
+   "text": "Ein Discount-Zertifikat auf die RWE-Aktie kostet 50,16 € (Brief), die Aktie selbst 57,79 €. Der Cap liegt bei 60 €. Am Fälligkeitstag steht die Aktie bei 66 €. Wie hoch ist die Rendite des Direktkaufs der Aktie (in %, 1 Nachkommastelle)?",
    "antwort": 14.2,
    "toleranz": 0.05,
    "einheit": "%",
    "weg": [
-    "(66 − 57,79) ÷ 57,79 = 14,2 %",
-    "Zertifikat: 19,6 % (Cap erreicht) → Zertifikat besser"
+    {
+     "t": "Rendite der Aktie berechnen.",
+     "f": "r = \\frac{66 € − 57,79 €}{57,79 €} = 14,2 %"
+    },
+    "Zum Vergleich: Das Zertifikat erreicht den Cap und bringt 19,6 %. Hier ist das Zertifikat besser."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Rendite der Aktie selbst, nicht des Zertifikats."
+    ],
+    [
+     "Was brauchst du?",
+     "Beim Discount-Zertifikat kaufst du die Aktie mit Rabatt (zum Briefkurs), bekommst bei Fälligkeit aber höchstens den Cap. Liegt die Aktie unter dem Cap, bekommst du ihren Kurs."
+    ],
+    [
+     "Wie fängst du an?",
+     "Rendite = Kursgewinn geteilt durch Kaufkurs der Aktie."
+    ]
    ]
   },
   {
    "id": "m-dc-ind",
    "thema": "discount",
    "titel": "Moodle: Indifferenzkurs",
-   "text": "Wie oben. Ab welchem Aktienkurs ist der Direktkauf genauso gut wie das Zertifikat?",
+   "text": "Ein Discount-Zertifikat auf die RWE-Aktie kostet 50,16 € (Brief), die Aktie selbst 57,79 €. Der Cap liegt bei 60 €. Die maximale Rendite des Zertifikats beträgt 19,62 %. Ab welchem Aktienkurs am Fälligkeitstag ist der Direktkauf genauso gut wie das Zertifikat (in €)?",
    "antwort": 69.13,
    "toleranz": 0.03,
    "einheit": "€",
    "weg": [
-    "Direktrendite = Maximalrendite 19,62 %",
-    "57,79 · 1,1962 = 69,13 €"
+    {
+     "t": "Indifferenzkurs berechnen.",
+     "f": "x = 57,79 € × (1 + 0,1962) = 69,13 €"
+    },
+    "Das bedeutet: Über 69,13 € wäre der Direktkauf besser, darunter das Zertifikat."
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Kurs, bei dem die Aktie genau die Maximalrendite des Zertifikats bringt."
+    ],
+    [
+     "Was brauchst du?",
+     "Beim Discount-Zertifikat kaufst du die Aktie mit Rabatt (zum Briefkurs), bekommst bei Fälligkeit aber höchstens den Cap. Liegt die Aktie unter dem Cap, bekommst du ihren Kurs."
+    ],
+    [
+     "Wie fängst du an?",
+     "Die Aktie muss von 57,79 € aus um 19,62 % steigen."
+    ]
    ]
   },
   {
    "id": "m-bo-r",
    "thema": "bonus",
    "titel": "Moodle: Bonusrendite",
-   "text": "Bonus-Zertifikat RWE: Brief 76,99 €, Bonuslevel 93 €, Schwelle 44 €. Bonusrendite in %?",
+   "text": "Ein Bonus-Zertifikat auf die RWE-Aktie kostet 76,99 € (Brief). Der Bonuslevel liegt bei 93 €, die Barriere bei 44 €. Wie hoch ist die Bonusrendite (in %), wenn die Barriere nie berührt wird?",
    "antwort": 20.79,
    "toleranz": 0.02,
    "einheit": "%",
    "weg": [
-    "(93 − 76,99) ÷ 76,99 = 20,79 %"
+    {
+     "t": "Bonusrendite berechnen.",
+     "f": "r = \\frac{93 € − 76,99 €}{76,99 €} = 20,79 %"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Rendite, wenn am Ende mindestens der Bonuslevel ausgezahlt wird."
+    ],
+    [
+     "Was brauchst du?",
+     "Solange die Aktie die Barriere nie berührt, bekommst du mindestens den Bonuslevel von 93 €."
+    ],
+    [
+     "Wie fängst du an?",
+     "Setze den Bonuslevel ins Verhältnis zum Kaufpreis des Zertifikats."
+    ]
    ]
   },
   {
    "id": "m-bo-dir",
    "thema": "bonus",
    "titel": "Moodle: Direktkauf mit Dividende",
-   "text": "Aktie gekauft zu 57,91 €, Dividende 3,58 €, Kurs am Ende 65 €. Rendite in % (1 Nachkommastelle)?",
+   "text": "Du kaufst die RWE-Aktie direkt zu 57,91 €. Während der Laufzeit erhältst du eine Dividende von 3,58 €, am Ende steht die Aktie bei 65 €. Wie hoch ist deine Rendite (in %, 1 Nachkommastelle)?",
    "antwort": 18.4,
    "toleranz": 0.05,
    "einheit": "%",
    "weg": [
-    "(65 − 57,91 + 3,58) ÷ 57,91 = 18,4 %"
+    {
+     "t": "Rendite mit Dividende berechnen.",
+     "f": "r = \\frac{65 € − 57,91 € + 3,58 €}{57,91 €} = 18,4 %"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist die Gesamtrendite des Direktkaufs."
+    ],
+    [
+     "Was brauchst du?",
+     "Beim Direktkauf bekommst du Kursgewinn und Dividende. Beim Zertifikat gibt es keine Dividende."
+    ],
+    [
+     "Wie fängst du an?",
+     "Addiere Kursgewinn und Dividende und teile durch den Kaufpreis."
+    ]
    ]
   },
   {
    "id": "m-bo-ind",
    "thema": "bonus",
    "titel": "Moodle: Indifferenzkurs Bonus",
-   "text": "Bonus-Zertifikat RWE: Bonusrendite 20,79 %. Aktie gekauft zu 57,91 €, Dividende 3,58 €. Ab welchem Aktienkurs am Laufzeitende ist der Direktkauf genauso gut?",
+   "text": "Ein Bonus-Zertifikat auf die RWE-Aktie bringt 20,79 % Bonusrendite. Die Aktie selbst kaufst du zu 57,91 € und erhältst 3,58 € Dividende. Ab welchem Aktienkurs am Laufzeitende ist der Direktkauf genauso gut wie das Zertifikat (in €)?",
    "antwort": 66.38,
    "toleranz": 0.03,
    "einheit": "€",
    "weg": [
-    "(x − 57,91 + 3,58) ÷ 57,91 = 20,79 %",
-    "x = 57,91 · 1,2079 − 3,58 = 66,38 €"
+    {
+     "t": "Gleichung aufstellen.",
+     "f": "\\frac{x − 57,91 + 3,58}{57,91} = 20,79 %"
+    },
+    {
+     "t": "Nach x auflösen.",
+     "f": "x = 57,91 € × 1,2079 − 3,58 € = 66,37 €  (Musterlösung: 66,38 €)"
+    }
+   ],
+   "erklaerung": [
+    [
+     "Was ist gefragt?",
+     "Gefragt ist der Kurs, bei dem die Aktie mit Dividende genau 20,79 % bringt."
+    ],
+    [
+     "Was brauchst du?",
+     "Rendite der Aktie = (Endkurs − Kaufkurs + Dividende) ÷ Kaufkurs."
+    ],
+    [
+     "Wie fängst du an?",
+     "Setze die Rendite der Aktie gleich 20,79 % und löse nach dem Endkurs auf."
+    ]
    ]
   },
   {

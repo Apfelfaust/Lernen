@@ -15,7 +15,7 @@
    "ansehen": [
     {
      "typ": "frage",
-     "titel": "Frage 1 · Bilanzierung und Jahresabschluss",
+     "titel": "Verständnisfrage 1 · Bilanzierung und Jahresabschluss",
      "inhalt": "Definieren Sie den Begriff Bilanzierung und grenzen Sie diesen vom Begriff Jahresabschluss ab."
     },
     {
@@ -32,7 +32,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 2 · Bestandteile nach Rechtsform und Größe",
+     "titel": "Verständnisfrage 2 · Bestandteile nach Rechtsform und Größe",
      "inhalt": "Nennen Sie abhängig von Rechtsform und Größe die verschiedenen Bestandteile des Jahresabschlusses bzw. darüberhinausgehende Anlagen."
     },
     {
@@ -100,7 +100,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 3 · Zwei Bilanzadressaten mit Motiven",
+     "titel": "Verständnisfrage 3 · Zwei Bilanzadressaten mit Motiven",
      "inhalt": "Nennen Sie zwei Adressaten der Bilanzierung mit ihren möglichen Motiven."
     },
     {
@@ -113,7 +113,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 4 · Aufstellung, Prüfung, Feststellung, Offenlegung",
+     "titel": "Verständnisfrage 4 · Aufstellung, Prüfung, Feststellung, Offenlegung",
      "inhalt": "Unterscheiden Sie die Begriffe Aufstellung, Feststellung, Prüfung und Offenlegung. Nennen Sie jeweils die hierfür verantwortliche Person."
     },
     {
@@ -163,7 +163,7 @@
      "id": "q1",
      "typ": "muster",
      "nr": "1",
-     "titel": "Frage 1 · Bilanzierung und Jahresabschluss",
+     "titel": "Verständnisfrage 1 · Bilanzierung und Jahresabschluss",
      "frage": "Definieren Sie den Begriff Bilanzierung und grenzen Sie diesen vom Begriff Jahresabschluss ab.",
      "s": [
       "**Bilanzierung** bedeutet, dass ein Kaufmann zum Stichtag sein {{Vermögen}} und seine {{Schulden}} in der Bilanz gegenüberstellt.",
@@ -176,7 +176,7 @@
      "id": "q2",
      "typ": "muster",
      "nr": "2",
-     "titel": "Frage 2 · Bestandteile nach Rechtsform und Größe",
+     "titel": "Verständnisfrage 2 · Bestandteile nach Rechtsform und Größe",
      "frage": "Nennen Sie abhängig von Rechtsform und Größe die verschiedenen Bestandteile des Jahresabschlusses bzw. darüberhinausgehende Anlagen.",
      "s": [
       "Der Umfang des Jahresabschlusses hängt von **Rechtsform** und **Größe** ab.",
@@ -235,7 +235,7 @@
      "id": "q3",
      "typ": "muster",
      "nr": "3",
-     "titel": "Frage 3 · Zwei Bilanzadressaten mit Motiven",
+     "titel": "Verständnisfrage 3 · Zwei Bilanzadressaten mit Motiven",
      "frage": "Nennen Sie zwei Adressaten der Bilanzierung mit ihren möglichen Motiven.",
      "s": [
       "Ein Adressat sind die **Eigentümer**. Die Eigentümer wollen wissen, wie rentabel ihr Kapital ist und wie viel {{ausgeschüttet}} werden kann.",
@@ -246,7 +246,7 @@
      "id": "q4",
      "typ": "muster",
      "nr": "4",
-     "titel": "Frage 4 · Aufstellung, Prüfung, Feststellung, Offenlegung",
+     "titel": "Verständnisfrage 4 · Aufstellung, Prüfung, Feststellung, Offenlegung",
      "frage": "Unterscheiden Sie die Begriffe Aufstellung, Feststellung, Prüfung und Offenlegung. Nennen Sie jeweils die hierfür verantwortliche Person.",
      "s": [
       "Die **Aufstellung** bedeutet, dass der Jahresabschluss erstellt wird. Verantwortlich ist die {{Geschäftsführung|Geschäftsführer}}, bei der Aktiengesellschaft der Vorstand.",
@@ -281,7 +281,7 @@
    "ansehen": [
     {
      "typ": "frage",
-     "titel": "Frage 5 · Inventur, Inventar, Bilanz",
+     "titel": "Verständnisfrage 5 · Inventur, Inventar, Bilanz",
      "inhalt": "Beschreiben Sie die Verbindung zwischen Inventur, Inventar und Bilanz. Was wird letztlich in die Bilanz übernommen?"
     },
     {
@@ -298,7 +298,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 6 · Grundsätze ordnungsmäßiger Inventur",
+     "titel": "Verständnisfrage 6 · Grundsätze ordnungsmäßiger Inventur",
      "inhalt": "Nennen Sie zwei Grundsätze ordnungsmäßiger Inventurdurchführung und nennen Sie hierfür jeweils ein Beispiel."
     },
     {
@@ -311,7 +311,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 7 · Buchbestände an das Zählteam?",
+     "titel": "Verständnisfrage 7 · Buchbestände an das Zählteam?",
      "inhalt": "Der Geschäftsführer beabsichtigt, für die nächste Inventur die Bestände lt. Buchhaltung zur Überprüfung vor Ort dem Zählerteam für die Zählung mitzugeben. Nehmen Sie dazu Stellung."
     },
     {
@@ -332,7 +332,7 @@
      "id": "q5",
      "typ": "muster",
      "nr": "5",
-     "titel": "Frage 5 · Inventur, Inventar, Bilanz",
+     "titel": "Verständnisfrage 5 · Inventur, Inventar, Bilanz",
      "frage": "Beschreiben Sie die Verbindung zwischen Inventur, Inventar und Bilanz. Was wird letztlich in die Bilanz übernommen?",
      "s": [
       "Die **Inventur** ist die Tätigkeit: Alle Vermögensgegenstände und Schulden werden durch Zählen, Messen und {{Wiegen}} erfasst (§ 240 HGB).",
@@ -345,7 +345,7 @@
      "id": "q6",
      "typ": "muster",
      "nr": "6",
-     "titel": "Frage 6 · Grundsätze ordnungsmäßiger Inventur",
+     "titel": "Verständnisfrage 6 · Grundsätze ordnungsmäßiger Inventur",
      "frage": "Nennen Sie zwei Grundsätze ordnungsmäßiger Inventurdurchführung und nennen Sie hierfür jeweils ein Beispiel.",
      "s": [
       "Ein Grundsatz ist die **Vollständigkeit**. Das bedeutet, dass {{alle}} Vermögensgegenstände und Schulden erfasst werden müssen, zum Beispiel auch Waren in einem Außenlager.",
@@ -356,7 +356,7 @@
      "id": "q7",
      "typ": "muster",
      "nr": "7",
-     "titel": "Frage 7 · Buchbestände an das Zählteam?",
+     "titel": "Verständnisfrage 7 · Buchbestände an das Zählteam?",
      "frage": "Der Geschäftsführer beabsichtigt, für die nächste Inventur die Bestände lt. Buchhaltung zur Überprüfung vor Ort dem Zählerteam für die Zählung mitzugeben. Nehmen Sie dazu Stellung.",
      "s": [
       "Ich rate davon ab, den Zählteams die Buchbestände mitzugeben.",
@@ -376,7 +376,7 @@
    "ansehen": [
     {
      "typ": "frage",
-     "titel": "Frage 8 · Dem Grunde nach und der Höhe nach",
+     "titel": "Verständnisfrage 8 · Dem Grunde nach und der Höhe nach",
      "inhalt": "Unterscheiden Sie die Begriffe „Bilanzierung dem Grunde nach“ und „Bilanzierung der Höhe nach“."
     },
     {
@@ -393,7 +393,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 9 · Forschungsaufwendungen als Vermögensgegenstand?",
+     "titel": "Verständnisfrage 9 · Forschungsaufwendungen als Vermögensgegenstand?",
      "inhalt": "Erläutern Sie die Bilanzierungsfähigkeit von Forschungsaufwendungen anhand der Kriterien für einen Vermögensgegenstand."
     },
     {
@@ -414,7 +414,7 @@
      "id": "q8",
      "typ": "muster",
      "nr": "8",
-     "titel": "Frage 8 · Dem Grunde nach und der Höhe nach",
+     "titel": "Verständnisfrage 8 · Dem Grunde nach und der Höhe nach",
      "frage": "Unterscheiden Sie die Begriffe „Bilanzierung dem Grunde nach“ und „Bilanzierung der Höhe nach“.",
      "s": [
       "Die **Bilanzierung dem Grunde nach** klärt, {{ob}} ein Posten in die Bilanz aufgenommen werden muss, darf oder nicht darf. Dafür wird geprüft, ob ein Vermögensgegenstand oder eine Schuld vorliegt und ob ein Gebot, Wahlrecht oder Verbot besteht.",
@@ -426,7 +426,7 @@
      "id": "q9",
      "typ": "muster",
      "nr": "9",
-     "titel": "Frage 9 · Forschungsaufwendungen als Vermögensgegenstand?",
+     "titel": "Verständnisfrage 9 · Forschungsaufwendungen als Vermögensgegenstand?",
      "frage": "Erläutern Sie die Bilanzierungsfähigkeit von Forschungsaufwendungen anhand der Kriterien für einen Vermögensgegenstand.",
      "s": [
       "Forschungsaufwendungen dürfen **nicht aktiviert** werden (§ 255 Abs. 2 Satz 4 HGB).",
@@ -446,7 +446,7 @@
    "ansehen": [
     {
      "typ": "frage",
-     "titel": "Frage 10 · Zwei GoB mit Norm und Beispiel",
+     "titel": "Verständnisfrage 10 · Zwei GoB mit Norm und Beispiel",
      "inhalt": "Erläutern Sie zwei selbst ausgewählte GoB unter Angabe der Rechtsnorm sowie eines Beispiels."
     },
     {
@@ -492,7 +492,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 11 · Vorsichtsprinzip",
+     "titel": "Verständnisfrage 11 · Vorsichtsprinzip",
      "inhalt": "Erläutern Sie das Vorsichtsprinzip."
     },
     {
@@ -513,7 +513,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 12 · Realisationsprinzip und Realisationszeitpunkt",
+     "titel": "Verständnisfrage 12 · Realisationsprinzip und Realisationszeitpunkt",
      "inhalt": "Erläutern Sie das Realisationsprinzip in Bezug auf die zeitliche Realisation von Umsatzvorgängen. Welche Realisationszeitpunkte sind möglich und für welchen Zeitpunkt hat sich der Gesetzgeber entschieden?"
     },
     {
@@ -534,7 +534,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 13 · Imparitätsprinzip beim schwebenden Vertrag",
+     "titel": "Verständnisfrage 13 · Imparitätsprinzip beim schwebenden Vertrag",
      "inhalt": "Erläutern Sie die Funktion des Imparitätsprinzips bei einem schwebenden Vertrag. Gehen Sie hierbei auf zwei mögliche Folgen für die Bilanzierung von Aktiva und Passiva bei eintretenden Risiken ein."
     },
     {
@@ -555,7 +555,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 14 · Bilanzposten aus der Periodisierung",
+     "titel": "Verständnisfrage 14 · Bilanzposten aus der Periodisierung",
      "inhalt": "Nennen Sie zwei mögliche Bilanzposten, die sich aus dem Periodisierungsgrundsatz nach § 252 Abs. 1 Nr. 5 HGB ergeben."
     },
     {
@@ -576,7 +576,7 @@
      "id": "q10",
      "typ": "muster",
      "nr": "10",
-     "titel": "Frage 10 · Zwei GoB mit Norm und Beispiel",
+     "titel": "Verständnisfrage 10 · Zwei GoB mit Norm und Beispiel",
      "frage": "Erläutern Sie zwei selbst ausgewählte GoB unter Angabe der Rechtsnorm sowie eines Beispiels.",
      "s": [
       "Ein Grundsatz ist das **Vorsichtsprinzip** (§ 252 Abs. 1 Nr. 4 HGB). Das bedeutet, dass vorsichtig bewertet wird, zum Beispiel muss ein drohender Verlust aus einem Auftrag schon jetzt als {{Rückstellung}} erfasst werden.",
@@ -619,7 +619,7 @@
      "id": "q11",
      "typ": "muster",
      "nr": "11",
-     "titel": "Frage 11 · Vorsichtsprinzip",
+     "titel": "Verständnisfrage 11 · Vorsichtsprinzip",
      "frage": "Erläutern Sie das Vorsichtsprinzip.",
      "s": [
       "Das **Vorsichtsprinzip** bedeutet, dass der Kaufmann {{vorsichtig}} bewerten muss (§ 252 Abs. 1 Nr. 4 HGB).",
@@ -632,7 +632,7 @@
      "id": "q12",
      "typ": "muster",
      "nr": "12",
-     "titel": "Frage 12 · Realisationsprinzip und Realisationszeitpunkt",
+     "titel": "Verständnisfrage 12 · Realisationsprinzip und Realisationszeitpunkt",
      "frage": "Erläutern Sie das Realisationsprinzip in Bezug auf die zeitliche Realisation von Umsatzvorgängen. Welche Realisationszeitpunkte sind möglich und für welchen Zeitpunkt hat sich der Gesetzgeber entschieden?",
      "s": [
       "Das **Realisationsprinzip** bedeutet, dass ein Umsatz und damit ein Gewinn erst ausgewiesen werden darf, wenn er {{realisiert}} ist (§ 252 Abs. 1 Nr. 4 HGB).",
@@ -645,7 +645,7 @@
      "id": "q13",
      "typ": "muster",
      "nr": "13",
-     "titel": "Frage 13 · Imparitätsprinzip beim schwebenden Vertrag",
+     "titel": "Verständnisfrage 13 · Imparitätsprinzip beim schwebenden Vertrag",
      "frage": "Erläutern Sie die Funktion des Imparitätsprinzips bei einem schwebenden Vertrag. Gehen Sie hierbei auf zwei mögliche Folgen für die Bilanzierung von Aktiva und Passiva bei eintretenden Risiken ein.",
      "s": [
       "Ein **schwebender Vertrag** ist ein Vertrag, den noch keine Seite erfüllt hat. Ein schwebender Vertrag wird deshalb grundsätzlich {{nicht}} bilanziert.",
@@ -659,7 +659,7 @@
      "id": "q14",
      "typ": "muster",
      "nr": "14",
-     "titel": "Frage 14 · Bilanzposten aus der Periodisierung",
+     "titel": "Verständnisfrage 14 · Bilanzposten aus der Periodisierung",
      "frage": "Nennen Sie zwei mögliche Bilanzposten, die sich aus dem Periodisierungsgrundsatz nach § 252 Abs. 1 Nr. 5 HGB ergeben.",
      "s": [
       "Der **Periodisierungsgrundsatz** bedeutet, dass Aufwendungen und Erträge dem Jahr zugeordnet werden, zu dem sie wirtschaftlich gehören, unabhängig von der {{Zahlung}} (§ 252 Abs. 1 Nr. 5 HGB).",
@@ -679,7 +679,7 @@
    "ansehen": [
     {
      "typ": "frage",
-     "titel": "Frage 15 · Anschaffungs- vs. Herstellungskosten",
+     "titel": "Verständnisfrage 15 · Anschaffungs- vs. Herstellungskosten",
      "inhalt": "Unterscheiden Sie die Begriffe „Anschaffungskosten“ und „Herstellungskosten“."
     },
     {
@@ -700,7 +700,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 16 · Wann wirkt eine Investition auf den Gewinn?",
+     "titel": "Verständnisfrage 16 · Wann wirkt eine Investition auf den Gewinn?",
      "inhalt": "Wann wirken sich Investitionen in Form von Anschaffungs- und Herstellungskosten erfolgswirksam aus?"
     },
     {
@@ -717,7 +717,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 17 · GoB hinter den Abschreibungen",
+     "titel": "Verständnisfrage 17 · GoB hinter den Abschreibungen",
      "inhalt": "Durch welche GoB sind planmäßige u. außerplanmäßige Abschreibungen begründet?"
     },
     {
@@ -730,7 +730,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 18 · Ungenutzte Maschine mit 5.000 €",
+     "titel": "Verständnisfrage 18 · Ungenutzte Maschine mit 5.000 €",
      "inhalt": "Eine Maschine mit RBW 5.000 € steht seit einem Jahr ungenutzt in einem Lager, da deren produzierte Artikel nicht mehr verkäuflich sind. Der Geschäftsführer ist der Meinung, dass das so in Ordnung sei. Klären Sie ihn auf."
     },
     {
@@ -751,7 +751,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 19 · Keine planmäßige Abschreibung im Umlaufvermögen",
+     "titel": "Verständnisfrage 19 · Keine planmäßige Abschreibung im Umlaufvermögen",
      "inhalt": "Warum sind planmäßige Abschreibungen für das UV nicht möglich?"
     },
     {
@@ -772,7 +772,7 @@
      "id": "q15",
      "typ": "muster",
      "nr": "15",
-     "titel": "Frage 15 · Anschaffungs- vs. Herstellungskosten",
+     "titel": "Verständnisfrage 15 · Anschaffungs- vs. Herstellungskosten",
      "frage": "Unterscheiden Sie die Begriffe „Anschaffungskosten“ und „Herstellungskosten“.",
      "s": [
       "**Anschaffungskosten** sind die Aufwendungen, um einen Vermögensgegenstand von Dritten zu {{erwerben}} und in einen betriebsbereiten Zustand zu versetzen (§ 255 Abs. 1 HGB).",
@@ -785,7 +785,7 @@
      "id": "q16",
      "typ": "muster",
      "nr": "16",
-     "titel": "Frage 16 · Wann wirkt eine Investition auf den Gewinn?",
+     "titel": "Verständnisfrage 16 · Wann wirkt eine Investition auf den Gewinn?",
      "frage": "Wann wirken sich Investitionen in Form von Anschaffungs- und Herstellungskosten erfolgswirksam aus?",
      "s": [
       "Beim Kauf wirkt eine Investition noch **nicht** auf den Gewinn, weil nur ein {{Aktivtausch}} stattfindet, zum Beispiel Bank gegen Maschine.",
@@ -797,7 +797,7 @@
      "id": "q17",
      "typ": "muster",
      "nr": "17",
-     "titel": "Frage 17 · GoB hinter den Abschreibungen",
+     "titel": "Verständnisfrage 17 · GoB hinter den Abschreibungen",
      "frage": "Durch welche GoB sind planmäßige u. außerplanmäßige Abschreibungen begründet?",
      "s": [
       "**Planmäßige Abschreibungen** sind durch das {{Periodisierungsprinzip}} und das Realisationsprinzip begründet. Das bedeutet, die Anschaffungskosten werden als Aufwand auf die Jahre verteilt, in denen der Vermögensgegenstand Erträge bringt.",
@@ -808,7 +808,7 @@
      "id": "q18",
      "typ": "muster",
      "nr": "18",
-     "titel": "Frage 18 · Ungenutzte Maschine mit 5.000 €",
+     "titel": "Verständnisfrage 18 · Ungenutzte Maschine mit 5.000 €",
      "frage": "Eine Maschine mit RBW 5.000 € steht seit einem Jahr ungenutzt in einem Lager, da deren produzierte Artikel nicht mehr verkäuflich sind. Der Geschäftsführer ist der Meinung, dass das so in Ordnung sei. Klären Sie ihn auf.",
      "s": [
       "Die Meinung des Geschäftsführers ist falsch, die Maschine muss {{außerplanmäßig}} abgeschrieben werden.",
@@ -821,7 +821,7 @@
      "id": "q19",
      "typ": "muster",
      "nr": "19",
-     "titel": "Frage 19 · Keine planmäßige Abschreibung im Umlaufvermögen",
+     "titel": "Verständnisfrage 19 · Keine planmäßige Abschreibung im Umlaufvermögen",
      "frage": "Warum sind planmäßige Abschreibungen für das UV nicht möglich?",
      "s": [
       "Planmäßige Abschreibungen setzen eine {{Nutzungsdauer}} voraus, über die ein Vermögensgegenstand dauerhaft genutzt wird.",
@@ -841,7 +841,7 @@
    "ansehen": [
     {
      "typ": "frage",
-     "titel": "Frage 20 · Selbst geschaffene immaterielle Vermögensgegenstände",
+     "titel": "Verständnisfrage 20 · Selbst geschaffene immaterielle Vermögensgegenstände",
      "inhalt": "Erläutern Sie die Bilanzierungsgrundsätze (Ansatz dem Grunde nach, Erst- und Folgebewertung, mögliche Angabepflichten im Anhang bzw. weitere Besonderheiten) für die Bilanzposition „selbst geschaffene immaterielle VG des AV“ (§ 248 Abs. 2 HGB) nach Handels- und Steuerrecht."
     },
     {
@@ -870,7 +870,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 21 · Entwicklungskosten und Ertragslage",
+     "titel": "Verständnisfrage 21 · Entwicklungskosten und Ertragslage",
      "inhalt": "Erläutern Sie die Folgen auf die Ertragslage aus der Aktivierung von „Entwicklungskosten“ (selbst geschaffene immaterielle VG des AV nach § 248 Abs. 2 HGB). Lt. Unternehmensangaben betragen für das Geschäftsjahr die Summe der Forschungskosten 100.000 €, die Entwicklungskosten aus der Entwicklung eines Prototypen betragen 30.000 €. Der Geschäftsführer möchte sich im HGB-Jahresabschluss unbedingt reicher rechnen."
     },
     {
@@ -891,7 +891,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 22 · Ansatzstetigkeit vs. Bewertungsstetigkeit",
+     "titel": "Verständnisfrage 22 · Ansatzstetigkeit vs. Bewertungsstetigkeit",
      "inhalt": "Unterscheiden Sie die Begriffe Ansatzstetigkeit (§ 246 Abs. 3 HGB) und Bewertungsstetigkeit (§ 252 Abs. 1 Nr. 6 HGB)."
     },
     {
@@ -912,7 +912,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 23 · Geschäfts- oder Firmenwert",
+     "titel": "Verständnisfrage 23 · Geschäfts- oder Firmenwert",
      "inhalt": "Erläutern Sie die Bilanzierungsgrundsätze (Ansatz dem Grunde nach, Erst- und Folgebewertung bzw. mögliche Angabepflichten im Anhang) für die Bilanzposition „Geschäfts- oder Firmenwert“ nach Handels- und Steuerrecht."
     },
     {
@@ -941,7 +941,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 24 · Firmenwert rechnen: Jahre 1 und 2",
+     "titel": "Verständnisfrage 24 · Firmenwert rechnen: Jahre 1 und 2",
      "inhalt": "Die mittelgroße X-GmbH erwirbt am 02.01.01 ein anderes Unternehmen. Der Zeitwert des gekauften Unternehmens beträgt 1 Mio. €, der Kaufpreis 1,15 Mio. €. Gehen Sie auf die Erst- und Folgebewertung der Jahre 1 und 2 ein, wobei auch die steuerlichen Werte zu ermitteln sind."
     },
     {
@@ -1003,7 +1003,7 @@
      "id": "q20",
      "typ": "muster",
      "nr": "20",
-     "titel": "Frage 20 · Selbst geschaffene immaterielle Vermögensgegenstände",
+     "titel": "Verständnisfrage 20 · Selbst geschaffene immaterielle Vermögensgegenstände",
      "frage": "Erläutern Sie die Bilanzierungsgrundsätze (Ansatz dem Grunde nach, Erst- und Folgebewertung, mögliche Angabepflichten im Anhang bzw. weitere Besonderheiten) für die Bilanzposition „selbst geschaffene immaterielle VG des AV“ (§ 248 Abs. 2 HGB) nach Handels- und Steuerrecht.",
      "s": [
       "**Ansatz dem Grunde nach:** Für selbst geschaffene immaterielle Vermögensgegenstände des Anlagevermögens besteht handelsrechtlich ein {{Wahlrecht}} (§ 248 Abs. 2 Satz 1 HGB). Für Marken, Drucktitel, Verlagsrechte und Kundenlisten besteht ein Verbot (§ 248 Abs. 2 Satz 2 HGB).",
@@ -1018,7 +1018,7 @@
      "id": "q21",
      "typ": "muster",
      "nr": "21",
-     "titel": "Frage 21 · Entwicklungskosten und Ertragslage",
+     "titel": "Verständnisfrage 21 · Entwicklungskosten und Ertragslage",
      "frage": "Erläutern Sie die Folgen auf die Ertragslage aus der Aktivierung von „Entwicklungskosten“ (selbst geschaffene immaterielle VG des AV nach § 248 Abs. 2 HGB). Lt. Unternehmensangaben betragen für das Geschäftsjahr die Summe der Forschungskosten 100.000 €, die Entwicklungskosten aus der Entwicklung eines Prototypen betragen 30.000 €. Der Geschäftsführer möchte sich im HGB-Jahresabschluss unbedingt reicher rechnen.",
      "s": [
       "Die **Forschungskosten** von 100.000 € dürfen nicht aktiviert werden und mindern als {{Aufwand}} den Jahresüberschuss (§ 255 Abs. 2 Satz 4 HGB).",
@@ -1031,7 +1031,7 @@
      "id": "q22",
      "typ": "muster",
      "nr": "22",
-     "titel": "Frage 22 · Ansatzstetigkeit vs. Bewertungsstetigkeit",
+     "titel": "Verständnisfrage 22 · Ansatzstetigkeit vs. Bewertungsstetigkeit",
      "frage": "Unterscheiden Sie die Begriffe Ansatzstetigkeit (§ 246 Abs. 3 HGB) und Bewertungsstetigkeit (§ 252 Abs. 1 Nr. 6 HGB).",
      "s": [
       "Die **Ansatzstetigkeit** bedeutet, dass einmal ausgeübte {{Ansatzwahlrechte}} beibehalten werden müssen (§ 246 Abs. 3 HGB). Die Ansatzstetigkeit betrifft also die Frage, ob ein Posten in die Bilanz kommt.",
@@ -1044,7 +1044,7 @@
      "id": "q23",
      "typ": "muster",
      "nr": "23",
-     "titel": "Frage 23 · Geschäfts- oder Firmenwert",
+     "titel": "Verständnisfrage 23 · Geschäfts- oder Firmenwert",
      "frage": "Erläutern Sie die Bilanzierungsgrundsätze (Ansatz dem Grunde nach, Erst- und Folgebewertung bzw. mögliche Angabepflichten im Anhang) für die Bilanzposition „Geschäfts- oder Firmenwert“ nach Handels- und Steuerrecht.",
      "s": [
       "Der **Firmenwert** ist der Betrag, den ein Käufer beim Unternehmenskauf über das {{Reinvermögen}} hinaus zahlt.",
@@ -1060,7 +1060,7 @@
      "id": "q24",
      "typ": "muster",
      "nr": "24",
-     "titel": "Frage 24 · Firmenwert rechnen: Jahre 1 und 2",
+     "titel": "Verständnisfrage 24 · Firmenwert rechnen: Jahre 1 und 2",
      "frage": "Die mittelgroße X-GmbH erwirbt am 02.01.01 ein anderes Unternehmen. Der Zeitwert des gekauften Unternehmens beträgt 1 Mio. €, der Kaufpreis 1,15 Mio. €. Gehen Sie auf die Erst- und Folgebewertung der Jahre 1 und 2 ein, wobei auch die steuerlichen Werte zu ermitteln sind.",
      "s": [
       "Der Firmenwert beträgt Kaufpreis minus Zeitwert: 1.150.000 € − 1.000.000 € = {{150.000}} €. Der Firmenwert muss aktiviert werden (§ 246 Abs. 1 Satz 4 HGB).",
@@ -1114,7 +1114,7 @@
    "ansehen": [
     {
      "typ": "frage",
-     "titel": "Frage 25 · Bewertungsvereinfachungsverfahren",
+     "titel": "Verständnisfrage 25 · Bewertungsvereinfachungsverfahren",
      "inhalt": "Nennen Sie mögliche Bewertungsvereinfachungsverfahren für das AV/UV und erläutern Sie deren Zulässigkeit."
     },
     {
@@ -1135,7 +1135,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 26 · LIFO und FIFO",
+     "titel": "Verständnisfrage 26 · LIFO und FIFO",
      "inhalt": "Unterscheiden Sie die Bewertungsvereinfachungsverfahren LIFO und FIFO hinsichtlich der unterstellten Annahmen und die Folgen für die Bilanzierung."
     },
     {
@@ -1160,7 +1160,7 @@
      "id": "q25",
      "typ": "muster",
      "nr": "25",
-     "titel": "Frage 25 · Bewertungsvereinfachungsverfahren",
+     "titel": "Verständnisfrage 25 · Bewertungsvereinfachungsverfahren",
      "frage": "Nennen Sie mögliche Bewertungsvereinfachungsverfahren für das AV/UV und erläutern Sie deren Zulässigkeit.",
      "s": [
       "Bewertungsvereinfachungsverfahren sind Ausnahmen vom Grundsatz der {{Einzelbewertung}} (§ 252 Abs. 1 Nr. 3 HGB). Deshalb sind Bewertungsvereinfachungsverfahren nur unter bestimmten Voraussetzungen zulässig.",
@@ -1173,7 +1173,7 @@
      "id": "q26",
      "typ": "muster",
      "nr": "26",
-     "titel": "Frage 26 · LIFO und FIFO",
+     "titel": "Verständnisfrage 26 · LIFO und FIFO",
      "frage": "Unterscheiden Sie die Bewertungsvereinfachungsverfahren LIFO und FIFO hinsichtlich der unterstellten Annahmen und die Folgen für die Bilanzierung.",
      "s": [
       "**FIFO** (first in, first out) unterstellt, dass die {{zuerst}} gekauften Waren zuerst verbraucht werden. Deshalb bleiben im Endbestand die neuesten Preise.",
@@ -1195,7 +1195,7 @@
    "ansehen": [
     {
      "typ": "frage",
-     "titel": "Frage 27 · Eigenkapital, Rückstellungen, Verbindlichkeiten",
+     "titel": "Verständnisfrage 27 · Eigenkapital, Rückstellungen, Verbindlichkeiten",
      "inhalt": "Grenzen Sie folgende Passivposten voneinander ab: Eigenkapital, Rückstellungen, Verbindlichkeiten."
     },
     {
@@ -1216,7 +1216,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 28 · Warum stehen Rückstellungen in der Mitte?",
+     "titel": "Verständnisfrage 28 · Warum stehen Rückstellungen in der Mitte?",
      "inhalt": "Warum sind in § 266 HGB Rückstellungen zwischen dem Eigen- und Fremdkapital aufgeführt?"
     },
     {
@@ -1233,7 +1233,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 29 · Drohverlustrückstellung in Handels- und Steuerbilanz",
+     "titel": "Verständnisfrage 29 · Drohverlustrückstellung in Handels- und Steuerbilanz",
      "inhalt": "Erläutern Sie, nach welchen Vorschriften bzw. GoB Drohverlustrückstellungen begründet sind und stellen Sie die bilanzielle Handhabung nach Handels- u. Steuerrecht dar."
     },
     {
@@ -1254,7 +1254,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 30 · Abzinsung von Rückstellungen",
+     "titel": "Verständnisfrage 30 · Abzinsung von Rückstellungen",
      "inhalt": "Warum werden Rückstellungen mit einer Restlaufzeit von über einem Jahr abgezinst?"
     },
     {
@@ -1271,7 +1271,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 31 · Rückstellung für einen Rechtsstreit",
+     "titel": "Verständnisfrage 31 · Rückstellung für einen Rechtsstreit",
      "inhalt": "Der Geschäftsführer der X GmbH möchte eine Rückstellung für einen Rechtsstreit nicht passivieren. Die Klageschrift liegt bereits dem Anwalt A der X GmbH vor. A rechnet damit, dass die X GmbH Schadenersatz leisten muss. Was raten Sie dem Geschäftsführer?"
     },
     {
@@ -1296,7 +1296,7 @@
      "id": "q27",
      "typ": "muster",
      "nr": "27",
-     "titel": "Frage 27 · Eigenkapital, Rückstellungen, Verbindlichkeiten",
+     "titel": "Verständnisfrage 27 · Eigenkapital, Rückstellungen, Verbindlichkeiten",
      "frage": "Grenzen Sie folgende Passivposten voneinander ab: Eigenkapital, Rückstellungen, Verbindlichkeiten.",
      "s": [
       "Das **Eigenkapital** stammt von den Eigentümern. Das Eigenkapital ist unbefristet, haftet für Verluste und wird nur ergebnisabhängig vergütet. Deshalb ist das Eigenkapital {{keine}} Schuld gegenüber Dritten.",
@@ -1309,7 +1309,7 @@
      "id": "q28",
      "typ": "muster",
      "nr": "28",
-     "titel": "Frage 28 · Warum stehen Rückstellungen in der Mitte?",
+     "titel": "Verständnisfrage 28 · Warum stehen Rückstellungen in der Mitte?",
      "frage": "Warum sind in § 266 HGB Rückstellungen zwischen dem Eigen- und Fremdkapital aufgeführt?",
      "s": [
       "In § 266 HGB stehen die Rückstellungen zwischen Eigenkapital und Verbindlichkeiten, weil die Rückstellungen eine {{Zwischenstellung}} haben.",
@@ -1321,7 +1321,7 @@
      "id": "q29",
      "typ": "muster",
      "nr": "29",
-     "titel": "Frage 29 · Drohverlustrückstellung in Handels- und Steuerbilanz",
+     "titel": "Verständnisfrage 29 · Drohverlustrückstellung in Handels- und Steuerbilanz",
      "frage": "Erläutern Sie, nach welchen Vorschriften bzw. GoB Drohverlustrückstellungen begründet sind und stellen Sie die bilanzielle Handhabung nach Handels- u. Steuerrecht dar.",
      "s": [
       "Drohverlustrückstellungen sind durch das {{Imparitätsprinzip}} begründet: Drohende Verluste aus schwebenden Geschäften müssen schon erfasst werden, bevor sie realisiert sind (§ 252 Abs. 1 Nr. 4 HGB).",
@@ -1334,7 +1334,7 @@
      "id": "q30",
      "typ": "muster",
      "nr": "30",
-     "titel": "Frage 30 · Abzinsung von Rückstellungen",
+     "titel": "Verständnisfrage 30 · Abzinsung von Rückstellungen",
      "frage": "Warum werden Rückstellungen mit einer Restlaufzeit von über einem Jahr abgezinst?",
      "s": [
       "Rückstellungen mit einer Restlaufzeit von mehr als einem Jahr müssen {{abgezinst}} werden (§ 253 Abs. 2 HGB).",
@@ -1346,7 +1346,7 @@
      "id": "q31",
      "typ": "muster",
      "nr": "31",
-     "titel": "Frage 31 · Rückstellung für einen Rechtsstreit",
+     "titel": "Verständnisfrage 31 · Rückstellung für einen Rechtsstreit",
      "frage": "Der Geschäftsführer der X GmbH möchte eine Rückstellung für einen Rechtsstreit nicht passivieren. Die Klageschrift liegt bereits dem Anwalt A der X GmbH vor. A rechnet damit, dass die X GmbH Schadenersatz leisten muss. Was raten Sie dem Geschäftsführer?",
      "s": [
       "Ich rate dem Geschäftsführer, die Rückstellung zu {{bilden}}.",
@@ -1367,7 +1367,7 @@
    "ansehen": [
     {
      "typ": "frage",
-     "titel": "Frage 32 · Konzept der latenten Steuern",
+     "titel": "Verständnisfrage 32 · Konzept der latenten Steuern",
      "inhalt": "Erläutern Sie das Konzept der latenten Steuerabgrenzung."
     },
     {
@@ -1388,7 +1388,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 33 · Aktive latente Steuern mit Beispiel",
+     "titel": "Verständnisfrage 33 · Aktive latente Steuern mit Beispiel",
      "inhalt": "Erklären Sie anhand eines Beispiels, wie eine aktive latente Steuerabgrenzung entstehen kann. Berechnen Sie für Aufgabe 24 die latenten Steuern."
     },
     {
@@ -1442,7 +1442,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 34 · Passive latente Steuern mit Beispiel",
+     "titel": "Verständnisfrage 34 · Passive latente Steuern mit Beispiel",
      "inhalt": "Erklären Sie anhand eines Beispiels, wie eine passive latente Steuerabgrenzung entstehen kann."
     },
     {
@@ -1467,7 +1467,7 @@
      "id": "q32",
      "typ": "muster",
      "nr": "32",
-     "titel": "Frage 32 · Konzept der latenten Steuern",
+     "titel": "Verständnisfrage 32 · Konzept der latenten Steuern",
      "frage": "Erläutern Sie das Konzept der latenten Steuerabgrenzung.",
      "s": [
       "Handelsbilanz und Steuerbilanz weichen wegen unterschiedlicher Ansatz- und Bewertungsvorschriften voneinander ab, zum Beispiel bei Entwicklungskosten oder Drohverlustrückstellungen.",
@@ -1481,7 +1481,7 @@
      "id": "q33",
      "typ": "muster",
      "nr": "33",
-     "titel": "Frage 33 · Aktive latente Steuern mit Beispiel",
+     "titel": "Verständnisfrage 33 · Aktive latente Steuern mit Beispiel",
      "frage": "Erklären Sie anhand eines Beispiels, wie eine aktive latente Steuerabgrenzung entstehen kann. Berechnen Sie für Aufgabe 24 die latenten Steuern.",
      "s": [
       "Aktive latente Steuern entstehen, wenn die Handelsbilanz einen {{niedrigeren}} Aktivposten oder einen höheren Passivposten zeigt als die Steuerbilanz.",
@@ -1526,7 +1526,7 @@
      "id": "q34",
      "typ": "muster",
      "nr": "34",
-     "titel": "Frage 34 · Passive latente Steuern mit Beispiel",
+     "titel": "Verständnisfrage 34 · Passive latente Steuern mit Beispiel",
      "frage": "Erklären Sie anhand eines Beispiels, wie eine passive latente Steuerabgrenzung entstehen kann.",
      "s": [
       "Passive latente Steuern entstehen, wenn die Handelsbilanz einen {{höheren}} Aktivposten oder einen niedrigeren Passivposten zeigt als die Steuerbilanz.",
@@ -1547,7 +1547,7 @@
    "ansehen": [
     {
      "typ": "frage",
-     "titel": "Frage 35 · Gesamtkosten- vs. Umsatzkostenverfahren",
+     "titel": "Verständnisfrage 35 · Gesamtkosten- vs. Umsatzkostenverfahren",
      "inhalt": "Unterscheiden Sie das für die GuVR mögliche Gesamtkostenverfahren vom Umsatzkostenverfahren."
     },
     {
@@ -1564,7 +1564,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 36 · Funktionen des Anhangs",
+     "titel": "Verständnisfrage 36 · Funktionen des Anhangs",
      "inhalt": "Welche Funktionen hat der Anhang?"
     },
     {
@@ -1585,7 +1585,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 37 · Funktionen des Lageberichts",
+     "titel": "Verständnisfrage 37 · Funktionen des Lageberichts",
      "inhalt": "Welche Funktionen hat der Lagebericht?"
     },
     {
@@ -1602,7 +1602,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 38 · Warum Prüfung durch Wirtschaftsprüfer?",
+     "titel": "Verständnisfrage 38 · Warum Prüfung durch Wirtschaftsprüfer?",
      "inhalt": "Warum müssen die Jahresabschlüsse bestimmter Rechtsformen durch einen Wirtschaftsprüfer geprüft werden?"
     },
     {
@@ -1623,7 +1623,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage 39 · Warum Offenlegung?",
+     "titel": "Verständnisfrage 39 · Warum Offenlegung?",
      "inhalt": "Warum müssen bestimmte Unternehmen ihren Jahresabschluss offenlegen?"
     },
     {
@@ -1644,7 +1644,7 @@
      "id": "q35",
      "typ": "muster",
      "nr": "35",
-     "titel": "Frage 35 · Gesamtkosten- vs. Umsatzkostenverfahren",
+     "titel": "Verständnisfrage 35 · Gesamtkosten- vs. Umsatzkostenverfahren",
      "frage": "Unterscheiden Sie das für die GuVR mögliche Gesamtkostenverfahren vom Umsatzkostenverfahren.",
      "s": [
       "Beide Verfahren führen zum {{gleichen}} Jahresergebnis, gliedern die Aufwendungen aber unterschiedlich (§ 275 HGB).",
@@ -1656,7 +1656,7 @@
      "id": "q36",
      "typ": "muster",
      "nr": "36",
-     "titel": "Frage 36 · Funktionen des Anhangs",
+     "titel": "Verständnisfrage 36 · Funktionen des Anhangs",
      "frage": "Welche Funktionen hat der Anhang?",
      "s": [
       "Der Anhang ist bei Kapitalgesellschaften ein Pflichtbestandteil des Jahresabschlusses (§ 264 Abs. 1 HGB) und hat vier Funktionen.",
@@ -1669,7 +1669,7 @@
      "id": "q37",
      "typ": "muster",
      "nr": "37",
-     "titel": "Frage 37 · Funktionen des Lageberichts",
+     "titel": "Verständnisfrage 37 · Funktionen des Lageberichts",
      "frage": "Welche Funktionen hat der Lagebericht?",
      "s": [
       "Der Lagebericht ist ein eigenständiger Bericht neben dem Jahresabschluss und ist für {{mittelgroße}} und große Kapitalgesellschaften Pflicht (§ 264 Abs. 1 und § 289 HGB).",
@@ -1681,7 +1681,7 @@
      "id": "q38",
      "typ": "muster",
      "nr": "38",
-     "titel": "Frage 38 · Warum Prüfung durch Wirtschaftsprüfer?",
+     "titel": "Verständnisfrage 38 · Warum Prüfung durch Wirtschaftsprüfer?",
      "frage": "Warum müssen die Jahresabschlüsse bestimmter Rechtsformen durch einen Wirtschaftsprüfer geprüft werden?",
      "s": [
       "Mittelgroße und große Kapitalgesellschaften müssen ihren Jahresabschluss prüfen lassen (§ 316 HGB).",
@@ -1694,7 +1694,7 @@
      "id": "q39",
      "typ": "muster",
      "nr": "39",
-     "titel": "Frage 39 · Warum Offenlegung?",
+     "titel": "Verständnisfrage 39 · Warum Offenlegung?",
      "frage": "Warum müssen bestimmte Unternehmen ihren Jahresabschluss offenlegen?",
      "s": [
       "Kapitalgesellschaften müssen ihren Jahresabschluss im {{Unternehmensregister}} offenlegen (§ 325 HGB).",
@@ -1969,7 +1969,7 @@
    "ansehen": [
     {
      "typ": "frage",
-     "titel": "Frage BA 1 · Bilanzanalyse definieren",
+     "titel": "Verständnisfrage 1 (Bilanzanalyse) · Bilanzanalyse definieren",
      "inhalt": "Definieren Sie den Begriff Bilanzanalyse."
     },
     {
@@ -1986,7 +1986,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage BA 2 · Motive von Eigentümern und Banken",
+     "titel": "Verständnisfrage 2 (Bilanzanalyse) · Motive von Eigentümern und Banken",
      "inhalt": "Stellen Sie mögliche Motive der Bilanzanalyse aus der Sicht von Eigentümern und Banken dar."
     },
     {
@@ -1999,7 +1999,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage BA 3 · Bilanzpolitik aus Sicht der Adressaten",
+     "titel": "Verständnisfrage 3 (Bilanzanalyse) · Bilanzpolitik aus Sicht der Adressaten",
      "inhalt": "Wie wirkt sich die Bilanzpolitik auf den aus Sicht eines Bilanzadressaten zu beurteilenden Jahresabschluss aus?"
     },
     {
@@ -2016,7 +2016,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage BA 4 · Welches Wahlrecht streicht die Bank?",
+     "titel": "Verständnisfrage 4 (Bilanzanalyse) · Welches Wahlrecht streicht die Bank?",
      "inhalt": "Nennen Sie ein mögliches Aktivierungswahlrecht für die Handelsbilanz, welches im Rahmen der Vorbereitungsarbeiten für die Bilanzanalyse durch eine Bank „gestrichen“ wird (also nicht als VG übernommen wird). Begründen Sie dies."
     },
     {
@@ -2037,7 +2037,7 @@
      "id": "qba1",
      "typ": "muster",
      "nr": "BA 1",
-     "titel": "Frage BA 1 · Bilanzanalyse definieren",
+     "titel": "Verständnisfrage 1 (Bilanzanalyse) · Bilanzanalyse definieren",
      "frage": "Definieren Sie den Begriff Bilanzanalyse.",
      "s": [
       "Bilanzanalyse bedeutet, die Informationen aus Jahresabschluss und Lagebericht {{aufzubereiten}} und auszuwerten.",
@@ -2049,7 +2049,7 @@
      "id": "qba2",
      "typ": "muster",
      "nr": "BA 2",
-     "titel": "Frage BA 2 · Motive von Eigentümern und Banken",
+     "titel": "Verständnisfrage 2 (Bilanzanalyse) · Motive von Eigentümern und Banken",
      "frage": "Stellen Sie mögliche Motive der Bilanzanalyse aus der Sicht von Eigentümern und Banken dar.",
      "s": [
       "Die **Eigentümer** wollen wissen, wie {{rentabel}} ihr eingesetztes Kapital ist, wie viel ausgeschüttet werden kann und ob die Geschäftsführung gut arbeitet.",
@@ -2060,7 +2060,7 @@
      "id": "qba3",
      "typ": "muster",
      "nr": "BA 3",
-     "titel": "Frage BA 3 · Bilanzpolitik aus Sicht der Adressaten",
+     "titel": "Verständnisfrage 3 (Bilanzanalyse) · Bilanzpolitik aus Sicht der Adressaten",
      "frage": "Wie wirkt sich die Bilanzpolitik auf den aus Sicht eines Bilanzadressaten zu beurteilenden Jahresabschluss aus?",
      "s": [
       "Bilanzpolitik bedeutet, dass das Unternehmen {{Wahlrechte}} und Ermessensspielräume gezielt nutzt, um den Jahresabschluss in eine gewünschte Richtung zu gestalten.",
@@ -2072,7 +2072,7 @@
      "id": "qba4",
      "typ": "muster",
      "nr": "BA 4",
-     "titel": "Frage BA 4 · Welches Wahlrecht streicht die Bank?",
+     "titel": "Verständnisfrage 4 (Bilanzanalyse) · Welches Wahlrecht streicht die Bank?",
      "frage": "Nennen Sie ein mögliches Aktivierungswahlrecht für die Handelsbilanz, welches im Rahmen der Vorbereitungsarbeiten für die Bilanzanalyse durch eine Bank „gestrichen“ wird (also nicht als VG übernommen wird). Begründen Sie dies.",
      "s": [
       "Die Bank streicht zum Beispiel aktivierte {{Entwicklungskosten}}, also selbst geschaffene immaterielle Vermögensgegenstände (Wahlrecht nach § 248 Abs. 2 HGB).",
@@ -2092,7 +2092,7 @@
    "ansehen": [
     {
      "typ": "frage",
-     "titel": "Frage BA 5 · Funktion der Strukturbilanz",
+     "titel": "Verständnisfrage 5 (Bilanzanalyse) · Funktion der Strukturbilanz",
      "inhalt": "Welche Funktion hat die Erstellung einer Strukturbilanz?"
     },
     {
@@ -2109,7 +2109,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage BA 6 · Rechnungsabgrenzungsposten in der Strukturbilanz",
+     "titel": "Verständnisfrage 6 (Bilanzanalyse) · Rechnungsabgrenzungsposten in der Strukturbilanz",
      "inhalt": "Erläutern Sie die Behandlung von aktiven u. passiven RAP im Rahmen der Erstellung einer Strukturbilanz."
     },
     {
@@ -2126,7 +2126,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage BA 7 · Bilanzielles vs. wirtschaftliches Eigenkapital",
+     "titel": "Verständnisfrage 7 (Bilanzanalyse) · Bilanzielles vs. wirtschaftliches Eigenkapital",
      "inhalt": "Worin unterscheidet sich das bilanzielle Eigenkapital vom wirtschaftlichen / bilanzanalytischen Eigenkapital?"
     },
     {
@@ -2143,7 +2143,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage BA 8 · Zielkonflikt Bilanzpolitik und Bilanzanalyse",
+     "titel": "Verständnisfrage 8 (Bilanzanalyse) · Zielkonflikt Bilanzpolitik und Bilanzanalyse",
      "inhalt": "Stellen Sie den Zielkonflikt von Bilanzpolitik und Bilanzanalyse anhand eines Beispiels dar."
     },
     {
@@ -2164,7 +2164,7 @@
      "id": "qba5",
      "typ": "muster",
      "nr": "BA 5",
-     "titel": "Frage BA 5 · Funktion der Strukturbilanz",
+     "titel": "Verständnisfrage 5 (Bilanzanalyse) · Funktion der Strukturbilanz",
      "frage": "Welche Funktion hat die Erstellung einer Strukturbilanz?",
      "s": [
       "Die Strukturbilanz ist eine für die Analyse aufbereitete Bilanz: Die Aktiva werden nach Liquidierbarkeit und die Passiva nach {{Fristigkeit}} geordnet.",
@@ -2176,7 +2176,7 @@
      "id": "qba6",
      "typ": "muster",
      "nr": "BA 6",
-     "titel": "Frage BA 6 · Rechnungsabgrenzungsposten in der Strukturbilanz",
+     "titel": "Verständnisfrage 6 (Bilanzanalyse) · Rechnungsabgrenzungsposten in der Strukturbilanz",
      "frage": "Erläutern Sie die Behandlung von aktiven u. passiven RAP im Rahmen der Erstellung einer Strukturbilanz.",
      "s": [
       "In der Strukturbilanz werden die Posten nach {{Fristigkeit}} sortiert, deshalb werden die Rechnungsabgrenzungsposten umgegliedert.",
@@ -2188,7 +2188,7 @@
      "id": "qba7",
      "typ": "muster",
      "nr": "BA 7",
-     "titel": "Frage BA 7 · Bilanzielles vs. wirtschaftliches Eigenkapital",
+     "titel": "Verständnisfrage 7 (Bilanzanalyse) · Bilanzielles vs. wirtschaftliches Eigenkapital",
      "frage": "Worin unterscheidet sich das bilanzielle Eigenkapital vom wirtschaftlichen / bilanzanalytischen Eigenkapital?",
      "s": [
       "Das **bilanzielle Eigenkapital** ist das Eigenkapital, wie es in der Bilanz nach HGB {{ausgewiesen}} wird.",
@@ -2200,7 +2200,7 @@
      "id": "qba8",
      "typ": "muster",
      "nr": "BA 8",
-     "titel": "Frage BA 8 · Zielkonflikt Bilanzpolitik und Bilanzanalyse",
+     "titel": "Verständnisfrage 8 (Bilanzanalyse) · Zielkonflikt Bilanzpolitik und Bilanzanalyse",
      "frage": "Stellen Sie den Zielkonflikt von Bilanzpolitik und Bilanzanalyse anhand eines Beispiels dar.",
      "s": [
       "Die **Bilanzpolitik** will das Unternehmen möglichst gut darstellen, die **Bilanzanalyse** will die tatsächliche Lage zeigen. Deshalb stehen beide in einem {{Zielkonflikt}}.",
@@ -2220,7 +2220,7 @@
    "ansehen": [
     {
      "typ": "frage",
-     "titel": "Frage BA 9 · Methoden der Cashflow-Ermittlung",
+     "titel": "Verständnisfrage 9 (Bilanzanalyse) · Methoden der Cashflow-Ermittlung",
      "inhalt": "Unterscheiden Sie mögliche Methoden zur Ermittlung des Cash Flow."
     },
     {
@@ -2241,7 +2241,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage BA 10 · Funktion des Cashflows",
+     "titel": "Verständnisfrage 10 (Bilanzanalyse) · Funktion des Cashflows",
      "inhalt": "Welche Funktion hat der Cash Flow?"
     },
     {
@@ -2262,7 +2262,7 @@
      "id": "qba9",
      "typ": "muster",
      "nr": "BA 9",
-     "titel": "Frage BA 9 · Methoden der Cashflow-Ermittlung",
+     "titel": "Verständnisfrage 9 (Bilanzanalyse) · Methoden der Cashflow-Ermittlung",
      "frage": "Unterscheiden Sie mögliche Methoden zur Ermittlung des Cash Flow.",
      "s": [
       "Der Cashflow kann **direkt** oder **indirekt** ermittelt werden.",
@@ -2275,7 +2275,7 @@
      "id": "qba10",
      "typ": "muster",
      "nr": "BA 10",
-     "titel": "Frage BA 10 · Funktion des Cashflows",
+     "titel": "Verständnisfrage 10 (Bilanzanalyse) · Funktion des Cashflows",
      "frage": "Welche Funktion hat der Cash Flow?",
      "s": [
       "Der Cashflow ist der Zahlungsüberschuss aus der laufenden {{Geschäftstätigkeit}}.",
@@ -2295,7 +2295,7 @@
    "ansehen": [
     {
      "typ": "frage",
-     "titel": "Frage BA 11 · Zwei Kennzahlen zur Vermögenslage",
+     "titel": "Verständnisfrage 11 (Bilanzanalyse) · Zwei Kennzahlen zur Vermögenslage",
      "inhalt": "Erläutern Sie zwei mögliche quantitative Kennzahlen zur Vermögensanalyse mit ihrem jeweiligen Ziel."
     },
     {
@@ -2308,7 +2308,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage BA 12 · Zwei Kennzahlen zur Finanzlage",
+     "titel": "Verständnisfrage 12 (Bilanzanalyse) · Zwei Kennzahlen zur Finanzlage",
      "inhalt": "Erläutern Sie zwei mögliche quantitative Kennzahlen zur Finanzanalyse mit ihrem jeweiligen Ziel."
     },
     {
@@ -2321,7 +2321,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage BA 13 · Zwei Kennzahlen zur Ertragslage",
+     "titel": "Verständnisfrage 13 (Bilanzanalyse) · Zwei Kennzahlen zur Ertragslage",
      "inhalt": "Erläutern Sie zwei mögliche quantitative Kennzahlen zur Ertragsanalyse mit ihrem jeweiligen Ziel."
     },
     {
@@ -2334,7 +2334,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage BA 14 · Warum auch qualitative Kriterien?",
+     "titel": "Verständnisfrage 14 (Bilanzanalyse) · Warum auch qualitative Kriterien?",
      "inhalt": "Warum sind qualitative Kriterien genauso wichtig für eine Bilanzanalyse wie quantitative Kriterien?"
     },
     {
@@ -2351,7 +2351,7 @@
     },
     {
      "typ": "frage",
-     "titel": "Frage BA 15 · Zwei qualitative Kriterien",
+     "titel": "Verständnisfrage 15 (Bilanzanalyse) · Zwei qualitative Kriterien",
      "inhalt": "Erläutern Sie zwei mögliche qualitative Kriterien mit ihrem jeweiligen Ziel."
     },
     {
@@ -2368,7 +2368,7 @@
      "id": "qba11",
      "typ": "muster",
      "nr": "BA 11",
-     "titel": "Frage BA 11 · Zwei Kennzahlen zur Vermögenslage",
+     "titel": "Verständnisfrage 11 (Bilanzanalyse) · Zwei Kennzahlen zur Vermögenslage",
      "frage": "Erläutern Sie zwei mögliche quantitative Kennzahlen zur Vermögensanalyse mit ihrem jeweiligen Ziel.",
      "s": [
       "Eine Kennzahl ist die **Anlagenintensität** = Anlagevermögen ÷ {{Gesamtvermögen}} × 100. Ziel ist zu zeigen, wie anlageintensiv und damit wie {{flexibel}} das Unternehmen ist. Eine hohe Anlagenintensität bedeutet viel langfristig gebundenes Kapital und hohe Fixkosten.",
@@ -2379,7 +2379,7 @@
      "id": "qba12",
      "typ": "muster",
      "nr": "BA 12",
-     "titel": "Frage BA 12 · Zwei Kennzahlen zur Finanzlage",
+     "titel": "Verständnisfrage 12 (Bilanzanalyse) · Zwei Kennzahlen zur Finanzlage",
      "frage": "Erläutern Sie zwei mögliche quantitative Kennzahlen zur Finanzanalyse mit ihrem jeweiligen Ziel.",
      "s": [
       "Eine Kennzahl ist der **Anlagendeckungsgrad II** = (Eigenkapital + langfristiges Fremdkapital) ÷ {{Anlagevermögen}} × 100. Ziel ist zu prüfen, ob das langfristige Vermögen langfristig finanziert ist (**goldene Bilanzregel**). Deshalb sollte der Wert mindestens {{100}} % betragen.",
@@ -2390,7 +2390,7 @@
      "id": "qba13",
      "typ": "muster",
      "nr": "BA 13",
-     "titel": "Frage BA 13 · Zwei Kennzahlen zur Ertragslage",
+     "titel": "Verständnisfrage 13 (Bilanzanalyse) · Zwei Kennzahlen zur Ertragslage",
      "frage": "Erläutern Sie zwei mögliche quantitative Kennzahlen zur Ertragsanalyse mit ihrem jeweiligen Ziel.",
      "s": [
       "Eine Kennzahl ist die **Eigenkapitalrendite** = Jahresüberschuss ÷ {{Eigenkapital}} × 100. Ziel ist zu zeigen, wie rentabel das Eigenkapital der Eigentümer eingesetzt wurde.",
@@ -2401,7 +2401,7 @@
      "id": "qba14",
      "typ": "muster",
      "nr": "BA 14",
-     "titel": "Frage BA 14 · Warum auch qualitative Kriterien?",
+     "titel": "Verständnisfrage 14 (Bilanzanalyse) · Warum auch qualitative Kriterien?",
      "frage": "Warum sind qualitative Kriterien genauso wichtig für eine Bilanzanalyse wie quantitative Kriterien?",
      "s": [
       "Quantitative Kennzahlen stammen aus der {{Vergangenheit}}. Deshalb lassen sich aus ihnen künftige Gefährdungen kaum vorhersagen.",
@@ -2413,7 +2413,7 @@
      "id": "qba15",
      "typ": "muster",
      "nr": "BA 15",
-     "titel": "Frage BA 15 · Zwei qualitative Kriterien",
+     "titel": "Verständnisfrage 15 (Bilanzanalyse) · Zwei qualitative Kriterien",
      "frage": "Erläutern Sie zwei mögliche qualitative Kriterien mit ihrem jeweiligen Ziel.",
      "s": [
       "Ein Kriterium ist **Management und Strategie**, zum Beispiel die geregelte {{Unternehmensnachfolge|Nachfolge}} im Familienunternehmen. Ziel ist zu prüfen, ob die Unternehmensführung den Fortbestand des Unternehmens sichert.",

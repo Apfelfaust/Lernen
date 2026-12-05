@@ -43,7 +43,7 @@ nav button.on{color:var(--blue);font-weight:600}
 .head{position:sticky;top:var(--safe);z-index:10;background:var(--bg);margin:-6px -14px 0;padding:2px 14px 0;display:flex;flex-direction:column;gap:6px}
 .head .back{width:34px;height:34px;min-height:34px;background:none;margin-left:-8px}
 .head .bar,.head .bar>div{height:3px}
-.mq{font-size:15px;font-weight:400;line-height:1.45;color:var(--ink);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.mq.open{display:block}
+.mq{font-size:15px;font-weight:400;line-height:1.45;color:var(--ink);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:pan-y;cursor:pointer;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.mq.open{display:block}
 .htitle{background:#fff;border-radius:16px 16px 0 0;border-bottom:1px solid var(--line);padding:12px 14px 9px;margin-top:2px}
 .head:has(.htitle)+.card,.head:has(.htitle)+details.card{border-top-left-radius:0;border-top-right-radius:0;margin-top:-12px}
 .stages .wide{flex:2.2}
@@ -102,7 +102,12 @@ table.mx{display:table!important;width:auto;min-width:100%;font-size:13px}
 .aimgs{display:flex;flex-direction:column;gap:8px}.aimg{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:zoom-in}
 .aimgcap{font-size:11.5px;color:var(--muted,#6B7280);margin-top:-4px}
 .capro{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:-4px}.capro .aimgcap{margin-top:0}
-.fqbtn{flex:none;height:32px;padding:0 12px;border-radius:16px;font-size:13px;font-weight:600;border:1px solid #BCD0EE;background:var(--blue-xl);color:var(--blue-d)}
+.fqbtn{flex:none;height:auto;padding:4px 0;border:none;background:none;box-shadow:none;font-size:14px;font-weight:600;color:var(--blue)}
+.fml{margin:8px 0 4px;padding:10px 12px;background:var(--blue-xl);border-left:3px solid var(--blue);border-radius:8px;font-family:"STIX Two Math","Cambria Math","Times New Roman",serif;font-size:17px;line-height:1.9;overflow-x:auto;white-space:normal}.mgap{display:block;height:2px}.mseg{white-space:nowrap;display:inline-block}
+.mthi{font-family:"STIX Two Math","Cambria Math","Times New Roman",serif;font-size:1.08em;white-space:nowrap}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;font-size:.92em;line-height:1.3}.fr>span{padding:0 4px}.fr>span:first-child{border-bottom:1.5px solid currentColor}
+.fleg{font-size:13px;color:var(--sub);margin:2px 0 4px;line-height:1.45}
+.ttab{margin-top:8px;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:13.5px}.tt-h{background:var(--blue-xl);color:var(--blue-d);font-weight:700;padding:7px 10px}.tt-r{display:grid;grid-template-columns:34% 1fr;border-top:1px solid var(--line)}.tt-b{padding:8px 10px;color:var(--sub)}.tt-f{padding:8px 10px;line-height:1.6}.tt-m{white-space:normal}.tt-hf{font-size:12.5px;color:var(--sub)}.tt-fu{padding:7px 10px;border-top:1px solid var(--line);color:var(--sub);font-size:12.5px}
 .fqbox{background:var(--blue-xl);border:1px solid #BCD0EE;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.5;color:var(--ink,#1d2433)}.fqbox b{color:var(--blue-d)}.fqbox ul{margin:4px 0 0;padding-left:18px}
 .lb{position:fixed;inset:0;z-index:999;background:rgba(10,16,28,.94);overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y pinch-zoom;padding:56px 8px 24px}
 .lb img{display:block;width:100%;height:auto;margin:0 auto;background:#fff;border-radius:6px}.lb.big img{width:230%;max-width:none}
@@ -899,8 +904,8 @@ function seqSave(){if(!S||!S.seq)return;const o=seqGet(S.seq);o.i=S.i;seqSet(S.s
 function seqGo(i){S.i=i;S.ui={};prepItem();seqSave();render();window.scrollTo(0,0)}
 function seqNavHTML(){
   const o=seqGet(S.seq),n=S.q.length,dn=S.q.filter(x=>o.done[x.id]).length;
-  let h=`<div class="card" style="display:flex;flex-direction:column;gap:10px"><div class="row" style="gap:8px"><b style="flex:1;font-size:15px">Aufgabe wählen · ${dn} von ${n} erledigt</b><button data-act="seqclose" style="padding:6px 14px">Schließen</button></div>
-  <div class="muted" style="font-size:12px">Die vier Quadrate zeigen deinen Lernstand. Deine Selbstbewertung am Ende ändert ihn: Gut = +1, Leicht = +2, Schwer = ±0, Nochmal = −2. Vier grüne Quadrate heißt: sitzt. Dunkle Nummer = in dieser Reihe schon bearbeitet, blau umrandet = hier bist du.</div><div style="display:flex;flex-direction:column;gap:6px">`;
+  let h=`<div class="card" style="display:flex;flex-direction:column;gap:10px"><b style="font-size:15px">Aufgabe wählen · ${dn} von ${n} erledigt</b>
+  <div style="display:flex;flex-direction:column;gap:6px">`;
   S.q.forEach((x,j)=>{const a=aufgaben(fach(x.fid)).find(y=>y.id===x.id);const st=o.done[x.id];
     const col=st?"#5B6576":"#C4C9D2";
     h+=`<button data-act="seqgo" data-i="${j}" style="display:flex;align-items:center;gap:10px;text-align:left;padding:9px 12px;${j===S.i?"border:2px solid var(--blue)":""}"><span style="flex:none;width:26px;height:26px;border-radius:13px;background:${col};color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center">${j+1}</span><span style="flex:1;font-size:14px;line-height:1.3">${esc(a?a.titel:"")}<br>${lvSq(aLv(x.fid,x.id))}</span></button>`});
@@ -932,7 +937,7 @@ function ringHTML(p,t){const r=19,c=2*Math.PI*r;return `<div class="ring" aria-l
 function stName(k,s){const pk=S&&S.ui.peek;return `Stufe ${pk?1:s} · ${stl(k)[(pk?1:s)-1]}`}
 function sessHead(sub,sub2,right){
   const pr=Math.min(100,Math.round(100*S.i/S.q.length));
-  return `<div class="row"><button class="back" data-act="endsession" aria-label="Sitzung beenden">${IC.back}</button><div class="muted" style="flex:1;min-width:0;font-size:12px;line-height:1.35"><b style="color:var(--ink)">${esc(sub)}</b><br>${S.seq?"Aufgabe":"Karte"} ${S.i+1} von ${S.q.length}${sub2?" · "+esc(sub2):""}</div>${S.seq?`<button data-act="seqnav" style="padding:7px 12px;font-size:13px;white-space:nowrap">Übersicht</button>`:""}${rdBtn()}${ringHTML(pr/100,restMin())}</div>`;
+  return `<div class="row"><button class="back" data-act="endsession" aria-label="Sitzung beenden">${IC.back}</button><div class="muted" style="flex:1;min-width:0;font-size:12px;line-height:1.35"><b style="color:var(--ink)">${esc(sub)}</b><br>${S.seq?"Aufgabe":"Karte"} ${S.i+1} von ${S.q.length}${sub2?" · "+esc(sub2):""}</div>${S.seq?`<button data-act="seqnav" class="${S.ui&&S.ui.nav?"btn-p":""}" aria-pressed="${!!(S.ui&&S.ui.nav)}" style="padding:7px 12px;font-size:13px;white-space:nowrap">Übersicht</button>`:""}${rdBtn()}${ringHTML(pr/100,restMin())}</div>`;
 }
 function stagesBar(k,s){const av=avail(k),pk=S&&S.ui.peek;return `<div class="stages">${[1,2,3,4].map(i=>{
     if(i===1&&s>1)return `<button class="stg ${pk?"cur wide":"done"}" data-act="peek" aria-label="Stufe 1 nachlesen">${pk?"1 · "+stl(k)[0]:1}</button>`;
@@ -948,8 +953,9 @@ function mAnsHTML(k,fid){
 function mTab(t){return `<div class="mxw"><table class="mx"><tr>${t.kopf.map(c=>`<th>${rt(c)}</th>`).join("")}</tr>${t.zeilen.map(r=>`<tr>${r.map(c=>`<td>${rt(c)}</td>`).join("")}</tr>`).join("")}</table></div>`}
 function mFrage(k,fid){return `<div class="card" style="display:flex;flex-direction:column;gap:8px"><div class="lab" style="margin:0">${esc(k.nr.startsWith("Fall")||k.nr==="K"?"Avella":"Verständnisfrage "+k.nr)}</div><b style="font-size:16px;line-height:1.4">${abk(esc(k.frage),fid)}</b></div>`}
 function renderMuster(it,f,h,H){
-  const k=it.k,u=S.ui,fid=it.fid,lang=k.frage.length>200;
-  H=`<div class="lab" style="margin:0 0 4px">${esc(k.nr.startsWith("Fall")?"Avella · "+k.nr:k.nr==="K"?"Avella · Zusatzfrage":"Klausurfrage "+k.nr)}</div><div class="mq${u.qx?" open":""}" ${lang?`data-act="qexp"`:""}>${abk(esc(k.frage),fid)}</div>${lang?`<div class="muted" style="font-size:12px;margin-top:3px">${u.qx?"Antippen zum Einklappen":"Ganze Frage: antippen"}</div>`:""}`;
+  const k=it.k,u=S.ui,fid=it.fid;
+  const lab=k.nr.startsWith("Fall")?k.nr:k.nr==="K"?"Zusatzfrage":k.nr.startsWith("BA")?"Verständnisfrage "+k.nr.slice(3)+" · Bilanzanalyse":"Verständnisfrage "+k.nr;
+  H=`<div class="lab" style="margin:0 0 4px">${esc(lab)}</div><div class="mq">${abk(esc(k.frage),fid)}</div><div id="mqh" class="muted" style="font-size:12px;margin-top:3px;display:none">Gedrückt halten, um die ganze Frage zu lesen</div>`;
   if(it.stage===1){
     if(k.bild)h+=`<div class="bsp"><div class="bh">Zum Vorstellen</div>${abk(rt(k.bild),fid)}</div>`;
     if(k.hinweis)h+=`<div class="acht"><div class="bh">Achtung</div>${abk(rt(k.hinweis),fid)}</div>`;
@@ -994,6 +1000,10 @@ function renderMuster(it,f,h,H){
     }
   }
   app.innerHTML=inject(h,H);
+  const mq=app.querySelector(".mq"),hint=$("#mqh");
+  if(mq&&mq.scrollHeight>mq.clientHeight+2){hint.style.display="block";
+    const on=e=>{mq.classList.add("open");hint.style.visibility="hidden"},off=()=>{mq.classList.remove("open");hint.style.visibility="visible"};
+    mq.addEventListener("pointerdown",on);["pointerup","pointercancel","pointerleave"].forEach(ev=>mq.addEventListener(ev,off));mq.addEventListener("contextmenu",e=>e.preventDefault());}
 }
 function renderSession(){
   const it=cur(); const f=fach(it.fid);
@@ -1069,7 +1079,7 @@ function parseNum(s){
 function renderWahl(it,f){
   const a=it.a,u=S.ui;
   let h=`<div class="head">${sessHead(f.name,"Ankreuzen")}<!--T--></div>`;
-  h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px"><span class="badge grey" style="align-self:flex-start">${a.optionen.length===2&&a.optionen[0]==="Wahr"?"Wahr oder falsch? · 2 Punkte, kein Abzug":"Single Choice · genau eine Antwort ist richtig"}</span><p class="txt">${esc(a.text)}</p></div>`;
+  h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px"><span class="badge grey" style="align-self:flex-start">${a.optionen.length===2&&a.optionen[0]==="Wahr"?"Wahr oder falsch? · 2 Punkte, kein Abzug":"Single Choice · genau eine Antwort ist richtig"}</span><p class="txt">${inl(a.text)}</p></div>`;
   h+=`<div style="display:flex;flex-direction:column;gap:8px">`+a.optionen.map((o,i)=>{
     let cls="opt";
     if(u.checked){if(i===a.richtig)cls+=" opt-ok";else if(i===u.o)cls+=" opt-bad";}
@@ -1077,23 +1087,37 @@ function renderWahl(it,f){
   if(!u.checked)h+=`<button data-act="checka" data-skip="1">Lösung zeigen</button>`;
   else{
     h+=`<div class="fb ${u.ok?"ok":"bad"}">${u.ok?"Richtig.":u.skip?"Lösung: ":"Nicht ganz. Richtig ist "}${u.ok?"":`<b>${"ABCDEFG"[a.richtig]}</b>`}</div>
-    <div class="card"><b style="font-size:14px">Begründung</b><ol class="steps">${a.weg.map(s=>`<li>${esc(s)}</li>`).join("")}</ol></div>`+rateBar(u.ok?"good":"again");
+    <div class="card"><b style="font-size:14px">Begründung</b>${a.weg.length>1?`<ol class="steps">${wegHTML(a.weg)}</ol>`:`<p class="txt" style="margin:6px 0 0">${inl(typeof a.weg[0]==="string"?a.weg[0]:a.weg[0].t)}</p>`}</div>`+rateBar(u.ok?"good":"again");
   }
   app.innerHTML=inject(h,bh(a.titel,""));
 }
-const fqHTML=(a,u)=>a.erklaerung?(u.fq?`<div class="fqbox">${a.erklaerung.map(([t,x])=>`<div style="margin-bottom:6px"><b>${esc(t)}</b><br>${esc(x)}</div>`).join("")}</div>`:""):"";
+const fqHTML=(a,u)=>a.erklaerung?(u.fq?`<div class="fqbox">${a.erklaerung.map(([t,x])=>`<div style="margin-bottom:6px"><b>${esc(t)}</b><br>${inl(x)}</div>`).join("")}</div>`:""):"";
+function mth(src,top){let i=0;const s=String(src);
+  const grp=()=>{if(s[i]==="{"){i++;const r=seq("}");i++;return r}const c=s[i++]||"";return esc(c)};
+  const seq=end=>{let o="";const lvl0=end===undefined&&top;while(i<s.length&&s[i]!==end){
+    if(lvl0&&s[i]===" "&&/^ [=+<>⇒×] /.test(s.slice(i,i+3))){o+=`</span> <span class="mseg">${esc(s[i+1])} `;i+=3}
+    else if(s.startsWith("\\frac",i)){i+=5;const a=grp(),b=grp();o+=`<span class="fr"><span>${a}</span><span>${b}</span></span>`}
+    else if(s[i]==="_"){i++;o+=`<sub>${grp()}</sub>`}
+    else if(s[i]==="^"){i++;o+=`<sup>${grp()}</sup>`}
+    else if(s[i]===" "&&s[i+1]===" "){while(s[i]===" ")i++;o+=lvl0?`</span><span class="mgap"></span><span class="mseg">`:" "}
+    else{o+=esc(s[i]);i++}}return o};
+  const r=seq(undefined);return top?`<span class="mseg">${r}</span>`:r}
+const nbp=t=>t.replace(/(§§?|Abs\.|Satz|Nr\.|Buchst\.) (?=\d|[a-z]\b)/g,"$1\u00a0");
+const inl=t=>String(t).split(/\$([^$]+)\$/).map((p,j)=>j%2?`<span class="mthi">${mth(p)}</span>`:nbp(rt(p))).join("");
+const anlHTML=x=>typeof x==="string"?`<p class="txt muted" style="font-size:13px">${inl(x)}</p>`:`<div class="ttab"><div class="tt-h">${esc(x.titel)}</div>${x.zeilen.map(([b,f,h])=>`<div class="tt-r"><div class="tt-b">${esc(b)}</div><div class="tt-f"><div class="mthi tt-m">${mth(f,1)}</div>${h?`<div class="tt-hf">mit <span class="mthi">${mth(h)}</span></div>`:""}</div></div>`).join("")}${x.fuss?`<div class="tt-fu">${esc(x.fuss)}</div>`:""}</div>`;
+const wegHTML=w=>w.map(x=>typeof x==="string"?`<li>${inl(x)}</li>`:`<li>${inl(x.t||"")}${x.f?`<div class="fml">${mth(x.f,1)}</div>`:""}${x.l?`<div class="fleg">${inl(x.l)}</div>`:""}</li>`).join("");
 const imgsQ=(a,u,cap)=>{const h=imgsHTML(a.bild,"");return (h?h:"")+`<div class="capro">${a.bild&&a.bild.length?`<div class="aimgcap">${esc(cap)} · antippen zum Vergrößern</div>`:"<span></span>"}${a.erklaerung?`<button class="fqbtn" data-act="fq">${u.fq?"Erklärung ausblenden":"Frage verstehen"}</button>`:""}</div>`+fqHTML(a,u)};
 const imgsHTML=(arr,cap)=>arr&&arr.length?`<div class="aimgs">${arr.map(src=>`<img class="aimg" src="${esc(src)}" alt="${esc(cap||"Bild")}" loading="lazy" data-act="zoom" data-src="${esc(src)}">`).join("")}${cap?`<div class="aimgcap">${esc(cap)} · antippen zum Vergrößern</div>`:""}</div>`:"";
 function renderOffen(it,f){
   const a=it.a,u=S.ui;
   let h=`<div class="head">${sessHead(f.name,a.klausur||"Aufgabe")}<!--T--></div>`;
-  h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px">${a.punkte?`<span class="badge grey" style="align-self:flex-start">${esc(a.punkte)}</span>`:""}${imgsQ(a,u,"Original aus der Probeklausur")}${a.text?`<p class="txt">${esc(a.text)}</p>`:""}
+  h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px">${a.punkte?`<span class="badge grey" style="align-self:flex-start">${esc(a.punkte)}</span>`:""}${imgsQ(a,u,"Original aus der Probeklausur")}${a.text?`<p class="txt">${inl(a.text)}</p>`:""}
   <label class="muted" style="display:flex;flex-direction:column;gap:6px">Deine Antwort in Stichpunkten (oder auf Papier rechnen/zeichnen)<textarea class="oans" id="oans" ${u.checked?"readonly":""}>${esc(u.val||"")}</textarea></label></div>`;
   if(!u.checked)h+=`<button class="btn-p" data-act="checko">Lösung zeigen</button>`;
   else{
     if(a.ergebnis)h+=`<div class="fb ok"><b>Ergebnis:</b> ${esc(a.ergebnis)}</div>`;
     if(a.loesungBild)h+=`<div class="card">${imgsHTML(a.loesungBild,"Musterlösung – Zeichnung")}</div>`;
-    h+=`<div class="card"><b style="font-size:14px">Lösungsweg Schritt für Schritt</b><ol class="steps">${a.weg.map(s=>`<li>${esc(s)}</li>`).join("")}</ol></div>`;
+    h+=`<div class="card"><b style="font-size:14px">Lösungsweg Schritt für Schritt</b><ol class="steps">${wegHTML(a.weg)}</ol></div>`;
     if(a.tipps)h+=`<div class="fqbox"><b>Zeichentipps</b><ul>${a.tipps.map(t=>`<li style="margin:4px 0">${esc(t)}</li>`).join("")}</ul></div>`;
     if(a.achtung)h+=`<div class="fb bad"><b>Achtung:</b> ${esc(a.achtung)}</div>`;
     h+=rateBar("good");
@@ -1105,14 +1129,14 @@ function renderAufgabe(it,f){
   if(a.optionen)return renderWahl(it,f);
   if(a.offen)return renderOffen(it,f);
   let h=`<div class="head">${sessHead(f.name,"Rechnen")}<!--T--></div>`;
-  h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px">${(a.bild||a.erklaerung)?imgsQ(a,u,"Aufgabenfolie aus dem Skript"):""}<p class="txt">${esc(a.text)}</p>
-  ${a.anlage?`<details><summary>Anlage (wie in der Klausur)</summary><p class="txt muted" style="font-size:13px">${esc(a.anlage)}</p></details>`:""}
+  h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px">${(a.bild||a.erklaerung)?imgsQ(a,u,"Aufgabenfolie aus dem Skript"):""}<p class="txt">${inl(a.text)}</p>
+  ${a.anlage?`<details><summary>Anlage (wie in der Klausur)</summary>${anlHTML(a.anlage)}</details>`:""}
   <label class="muted" style="display:flex;flex-direction:column;gap:6px">Dein Ergebnis${a.einheit?" in "+esc(a.einheit):""}<input class="numin" id="num" inputmode="decimal" value="${esc(u.val||"")}" ${u.checked?"readonly":""} autocomplete="off"></label></div>`;
   if(!u.checked)h+=`<div class="row" style="gap:8px"><button style="flex:1" data-act="checka" data-skip="1">Lösung zeigen</button><button class="btn-p" style="flex:1" data-act="checka">Prüfen</button></div>`;
   else{
     const sol=a.antwort.toLocaleString("de-DE",{maximumFractionDigits:2});
     h+=`<div class="fb ${u.ok?"ok":"bad"}">${u.ok?"Richtig: ":u.skip?"Lösung: ":"Nicht ganz. Richtig ist "}<b>${sol} ${esc(a.einheit||"")}</b></div>
-    ${a.loesungBild?`<div class="card">${imgsHTML(a.loesungBild,"Lösungsfolie")}</div>`:""}<div class="card"><b style="font-size:14px">Lösungsweg Schritt für Schritt</b><ol class="steps">${a.weg.map(s=>`<li>${esc(s)}</li>`).join("")}</ol></div>`+rateBar(u.ok?"good":"again");
+    ${a.loesungBild?`<div class="card">${imgsHTML(a.loesungBild,"Lösungsfolie")}</div>`:""}<div class="card"><b style="font-size:14px">Lösungsweg Schritt für Schritt</b><ol class="steps">${wegHTML(a.weg)}</ol></div>`+rateBar(u.ok?"good":"again");
   }
   app.innerHTML=inject(h,bh(a.titel,""));
 }
@@ -1205,7 +1229,7 @@ function act(e,b){
   if(a==="up"){if(view.thema)view={tab:"faecher",fach:view.fach};else view={tab:"faecher"};render();window.scrollTo(0,0);return}
   if(a==="zoom"){const o=document.createElement("div");o.className="lb";o.innerHTML=`<span class="lbh">Tippen = vergrößern · Finger = zoomen</span><button class="lbx" aria-label="Schließen">✕</button><img src="${esc(d.src)}" alt="">`;o.addEventListener("click",ev=>{if(ev.target.tagName==="IMG")o.classList.toggle("big");else o.remove()});document.body.appendChild(o);return}
   if(a==="start"){startSession(d.what,d.fid,d.tid,d.aid);return}
-  if(a==="seqnav"){S.ui.nav=true;render();window.scrollTo(0,0);return}
+  if(a==="seqnav"){S.ui.nav=!S.ui.nav;render();window.scrollTo(0,0);return}
   if(a==="seqclose"){S.ui.nav=false;render();window.scrollTo(0,0);return}
   if(a==="seqgo"){seqGo(+d.i);return}
   if(a==="seqreset"){if(confirm("Fortschritt dieser Reihe wirklich zurücksetzen?")){seqSet(S.seq,{i:0,done:{}});seqGo(0)}return}
@@ -1414,7 +1438,7 @@ async function offAll(){try{if(navigator.storage&&navigator.storage.persist)awai
   localStorage.setItem("offfull","1");const I=await offStatus();if(!I){toast("Keine Verbindung – bitte im WLAN starten");return}
   const fail=await offFetch([...I.changed,...I.unknown,...I.missing],"Lade Inhalte");toast(fail?`${fail} Dateien fehlen noch – später nochmal tippen`:"Alles offline verfügbar")}
 // Beim Start: Änderungen erkennen und nachladen (JSON zuerst, damit die App gleich aktuell ist)
-const APPV="v52";
+const APPV="v53";
 async function appStale(R){ // Inhalte sind neuer als die App: App frisch laden statt mit altem Code weiterzumachen
   if(!R||!R.app||R.app===APPV||R.offline)return false;
   if(sessionStorage.getItem("appreload")===R.app){toast("App-Update wird gerade noch verteilt – in ein paar Minuten neu öffnen");return false}
@@ -1453,6 +1477,16 @@ if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(
  vv.addEventListener("resize",upd);vv.addEventListener("scroll",upd);window.addEventListener("scroll",upd,{passive:true});
  document.addEventListener("focusin",()=>setTimeout(upd,350));document.addEventListener("focusout",()=>setTimeout(upd,50));
 })();
+
+/* G2-Kurven (Squircles), wo der Browser es kann (Chrome am Mac). Sonst bleiben die Ecken rund. */
+(function(){if(!(window.CSS&&CSS.supports&&CSS.supports("corner-shape","squircle")))return;
+  const K=["TopLeft","TopRight","BottomLeft","BottomRight"];
+  const fix=root=>{(root.querySelectorAll?root:document).querySelectorAll("*").forEach(el=>{if(el.dataset.sq)return;const cs=getComputedStyle(el);
+    const r=K.map(k=>parseFloat(cs["border"+k+"Radius"])||0);if(!r.some(Boolean))return;el.dataset.sq=1;if(r.some(x=>x===0))return;
+    if(r[0]>=200||cs.borderTopLeftRadius.includes("%")){el.style.cornerShape="squircle";return}
+    K.forEach((k,j)=>el.style["border"+k+"Radius"]=(r[j]*1.6)+"px");el.style.cornerShape="squircle"})};
+  let q=false;new MutationObserver(()=>{if(q)return;q=true;requestAnimationFrame(()=>{q=false;fix(document.body)})}).observe(document.body,{childList:true,subtree:true});
+  fix(document.body)})();
 </script>
 </body>
 </html>
