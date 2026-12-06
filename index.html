@@ -1061,7 +1061,7 @@ function renderSession(){
     if(!u.revealed)h+=`<button class="btn-p" data-act="reveal4">Kernpunkte aufdecken</button>`;
     else{
       const kp=k.kernpunkte, c=u.kp||[]; const nOk=c.filter(Boolean).length;
-      h+=`<div class="card"><b style="font-size:14px">Selbstabgleich: Was hast du genannt?</b>${kp.map((p,i)=>`<label class="kp"><input type="checkbox" data-kp="${i}" ${c[i]?"checked":""}><span>${abk(rt(p),it.fid)}</span></label>`).join("")}<div class="muted" style="border-top:1px solid var(--line);padding-top:8px;margin-top:4px">${nOk} von ${kp.length} Kernpunkten</div></div>
+      h+=`<div class="card"><b style="font-size:14px">Selbstabgleich: Was hast du genannt?</b>${kp.map((p,i)=>`<label class="kp"><input type="checkbox" data-kp="${i}" ${c[i]?"checked":""}><span>${abk(rt(p),it.fid)}</span></label>`).join("")}<div class="muted" style="border-top:1px solid var(--line);padding-top:8px;margin-top:4px">${nOk} von ${kp.length} Kernpunkten</div></div>${k.klausur?`<div class="card"><div class="lab">So schreibst du es in der Klausur</div>${k.klausur.map(x=>`<p class="txt">${abk(rt(x),it.fid)}</p>`).join("")}</div>`:""}
       <details class="card"><summary>Ganzen Inhalt ansehen</summary>${ansehenHTML(t,it.fid)}</details>`;
       const r=nOk/kp.length; h+=rateBar(r>=1?"easy":r>=.75?"good":r>=.5?"hard":"again");
     }
@@ -1438,7 +1438,7 @@ async function offAll(){try{if(navigator.storage&&navigator.storage.persist)awai
   localStorage.setItem("offfull","1");const I=await offStatus();if(!I){toast("Keine Verbindung – bitte im WLAN starten");return}
   const fail=await offFetch([...I.changed,...I.unknown,...I.missing],"Lade Inhalte");toast(fail?`${fail} Dateien fehlen noch – später nochmal tippen`:"Alles offline verfügbar")}
 // Beim Start: Änderungen erkennen und nachladen (JSON zuerst, damit die App gleich aktuell ist)
-const APPV="v54";
+const APPV="v55";
 async function appStale(R){ // Inhalte sind neuer als die App: App frisch laden statt mit altem Code weiterzumachen
   if(!R||!R.app||R.app===APPV||R.offline)return false;
   if(sessionStorage.getItem("appreload")===R.app){toast("App-Update wird gerade noch verteilt – in ein paar Minuten neu öffnen");return false}

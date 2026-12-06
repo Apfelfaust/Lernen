@@ -154,7 +154,7 @@
       21.25
      ],
      "titel": "Beispiel mit Steuern: die Rückflüsse",
-     "text": "Mit Steuern wird zuerst die **AfA** von 5.000 € pro Jahr abgezogen. Nur 1.100 € sind Bemessungsgrundlage, darauf 30 % Steuer = 330 €. Die Rückflüsse nach Steuern sinken auf **5.770 €**.",
+     "text": "Mit Steuern wird zuerst die **AfA** von 5.000 € pro Jahr abgezogen. Nur 1.100 € sind Bemessungsgrundlage, darauf 30 % Steuer = 330 €. Die Rückflüsse nach Steuern sinken auf **5.770 €**. Die AfA selbst ist keine Zahlung, sie senkt nur die Steuer in den Jahren der Abschreibung. Über die ganze Laufzeit bleibt die Steuer gleich, die AfA **verschiebt sie nur nach hinten**. Weil spätere Zahlungen mit dem Kalkulationszins stärker abgezinst werden, steigt der Kapitalwert trotzdem.",
      "tid": "kapitalwert",
      "pfrage": "Ermitteln Sie die Rückflüsse nach Steuern für die Maschine (Steuersatz 30 %).",
      "check": [

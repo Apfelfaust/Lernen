@@ -648,17 +648,24 @@
     {
      "id": "kapitalwert-2",
      "titel": "Entscheidungsregel",
-     "frage": "Wann lohnt sich eine Investition nach dem Kapitalwert – und spart die AfA Steuern?",
+     "frage": "Wann lohnt sich eine Investition nach dem Kapitalwert, und wie wirkt die AfA auf Steuer und Kapitalwert?",
      "kernpunkte": [
       "Ist der Kapitalwert größer als 0, lohnt sich die Investition.",
       "Bei mehreren Alternativen wählt man die mit dem höchsten Kapitalwert.",
-      "Die AfA verschiebt die Steuer nur nach hinten: Insgesamt wird der Gewinn der Investition versteuert.",
-      "Ist die AfA vorbei, wird jeder weitere Rückfluss voll versteuert."
+      "In den Jahren der Abschreibung senkt die AfA die Steuer.",
+      "Über die ganze Laufzeit bleibt die Steuer gleich, die AfA verschiebt sie nur nach hinten.",
+      "Spätere Steuerzahlungen werden mit dem Kalkulationszins stärker abgezinst, deshalb steigt der Kapitalwert trotzdem."
      ],
      "luecken": [
       "Eine Investition lohnt sich, wenn ihr Kapitalwert {{größer als 0|> 0|>0|positiv|größer 0}} ist.",
       "Bei mehreren Alternativen wählt man die mit dem {{höchsten}} Kapitalwert.",
-      "Die AfA {{verschiebt}} die Steuer nach hinten, sie spart sie nicht."
+      "Die AfA {{verschiebt}} die Steuer nach hinten, sie spart sie über die ganze Laufzeit nicht."
+     ],
+     "klausur": [
+      "Die AfA senkt die Steuer in den Jahren der Abschreibung, bedeutet ich zahle zunächst weniger.",
+      "Insgesamt bleibt die Steuer gleich, deshalb spare ich keine Steuern, sondern verschiebe sie nur nach hinten.",
+      "Spätere Zahlungen werden mit dem Kalkulationszins stärker abgezinst, weil ich das Geld bis dahin anlegen kann. Deshalb steigt der Kapitalwert trotzdem.",
+      "Im Standardmodell zinst man mit dem Zins nach Steuern ab, also mit i × (1 − s), weil auch die Anlage am Kapitalmarkt besteuert wird."
      ]
     }
    ]
@@ -1205,56 +1212,154 @@
     {
      "typ": "frage",
      "titel": "Was wird besteuert?",
-     "inhalt": "Nachdem geklärt ist, **wer** steuerpflichtig ist, geht es darum, **was** besteuert wird. Das nennt man sachliche Steuerpflicht (§ 2 EStG). Besteuert werden nur Einkünfte, die zu einer der sieben Einkunftsarten gehören."
+     "inhalt": "**Sachliche Steuerpflicht**, bedeutet es geht darum, was besteuert wird, nicht wer (§ 2 Abs. 1 EStG). Besteuert werden nur Einkünfte aus einer der sieben Einkunftsarten. Was zu keiner Einkunftsart gehört, zum Beispiel ein Lottogewinn, ist deshalb nicht steuerbar."
     },
     {
      "typ": "frage",
-     "titel": "Welche Gruppen gibt es?",
-     "inhalt": "Die sieben Einkunftsarten teilen sich in zwei Gruppen, die unterschiedlich ermittelt werden. Das ist der **Dualismus der Einkunftsarten**."
+     "titel": "Welche zwei Gruppen gibt es?",
+     "inhalt": "**Dualismus der Einkunftsarten**, bedeutet die sieben Einkunftsarten werden in zwei Gruppen unterschiedlich ermittelt (§ 2 Abs. 2 EStG). Bei den ersten drei rechnet man den Gewinn, bei den anderen vier den Überschuss."
+    },
+    {
+     "typ": "formel",
+     "titel": "Gewinneinkünfte (Nr. 1 bis 3)",
+     "inhalt": "Gewinn = Betriebseinnahmen − Betriebsausgaben"
+    },
+    {
+     "typ": "formel",
+     "titel": "Überschusseinkünfte (Nr. 4 bis 7)",
+     "inhalt": "Überschuss = Einnahmen − Werbungskosten"
     },
     {
      "typ": "tabelle",
+     "kopf": [
+      "Nr.",
+      "Einkunftsart",
+      "Gruppe"
+     ],
      "zeilen": [
       [
-       "Gewinneinkünfte",
-       "1. Land- und Forstwirtschaft (§ 13 EStG), 2. Gewerbebetrieb (§ 15 EStG), 3. selbständige Arbeit (§ 18 EStG) → Gewinn = Betriebseinnahmen − Betriebsausgaben"
+       "1",
+       "Land- und Forstwirtschaft (§ 13 EStG)",
+       "Gewinn"
       ],
       [
-       "Überschusseinkünfte",
-       "4. nichtselbständige Arbeit (§ 19 EStG), 5. Kapitalvermögen (§ 20 EStG), 6. Vermietung und Verpachtung (§ 21 EStG), 7. sonstige Einkünfte (§ 22 EStG) → Überschuss = Einnahmen − Werbungskosten"
+       "2",
+       "Gewerbebetrieb (§ 15 EStG)",
+       "Gewinn"
+      ],
+      [
+       "3",
+       "selbständige Arbeit (§ 18 EStG)",
+       "Gewinn"
+      ],
+      [
+       "4",
+       "nichtselbständige Arbeit (§ 19 EStG)",
+       "Überschuss"
+      ],
+      [
+       "5",
+       "Kapitalvermögen (§ 20 EStG)",
+       "Überschuss"
+      ],
+      [
+       "6",
+       "Vermietung und Verpachtung (§ 21 EStG)",
+       "Überschuss"
+      ],
+      [
+       "7",
+       "sonstige Einkünfte (§ 22 EStG)",
+       "Überschuss"
       ]
-     ],
-     "kopf": [
-      "Gruppe",
-      "Inhalt"
      ]
     },
     {
      "typ": "frage",
-     "titel": "Was folgt aus der Gruppe? (Folie 92 – wichtige Übersicht)",
-     "inhalt": "Hinter den beiden Gruppen stehen zwei Theorien. Bei den **Gewinneinkünften** gilt die **Reinvermögenszugangstheorie**: Alles wird besteuert, auch Wertänderungen und der Verkauf des Vermögens selbst. Ermittelt wird der Gewinn in der Regel per Betriebsvermögensvergleich (Bilanz), ausnahmsweise per Einnahmen-Überschuss-Rechnung (§ 4 Abs. 3 EStG).\nBei den **Überschusseinkünften** gilt die **Quellentheorie**: Besteuert werden nur die „Früchte“, also Einnahmen aus der Nutzung des Vermögens. Der Verkauf des Vermögens selbst ist nur steuerpflichtig, wenn das Gesetz es ausdrücklich anordnet, z. B. bei privaten Veräußerungsgeschäften. Ermittelt wird per Überschussrechnung nach dem Zufluss- und Abflussprinzip (§ 11 EStG)."
+     "titel": "Was bedeutet die Gruppe für die Besteuerung? (Folie 92)",
+     "inhalt": "**Reinvermögenszugangstheorie**, bedeutet bei den Gewinneinkünften wird jeder Zuwachs des Betriebsvermögens besteuert. Deshalb ist auch der Gewinn aus dem Verkauf des Vermögens steuerpflichtig, zum Beispiel aus dem Verkauf einer Maschine."
+    },
+    {
+     "typ": "frage",
+     "inhalt": "**Quellentheorie**, bedeutet bei den Überschusseinkünften werden nur die Früchte aus der Quelle besteuert, zum Beispiel Lohn, Zinsen oder Miete. Der Verkauf der Quelle selbst ist deshalb nur steuerpflichtig, wenn das Gesetz es ausdrücklich anordnet, zum Beispiel bei privaten Veräußerungsgeschäften (§ 23 EStG)."
     },
     {
      "typ": "tabelle",
+     "kopf": [
+      "Merkmal",
+      "Gewinneinkünfte",
+      "Überschusseinkünfte"
+     ],
      "zeilen": [
       [
-       "Gewinneinkünfte",
-       "Reinvermögenszugangstheorie · Betriebsvermögensvergleich (Ausnahme EÜR) · Verkauf von Vermögen immer steuerpflichtig"
+       "Theorie",
+       "Reinvermögenszugangstheorie",
+       "Quellentheorie"
       ],
       [
-       "Überschusseinkünfte",
-       "Quellentheorie · Überschussrechnung nach § 11 EStG · Verkauf nur steuerpflichtig, wenn das Gesetz es anordnet"
+       "Ermittlung",
+       "Betriebsvermögensvergleich, ausnahmsweise Einnahmen-Überschuss-Rechnung (§ 4 Abs. 3 EStG)",
+       "Einnahmen minus Werbungskosten nach dem Zufluss- und Abflussprinzip (§ 11 EStG)"
+      ],
+      [
+       "Kosten heißen",
+       "Betriebsausgaben (§ 4 Abs. 4 EStG)",
+       "Werbungskosten (§ 9 EStG)"
+      ],
+      [
+       "Verkauf des Vermögens",
+       "immer steuerpflichtig",
+       "nur steuerpflichtig, wenn das Gesetz es anordnet"
+      ]
+     ]
+    },
+    {
+     "typ": "beispiel",
+     "titel": "Beispiel: Verkauf eines Hauses nach 15 Jahren mit Gewinn",
+     "gegeben": [
+      [
+       "Fall A: Eine Privatperson hat das Haus vermietet",
+       "Vermietung und Verpachtung, Überschusseinkunft"
+      ],
+      [
+       "Fall B: Ein gewerblicher Grundstückshändler verkauft das Haus",
+       "Gewerbebetrieb, Gewinneinkunft"
       ]
      ],
-     "kopf": [
-      "Gruppe",
-      "Merkmale"
-     ]
+     "rechnung": [
+      "Fall A: Quellentheorie, die Miete ist steuerpflichtig, der Verkauf nicht. Die Frist für private Veräußerungsgeschäfte von 10 Jahren ist abgelaufen (§ 23 Abs. 1 Nr. 1 EStG).",
+      "Fall B: Reinvermögenszugangstheorie, der Verkaufsgewinn ist steuerpflichtig."
+     ],
+     "fazit": "Derselbe Verkauf wird deshalb je nach Einkunftsart unterschiedlich besteuert."
     },
     {
      "typ": "frage",
      "titel": "Wann liegt ein Gewerbebetrieb vor?",
-     "inhalt": "**Positiv** müssen alle vier Merkmale erfüllt sein: selbständig, nachhaltig, mit Gewinnerzielungsabsicht und mit Teilnahme am allgemeinen wirtschaftlichen Verkehr.\n**Negativ** darf es sich nicht um Land- und Forstwirtschaft, selbständige Arbeit oder reine Vermögensverwaltung handeln."
+     "inhalt": "**Gewerbebetrieb**, bedeutet eine Tätigkeit erfüllt alle vier positiven Merkmale und keines der drei negativen (§ 15 Abs. 2 EStG). Fehlt nur ein Merkmal, liegt deshalb kein Gewerbebetrieb vor."
+    },
+    {
+     "typ": "tabelle",
+     "kopf": [
+      "Merkmale",
+      "Inhalt"
+     ],
+     "zeilen": [
+      [
+       "Positiv, alle vier erfüllt",
+       "selbständig, nachhaltig, mit Gewinnerzielungsabsicht, mit Teilnahme am allgemeinen wirtschaftlichen Verkehr"
+      ],
+      [
+       "Negativ, keines davon",
+       "keine Land- und Forstwirtschaft, keine selbständige Arbeit, keine reine Vermögensverwaltung"
+      ]
+     ]
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: die Kosten richtig benennen",
+     "inhalt": "Werbungskosten gibt es nur bei den Überschusseinkünften. Bei Gewerbebetrieb, selbständiger Arbeit und Land- und Forstwirtschaft heißen die Kosten Betriebsausgaben.",
+     "falsch": "Werbungskosten beim Gewerbebetrieb",
+     "richtig": "Betriebsausgaben beim Gewerbebetrieb"
     }
    ],
    "puzzle": [
@@ -1362,7 +1467,7 @@
     {
      "id": "zve-1",
      "titel": "Schema § 2 EStG",
-     "frage": "Wie kommt man von den Einkünften zum zu versteuernden Einkommen (zvE)?",
+     "frage": "Wie kommt man von den Einkünften zum zu versteuernden Einkommen?",
      "kernpunkte": [
       "Summe der Einkünfte aus den sieben Einkunftsarten.",
       "Minus Altersentlastungsbetrag und Entlastungsbetrag für Alleinerziehende = Gesamtbetrag der Einkünfte.",
@@ -1372,20 +1477,20 @@
      ],
      "zuordnen": [
       [
-       "Summe der Einkünfte",
-       "Alle sieben Einkunftsarten zusammengerechnet (§ 2 Abs. 1 EStG)"
+       "Einkünfte aus allen sieben Einkunftsarten addieren",
+       "Stufe 1: Summe der Einkünfte (§ 2 Abs. 1 EStG)"
       ],
       [
-       "Gesamtbetrag der Einkünfte",
-       "Summe der Einkünfte nach Abzug von Altersentlastungsbetrag und Entlastungsbetrag für Alleinerziehende (§ 2 Abs. 3 EStG)"
+       "Altersentlastungsbetrag und Entlastungsbetrag für Alleinerziehende abziehen",
+       "Stufe 2: Gesamtbetrag der Einkünfte (§ 2 Abs. 3 EStG)"
       ],
       [
-       "Einkommen",
-       "Gesamtbetrag der Einkünfte nach Verlustabzug, Sonderausgaben und außergewöhnlichen Belastungen (§ 2 Abs. 4 EStG)"
+       "Verlustabzug, Sonderausgaben und außergewöhnliche Belastungen abziehen",
+       "Stufe 3: Einkommen (§ 2 Abs. 4 EStG)"
       ],
       [
-       "zu versteuerndes Einkommen",
-       "Einkommen nach Abzug der Freibeträge für Kinder – darauf wird der Tarif angewendet (§ 2 Abs. 5 EStG)"
+       "Freibeträge für Kinder abziehen",
+       "Stufe 4: zu versteuerndes Einkommen, darauf wird der Tarif angewendet (§ 2 Abs. 5 EStG)"
       ]
      ],
      "luecken": [
