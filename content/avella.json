@@ -250,7 +250,7 @@
      "frage": "Unterscheiden Sie die Begriffe Aufstellung, Feststellung, Prüfung und Offenlegung. Nennen Sie jeweils die hierfür verantwortliche Person.",
      "s": [
       "Die **Aufstellung** bedeutet, dass der Jahresabschluss erstellt wird. Verantwortlich ist die {{Geschäftsführung|Geschäftsführer}}, bei der Aktiengesellschaft der Vorstand.",
-      "Die **Prüfung** bedeutet, dass ein unabhängiger {{Abschlussprüfer|Wirtschaftsprüfer}} kontrolliert, ob der Jahresabschluss den gesetzlichen Vorschriften entspricht (§ 316 HGB).",
+      "Die **Prüfung** bedeutet, dass bei mittelgroßen und großen Kapitalgesellschaften ein unabhängiger {{Abschlussprüfer|Wirtschaftsprüfer}}, also ein Wirtschaftsprüfer oder vereidigter Buchprüfer, kontrolliert, ob der Jahresabschluss den gesetzlichen Vorschriften entspricht (§§ 316, 319 HGB).",
       "Die **Feststellung** bedeutet, dass der Jahresabschluss verbindlich gebilligt wird. Bei der GmbH stellen die {{Gesellschafter}} den Jahresabschluss fest.",
       "Die **Offenlegung** bedeutet, dass der Jahresabschluss im {{Unternehmensregister}} veröffentlicht wird. Verantwortlich ist wieder die Geschäftsführung (§ 325 HGB)."
      ]
@@ -651,7 +651,7 @@
       "Ein **schwebender Vertrag** ist ein Vertrag, den noch keine Seite erfüllt hat. Ein schwebender Vertrag wird deshalb grundsätzlich {{nicht}} bilanziert.",
       "Das **Imparitätsprinzip** hat die Funktion, Risiken aus dem schwebenden Vertrag trotzdem zu erfassen. Das bedeutet, dass ein drohender {{Verlust}} schon vor der Erfüllung gezeigt werden muss, ein Gewinn aber erst nach der Erfüllung.",
       "Erste Folge auf der **Aktivseite**: Ist ein Vermögensgegenstand weniger wert, wird nach dem Niederstwertprinzip {{außerplanmäßig}} abgeschrieben (§ 253 Abs. 3 und 4 HGB).",
-      "Zweite Folge auf der **Passivseite**: Für den drohenden Verlust wird eine {{Drohverlustrückstellung}} gebildet (§ 249 Abs. 1 Satz 1 HGB). Für Verbindlichkeiten gilt entsprechend das Höchstwertprinzip."
+      "Zweite Folge auf der **Passivseite**: Für den drohenden Verlust wird eine {{Drohverlustrückstellung|Rückstellung für drohende Verluste}} gebildet (§ 249 Abs. 1 Satz 1 HGB). Für Verbindlichkeiten gilt entsprechend das Höchstwertprinzip."
      ],
      "bild": "Du bestellst im Dezember Waren für 10.000 €, Lieferung im Januar. Bis zum 31.12. fällt der Marktpreis auf 7.000 €. Der Vertrag ist noch nicht erfüllt, aber der Verlust von 3.000 € droht schon."
     },
@@ -1061,7 +1061,7 @@
      "typ": "muster",
      "nr": "24",
      "titel": "Verständnisfrage 24 · Firmenwert rechnen: Jahre 1 und 2",
-     "frage": "Die mittelgroße X-GmbH erwirbt am 02.01.01 ein anderes Unternehmen. Der Zeitwert des gekauften Unternehmens beträgt 1 Mio. €, der Kaufpreis 1,15 Mio. €. Gehen Sie auf die Erst- und Folgebewertung der Jahre 1 und 2 ein, wobei auch die steuerlichen Werte zu ermitteln sind.",
+     "frage": "Die mittelgroße X-GmbH erwirbt am 02.01.01 ein anderes Unternehmen. Der Zeitwert des gekauften Unternehmens beträgt 1 Mio. €, der Kaufpreis 1,15 Mio. €. Gehen Sie auf die Erst- und Folgebewertung der Jahre 1 und 2 ein, wobei auch die steuerlichen Werte zu ermitteln sind. Nutzen Sie u.a. Tabelle (Ergänzung zu Frage 33): Bilanzposten GoF, Wertansätze Handelsbilanz und Steuerbilanz, Differenz, Aktive latente Steuern (Steuersatz 30%), jeweils für 02.01.01 AK, 31.12.01 RBW und 31.12.02 RBW.",
      "s": [
       "Der Firmenwert beträgt Kaufpreis minus Zeitwert: 1.150.000 € − 1.000.000 € = {{150.000}} €. Der Firmenwert muss aktiviert werden (§ 246 Abs. 1 Satz 4 HGB).",
       "**Handelsbilanz:** Die Nutzungsdauer ist nicht bekannt, deshalb wird über {{10}} Jahre abgeschrieben (§ 253 Abs. 3 Satz 3 und 4 HGB). Das bedeutet 15.000 € Abschreibung pro Jahr, Restbuchwert zum 31.12.01 = 135.000 € und zum 31.12.02 = {{120.000}} €.",
@@ -1715,7 +1715,7 @@
     {
      "typ": "frage",
      "titel": "Fall 1 · Maschine und Schreibtisch",
-     "inhalt": "Fall 1: Die X-GmbH (vorsteuerabzugsberechtigt) hat am 2.1.01 eine Maschine (Anschaffungskosten netto 20.000 €, Nutzungsdauer 10 Jahre) und einen Schreibtisch (2.000 €, Nutzungsdauer 10 Jahre) angeschafft. Der vorläufige Jahresüberschuss beträgt 100.000 €, Unterschiede zur Steuerbilanz sollen nicht bestehen. a) Warum ist die X-GmbH bilanzierungspflichtig? b) Muss die steuerliche AfA-Tabelle angewendet werden? c) Erst- und Folgebewertung nach HGB? d) Werte zum 31.12.01? e) Endgültiger Jahresüberschuss?"
+     "inhalt": "Fall 1: Die X-GmbH (vorsteuerabzugsberechtigt) hat am 2.1.01 folgende Aktiva angeschafft: Maschine AK netto 20.000 € (geschätzte ND 10 Jahre), Schreibtisch AK netto 2.000 € (geschätzte ND 10 Jahre). Der vorläufige Jahresüberschuss beträgt 100.000 €. Unterschiede zur Steuerbilanz sollen lt. Geschäftsführung nicht bestehen. Gehen Sie davon aus, dass sonst alle Sachverhalte zutreffend behandelt wurden (das gilt auch für die Umsatzsteuer). Die geschätzte ND entspricht der steuerlichen AfA-Tabelle.\nAufgaben: a) Begründen Sie, warum die X-GmbH nach HGB und Steuerrecht bilanzierungspflichtig ist. b) Der Geschäftsführer möchte zudem von Ihnen wissen, ob er zwingend die steuerliche AfA-Tabelle anzuwenden hat? c) Erläutern Sie die Erst- und Folgebewertung nach HGB für o.g. Bilanzposten nach dem HGB. d) Berechnen Sie die Werte zum 31.12.01 für o.g. Bilanzposten nach dem HGB. e) Berechnen Sie den endgültigen Jahresüberschuss."
     },
     {
      "typ": "text",
@@ -1740,7 +1740,7 @@
     {
      "typ": "frage",
      "titel": "Fall 2 · Entwicklung eines Miniroboters",
-     "inhalt": "Fall 2: Die Innovation GmbH hat im Jahr 01 Forschungskosten von 200.000 € für einen Miniroboter. Ab 02.01.02 beginnt die Entwicklung mit Kosten von insgesamt 1.500.000 € (Gehälter, Material, Patentanmeldung, anteilige Abschreibungen). Nutzungsdauer laut Gutachten 3 Jahre, keine außerplanmäßige Abschreibung nötig. Der Geschäftsführer möchte Aktivierungswahlrechte nutzen. Ermitteln Sie die Bilanzposten im Dezember 01, zum 02.01.02, 31.12.02, 31.12.03 und 31.12.04 sowie die latenten Steuern."
+     "inhalt": "Fall 2: Die Innovation GmbH forscht seit längerem im Bereich neuartiger Miniroboter (Projektname „Haushaltshilfe“). Die im Geschäftsjahr 01 bis zum 31.12.01 angefallenen Kosten für das Projekt belaufen sich auf insgesamt 200.000 €. Der Start des Prototyps von „Haushaltshilfe“ Ende Dezember 01 verläuft erfolgreich. Ab 02.01.02 kann mit der Entwicklung (gem. § 255 Abs. 2a HGB) begonnen werden. In der ab dem 2.1.02 beginnenden Entwicklungsphase für den Prototyp fallen folgende Aufwendungen an: Gehälter der Entwickler (Einzel- und Gemeinkosten): 900.000 €, Materialien für die Entwicklung (Einzel- und Gemeinkosten): 500.000 €, Kosten der Patentanmeldung für den Miniaturrobotertyp: 90.000 €, anteilige, produktionsbezogene Abschreibungen: 10.000 €, insgesamt also 1.500.000 €. Lt. Sachverständigen-Gutachten (TüV) hat der Prototyp eine Nutzungsdauer von drei Jahren. Ebenso durch Gutachten belegt ist die Werthaltigkeit der angesetzten Beträge zum 31.12.02, so dass keine außerplanmäßigen Abschreibungen im Jahr 02 nötig sind.\nAufgabe: Der Geschäftsführer möchte mögliche Aktivierungswahlrechte nach HGB nutzen. Ermitteln Sie die anzusetzenden Bilanzposten im Dezember 01, zum 02.01.02, zum 31.12.02, zum 31.12.03, zum 31.12.04 sowie die jeweilige Steuerabgrenzung und buchen Sie das entsprechend."
     },
     {
      "typ": "text",
@@ -1805,7 +1805,7 @@
     {
      "typ": "frage",
      "titel": "Fall 3 · Drohverlustrückstellung und latente Steuern",
-     "inhalt": "Fall 3: Die mittelgroße GmbH bildet zum 31.12.01 in der Handelsbilanz eine Drohverlustrückstellung von 100.000 €, die in der Steuerbilanz nicht angesetzt werden darf (Steuersatz 30 %). Zum 31.12.02 sind die verlustträchtigen Aufträge abgearbeitet. Ermitteln Sie die Steuerabgrenzung für 01 und 02."
+     "inhalt": "Fall 3: Die mittelgroße GmbH bildet in der Handelsbilanz zum 31.12.01 eine Rückstellung für drohende Verluste aus schwebenden Geschäften (verlustträchtige Aufträge im Auftragsbestand) i. H. v. 100.000 €, die in der Steuerbilanz nicht angesetzt werden darf. Der Steuersatz (KSt, SolZ, GewSt) beläuft sich auf ca. 30 %, sodass eine aktive latente Steuer in Höhe von 30.000 € ausgewiesen werden kann. Zum 31.12.02 werden die verlustträchtigen Aufträge abgearbeitet. Die Rückstellung in der Handelsbilanz muss daher aufgelöst werden (§ 249 Abs. 2 HGB).\nAufgabe: Ermitteln Sie die Steuerabgrenzung für 01 und 02 und buchen Sie das entsprechend."
     },
     {
      "typ": "text",
@@ -1856,13 +1856,14 @@
      "typ": "muster",
      "nr": "Fall 1",
      "titel": "Fall 1 · Maschine und Schreibtisch",
-     "frage": "Fall 1: Die X-GmbH (vorsteuerabzugsberechtigt) hat am 2.1.01 eine Maschine (Anschaffungskosten netto 20.000 €, Nutzungsdauer 10 Jahre) und einen Schreibtisch (2.000 €, Nutzungsdauer 10 Jahre) angeschafft. Der vorläufige Jahresüberschuss beträgt 100.000 €, Unterschiede zur Steuerbilanz sollen nicht bestehen. a) Warum ist die X-GmbH bilanzierungspflichtig? b) Muss die steuerliche AfA-Tabelle angewendet werden? c) Erst- und Folgebewertung nach HGB? d) Werte zum 31.12.01? e) Endgültiger Jahresüberschuss?",
+     "frage": "Fall 1: Die X-GmbH (vorsteuerabzugsberechtigt) hat am 2.1.01 folgende Aktiva angeschafft: Maschine AK netto 20.000 € (geschätzte ND 10 Jahre), Schreibtisch AK netto 2.000 € (geschätzte ND 10 Jahre). Der vorläufige Jahresüberschuss beträgt 100.000 €. Unterschiede zur Steuerbilanz sollen lt. Geschäftsführung nicht bestehen. Gehen Sie davon aus, dass sonst alle Sachverhalte zutreffend behandelt wurden (das gilt auch für die Umsatzsteuer). Die geschätzte ND entspricht der steuerlichen AfA-Tabelle.\nAufgaben: a) Begründen Sie, warum die X-GmbH nach HGB und Steuerrecht bilanzierungspflichtig ist. b) Der Geschäftsführer möchte zudem von Ihnen wissen, ob er zwingend die steuerliche AfA-Tabelle anzuwenden hat? c) Erläutern Sie die Erst- und Folgebewertung nach HGB für o.g. Bilanzposten nach dem HGB. d) Berechnen Sie die Werte zum 31.12.01 für o.g. Bilanzposten nach dem HGB. e) Berechnen Sie den endgültigen Jahresüberschuss.",
      "s": [
       "**a)** Die X-GmbH ist {{Formkaufmann}} (§ 6 HGB, § 13 Abs. 3 GmbHG). Deshalb ist die X-GmbH buchführungspflichtig (§ 238 HGB) und bilanzierungspflichtig (§ 242 HGB). Über § 140 AO gilt das auch für das Steuerrecht.",
       "**b)** Die steuerlichen AfA-Tabellen sind für die Handelsbilanz nur ein {{Anhaltspunkt}} und nicht verbindlich. Da laut Geschäftsführung keine Unterschiede zur Steuerbilanz bestehen sollen, wird einheitlich nach AfA-Tabelle {{linear}} abgeschrieben.",
       "**c)** Maschine und Schreibtisch gehören zum {{Anlagevermögen}} (§ 247 Abs. 2 HGB). Erstbewertung mit den Anschaffungskosten netto, weil die X-GmbH vorsteuerabzugsberechtigt ist (§ 253 Abs. 1 Satz 1 HGB). Folgebewertung durch planmäßige lineare Abschreibung über 10 Jahre (§ 253 Abs. 3 HGB).",
       "**d)** Maschine: 20.000 € − 2.000 € = {{18.000}} €. Schreibtisch: 2.000 € − 200 € = {{1.800}} €.",
-      "**e)** Endgültiger Jahresüberschuss: 100.000 € − 2.000 € − 200 € = {{97.800}} €."
+      "**e)** Endgültiger Jahresüberschuss: 100.000 € − 2.000 € − 200 € = {{97.800}} €.",
+      "**Buchungen zum 31.12.01:** Planmäßige Abschreibungen an {{Maschinen}} 2.000 € und Planmäßige Abschreibungen an Betriebs- und Geschäftsausstattung 200 €. Die Abschreibung ist Aufwand, deshalb sinkt der Jahresüberschuss auf 97.800 €."
      ],
      "hinweis": "Avellas Lösung sagt, die degressive Abschreibung sei steuerlich nicht möglich. Für Anschaffungen vom 1.7.2025 bis 31.12.2027 gibt es sie befristet wieder (bis 30 %). In der Klausur schreibst du Avellas Lösung (linear)."
     },
@@ -1871,13 +1872,15 @@
      "typ": "muster",
      "nr": "Fall 2",
      "titel": "Fall 2 · Entwicklung eines Miniroboters",
-     "frage": "Fall 2: Die Innovation GmbH hat im Jahr 01 Forschungskosten von 200.000 € für einen Miniroboter. Ab 02.01.02 beginnt die Entwicklung mit Kosten von insgesamt 1.500.000 € (Gehälter, Material, Patentanmeldung, anteilige Abschreibungen). Nutzungsdauer laut Gutachten 3 Jahre, keine außerplanmäßige Abschreibung nötig. Der Geschäftsführer möchte Aktivierungswahlrechte nutzen. Ermitteln Sie die Bilanzposten im Dezember 01, zum 02.01.02, 31.12.02, 31.12.03 und 31.12.04 sowie die latenten Steuern.",
+     "frage": "Fall 2: Die Innovation GmbH forscht seit längerem im Bereich neuartiger Miniroboter (Projektname „Haushaltshilfe“). Die im Geschäftsjahr 01 bis zum 31.12.01 angefallenen Kosten für das Projekt belaufen sich auf insgesamt 200.000 €. Der Start des Prototyps von „Haushaltshilfe“ Ende Dezember 01 verläuft erfolgreich. Ab 02.01.02 kann mit der Entwicklung (gem. § 255 Abs. 2a HGB) begonnen werden. In der ab dem 2.1.02 beginnenden Entwicklungsphase für den Prototyp fallen folgende Aufwendungen an: Gehälter der Entwickler (Einzel- und Gemeinkosten): 900.000 €, Materialien für die Entwicklung (Einzel- und Gemeinkosten): 500.000 €, Kosten der Patentanmeldung für den Miniaturrobotertyp: 90.000 €, anteilige, produktionsbezogene Abschreibungen: 10.000 €, insgesamt also 1.500.000 €. Lt. Sachverständigen-Gutachten (TüV) hat der Prototyp eine Nutzungsdauer von drei Jahren. Ebenso durch Gutachten belegt ist die Werthaltigkeit der angesetzten Beträge zum 31.12.02, so dass keine außerplanmäßigen Abschreibungen im Jahr 02 nötig sind.\nAufgabe: Der Geschäftsführer möchte mögliche Aktivierungswahlrechte nach HGB nutzen. Ermitteln Sie die anzusetzenden Bilanzposten im Dezember 01, zum 02.01.02, zum 31.12.02, zum 31.12.03, zum 31.12.04 sowie die jeweilige Steuerabgrenzung und buchen Sie das entsprechend.",
      "s": [
       "**Dezember 01:** Die Forschungskosten von 200.000 € dürfen nicht aktiviert werden und bleiben {{Aufwand}} (§ 255 Abs. 2 Satz 4 HGB).",
       "**02.01.02:** Die Entwicklungskosten von 1.500.000 € werden als selbst geschaffene immaterielle Vermögensgegenstände aktiviert ({{Wahlrecht}}, § 248 Abs. 2 HGB). Steuerlich besteht ein Aktivierungsverbot (§ 5 Abs. 2 EStG). Deshalb entstehen passive latente Steuern von 30 % × 1.500.000 € = {{450.000}} €.",
       "**Folgebewertung:** Die Entwicklungskosten werden planmäßig über 3 Jahre mit {{500.000}} € pro Jahr abgeschrieben. Das bedeutet, die Differenz zur Steuerbilanz sinkt jedes Jahr um 500.000 €, deshalb werden jedes Jahr 150.000 € passive latente Steuern aufgelöst.",
       "**Werte:** 31.12.02 = 1.000.000 € mit 300.000 € passiven latenten Steuern, 31.12.03 = 500.000 € mit 150.000 €, 31.12.04 = {{0}} € ohne latente Steuern.",
-      "**Besonderheiten:** Es gilt eine Ausschüttungssperre (§ 268 Abs. 8 HGB), und im Anhang sind die Forschungs- und Entwicklungskosten anzugeben (§ 285 Nr. 22 HGB). Das Wahlrecht muss künftig beibehalten werden ({{Ansatzstetigkeit}}, § 246 Abs. 3 HGB)."
+      "**Besonderheiten:** Es gilt eine Ausschüttungssperre (§ 268 Abs. 8 HGB), und im Anhang sind die Forschungs- und Entwicklungskosten anzugeben (§ 285 Nr. 22 HGB). Das Wahlrecht muss künftig beibehalten werden ({{Ansatzstetigkeit}}, § 246 Abs. 3 HGB).",
+      "**Buchungen 02.01.02:** Entwicklungskosten an {{Erträge aus aktivierten Eigenleistungen|andere aktivierte Eigenleistungen|aktivierte Eigenleistungen}} 1.500.000 € sowie Latenter Steueraufwand an Passive latente Steuern 450.000 €.",
+      "**Buchungen zum 31.12.02, 03 und 04:** jeweils Planmäßige Abschreibungen an Entwicklungskosten 500.000 € sowie {{Passive latente Steuern}} an Latenter Steuerertrag 150.000 €."
      ],
      "tab": {
       "kopf": [
@@ -1924,12 +1927,14 @@
      "typ": "muster",
      "nr": "Fall 3",
      "titel": "Fall 3 · Drohverlustrückstellung und latente Steuern",
-     "frage": "Fall 3: Die mittelgroße GmbH bildet zum 31.12.01 in der Handelsbilanz eine Drohverlustrückstellung von 100.000 €, die in der Steuerbilanz nicht angesetzt werden darf (Steuersatz 30 %). Zum 31.12.02 sind die verlustträchtigen Aufträge abgearbeitet. Ermitteln Sie die Steuerabgrenzung für 01 und 02.",
+     "frage": "Fall 3: Die mittelgroße GmbH bildet in der Handelsbilanz zum 31.12.01 eine Rückstellung für drohende Verluste aus schwebenden Geschäften (verlustträchtige Aufträge im Auftragsbestand) i. H. v. 100.000 €, die in der Steuerbilanz nicht angesetzt werden darf. Der Steuersatz (KSt, SolZ, GewSt) beläuft sich auf ca. 30 %, sodass eine aktive latente Steuer in Höhe von 30.000 € ausgewiesen werden kann. Zum 31.12.02 werden die verlustträchtigen Aufträge abgearbeitet. Die Rückstellung in der Handelsbilanz muss daher aufgelöst werden (§ 249 Abs. 2 HGB).\nAufgabe: Ermitteln Sie die Steuerabgrenzung für 01 und 02 und buchen Sie das entsprechend.",
      "s": [
       "**31.12.01:** In der Handelsbilanz muss die Drohverlustrückstellung von 100.000 € gebildet werden (§ 249 Abs. 1 Satz 1 HGB), in der Steuerbilanz ist sie {{verboten}} (§ 5 Abs. 4a EStG).",
       "Das bedeutet, die Handelsbilanz rechnet sich ärmer. Deshalb können aktive latente Steuern von 30 % × 100.000 € = {{30.000}} € angesetzt werden (Wahlrecht, § 274 Abs. 1 Satz 2 HGB).",
       "**31.12.02:** Die Rückstellung wird {{aufgelöst}}, weil die Aufträge abgearbeitet sind (§ 249 Abs. 2 HGB). Die Differenz ist dann null, deshalb werden auch die aktiven latenten Steuern von 30.000 € aufgelöst.",
-      "Der Ergebniseffekt aus 01 kehrt sich in 02 um. Das zeigt den {{temporären}} Charakter der latenten Steuern."
+      "Der Ergebniseffekt aus 01 kehrt sich in 02 um. Das zeigt den {{temporären}} Charakter der latenten Steuern.",
+      "**Buchungen 31.12.01:** Sonstige betriebliche Aufwendungen an {{Drohverlustrückstellung|Rückstellung für drohende Verluste}} 100.000 € sowie Aktive latente Steuern an Steuern vom Einkommen und Ertrag (Ertrag) 30.000 €.",
+      "**Buchungen 31.12.02:** Drohverlustrückstellung an {{Sonstige betriebliche Erträge|sonstige betriebliche Ertraege}} 100.000 € sowie Steuern vom Einkommen und Ertrag (Aufwand) an Aktive latente Steuern 30.000 €."
      ],
      "tab": {
       "kopf": [
@@ -1956,6 +1961,188 @@
        ]
       ]
      }
+    }
+   ]
+  },
+  {
+   "id": "f-buchungen",
+   "ast": "Bilanzierung",
+   "titel": "Buchungssätze aus Skript und Fällen",
+   "folien": "Seite 13, 20–22, 40, 107, 110",
+   "art": "rechnen",
+   "relevanz": "hoch",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Wie schreibe ich einen Buchungssatz?",
+     "inhalt": "**Buchungssatz**, bedeutet Soll an Haben mit Betrag. Zuerst steht das Konto, das im Soll gebucht wird, nach dem Wort „an“ das Konto im Haben."
+    },
+    {
+     "typ": "tabelle",
+     "kopf": [
+      "Konto",
+      "Zugang oder Aufwand/Ertrag",
+      "Abgang"
+     ],
+     "zeilen": [
+      [
+       "Aktivkonto, zum Beispiel Bank, Maschinen",
+       "Soll",
+       "Haben"
+      ],
+      [
+       "Passivkonto, zum Beispiel Verbindlichkeiten, Rückstellungen",
+       "Haben",
+       "Soll"
+      ],
+      [
+       "Aufwandskonto",
+       "Soll",
+       ""
+      ],
+      [
+       "Ertragskonto",
+       "Haben",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Rückstellungen buchen",
+     "inhalt": "Bilden: Aufwand an Rückstellung. Verbrauchen: Rückstellung an Verbindlichkeit oder Bank. Nicht benötigten Rest auflösen: Rückstellung an Sonstige betriebliche Erträge (§ 249 Abs. 2 HGB)."
+    }
+   ],
+   "karten": [
+    {
+     "id": "qbu1",
+     "typ": "muster",
+     "nr": "Buchung 1",
+     "titel": "Buchung 1 · Vier Arten von Bestandsveränderungen (Seite 20–22)",
+     "frage": "Nennen Sie die vier Arten von Bestandsveränderungen und geben Sie zu den Geschäftsvorfällen aus dem Skript (Seite 20–22) den Buchungssatz an: Forderung wird per Bank bezahlt (3.000), Kauf einer Maschine auf Ziel (11.000), Aufnahme einer langfristigen Verbindlichkeit zur Begleichung einer kurzfristigen Verbindlichkeit (2.000), Begleichung einer kurzfristigen Verbindlichkeit per Bank (4.000).",
+     "s": [
+      "**Aktivtausch**, bedeutet ein Aktivposten steigt und ein anderer sinkt, deshalb bleibt die Bilanzsumme gleich. Buchung: {{Bank}} an Forderungen 3.000.",
+      "**Aktiv-Passiv-Mehrung**, bedeutet beide Bilanzseiten steigen, deshalb verlängert sich die Bilanz. Buchung: Maschinen an {{Verbindlichkeiten aus Lieferungen und Leistungen|Verbindlichkeiten aus LuL|Verbindlichkeiten LuL|Verbindlichkeiten}} 11.000.",
+      "**Passivtausch**, bedeutet ein Passivposten steigt und ein anderer sinkt, deshalb bleibt die Bilanzsumme gleich. Buchung: Kurzfristige Verbindlichkeiten an {{Langfristige Verbindlichkeiten|langfristige Verbindlichkeit}} 2.000.",
+      "**Aktiv-Passiv-Minderung**, bedeutet beide Bilanzseiten sinken, deshalb verkürzt sich die Bilanz. Buchung: Kurzfristige Verbindlichkeiten an {{Bank}} 4.000.",
+      "Keine der vier Bestandsveränderungen verändert das Eigenkapital, deshalb sind sie {{erfolgsneutral}}."
+     ],
+     "tab": {
+      "kopf": [
+       "Art",
+       "Buchungssatz",
+       "Bilanzsumme"
+      ],
+      "zeilen": [
+       [
+        "Aktivtausch",
+        "Bank an Forderungen 3.000",
+        "gleich"
+       ],
+       [
+        "Aktiv-Passiv-Mehrung",
+        "Maschinen an Verbindlichkeiten aus Lieferungen und Leistungen 11.000",
+        "steigt"
+       ],
+       [
+        "Passivtausch",
+        "Kurzfristige an langfristige Verbindlichkeiten 2.000",
+        "gleich"
+       ],
+       [
+        "Aktiv-Passiv-Minderung",
+        "Kurzfristige Verbindlichkeiten an Bank 4.000",
+        "sinkt"
+       ]
+      ]
+     },
+     "hinweis": "Die Frage ist aus den Beispielen auf Seite 20–22 zusammengestellt, die Buchungssätze leiten sich aus den Bilanzen auf den Folien ab."
+    },
+    {
+     "id": "qbu2",
+     "typ": "muster",
+     "nr": "Buchung 2",
+     "titel": "Buchung 2 · Bilanzsumme verringern (Seite 13, Wiederholungsfragen 5 und 6)",
+     "frage": "5. Erläutern Sie eine Möglichkeit, wie die Bilanzsumme verringert werden kann. 6. Geben Sie zu Frage Nr. 5 den Buchungssatz an.",
+     "s": [
+      "Die Bilanzsumme sinkt, wenn Lieferantenrechnungen vor dem Stichtag per Bank {{bezahlt}} werden.",
+      "Das bedeutet, Verbindlichkeiten und Bankguthaben sinken gleichzeitig, deshalb verkürzt sich die Bilanz. Das ist eine {{Aktiv-Passiv-Minderung}}.",
+      "Buchung: Verbindlichkeiten aus Lieferungen und Leistungen an {{Bank}} 50.000 €."
+     ]
+    },
+    {
+     "id": "qbu3",
+     "typ": "muster",
+     "nr": "Buchung 3",
+     "titel": "Buchung 3 · Drohverlust beim Kinderspielzeug (Seite 40, Folie 80)",
+     "frage": "Kfm. K verpflichtet sich mit Vertrag v. 10.10.01 Kinderspielzeug zum Preis von 100 t€ aus Fernost zu erwerben (Lieferung am 2.2.02). Mitte Dezember wird bekannt, dass das Kinderspielzeug krebserregende Substanzen beinhaltet. In welchem Jahr wird K letztlich ärmer? Zeigen Sie das anhand von Buchungssätzen.",
+     "s": [
+      "K wird im Jahr {{01}} ärmer, weil nach dem Imparitätsprinzip drohende Verluste schon zum Stichtag erfasst werden müssen (§ 252 Abs. 1 Nr. 4 HGB).",
+      "Die Ware ist noch nicht geliefert, ein Bestandskonto gibt es deshalb noch nicht. Der Verlust wird über eine Drohverlustrückstellung erfasst (§ 249 Abs. 1 Satz 1 HGB). Buchung 31.12.01: Sonstige betriebliche Aufwendungen an {{Rückstellung für drohende Verluste|Drohverlustrückstellung|Drohverlustrückstellungen}} 100 t€.",
+      "Buchung bei Lieferung in 02: Waren an Verbindlichkeiten aus Lieferungen und Leistungen 100 t€.",
+      "Die Rückstellung wird aufgelöst. Buchung: Rückstellung für drohende Verluste an {{Sonstige betriebliche Erträge|sonstige betriebliche Ertraege}} 100 t€.",
+      "Die Waren werden außerplanmäßig abgeschrieben. Buchung: Abschreibungen auf Vermögensgegenstände des Umlaufvermögens an {{Waren}} 100 t€. Ertrag und Aufwand gleichen sich in 02 aus, deshalb bleibt der Verlust im Jahr 01."
+     ],
+     "hinweis": "Auf der Folie stehen nur die Stellungnahme und die Fragen, keine Buchungssätze. Die Lösung folgt der Stellungnahme auf der Folie. Annahme: Das Spielzeug ist unverkäuflich und deshalb wertlos."
+    },
+    {
+     "id": "qbu4",
+     "typ": "muster",
+     "nr": "Buchung 4",
+     "titel": "Buchung 4 · Rückstellung für einen Rechtsstreit (Seite 110, Folie 219)",
+     "frage": "Im JA für das Jahr 01 wird eine Rückstellung für einen Rechtsstreit gebildet, welche nach Rücksprache mit dem beauftragten Rechtsanwalt zum 31.12.01 i. H. v. 100 € zu bewerten ist. Am 20.12.02 wird der Rechtsstreit gerichtlich entschieden. Das Unternehmen wird zur Zahlung von 70 € verurteilt, daneben fallen Gerichts- und Beratungskosten i. H. v. 10 € an. Die Zahlung der Kosten erfolgt am 15.02.03 per Bank. Buchen Sie Bildung, Verbrauch und Auflösung der Rückstellung.",
+     "s": [
+      "**31.12.01:** Die Rückstellung wird mit dem erwarteten Betrag gebildet. Buchung: Sonstige betriebliche Aufwendungen an {{Sonstige Rückstellungen}} 100 €.",
+      "**20.12.02:** Verbraucht werden 80 €, also 70 € Zahlung und 10 € Kosten. Die Schuld steht jetzt fest, deshalb wird sie zur Verbindlichkeit. Buchung: Sonstige Rückstellungen an {{Sonstige Verbindlichkeiten}} 80 €.",
+      "Der nicht benötigte Teil von 20 € wird aufgelöst (§ 249 Abs. 2 HGB). Buchung: Sonstige Rückstellungen an {{Sonstige betriebliche Erträge|sonstige betriebliche Ertraege}} 20 €.",
+      "**15.02.03:** Die Zahlung erfolgt per Bank. Buchung: Sonstige Verbindlichkeiten an {{Bank}} 80 €."
+     ],
+     "tab": {
+      "kopf": [
+       "Datum",
+       "Soll",
+       "Haben",
+       "Betrag"
+      ],
+      "zeilen": [
+       [
+        "31.12.01",
+        "Sonstige betriebliche Aufwendungen",
+        "Sonstige Rückstellungen",
+        "100"
+       ],
+       [
+        "20.12.02",
+        "Sonstige Rückstellungen",
+        "Sonstige Verbindlichkeiten",
+        "80"
+       ],
+       [
+        "20.12.02",
+        "Sonstige Rückstellungen",
+        "Sonstige betriebliche Erträge",
+        "20"
+       ],
+       [
+        "15.02.03",
+        "Sonstige Verbindlichkeiten",
+        "Bank",
+        "80"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "qbu5",
+     "typ": "muster",
+     "nr": "Buchung 5",
+     "titel": "Buchung 5 · Rückstellung für Rückbau (Seite 107, Folie 213)",
+     "frage": "Kfm. A betreibt sein Handelsgewerbe in gemieteten Räumen. Zum 1.1.2012 hat er sog. Mietereinbauten verbaut, die er bei Auszug lt. Vertrag in zehn Jahren wieder zu entfernen hat. Die Kosten für den Rückbau im Jahr 21 werden auf ca. 50.000€ geschätzt. Der Zins soll nach HGB ermittelt werden (4,66 % lt. Deutscher Bundesbank für 2012). Die Buchung hat nach der Nettomethode zu erfolgen. a) Buchen Sie die Zuführung zur Rst für das Jahr 12 in der Handelsbilanz.",
+     "s": [
+      "Die Rückstellung hat eine Restlaufzeit über einem Jahr, deshalb wird der Erfüllungsbetrag mit dem Zins der Bundesbank abgezinst (§ 253 Abs. 2 HGB). Barwert: 50.000 € ÷ 1,0466⁹ = {{33.185,12}} €.",
+      "Die Rückstellung wird in 10 gleichen Raten angesammelt, im Jahr 12 also mit 1/10. Zuführung: 33.185,12 € × 1/10 = {{3.318,51}} €.",
+      "Buchung: Sonstige betriebliche Aufwendungen an {{Sonstige Rückstellungen}} 3.318,51 €."
+     ]
     }
    ]
   },

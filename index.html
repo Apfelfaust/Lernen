@@ -560,11 +560,11 @@ function renderDaten(){
 
 /* ============ Fallansicht ============ */
 function fallHTML(k,u,inSession){
-  let h=`<div class="card"><div class="lab">Sachverhalt</div><p class="txt">${esc(k.sachverhalt)}</p></div>
+  let h=`<div class="card"><div class="lab">Sachverhalt</div>${k.sachverhalt.split("\n").map(x=>`<p class="txt">${esc(x)}</p>`).join("")}</div>
   <div class="card"><div class="lab">Frage</div><p class="txt">${esc(k.frage)}</p></div>`;
   if(!u.revealed)return h+`<div class="card"><div class="lab">Deine Lösung (optional)</div><textarea id="ans" placeholder="Erst selbst überlegen, dann aufdecken …">${esc(u.ans||"")}</textarea></div><button class="btn-p" data-act="revealfall">Lösung aufdecken</button>`;
   h+=(u.ans?`<div class="card"><div class="lab">Deine Lösung</div><p class="txt muted">${esc(u.ans)}</p></div>`:"");
-  h+=`<div class="card" style="display:flex;flex-direction:column;gap:6px"><div class="lab" style="margin:0">Lösung</div>${k.loesung.map((s,i)=>`<div class="step"><span class="n">${i+1}</span><span><b>${esc(s[0])}:</b> ${esc(s[1])}</span></div>`).join("")}
+  h+=`<div class="card" style="display:flex;flex-direction:column;gap:6px"><div class="lab" style="margin:0">Lösung</div>${k.loesung.map((s,i)=>`<div class="step"><span class="n">${i+1}</span><span><b>${esc(s[0])}:</b> ${esc(s[1])}</span></div>`).join("")}${k.tab?mTab(k.tab):""}
   <div class="fb ok"><b>Ergebnis:</b> ${esc(k.ergebnis)}</div></div>`;
   if(k.merke)h+=`<div class="card" style="font-weight:600;font-size:14px"><span class="lab" style="display:block">Merke</span>${esc(k.merke)}</div>`;
   return h;
@@ -1438,7 +1438,7 @@ async function offAll(){try{if(navigator.storage&&navigator.storage.persist)awai
   localStorage.setItem("offfull","1");const I=await offStatus();if(!I){toast("Keine Verbindung – bitte im WLAN starten");return}
   const fail=await offFetch([...I.changed,...I.unknown,...I.missing],"Lade Inhalte");toast(fail?`${fail} Dateien fehlen noch – später nochmal tippen`:"Alles offline verfügbar")}
 // Beim Start: Änderungen erkennen und nachladen (JSON zuerst, damit die App gleich aktuell ist)
-const APPV="v55";
+const APPV="v57";
 async function appStale(R){ // Inhalte sind neuer als die App: App frisch laden statt mit altem Code weiterzumachen
   if(!R||!R.app||R.app===APPV||R.offline)return false;
   if(sessionStorage.getItem("appreload")===R.app){toast("App-Update wird gerade noch verteilt – in ein paar Minuten neu öffnen");return false}

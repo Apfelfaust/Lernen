@@ -1978,26 +1978,85 @@
     {
      "id": "fall-zufluss-b2",
      "typ": "fall",
-     "titel": "Miete zwischen den Jahren – Beispiel 2 („Beherrschen!“)",
+     "titel": "Miete zwischen den Jahren („Beherrschen!“)",
      "folien": "247–251",
-     "sachverhalt": "Miete für Dezember t₁ (Fall 1–4) bzw. Januar t₂ (Fall 5–8). Fälligkeit jeweils am 01. (Variante a) oder am 31. (Variante b) des Monats. Gezahlt wird am 10.12.t₁, 29.12.t₁, 07.01.t₂ oder 16.01.t₂.",
-     "frage": "Welchem Jahr ist die Miete jeweils zuzuordnen?",
+     "sachverhalt": "Ein Vermieter bekommt die Miete für Dezember des Jahres 1 (Fälle 1 bis 4) oder für Januar des Jahres 2 (Fälle 5 bis 8). Die Miete ist entweder am 1. des Monats fällig (Variante a) oder am 31. des Monats (Variante b).\nDer Mieter zahlt am 10.12. oder am 29.12. des Jahres 1 oder am 07.01. oder am 16.01. des Jahres 2.",
+     "frage": "In welchem Jahr muss der Vermieter die Miete jeweils versteuern?",
      "loesung": [
       [
+       "Grundregel",
+       "Zuflussprinzip, bedeutet die Miete wird in dem Jahr versteuert, in dem sie gezahlt wird (§ 11 Abs. 1 Satz 1 EStG)."
+      ],
+      [
+       "Ausnahme",
+       "10-Tage-Regel, bedeutet regelmäßig wiederkehrende Zahlungen wie die Miete gehören zu dem Jahr, für das sie gezahlt werden, wenn sie kurz vor oder nach dem Jahreswechsel fließen (§ 11 Abs. 1 Satz 2 EStG). Kurz heißt zwischen 22.12. und 10.01."
+      ],
+      [
        "Prüfschema",
-       "Liegen Zahlung UND Fälligkeit beide in der Zone 22.12.–10.01.? Ja → Jahr der wirtschaftlichen Zugehörigkeit (§ 11 Abs. 1 Satz 2 EStG). Nein → Jahr der Zahlung (§ 11 Abs. 1 Satz 1 EStG)."
-      ],
-      [
-       "Dezembermiete",
-       "1a/1b (gezahlt 10.12.) → t₁ · 2a/2b (29.12.) → t₁ · 3a (07.01., fällig 01.12.) → t₂, keine Ausnahme · 3b (07.01., fällig 31.12.) → t₁, Ausnahme · 4a/4b (16.01.) → t₂"
-      ],
-      [
-       "Januarmiete",
-       "5a/5b (10.12.) → t₁ · 6a (29.12., fällig 01.01.) → t₂, Ausnahme · 6b (29.12., fällig 31.01.) → t₁, keine Ausnahme · 7a/7b (07.01.) → t₂ · 8a/8b (16.01.) → t₂"
+       "Die Ausnahme greift nur, wenn Zahlung und Fälligkeit beide zwischen 22.12. und 10.01. liegen. Sonst zählt das Jahr der Zahlung."
       ]
      ],
-     "ergebnis": "Die Ausnahme greift nur in 3b und 6a – dort liegen Zahlung und Fälligkeit beide in der Zone.",
-     "merke": "Erst Zahlungstag prüfen, dann Fälligkeit. Nur wenn beide in 22.12.–10.01. liegen, zählt die wirtschaftliche Zugehörigkeit."
+     "ergebnis": "Die Ausnahme greift nur in Fall 3b und 6a, weil dort Zahlung und Fälligkeit beide zwischen 22.12. und 10.01. liegen. In allen anderen Fällen zählt das Jahr der Zahlung.",
+     "merke": "Erst prüfen, ob die Zahlung zwischen 22.12. und 10.01. liegt, dann, ob auch die Fälligkeit dort liegt. Nur wenn beides zutrifft, zählt das Jahr, für das gezahlt wird.",
+     "tab": {
+      "kopf": [
+       "Fall",
+       "Jahr",
+       "Grund"
+      ],
+      "zeilen": [
+       [
+        "1a, 1b: Dezembermiete, gezahlt 10.12.",
+        "Jahr 1",
+        "Zahlung im Jahr 1, außerhalb der 10 Tage."
+       ],
+       [
+        "2a, 2b: Dezembermiete, gezahlt 29.12.",
+        "Jahr 1",
+        "Zahlung und wirtschaftliche Zugehörigkeit im Jahr 1."
+       ],
+       [
+        "3a: Dezembermiete, fällig 01.12., gezahlt 07.01.",
+        "Jahr 2",
+        "Fälligkeit außerhalb der 10 Tage, deshalb zählt die Zahlung."
+       ],
+       [
+        "3b: Dezembermiete, fällig 31.12., gezahlt 07.01.",
+        "Jahr 1",
+        "Ausnahme: Zahlung und Fälligkeit innerhalb der 10 Tage."
+       ],
+       [
+        "4a, 4b: Dezembermiete, gezahlt 16.01.",
+        "Jahr 2",
+        "Zahlung außerhalb der 10 Tage."
+       ],
+       [
+        "5a, 5b: Januarmiete, gezahlt 10.12.",
+        "Jahr 1",
+        "Zahlung außerhalb der 10 Tage, deshalb zählt die Zahlung."
+       ],
+       [
+        "6a: Januarmiete, fällig 01.01., gezahlt 29.12.",
+        "Jahr 2",
+        "Ausnahme: Zahlung und Fälligkeit innerhalb der 10 Tage."
+       ],
+       [
+        "6b: Januarmiete, fällig 31.01., gezahlt 29.12.",
+        "Jahr 1",
+        "Fälligkeit außerhalb der 10 Tage, deshalb zählt die Zahlung."
+       ],
+       [
+        "7a, 7b: Januarmiete, gezahlt 07.01.",
+        "Jahr 2",
+        "Zahlung und wirtschaftliche Zugehörigkeit im Jahr 2."
+       ],
+       [
+        "8a, 8b: Januarmiete, gezahlt 16.01.",
+        "Jahr 2",
+        "Zahlung im Jahr 2, außerhalb der 10 Tage."
+       ]
+      ]
+     }
     }
    ]
   },
@@ -5457,6 +5516,76 @@
    "richtig": 0,
    "weg": [
     "Wahr. Eine Steuer ist entscheidungsneutral, wenn sie die Rangfolge der Alternativen nicht verändert. Deshalb wählt man mit und ohne Steuer dieselbe Investition."
+   ]
+  },
+  {
+   "id": "mz-3a",
+   "thema": "werbungskosten-zufluss",
+   "titel": "Miete zwischen den Jahren",
+   "text": "Die Dezembermiete von Jahr 1 ist am 01.12. fällig. Der Mieter zahlt sie erst am 07.01. von Jahr 2. In welchem Jahr versteuert der Vermieter die Miete?",
+   "optionen": [
+    "Jahr 1",
+    "Jahr 2"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Jahr 2. Die Zahlung am 07.01. liegt zwar innerhalb der 10 Tage, die Fälligkeit am 01.12. aber nicht. Die Ausnahme greift deshalb nicht, und es zählt das Jahr der Zahlung (§ 11 Abs. 1 Satz 1 EStG)."
+   ]
+  },
+  {
+   "id": "mz-3b",
+   "thema": "werbungskosten-zufluss",
+   "titel": "Miete zwischen den Jahren",
+   "text": "Die Dezembermiete von Jahr 1 ist am 31.12. fällig. Der Mieter zahlt sie am 07.01. von Jahr 2. In welchem Jahr versteuert der Vermieter die Miete?",
+   "optionen": [
+    "Jahr 1",
+    "Jahr 2"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Jahr 1. Zahlung und Fälligkeit liegen beide zwischen 22.12. und 10.01. Die 10-Tage-Regel greift deshalb, und es zählt das Jahr, für das gezahlt wird (§ 11 Abs. 1 Satz 2 EStG)."
+   ]
+  },
+  {
+   "id": "mz-6a",
+   "thema": "werbungskosten-zufluss",
+   "titel": "Miete zwischen den Jahren",
+   "text": "Die Januarmiete von Jahr 2 ist am 01.01. fällig. Der Mieter zahlt sie schon am 29.12. von Jahr 1. In welchem Jahr versteuert der Vermieter die Miete?",
+   "optionen": [
+    "Jahr 1",
+    "Jahr 2"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Jahr 2. Zahlung und Fälligkeit liegen beide zwischen 22.12. und 10.01. Die 10-Tage-Regel greift deshalb, und es zählt das Jahr, für das gezahlt wird (§ 11 Abs. 1 Satz 2 EStG)."
+   ]
+  },
+  {
+   "id": "mz-6b",
+   "thema": "werbungskosten-zufluss",
+   "titel": "Miete zwischen den Jahren",
+   "text": "Die Januarmiete von Jahr 2 ist am 31.01. fällig. Der Mieter zahlt sie schon am 29.12. von Jahr 1. In welchem Jahr versteuert der Vermieter die Miete?",
+   "optionen": [
+    "Jahr 1",
+    "Jahr 2"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Jahr 1. Die Zahlung liegt innerhalb der 10 Tage, die Fälligkeit am 31.01. aber nicht. Die Ausnahme greift deshalb nicht, und es zählt das Jahr der Zahlung (§ 11 Abs. 1 Satz 1 EStG)."
+   ]
+  },
+  {
+   "id": "mz-5",
+   "thema": "werbungskosten-zufluss",
+   "titel": "Miete zwischen den Jahren",
+   "text": "Die Januarmiete von Jahr 2 ist am 01.01. fällig. Der Mieter zahlt sie schon am 10.12. von Jahr 1. In welchem Jahr versteuert der Vermieter die Miete?",
+   "optionen": [
+    "Jahr 1",
+    "Jahr 2"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Jahr 1. Die Zahlung am 10.12. liegt außerhalb der 10 Tage. Die Ausnahme greift deshalb nicht, und es zählt das Jahr der Zahlung (§ 11 Abs. 1 Satz 1 EStG)."
    ]
   }
  ]
