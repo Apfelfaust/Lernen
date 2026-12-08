@@ -20,15 +20,15 @@
     },
     {
      "typ": "text",
-     "inhalt": "**Bilanzierung** bedeutet, dass ein Kaufmann zum Stichtag sein Vermögen und seine Schulden in der Bilanz gegenüberstellt."
+     "inhalt": "**Bilanzierung** bedeutet, dass nur die Bilanz betrachtet wird, also die Gegenüberstellung von Vermögen und Schulden zum Stichtag."
     },
     {
      "typ": "text",
-     "inhalt": "Der **Jahresabschluss** umfasst mehr als die Bilanz. Der Jahresabschluss besteht aus Bilanz und Gewinn- und Verlustrechnung, bei Kapitalgesellschaften zusätzlich aus dem Anhang (§ 242 Abs. 3 und § 264 Abs. 1 HGB)."
+     "inhalt": "Der **Jahresabschluss** umfasst mehr: Bilanz, Gewinn- und Verlustrechnung und bei Kapitalgesellschaften zusätzlich den Anhang (§ 242 Abs. 3 und § 264 Abs. 1 HGB)."
     },
     {
      "typ": "text",
-     "inhalt": "Deshalb ist die Bilanz nur ein **Teil** des Jahresabschlusses. Wird das Wort „Bilanz“ für den ganzen Jahresabschluss benutzt, spricht man von der Bilanz im weiteren Sinn."
+     "inhalt": "Deshalb ist die Bilanz nur ein **Teil** des Jahresabschlusses."
     },
     {
      "typ": "frage",
@@ -105,11 +105,11 @@
     },
     {
      "typ": "text",
-     "inhalt": "Ein Adressat sind die **Eigentümer**. Die Eigentümer wollen wissen, wie rentabel ihr Kapital ist und wie viel ausgeschüttet werden kann."
+     "inhalt": "Ein Adressat ist die **Bank**. Die Bank will bei der Kreditvergabe sichern, dass Zins und Tilgung pünktlich gezahlt werden."
     },
     {
      "typ": "text",
-     "inhalt": "Ein zweiter Adressat sind die **Banken** als Kreditgeber. Die Banken prüfen die Bonität, also ob Zins und Tilgung künftig gezahlt werden können."
+     "inhalt": "Ein zweiter Adressat sind **potenzielle Investoren**. Die Investoren wollen ein langfristiges Wachstum des Unternehmens sehen."
     },
     {
      "typ": "frage",
@@ -122,11 +122,11 @@
     },
     {
      "typ": "text",
-     "inhalt": "Die **Prüfung** bedeutet, dass ein unabhängiger Abschlussprüfer kontrolliert, ob der Jahresabschluss den gesetzlichen Vorschriften entspricht (§ 316 HGB)."
+     "inhalt": "Die **Prüfung** bedeutet, dass bei mittelgroßen und großen Kapitalgesellschaften ein unabhängiger Abschlussprüfer, also ein Wirtschaftsprüfer oder vereidigter Buchprüfer, kontrolliert, ob der Jahresabschluss den gesetzlichen Vorschriften entspricht (§§ 316, 319 HGB)."
     },
     {
      "typ": "text",
-     "inhalt": "Die **Feststellung** bedeutet, dass der Jahresabschluss verbindlich gebilligt wird. Bei der GmbH stellen die Gesellschafter den Jahresabschluss fest."
+     "inhalt": "Die **Feststellung** bedeutet, dass die Gesellschafter den Jahresabschluss „absegnen“, also verbindlich billigen."
     },
     {
      "typ": "text",
@@ -166,9 +166,9 @@
      "titel": "Verständnisfrage 1 · Bilanzierung und Jahresabschluss",
      "frage": "Definieren Sie den Begriff Bilanzierung und grenzen Sie diesen vom Begriff Jahresabschluss ab.",
      "s": [
-      "**Bilanzierung** bedeutet, dass ein Kaufmann zum Stichtag sein {{Vermögen}} und seine {{Schulden}} in der Bilanz gegenüberstellt.",
-      "Der **Jahresabschluss** umfasst mehr als die Bilanz. Der Jahresabschluss besteht aus Bilanz und {{Gewinn- und Verlustrechnung|GuV|Gewinn und Verlustrechnung}}, bei Kapitalgesellschaften zusätzlich aus dem {{Anhang}} (§ 242 Abs. 3 und § 264 Abs. 1 HGB).",
-      "Deshalb ist die Bilanz nur ein **Teil** des Jahresabschlusses. Wird das Wort „Bilanz“ für den ganzen Jahresabschluss benutzt, spricht man von der Bilanz im {{weiteren}} Sinn."
+      "**Bilanzierung** bedeutet, dass nur die {{Bilanz}} betrachtet wird, also die Gegenüberstellung von Vermögen und Schulden zum Stichtag.",
+      "Der **Jahresabschluss** umfasst mehr: Bilanz, {{Gewinn- und Verlustrechnung|GuV}} und bei Kapitalgesellschaften zusätzlich den {{Anhang}} (§ 242 Abs. 3 und § 264 Abs. 1 HGB).",
+      "Deshalb ist die Bilanz nur ein **Teil** des Jahresabschlusses."
      ],
      "bild": "Der Jahresabschluss ist das ganze Menü, die Bilanz ist ein Gericht daraus."
     },
@@ -238,8 +238,8 @@
      "titel": "Verständnisfrage 3 · Zwei Bilanzadressaten mit Motiven",
      "frage": "Nennen Sie zwei Adressaten der Bilanzierung mit ihren möglichen Motiven.",
      "s": [
-      "Ein Adressat sind die **Eigentümer**. Die Eigentümer wollen wissen, wie rentabel ihr Kapital ist und wie viel {{ausgeschüttet}} werden kann.",
-      "Ein zweiter Adressat sind die **Banken** als Kreditgeber. Die Banken prüfen die {{Bonität|Kreditwürdigkeit}}, also ob Zins und Tilgung künftig gezahlt werden können."
+      "Ein Adressat ist die **Bank**. Die Bank will bei der Kreditvergabe sichern, dass Zins und {{Tilgung}} pünktlich gezahlt werden.",
+      "Ein zweiter Adressat sind **potenzielle Investoren**. Die Investoren wollen ein langfristiges {{Wachstum}} des Unternehmens sehen."
      ]
     },
     {
@@ -251,7 +251,7 @@
      "s": [
       "Die **Aufstellung** bedeutet, dass der Jahresabschluss erstellt wird. Verantwortlich ist die {{Geschäftsführung|Geschäftsführer}}, bei der Aktiengesellschaft der Vorstand.",
       "Die **Prüfung** bedeutet, dass bei mittelgroßen und großen Kapitalgesellschaften ein unabhängiger {{Abschlussprüfer|Wirtschaftsprüfer}}, also ein Wirtschaftsprüfer oder vereidigter Buchprüfer, kontrolliert, ob der Jahresabschluss den gesetzlichen Vorschriften entspricht (§§ 316, 319 HGB).",
-      "Die **Feststellung** bedeutet, dass der Jahresabschluss verbindlich gebilligt wird. Bei der GmbH stellen die {{Gesellschafter}} den Jahresabschluss fest.",
+      "Die **Feststellung** bedeutet, dass die {{Gesellschafter}} den Jahresabschluss „absegnen“, also verbindlich billigen.",
       "Die **Offenlegung** bedeutet, dass der Jahresabschluss im {{Unternehmensregister}} veröffentlicht wird. Verantwortlich ist wieder die Geschäftsführung (§ 325 HGB)."
      ]
     },
@@ -286,15 +286,15 @@
     },
     {
      "typ": "text",
-     "inhalt": "Die **Inventur** ist die Tätigkeit: Alle Vermögensgegenstände und Schulden werden durch Zählen, Messen und Wiegen erfasst (§ 240 HGB)."
+     "inhalt": "Die **Inventur** ist die Tätigkeit: Alle Vermögensgegenstände und Schulden werden durch Zählen, Messen und Wiegen aufgenommen (§ 240 HGB)."
     },
     {
      "typ": "text",
-     "inhalt": "Das **Inventar** ist das Ergebnis der Inventur. Das Inventar ist ein Verzeichnis aller Vermögensgegenstände und Schulden mit Menge, Art und Wert."
+     "inhalt": "Das **Inventar** ist das Ergebnis der Inventur. Das Inventar ist die Liste der tatsächlich aufgenommenen Bestände mit Menge, Art und Wert."
     },
     {
      "typ": "text",
-     "inhalt": "Das Inventar ist der Ausgangspunkt für die **Bilanz**. In die Bilanz werden nur die zusammengefassten Werte übernommen, nicht die Mengen."
+     "inhalt": "In die **Bilanz** kommen letztlich nur die Bestände, die durch die Inventur bestätigt wurden und im Inventar aufgeführt sind."
     },
     {
      "typ": "frage",
@@ -303,11 +303,11 @@
     },
     {
      "typ": "text",
-     "inhalt": "Ein Grundsatz ist die **Vollständigkeit**. Das bedeutet, dass alle Vermögensgegenstände und Schulden erfasst werden müssen, zum Beispiel auch Waren in einem Außenlager."
+     "inhalt": "Ein Grundsatz ist das **Vier-Augen-Prinzip**. Das bedeutet, dass zwei Personen zusammen aufnehmen, zum Beispiel zählt einer und der andere notiert die Bestände."
     },
     {
      "typ": "text",
-     "inhalt": "Ein zweiter Grundsatz ist die **Richtigkeit**. Das bedeutet, dass Art, Menge und Wert zutreffend erfasst werden, zum Beispiel durch tatsächliches Zählen, Messen oder Wiegen statt Schätzen."
+     "inhalt": "Ein zweiter Grundsatz ist die **Vollaufnahme**. Das bedeutet, dass alles in Augenschein genommen und gezählt werden muss, zum Beispiel auch die Waren in einem Außenlager."
     },
     {
      "typ": "frage",
@@ -335,9 +335,9 @@
      "titel": "Verständnisfrage 5 · Inventur, Inventar, Bilanz",
      "frage": "Beschreiben Sie die Verbindung zwischen Inventur, Inventar und Bilanz. Was wird letztlich in die Bilanz übernommen?",
      "s": [
-      "Die **Inventur** ist die Tätigkeit: Alle Vermögensgegenstände und Schulden werden durch Zählen, Messen und {{Wiegen}} erfasst (§ 240 HGB).",
-      "Das **Inventar** ist das Ergebnis der Inventur. Das Inventar ist ein Verzeichnis aller Vermögensgegenstände und Schulden mit {{Menge}}, Art und Wert.",
-      "Das Inventar ist der Ausgangspunkt für die **Bilanz**. In die Bilanz werden nur die zusammengefassten {{Werte}} übernommen, nicht die Mengen."
+      "Die **Inventur** ist die Tätigkeit: Alle Vermögensgegenstände und Schulden werden durch Zählen, Messen und {{Wiegen}} aufgenommen (§ 240 HGB).",
+      "Das **Inventar** ist das Ergebnis der Inventur. Das Inventar ist die Liste der tatsächlich aufgenommenen Bestände mit {{Menge}}, Art und Wert.",
+      "In die **Bilanz** kommen letztlich nur die Bestände, die durch die Inventur {{bestätigt}} wurden und im Inventar aufgeführt sind."
      ],
      "bild": "Inventur ist das Durchzählen des Kühlschranks, das Inventar ist die Liste mit allem, was drin ist, und die Bilanz zeigt nur noch die Summe in Euro je Fach."
     },
@@ -348,8 +348,8 @@
      "titel": "Verständnisfrage 6 · Grundsätze ordnungsmäßiger Inventur",
      "frage": "Nennen Sie zwei Grundsätze ordnungsmäßiger Inventurdurchführung und nennen Sie hierfür jeweils ein Beispiel.",
      "s": [
-      "Ein Grundsatz ist die **Vollständigkeit**. Das bedeutet, dass {{alle}} Vermögensgegenstände und Schulden erfasst werden müssen, zum Beispiel auch Waren in einem Außenlager.",
-      "Ein zweiter Grundsatz ist die **Richtigkeit**. Das bedeutet, dass Art, Menge und Wert zutreffend erfasst werden, zum Beispiel durch tatsächliches {{Zählen}}, Messen oder Wiegen statt Schätzen."
+      "Ein Grundsatz ist das **Vier-Augen-Prinzip**. Das bedeutet, dass zwei Personen zusammen aufnehmen, zum Beispiel {{zählt}} einer und der andere notiert die Bestände.",
+      "Ein zweiter Grundsatz ist die **Vollaufnahme**. Das bedeutet, dass alles in {{Augenschein}} genommen und gezählt werden muss, zum Beispiel auch die Waren in einem Außenlager."
      ]
     },
     {
@@ -398,7 +398,7 @@
     },
     {
      "typ": "text",
-     "inhalt": "Forschungsaufwendungen dürfen **nicht aktiviert** werden (§ 255 Abs. 2 Satz 4 HGB)."
+     "inhalt": "Forschungsaufwendungen können **nicht** als Vermögensgegenstand in die Bilanz aufgenommen werden (§ 255 Abs. 2 Satz 4 und Abs. 2a HGB), weil sie zu allgemein sind, noch nicht verkauft werden können und ihr künftiges Nutzenpotenzial fraglich ist."
     },
     {
      "typ": "text",
@@ -429,7 +429,7 @@
      "titel": "Verständnisfrage 9 · Forschungsaufwendungen als Vermögensgegenstand?",
      "frage": "Erläutern Sie die Bilanzierungsfähigkeit von Forschungsaufwendungen anhand der Kriterien für einen Vermögensgegenstand.",
      "s": [
-      "Forschungsaufwendungen dürfen **nicht aktiviert** werden (§ 255 Abs. 2 Satz 4 HGB).",
+      "Forschungsaufwendungen können **nicht** als Vermögensgegenstand in die Bilanz aufgenommen werden (§ 255 Abs. 2 Satz 4 und Abs. 2a HGB), weil sie zu allgemein sind, noch nicht {{verkauft}} werden können und ihr künftiges Nutzenpotenzial fraglich ist.",
       "Ein Vermögensgegenstand muss {{werthaltig}} sein, also einen künftigen wirtschaftlichen Nutzen haben. Außerdem muss ein Vermögensgegenstand greifbar und {{selbständig}} bewertbar beziehungsweise einzeln veräußerbar sein.",
       "Bei der Forschung ist noch völlig offen, ob jemals ein verwertbares Ergebnis entsteht. Das bedeutet, der Nutzen ist unsicher und es gibt noch keinen einzeln veräußerbaren Gegenstand. Deshalb erfüllen Forschungsaufwendungen die Kriterien nicht und bleiben {{Aufwand}}."
      ]
@@ -451,11 +451,11 @@
     },
     {
      "typ": "text",
-     "inhalt": "Ein Grundsatz ist das **Vorsichtsprinzip** (§ 252 Abs. 1 Nr. 4 HGB). Das bedeutet, dass vorsichtig bewertet wird, zum Beispiel muss ein drohender Verlust aus einem Auftrag schon jetzt als Rückstellung erfasst werden."
+     "inhalt": "Ein Grundsatz ist das **Imparitätsprinzip** (§ 252 Abs. 1 Nr. 4 HGB). Das bedeutet, dass drohende Risiken schon erfasst werden müssen. Zum Beispiel geht eine Anlage kaputt, dann muss sie neben der planmäßigen auch außerplanmäßig abgeschrieben werden."
     },
     {
      "typ": "text",
-     "inhalt": "Ein zweiter Grundsatz ist die **Einzelbewertung** (§ 252 Abs. 1 Nr. 3 HGB). Das bedeutet, dass jeder Vermögensgegenstand und jede Schuld einzeln bewertet wird, zum Beispiel darf der Kursverlust einer Aktie nicht mit dem Kursgewinn einer anderen Aktie verrechnet werden."
+     "inhalt": "Ein zweiter Grundsatz ist das **Periodisierungsprinzip** (§ 252 Abs. 1 Nr. 5 HGB). Das bedeutet, dass Aufwendungen und Erträge unabhängig von den Zahlungen erfasst werden, zum Beispiel über aktive und passive Rechnungsabgrenzungsposten."
     },
     {
      "typ": "tabelle",
@@ -512,6 +512,10 @@
      "inhalt": "Außerdem folgt daraus das **Imparitätsprinzip**: Drohende Verluste werden schon erfasst, sobald sie absehbar sind."
     },
     {
+     "typ": "text",
+     "inhalt": "Kurz gesagt: Im Zweifel soll sich der Kaufmann ärmer rechnen."
+    },
+    {
      "typ": "frage",
      "titel": "Verständnisfrage 12 · Realisationsprinzip und Realisationszeitpunkt",
      "inhalt": "Erläutern Sie das Realisationsprinzip in Bezug auf die zeitliche Realisation von Umsatzvorgängen. Welche Realisationszeitpunkte sind möglich und für welchen Zeitpunkt hat sich der Gesetzgeber entschieden?"
@@ -526,7 +530,7 @@
     },
     {
      "typ": "text",
-     "inhalt": "Der Gesetzgeber hat sich für die Lieferung beziehungsweise **Leistungserbringung** entschieden, weil dann der Anspruch auf die Gegenleistung so gut wie sicher ist."
+     "inhalt": "Der Gesetzgeber hat sich für die Lieferung beziehungsweise Leistung entschieden, weil dann die Gefahr auf den Käufer übergeht (**Gefahrenübergang**) und ein einklagbarer Anspruch auf die Gegenleistung entsteht."
     },
     {
      "typ": "text",
@@ -543,7 +547,7 @@
     },
     {
      "typ": "text",
-     "inhalt": "Das **Imparitätsprinzip** hat die Funktion, Risiken aus dem schwebenden Vertrag trotzdem zu erfassen. Das bedeutet, dass ein drohender Verlust schon vor der Erfüllung gezeigt werden muss, ein Gewinn aber erst nach der Erfüllung."
+     "inhalt": "Das **Imparitätsprinzip** hat die Funktion der Marktüberwachung während des schwebenden Geschäfts. Das bedeutet, dass ein drohender Verlust schon vor der Erfüllung gezeigt werden muss, ein Gewinn aber erst nach der Erfüllung."
     },
     {
      "typ": "text",
@@ -551,7 +555,7 @@
     },
     {
      "typ": "text",
-     "inhalt": "Zweite Folge auf der **Passivseite**: Für den drohenden Verlust wird eine Drohverlustrückstellung gebildet (§ 249 Abs. 1 Satz 1 HGB). Für Verbindlichkeiten gilt entsprechend das Höchstwertprinzip."
+     "inhalt": "Zweite Folge auf der **Passivseite**: Steigt eine Verbindlichkeit im Wert, muss sie nach dem Höchstwertprinzip zugeschrieben werden. Droht ein Verlust aus dem Vertrag selbst, wird eine Drohverlustrückstellung gebildet (§ 249 Abs. 1 Satz 1 HGB)."
     },
     {
      "typ": "frage",
@@ -579,8 +583,8 @@
      "titel": "Verständnisfrage 10 · Zwei GoB mit Norm und Beispiel",
      "frage": "Erläutern Sie zwei selbst ausgewählte GoB unter Angabe der Rechtsnorm sowie eines Beispiels.",
      "s": [
-      "Ein Grundsatz ist das **Vorsichtsprinzip** (§ 252 Abs. 1 Nr. 4 HGB). Das bedeutet, dass vorsichtig bewertet wird, zum Beispiel muss ein drohender Verlust aus einem Auftrag schon jetzt als {{Rückstellung}} erfasst werden.",
-      "Ein zweiter Grundsatz ist die **Einzelbewertung** (§ 252 Abs. 1 Nr. 3 HGB). Das bedeutet, dass jeder Vermögensgegenstand und jede Schuld {{einzeln}} bewertet wird, zum Beispiel darf der Kursverlust einer Aktie nicht mit dem Kursgewinn einer anderen Aktie verrechnet werden."
+      "Ein Grundsatz ist das **Imparitätsprinzip** (§ 252 Abs. 1 Nr. 4 HGB). Das bedeutet, dass drohende Risiken schon erfasst werden müssen. Zum Beispiel geht eine Anlage kaputt, dann muss sie neben der planmäßigen auch {{außerplanmäßig}} abgeschrieben werden.",
+      "Ein zweiter Grundsatz ist das **Periodisierungsprinzip** (§ 252 Abs. 1 Nr. 5 HGB). Das bedeutet, dass Aufwendungen und Erträge unabhängig von den {{Zahlungen}} erfasst werden, zum Beispiel über aktive und passive Rechnungsabgrenzungsposten."
      ],
      "tab": {
       "kopf": [
@@ -625,7 +629,8 @@
       "Das **Vorsichtsprinzip** bedeutet, dass der Kaufmann {{vorsichtig}} bewerten muss (§ 252 Abs. 1 Nr. 4 HGB).",
       "Deshalb darf sich der Kaufmann nicht reicher rechnen, als er ist, und die {{Gläubiger}} werden geschützt.",
       "Aus dem Vorsichtsprinzip folgt das **Realisationsprinzip**: Gewinne werden erst ausgewiesen, wenn sie {{realisiert}} sind.",
-      "Außerdem folgt daraus das **Imparitätsprinzip**: Drohende {{Verluste}} werden schon erfasst, sobald sie absehbar sind."
+      "Außerdem folgt daraus das **Imparitätsprinzip**: Drohende {{Verluste}} werden schon erfasst, sobald sie absehbar sind.",
+      "Kurz gesagt: Im Zweifel soll sich der Kaufmann {{ärmer}} rechnen."
      ]
     },
     {
@@ -637,7 +642,7 @@
      "s": [
       "Das **Realisationsprinzip** bedeutet, dass ein Umsatz und damit ein Gewinn erst ausgewiesen werden darf, wenn er {{realisiert}} ist (§ 252 Abs. 1 Nr. 4 HGB).",
       "Mögliche Realisationszeitpunkte sind der Vertragsabschluss, die Lieferung beziehungsweise Leistung und der {{Zahlungseingang}}.",
-      "Der Gesetzgeber hat sich für die {{Lieferung}} beziehungsweise **Leistungserbringung** entschieden, weil dann der Anspruch auf die Gegenleistung so gut wie sicher ist.",
+      "Der Gesetzgeber hat sich für die {{Lieferung}} beziehungsweise Leistung entschieden, weil dann die Gefahr auf den Käufer übergeht (**Gefahrenübergang**) und ein einklagbarer Anspruch auf die Gegenleistung entsteht.",
       "Deshalb wird eine Kundenanzahlung vor der Lieferung {{passiviert}} und erst bei Lieferung zum Ertrag."
      ]
     },
@@ -649,9 +654,9 @@
      "frage": "Erläutern Sie die Funktion des Imparitätsprinzips bei einem schwebenden Vertrag. Gehen Sie hierbei auf zwei mögliche Folgen für die Bilanzierung von Aktiva und Passiva bei eintretenden Risiken ein.",
      "s": [
       "Ein **schwebender Vertrag** ist ein Vertrag, den noch keine Seite erfüllt hat. Ein schwebender Vertrag wird deshalb grundsätzlich {{nicht}} bilanziert.",
-      "Das **Imparitätsprinzip** hat die Funktion, Risiken aus dem schwebenden Vertrag trotzdem zu erfassen. Das bedeutet, dass ein drohender {{Verlust}} schon vor der Erfüllung gezeigt werden muss, ein Gewinn aber erst nach der Erfüllung.",
+      "Das **Imparitätsprinzip** hat die Funktion der {{Marktüberwachung}} während des schwebenden Geschäfts. Das bedeutet, dass ein drohender Verlust schon vor der Erfüllung gezeigt werden muss, ein Gewinn aber erst nach der Erfüllung.",
       "Erste Folge auf der **Aktivseite**: Ist ein Vermögensgegenstand weniger wert, wird nach dem Niederstwertprinzip {{außerplanmäßig}} abgeschrieben (§ 253 Abs. 3 und 4 HGB).",
-      "Zweite Folge auf der **Passivseite**: Für den drohenden Verlust wird eine {{Drohverlustrückstellung|Rückstellung für drohende Verluste}} gebildet (§ 249 Abs. 1 Satz 1 HGB). Für Verbindlichkeiten gilt entsprechend das Höchstwertprinzip."
+      "Zweite Folge auf der **Passivseite**: Steigt eine Verbindlichkeit im Wert, muss sie nach dem {{Höchstwertprinzip}} zugeschrieben werden. Droht ein Verlust aus dem Vertrag selbst, wird eine Drohverlustrückstellung gebildet (§ 249 Abs. 1 Satz 1 HGB)."
      ],
      "bild": "Du bestellst im Dezember Waren für 10.000 €, Lieferung im Januar. Bis zum 31.12. fällt der Marktpreis auf 7.000 €. Der Vertrag ist noch nicht erfüllt, aber der Verlust von 3.000 € droht schon."
     },
@@ -705,11 +710,15 @@
     },
     {
      "typ": "text",
-     "inhalt": "Beim Kauf wirkt eine Investition noch **nicht** auf den Gewinn, weil nur ein Aktivtausch stattfindet, zum Beispiel Bank gegen Maschine."
+     "inhalt": "Die Aktivierung von **Anschaffungskosten** ist erfolgsneutral, weil nur ein Aktivtausch stattfindet, zum Beispiel Bank gegen Maschine."
     },
     {
      "typ": "text",
-     "inhalt": "Erfolgswirksam wird die Investition erst über die **Abschreibungen** in den Jahren der Nutzung. Das bedeutet, die Anschaffungs- oder Herstellungskosten werden als Aufwand auf die Nutzungsdauer verteilt."
+     "inhalt": "Werden **Herstellungskosten** aktiviert, entstehen Erträge aus der Aktivierung, zum Beispiel Entwicklungskosten an Erträge aus aktivierten Eigenleistungen (Fall 2)."
+    },
+    {
+     "typ": "text",
+     "inhalt": "Sobald die Investition genutzt werden kann, fallen Abschreibungen an. Das bedeutet, die Anschaffungs- oder Herstellungskosten werden als Aufwand auf die Nutzungsdauer verteilt."
     },
     {
      "typ": "text",
@@ -722,11 +731,11 @@
     },
     {
      "typ": "text",
-     "inhalt": "**Planmäßige Abschreibungen** sind durch das Periodisierungsprinzip und das Realisationsprinzip begründet. Das bedeutet, die Anschaffungskosten werden als Aufwand auf die Jahre verteilt, in denen der Vermögensgegenstand Erträge bringt."
+     "inhalt": "**Planmäßige Abschreibungen** sind durch das Vorsichtsprinzip und das Periodisierungsprinzip begründet. Das bedeutet, die Anschaffungskosten werden als Aufwand auf die Jahre der Nutzung verteilt."
     },
     {
      "typ": "text",
-     "inhalt": "**Außerplanmäßige Abschreibungen** sind durch das Vorsichtsprinzip und das Imparitätsprinzip begründet. Das bedeutet, eine Wertminderung wird als Verlust schon erfasst, sobald sie eintritt (Niederstwertprinzip)."
+     "inhalt": "**Außerplanmäßige Abschreibungen** sind durch das Imparitätsprinzip begründet. Das bedeutet, eine Wertminderung wird als Verlust schon erfasst, sobald sie eintritt (Niederstwertprinzip)."
     },
     {
      "typ": "frage",
@@ -747,7 +756,7 @@
     },
     {
      "typ": "text",
-     "inhalt": "Deshalb darf die Maschine nicht mit 5.000 € stehen bleiben, sondern wird auf den Schrottwert abgeschrieben."
+     "inhalt": "Deshalb darf die Maschine nicht mit 5.000 € stehen bleiben. Sie wird außerplanmäßig abgeschrieben und anschließend verkauft oder verschrottet."
     },
     {
      "typ": "frage",
@@ -756,11 +765,11 @@
     },
     {
      "typ": "text",
-     "inhalt": "Planmäßige Abschreibungen setzen eine Nutzungsdauer voraus, über die ein Vermögensgegenstand dauerhaft genutzt wird."
+     "inhalt": "Planmäßige Abschreibungen sind im Umlaufvermögen nicht möglich, weil das Umlaufvermögen nicht länger als ein Jahr im Unternehmen verbleibt."
     },
     {
      "typ": "text",
-     "inhalt": "Gegenstände des Umlaufvermögens werden nicht dauerhaft genutzt, sondern verbraucht oder verkauft. Deshalb gibt es im Umlaufvermögen keine Nutzungsdauer und keine planmäßigen Abschreibungen."
+     "inhalt": "Gegenstände des Umlaufvermögens werden nicht dauerhaft genutzt, sondern verbraucht oder verkauft. Deshalb gibt es keine Nutzungsdauer, auf die man Abschreibungen verteilen könnte."
     },
     {
      "typ": "text",
@@ -788,8 +797,9 @@
      "titel": "Verständnisfrage 16 · Wann wirkt eine Investition auf den Gewinn?",
      "frage": "Wann wirken sich Investitionen in Form von Anschaffungs- und Herstellungskosten erfolgswirksam aus?",
      "s": [
-      "Beim Kauf wirkt eine Investition noch **nicht** auf den Gewinn, weil nur ein {{Aktivtausch}} stattfindet, zum Beispiel Bank gegen Maschine.",
-      "Erfolgswirksam wird die Investition erst über die **Abschreibungen** in den Jahren der Nutzung. Das bedeutet, die Anschaffungs- oder Herstellungskosten werden als {{Aufwand}} auf die Nutzungsdauer verteilt.",
+      "Die Aktivierung von **Anschaffungskosten** ist {{erfolgsneutral}}, weil nur ein Aktivtausch stattfindet, zum Beispiel Bank gegen Maschine.",
+      "Werden **Herstellungskosten** aktiviert, entstehen {{Erträge}} aus der Aktivierung, zum Beispiel Entwicklungskosten an Erträge aus aktivierten Eigenleistungen (Fall 2).",
+      "Sobald die Investition genutzt werden kann, fallen {{Abschreibungen}} an. Das bedeutet, die Anschaffungs- oder Herstellungskosten werden als Aufwand auf die Nutzungsdauer verteilt.",
       "Bei nicht abnutzbaren Vermögensgegenständen wie Grundstücken wirkt die Investition erst beim {{Verkauf}} oder bei einer außerplanmäßigen Abschreibung auf den Gewinn."
      ]
     },
@@ -800,8 +810,8 @@
      "titel": "Verständnisfrage 17 · GoB hinter den Abschreibungen",
      "frage": "Durch welche GoB sind planmäßige u. außerplanmäßige Abschreibungen begründet?",
      "s": [
-      "**Planmäßige Abschreibungen** sind durch das {{Periodisierungsprinzip}} und das Realisationsprinzip begründet. Das bedeutet, die Anschaffungskosten werden als Aufwand auf die Jahre verteilt, in denen der Vermögensgegenstand Erträge bringt.",
-      "**Außerplanmäßige Abschreibungen** sind durch das Vorsichtsprinzip und das {{Imparitätsprinzip}} begründet. Das bedeutet, eine Wertminderung wird als Verlust schon erfasst, sobald sie eintritt (Niederstwertprinzip)."
+      "**Planmäßige Abschreibungen** sind durch das {{Vorsichtsprinzip}} und das Periodisierungsprinzip begründet. Das bedeutet, die Anschaffungskosten werden als Aufwand auf die Jahre der Nutzung verteilt.",
+      "**Außerplanmäßige Abschreibungen** sind durch das {{Imparitätsprinzip}} begründet. Das bedeutet, eine Wertminderung wird als Verlust schon erfasst, sobald sie eintritt (Niederstwertprinzip)."
      ]
     },
     {
@@ -814,7 +824,7 @@
       "Die Meinung des Geschäftsführers ist falsch, die Maschine muss {{außerplanmäßig}} abgeschrieben werden.",
       "Die Maschine steht seit einem Jahr ungenutzt und ihre Artikel sind nicht mehr verkäuflich. Das bedeutet, der Wert der Maschine ist voraussichtlich {{dauerhaft}} gesunken.",
       "Bei voraussichtlich dauernder Wertminderung besteht im Anlagevermögen eine **Pflicht** zur außerplanmäßigen Abschreibung auf den niedrigeren beizulegenden Wert (§ 253 Abs. 3 Satz 5 HGB).",
-      "Deshalb darf die Maschine nicht mit 5.000 € stehen bleiben, sondern wird auf den {{Schrottwert|Veräußerungswert|Verkaufswert}} abgeschrieben."
+      "Deshalb darf die Maschine nicht mit 5.000 € stehen bleiben. Sie wird außerplanmäßig abgeschrieben und anschließend {{verkauft}} oder verschrottet."
      ]
     },
     {
@@ -824,8 +834,8 @@
      "titel": "Verständnisfrage 19 · Keine planmäßige Abschreibung im Umlaufvermögen",
      "frage": "Warum sind planmäßige Abschreibungen für das UV nicht möglich?",
      "s": [
-      "Planmäßige Abschreibungen setzen eine {{Nutzungsdauer}} voraus, über die ein Vermögensgegenstand dauerhaft genutzt wird.",
-      "Gegenstände des Umlaufvermögens werden nicht dauerhaft genutzt, sondern {{verbraucht}} oder verkauft. Deshalb gibt es im Umlaufvermögen keine Nutzungsdauer und keine planmäßigen Abschreibungen.",
+      "Planmäßige Abschreibungen sind im Umlaufvermögen nicht möglich, weil das Umlaufvermögen nicht länger als ein {{Jahr}} im Unternehmen verbleibt.",
+      "Gegenstände des Umlaufvermögens werden nicht dauerhaft genutzt, sondern verbraucht oder verkauft. Deshalb gibt es keine {{Nutzungsdauer}}, auf die man Abschreibungen verteilen könnte.",
       "Stattdessen gilt das **strenge Niederstwertprinzip**: Ist der Wert am Stichtag niedriger, muss abgeschrieben werden, auch wenn die Wertminderung nur {{vorübergehend}} ist (§ 253 Abs. 4 HGB)."
      ]
     }
@@ -879,7 +889,7 @@
     },
     {
      "typ": "text",
-     "inhalt": "Die **Entwicklungskosten** von 30.000 € dürfen aktiviert werden (§ 248 Abs. 2 HGB). Das bedeutet, der Jahresüberschuss steigt im Vergleich zur Nichtaktivierung um 30.000 €, deshalb rechnet sich die Gesellschaft reicher."
+     "inhalt": "Die **Entwicklungskosten** von 30.000 € dürfen aktiviert werden (§ 248 Abs. 2 HGB). Das bedeutet, die Erträge steigen um 30.000 €, deshalb rechnet sich die Gesellschaft reicher. Buchung: Entwicklungskosten an Erträge aus aktivierten Eigenleistungen 30.000 €."
     },
     {
      "typ": "text",
@@ -938,6 +948,10 @@
     {
      "typ": "text",
      "inhalt": "**Steuerrecht:** Steuerlich wird der Firmenwert über 15 Jahre abgeschrieben (§ 7 Abs. 1 Satz 3 EStG). Ist die Nutzungsdauer in der Handelsbilanz kürzer, zum Beispiel 10 Jahre, ist der Wert in der Handelsbilanz niedriger als in der Steuerbilanz. Deshalb entstehen aktive latente Steuern."
+    },
+    {
+     "typ": "text",
+     "inhalt": "Steuerlich ist eine außerplanmäßige Abschreibung ein Wahlrecht, und nach einer außerplanmäßigen Abschreibung besteht ein Wertaufholungsgebot (§ 6 Abs. 1 Nr. 1 Satz 4 EStG)."
     },
     {
      "typ": "frage",
@@ -1022,7 +1036,7 @@
      "frage": "Erläutern Sie die Folgen auf die Ertragslage aus der Aktivierung von „Entwicklungskosten“ (selbst geschaffene immaterielle VG des AV nach § 248 Abs. 2 HGB). Lt. Unternehmensangaben betragen für das Geschäftsjahr die Summe der Forschungskosten 100.000 €, die Entwicklungskosten aus der Entwicklung eines Prototypen betragen 30.000 €. Der Geschäftsführer möchte sich im HGB-Jahresabschluss unbedingt reicher rechnen.",
      "s": [
       "Die **Forschungskosten** von 100.000 € dürfen nicht aktiviert werden und mindern als {{Aufwand}} den Jahresüberschuss (§ 255 Abs. 2 Satz 4 HGB).",
-      "Die **Entwicklungskosten** von 30.000 € dürfen aktiviert werden (§ 248 Abs. 2 HGB). Das bedeutet, der Jahresüberschuss steigt im Vergleich zur Nichtaktivierung um {{30.000}} €, deshalb rechnet sich die Gesellschaft reicher.",
+      "Die **Entwicklungskosten** von 30.000 € dürfen aktiviert werden (§ 248 Abs. 2 HGB). Das bedeutet, die Erträge steigen um {{30.000}} €, deshalb rechnet sich die Gesellschaft reicher. Buchung: Entwicklungskosten an Erträge aus aktivierten Eigenleistungen 30.000 €.",
       "Steuerlich ist die Aktivierung verboten (§ 5 Abs. 2 EStG). Deshalb entstehen passive latente Steuern von 30 % × 30.000 € = {{9.000}} €, die den Jahresüberschuss wieder mindern. Der Gewinn steigt also netto um 21.000 €.",
       "In den Folgejahren kehrt sich der Effekt um, weil die aktivierten Entwicklungskosten **abgeschrieben** werden. Außerdem gilt für 21.000 € eine {{Ausschüttungssperre}} (§ 268 Abs. 8 HGB), und das Wahlrecht muss künftig beibehalten werden (Ansatzstetigkeit)."
      ]
@@ -1052,7 +1066,8 @@
       "**Erstbewertung:** Der Firmenwert wird mit den Anschaffungskosten angesetzt. Das bedeutet: Kaufpreis minus {{Zeitwert}} der Vermögensgegenstände abzüglich der Schulden.",
       "**Folgebewertung:** Der Firmenwert nutzt sich ab, deshalb wird er planmäßig über die Nutzungsdauer abgeschrieben. Lässt sich die Nutzungsdauer nicht verlässlich schätzen, sind es {{10}} Jahre (§ 253 Abs. 3 HGB). Bei dauernder Wertminderung wird außerplanmäßig abgeschrieben, eine spätere Zuschreibung ist {{verboten}} (§ 253 Abs. 5 Satz 2 HGB).",
       "**Anhang:** Der {{Abschreibungszeitraum}} muss im Anhang erläutert werden (§ 285 Nr. 13 HGB).",
-      "**Steuerrecht:** Steuerlich wird der Firmenwert über {{15}} Jahre abgeschrieben (§ 7 Abs. 1 Satz 3 EStG). Ist die Nutzungsdauer in der Handelsbilanz kürzer, zum Beispiel 10 Jahre, ist der Wert in der Handelsbilanz niedriger als in der Steuerbilanz. Deshalb entstehen {{aktive}} latente Steuern."
+      "**Steuerrecht:** Steuerlich wird der Firmenwert über {{15}} Jahre abgeschrieben (§ 7 Abs. 1 Satz 3 EStG). Ist die Nutzungsdauer in der Handelsbilanz kürzer, zum Beispiel 10 Jahre, ist der Wert in der Handelsbilanz niedriger als in der Steuerbilanz. Deshalb entstehen {{aktive}} latente Steuern.",
+      "Steuerlich ist eine außerplanmäßige Abschreibung ein Wahlrecht, und nach einer außerplanmäßigen Abschreibung besteht ein {{Wertaufholungsgebot}} (§ 6 Abs. 1 Nr. 1 Satz 4 EStG)."
      ],
      "bild": "Du kaufst einen Falafel-Imbiss. Inventar abzüglich Schulden ist 100.000 € wert, du zahlst aber 150.000 € für Stammkunden und Ruf. Die 50.000 € Aufpreis sind der Geschäfts- oder Firmenwert."
     },
@@ -1270,6 +1285,10 @@
      "inhalt": "Deshalb wird die Rückstellung mit dem Barwert angesetzt, damit die Vermögenslage zutreffend und nicht zu schlecht dargestellt wird. Der Zinssatz ist der durchschnittliche Marktzins der vergangenen sieben Jahre, den die Bundesbank veröffentlicht."
     },
     {
+     "typ": "text",
+     "inhalt": "Als Folge wird der Aufwand aus der Rückstellungsbildung um die kalkulatorischen Zinsen geringer."
+    },
+    {
      "typ": "frage",
      "titel": "Verständnisfrage 31 · Rückstellung für einen Rechtsstreit",
      "inhalt": "Der Geschäftsführer der X GmbH möchte eine Rückstellung für einen Rechtsstreit nicht passivieren. Die Klageschrift liegt bereits dem Anwalt A der X GmbH vor. A rechnet damit, dass die X GmbH Schadenersatz leisten muss. Was raten Sie dem Geschäftsführer?"
@@ -1339,7 +1358,8 @@
      "s": [
       "Rückstellungen mit einer Restlaufzeit von mehr als einem Jahr müssen {{abgezinst}} werden (§ 253 Abs. 2 HGB).",
       "Die Zahlung erfolgt erst in der Zukunft. Bis dahin kann das Geld angelegt werden und {{Zinsen}} bringen. Das bedeutet, die heutige Belastung ist geringer als der spätere Zahlbetrag.",
-      "Deshalb wird die Rückstellung mit dem {{Barwert}} angesetzt, damit die Vermögenslage zutreffend und nicht zu schlecht dargestellt wird. Der Zinssatz ist der durchschnittliche Marktzins der vergangenen sieben Jahre, den die Bundesbank veröffentlicht."
+      "Deshalb wird die Rückstellung mit dem {{Barwert}} angesetzt, damit die Vermögenslage zutreffend und nicht zu schlecht dargestellt wird. Der Zinssatz ist der durchschnittliche Marktzins der vergangenen sieben Jahre, den die Bundesbank veröffentlicht.",
+      "Als Folge wird der Aufwand aus der Rückstellungsbildung um die kalkulatorischen {{Zinsen}} geringer."
      ]
     },
     {
@@ -1393,11 +1413,11 @@
     },
     {
      "typ": "text",
-     "inhalt": "Aktive latente Steuern entstehen, wenn die Handelsbilanz einen niedrigeren Aktivposten oder einen höheren Passivposten zeigt als die Steuerbilanz."
+     "inhalt": "Aktive latente Steuern entstehen, wenn sich der Kaufmann aus Sicht des HGB ärmer rechnet als im Steuerrecht."
     },
     {
      "typ": "text",
-     "inhalt": "Beispiel: Ein gekaufter Firmenwert wird in der Handelsbilanz über 10 Jahre, in der Steuerbilanz über 15 Jahre abgeschrieben. Das bedeutet, heute wird steuerlich mehr Gewinn versteuert als handelsrechtlich ausgewiesen, später kehrt sich das um."
+     "inhalt": "Beispiel: Eine Drohverlustrückstellung muss in der Handelsbilanz gebildet werden, in der Steuerbilanz ist sie verboten (§ 5 Abs. 4a EStG, Fall 3)."
     },
     {
      "typ": "text",
@@ -1447,7 +1467,7 @@
     },
     {
      "typ": "text",
-     "inhalt": "Passive latente Steuern entstehen, wenn die Handelsbilanz einen höheren Aktivposten oder einen niedrigeren Passivposten zeigt als die Steuerbilanz."
+     "inhalt": "Passive latente Steuern entstehen, wenn sich der Kaufmann aus Sicht des HGB reicher rechnet als im Steuerrecht."
     },
     {
      "typ": "text",
@@ -1484,8 +1504,8 @@
      "titel": "Verständnisfrage 33 · Aktive latente Steuern mit Beispiel",
      "frage": "Erklären Sie anhand eines Beispiels, wie eine aktive latente Steuerabgrenzung entstehen kann. Berechnen Sie für Aufgabe 24 die latenten Steuern.",
      "s": [
-      "Aktive latente Steuern entstehen, wenn die Handelsbilanz einen {{niedrigeren}} Aktivposten oder einen höheren Passivposten zeigt als die Steuerbilanz.",
-      "Beispiel: Ein gekaufter Firmenwert wird in der Handelsbilanz über 10 Jahre, in der Steuerbilanz über {{15}} Jahre abgeschrieben. Das bedeutet, heute wird steuerlich mehr Gewinn versteuert als handelsrechtlich ausgewiesen, später kehrt sich das um.",
+      "Aktive latente Steuern entstehen, wenn sich der Kaufmann aus Sicht des HGB {{ärmer}} rechnet als im Steuerrecht.",
+      "Beispiel: Eine Drohverlustrückstellung muss in der Handelsbilanz gebildet werden, in der Steuerbilanz ist sie {{verboten}} (§ 5 Abs. 4a EStG, Fall 3).",
       "Für Aufgabe 24 zum 31.12.01: Differenz = 140.000 € − 135.000 € = 5.000 €, aktive latente Steuern = 30 % × 5.000 € = {{1.500}} €.",
       "Zum 31.12.02: Differenz = 130.000 € − 120.000 € = 10.000 €, aktive latente Steuern = {{3.000}} €. Für aktive latente Steuern besteht ein Aktivierungswahlrecht (§ 274 Abs. 1 Satz 2 HGB)."
      ],
@@ -1529,7 +1549,7 @@
      "titel": "Verständnisfrage 34 · Passive latente Steuern mit Beispiel",
      "frage": "Erklären Sie anhand eines Beispiels, wie eine passive latente Steuerabgrenzung entstehen kann.",
      "s": [
-      "Passive latente Steuern entstehen, wenn die Handelsbilanz einen {{höheren}} Aktivposten oder einen niedrigeren Passivposten zeigt als die Steuerbilanz.",
+      "Passive latente Steuern entstehen, wenn sich der Kaufmann aus Sicht des HGB {{reicher}} rechnet als im Steuerrecht.",
       "Beispiel: Entwicklungskosten von 100.000 € werden in der Handelsbilanz aktiviert (§ 248 Abs. 2 HGB), in der Steuerbilanz besteht ein {{Aktivierungsverbot}} (§ 5 Abs. 2 EStG).",
       "Das bedeutet, die Handelsbilanz rechnet sich reicher. Die heute gesparte Steuer wird in späteren Jahren nachgeholt, wenn die Entwicklungskosten in der Handelsbilanz abgeschrieben werden.",
       "Deshalb werden passive latente Steuern von 30 % × 100.000 € = {{30.000}} € gebildet (Pflicht, § 274 Abs. 1 Satz 1 HGB)."
@@ -1552,15 +1572,15 @@
     },
     {
      "typ": "text",
-     "inhalt": "Beide Verfahren führen zum gleichen Jahresergebnis, gliedern die Aufwendungen aber unterschiedlich (§ 275 HGB)."
+     "inhalt": "Beide Verfahren führen zum gleichen Jahresergebnis, gliedern die Aufwendungen aber unterschiedlich."
     },
     {
      "typ": "text",
-     "inhalt": "Das **Gesamtkostenverfahren** zeigt alle Aufwendungen der Periode nach **Arten**, zum Beispiel Material, Personal und Abschreibungen. Deshalb werden auch Aufwendungen für Produkte auf Lager gezeigt und über die Bestandsveränderungen korrigiert."
+     "inhalt": "Das **Gesamtkostenverfahren** (§ 275 Abs. 2 HGB) zeigt alle Aufwendungen nach Arten, zum Beispiel Material und Personal. Dafür reicht eine Inventur aus, eine Kostenrechnung ist nicht nötig."
     },
     {
      "typ": "text",
-     "inhalt": "Das **Umsatzkostenverfahren** zeigt nur die Aufwendungen der verkauften Produkte, gegliedert nach **Funktionen** wie Herstellung, Vertrieb und Verwaltung."
+     "inhalt": "Das **Umsatzkostenverfahren** (§ 275 Abs. 3 HGB) zeigt nur die Aufwendungen der verkauften Produkte, gegliedert nach Funktionen wie Herstellung, Vertrieb und Verwaltung. Dafür braucht man eine Kostenrechnung."
     },
     {
      "typ": "frage",
@@ -1584,21 +1604,25 @@
      "inhalt": "Die **Entlastungsfunktion** bedeutet, dass bestimmte Angaben wahlweise im Anhang statt in der Bilanz gemacht werden dürfen. Die Korrekturfunktion bedeutet, dass zusätzliche Angaben nötig sind, wenn der Jahresabschluss sonst kein zutreffendes Bild vermittelt (§ 264 Abs. 2 Satz 2 HGB)."
     },
     {
+     "typ": "text",
+     "inhalt": "Der Anhang betrachtet die Vergangenheit."
+    },
+    {
      "typ": "frage",
      "titel": "Verständnisfrage 37 · Funktionen des Lageberichts",
      "inhalt": "Welche Funktionen hat der Lagebericht?"
     },
     {
      "typ": "text",
-     "inhalt": "Der Lagebericht ist ein eigenständiger Bericht neben dem Jahresabschluss und ist für mittelgroße und große Kapitalgesellschaften Pflicht (§ 264 Abs. 1 und § 289 HGB)."
+     "inhalt": "Der Lagebericht ist für mittelgroße und große Kapitalgesellschaften Pflicht (§ 264 Abs. 1 und § 289 HGB)."
     },
     {
      "typ": "text",
-     "inhalt": "Die **Informationsfunktion** bedeutet, dass der Lagebericht über den Geschäftsverlauf und die Lage des Unternehmens berichtet."
+     "inhalt": "Der Lagebericht betrachtet sowohl die **Vergangenheit** als auch die **Zukunft**."
     },
     {
      "typ": "text",
-     "inhalt": "Die **Prognosefunktion** bedeutet, dass der Lagebericht die voraussichtliche Entwicklung mit wesentlichen Chancen und Risiken beschreibt. Deshalb ist der Lagebericht zukunftsorientiert, während der Jahresabschluss vergangenheitsbezogen ist."
+     "inhalt": "Die Vergangenheit zeigt er durch die Darstellung des Geschäftsverlaufs, die Zukunft durch die Darstellung künftiger Risiken und Entwicklungen. Deshalb geht der Lagebericht über den Anhang hinaus, der nur die Vergangenheit betrachtet."
     },
     {
      "typ": "frage",
@@ -1611,7 +1635,7 @@
     },
     {
      "typ": "text",
-     "inhalt": "Bei Kapitalgesellschaften haftet nur das Gesellschaftsvermögen. Deshalb sind Gläubiger und Anleger darauf angewiesen, dass die Zahlen stimmen."
+     "inhalt": "Grund sind das Vorsichtsprinzip und der Gläubigerschutz: Bei Kapitalgesellschaften haftet nur das Gesellschaftsvermögen, deshalb sind Gläubiger darauf angewiesen, dass die Zahlen stimmen."
     },
     {
      "typ": "text",
@@ -1632,7 +1656,7 @@
     },
     {
      "typ": "text",
-     "inhalt": "Bei Kapitalgesellschaften haftet nur das Gesellschaftsvermögen. Deshalb sollen Gläubiger, Lieferanten und die Öffentlichkeit die wirtschaftliche Lage einsehen können (Gläubigerschutz)."
+     "inhalt": "Grund sind das Vorsichtsprinzip und der Gläubigerschutz: Bei Kapitalgesellschaften haftet nur das Gesellschaftsvermögen, deshalb sollen Gläubiger, Lieferanten und die Öffentlichkeit die wirtschaftliche Lage einsehen können."
     },
     {
      "typ": "text",
@@ -1647,9 +1671,9 @@
      "titel": "Verständnisfrage 35 · Gesamtkosten- vs. Umsatzkostenverfahren",
      "frage": "Unterscheiden Sie das für die GuVR mögliche Gesamtkostenverfahren vom Umsatzkostenverfahren.",
      "s": [
-      "Beide Verfahren führen zum {{gleichen}} Jahresergebnis, gliedern die Aufwendungen aber unterschiedlich (§ 275 HGB).",
-      "Das **Gesamtkostenverfahren** zeigt alle Aufwendungen der Periode nach **Arten**, zum Beispiel Material, Personal und Abschreibungen. Deshalb werden auch Aufwendungen für Produkte auf Lager gezeigt und über die {{Bestandsveränderungen}} korrigiert.",
-      "Das **Umsatzkostenverfahren** zeigt nur die Aufwendungen der {{verkauften}} Produkte, gegliedert nach **Funktionen** wie Herstellung, Vertrieb und Verwaltung."
+      "Beide Verfahren führen zum {{gleichen}} Jahresergebnis, gliedern die Aufwendungen aber unterschiedlich.",
+      "Das **Gesamtkostenverfahren** (§ 275 Abs. 2 HGB) zeigt alle Aufwendungen nach Arten, zum Beispiel Material und Personal. Dafür reicht eine {{Inventur}} aus, eine Kostenrechnung ist nicht nötig.",
+      "Das **Umsatzkostenverfahren** (§ 275 Abs. 3 HGB) zeigt nur die Aufwendungen der verkauften Produkte, gegliedert nach Funktionen wie Herstellung, Vertrieb und Verwaltung. Dafür braucht man eine {{Kostenrechnung}}."
      ]
     },
     {
@@ -1662,7 +1686,8 @@
       "Der Anhang ist bei Kapitalgesellschaften ein Pflichtbestandteil des Jahresabschlusses (§ 264 Abs. 1 HGB) und hat vier Funktionen.",
       "Die **Erläuterungsfunktion** bedeutet, dass Posten der Bilanz und der Gewinn- und Verlustrechnung erklärt werden, zum Beispiel die {{Bewertungsmethoden}}.",
       "Die **Ergänzungsfunktion** bedeutet, dass zusätzliche Informationen gegeben werden, die nicht in der Bilanz stehen, zum Beispiel {{Haftungsverhältnisse}}.",
-      "Die **Entlastungsfunktion** bedeutet, dass bestimmte Angaben wahlweise im Anhang statt in der Bilanz gemacht werden dürfen. Die {{Korrekturfunktion}} bedeutet, dass zusätzliche Angaben nötig sind, wenn der Jahresabschluss sonst kein zutreffendes Bild vermittelt (§ 264 Abs. 2 Satz 2 HGB)."
+      "Die **Entlastungsfunktion** bedeutet, dass bestimmte Angaben wahlweise im Anhang statt in der Bilanz gemacht werden dürfen. Die {{Korrekturfunktion}} bedeutet, dass zusätzliche Angaben nötig sind, wenn der Jahresabschluss sonst kein zutreffendes Bild vermittelt (§ 264 Abs. 2 Satz 2 HGB).",
+      "Der Anhang betrachtet die {{Vergangenheit}}."
      ]
     },
     {
@@ -1672,9 +1697,9 @@
      "titel": "Verständnisfrage 37 · Funktionen des Lageberichts",
      "frage": "Welche Funktionen hat der Lagebericht?",
      "s": [
-      "Der Lagebericht ist ein eigenständiger Bericht neben dem Jahresabschluss und ist für {{mittelgroße}} und große Kapitalgesellschaften Pflicht (§ 264 Abs. 1 und § 289 HGB).",
-      "Die **Informationsfunktion** bedeutet, dass der Lagebericht über den {{Geschäftsverlauf}} und die Lage des Unternehmens berichtet.",
-      "Die **Prognosefunktion** bedeutet, dass der Lagebericht die voraussichtliche Entwicklung mit wesentlichen {{Chancen}} und Risiken beschreibt. Deshalb ist der Lagebericht zukunftsorientiert, während der Jahresabschluss vergangenheitsbezogen ist."
+      "Der Lagebericht ist für {{mittelgroße}} und große Kapitalgesellschaften Pflicht (§ 264 Abs. 1 und § 289 HGB).",
+      "Der Lagebericht betrachtet sowohl die **Vergangenheit** als auch die **Zukunft**.",
+      "Die Vergangenheit zeigt er durch die Darstellung des {{Geschäftsverlaufs}}, die Zukunft durch die Darstellung künftiger {{Risiken}} und Entwicklungen. Deshalb geht der Lagebericht über den Anhang hinaus, der nur die Vergangenheit betrachtet."
      ]
     },
     {
@@ -1685,7 +1710,7 @@
      "frage": "Warum müssen die Jahresabschlüsse bestimmter Rechtsformen durch einen Wirtschaftsprüfer geprüft werden?",
      "s": [
       "Mittelgroße und große Kapitalgesellschaften müssen ihren Jahresabschluss prüfen lassen (§ 316 HGB).",
-      "Bei Kapitalgesellschaften haftet nur das {{Gesellschaftsvermögen}}. Deshalb sind Gläubiger und Anleger darauf angewiesen, dass die Zahlen stimmen.",
+      "Grund sind das {{Vorsichtsprinzip}} und der Gläubigerschutz: Bei Kapitalgesellschaften haftet nur das Gesellschaftsvermögen, deshalb sind Gläubiger darauf angewiesen, dass die Zahlen stimmen.",
       "Ein unabhängiger, sachkundiger {{Wirtschaftsprüfer|Abschlussprüfer}} prüft, ob der Jahresabschluss den gesetzlichen Vorschriften entspricht. Das schafft Vertrauen in die Zahlen und dient dem Gläubiger- und Anlegerschutz.",
       "Ohne Prüfung kann der Jahresabschluss nicht {{festgestellt}} werden (§ 316 Abs. 1 Satz 2 HGB)."
      ]
@@ -1698,7 +1723,7 @@
      "frage": "Warum müssen bestimmte Unternehmen ihren Jahresabschluss offenlegen?",
      "s": [
       "Kapitalgesellschaften müssen ihren Jahresabschluss im {{Unternehmensregister}} offenlegen (§ 325 HGB).",
-      "Bei Kapitalgesellschaften haftet nur das Gesellschaftsvermögen. Deshalb sollen Gläubiger, Lieferanten und die Öffentlichkeit die wirtschaftliche Lage einsehen können ({{Gläubigerschutz}}).",
+      "Grund sind das {{Vorsichtsprinzip}} und der Gläubigerschutz: Bei Kapitalgesellschaften haftet nur das Gesellschaftsvermögen, deshalb sollen Gläubiger, Lieferanten und die Öffentlichkeit die wirtschaftliche Lage einsehen können.",
       "Kleine Kapitalgesellschaften haben Erleichterungen, Kleinstkapitalgesellschaften dürfen die Bilanz nur hinterlegen. Bei Verstößen setzt das Bundesamt für Justiz ein {{Ordnungsgeld}} fest."
      ]
     }
@@ -2161,15 +2186,11 @@
     },
     {
      "typ": "text",
-     "inhalt": "Bilanzanalyse bedeutet, die Informationen aus Jahresabschluss und Lagebericht aufzubereiten und auszuwerten."
+     "inhalt": "Bilanzanalyse bedeutet, das Unternehmen unter Neutralisierung der Bilanzpolitik nach den Interessen Dritter zu analysieren."
     },
     {
      "typ": "text",
-     "inhalt": "Ziel ist ein Urteil über die wirtschaftliche Lage, also die Vermögens-, Finanz- und Ertragslage, und über die künftige Entwicklung des Unternehmens."
-    },
-    {
-     "typ": "text",
-     "inhalt": "Dazu wird die Bilanz zu einer Strukturbilanz umgebaut und mit Kennzahlen ausgewertet."
+     "inhalt": "Ziel ist ein Urteil über die Vermögens-, Finanz- und Ertragslage. Dazu wird die Bilanz zu einer Strukturbilanz umgebaut und mit Kennzahlen ausgewertet."
     },
     {
      "typ": "frage",
@@ -2178,11 +2199,11 @@
     },
     {
      "typ": "text",
-     "inhalt": "Die **Eigentümer** wollen wissen, wie rentabel ihr eingesetztes Kapital ist, wie viel ausgeschüttet werden kann und ob die Geschäftsführung gut arbeitet."
+     "inhalt": "Die **Eigentümer** wollen ein langfristiges Wachstum des Unternehmens oder eine Gewinnbeteiligung."
     },
     {
      "typ": "text",
-     "inhalt": "Die **Banken** prüfen die Kreditwürdigkeit, also ob das Unternehmen Zins und Tilgung künftig zahlen kann. Davon hängen Kreditvergabe und Zinshöhe ab."
+     "inhalt": "Die **Banken** wollen bei der Kreditvergabe sichern, dass Zins und Tilgung pünktlich gezahlt werden."
     },
     {
      "typ": "frage",
@@ -2191,15 +2212,15 @@
     },
     {
      "typ": "text",
-     "inhalt": "Bilanzpolitik bedeutet, dass das Unternehmen Wahlrechte und Ermessensspielräume gezielt nutzt, um den Jahresabschluss in eine gewünschte Richtung zu gestalten."
+     "inhalt": "Bilanzpolitik bedeutet, dass das Unternehmen unternehmensindividuelle Ziele umsetzt, also sich gezielt reicher oder ärmer rechnet, zum Beispiel über Wahlrechte."
     },
     {
      "typ": "text",
-     "inhalt": "Für den Bilanzadressaten bedeutet das, dass der Jahresabschluss geschönt sein kann und die tatsächliche Lage nicht zutreffend zeigt."
+     "inhalt": "Die Bilanzanalyse will das Unternehmen dagegen unter Neutralisierung der Bilanzpolitik nach den Interessen Dritter analysieren."
     },
     {
      "typ": "text",
-     "inhalt": "Außerdem ist der Jahresabschluss schlechter mit Vorjahren und anderen Unternehmen vergleichbar. Deshalb muss die Bilanzpolitik in der Bilanzanalyse aufgedeckt und neutralisiert werden."
+     "inhalt": "Deshalb verschleiert die Bilanzpolitik den Jahresabschluss aus Sicht des Adressaten und wirkt störend."
     },
     {
      "typ": "frage",
@@ -2208,15 +2229,15 @@
     },
     {
      "typ": "text",
-     "inhalt": "Die Bank streicht zum Beispiel aktivierte Entwicklungskosten, also selbst geschaffene immaterielle Vermögensgegenstände (Wahlrecht nach § 248 Abs. 2 HGB)."
+     "inhalt": "Die Bank streicht zum Beispiel aktivierte Entwicklungskosten (Wahlrecht nach § 248 Abs. 2 HGB), alternativ die aktiven latenten Steuern."
     },
     {
      "typ": "text",
-     "inhalt": "Ob aus der Entwicklung künftig Umsätze entstehen, ist unsicher, und im Insolvenzfall lässt sich der Wert kaum verkaufen."
+     "inhalt": "Die Entwicklungskosten werden auf der Aktivseite gestrichen und mit dem Eigenkapital verrechnet."
     },
     {
      "typ": "text",
-     "inhalt": "Deshalb werden die Entwicklungskosten mit dem Eigenkapital verrechnet. Das bedeutet, Bilanzsumme und Eigenkapital sinken."
+     "inhalt": "Grund: Entwicklungskosten sind kein Vermögensgegenstand, den man bei Zerschlagung des Unternehmens verkaufen kann, anders als zum Beispiel eine Maschine."
     }
    ],
    "karten": [
@@ -2227,9 +2248,8 @@
      "titel": "Verständnisfrage 1 (Bilanzanalyse) · Bilanzanalyse definieren",
      "frage": "Definieren Sie den Begriff Bilanzanalyse.",
      "s": [
-      "Bilanzanalyse bedeutet, die Informationen aus Jahresabschluss und Lagebericht {{aufzubereiten}} und auszuwerten.",
-      "Ziel ist ein Urteil über die wirtschaftliche Lage, also die Vermögens-, Finanz- und {{Ertragslage}}, und über die künftige Entwicklung des Unternehmens.",
-      "Dazu wird die Bilanz zu einer Strukturbilanz umgebaut und mit {{Kennzahlen}} ausgewertet."
+      "Bilanzanalyse bedeutet, das Unternehmen unter {{Neutralisierung}} der Bilanzpolitik nach den Interessen {{Dritter}} zu analysieren.",
+      "Ziel ist ein Urteil über die Vermögens-, Finanz- und {{Ertragslage}}. Dazu wird die Bilanz zu einer Strukturbilanz umgebaut und mit Kennzahlen ausgewertet."
      ]
     },
     {
@@ -2239,8 +2259,8 @@
      "titel": "Verständnisfrage 2 (Bilanzanalyse) · Motive von Eigentümern und Banken",
      "frage": "Stellen Sie mögliche Motive der Bilanzanalyse aus der Sicht von Eigentümern und Banken dar.",
      "s": [
-      "Die **Eigentümer** wollen wissen, wie {{rentabel}} ihr eingesetztes Kapital ist, wie viel ausgeschüttet werden kann und ob die Geschäftsführung gut arbeitet.",
-      "Die **Banken** prüfen die {{Kreditwürdigkeit|Bonität}}, also ob das Unternehmen Zins und Tilgung künftig zahlen kann. Davon hängen Kreditvergabe und Zinshöhe ab."
+      "Die **Eigentümer** wollen ein langfristiges {{Wachstum}} des Unternehmens oder eine {{Gewinnbeteiligung}}.",
+      "Die **Banken** wollen bei der Kreditvergabe sichern, dass Zins und {{Tilgung}} pünktlich gezahlt werden."
      ]
     },
     {
@@ -2250,9 +2270,9 @@
      "titel": "Verständnisfrage 3 (Bilanzanalyse) · Bilanzpolitik aus Sicht der Adressaten",
      "frage": "Wie wirkt sich die Bilanzpolitik auf den aus Sicht eines Bilanzadressaten zu beurteilenden Jahresabschluss aus?",
      "s": [
-      "Bilanzpolitik bedeutet, dass das Unternehmen {{Wahlrechte}} und Ermessensspielräume gezielt nutzt, um den Jahresabschluss in eine gewünschte Richtung zu gestalten.",
-      "Für den Bilanzadressaten bedeutet das, dass der Jahresabschluss {{geschönt}} sein kann und die tatsächliche Lage nicht zutreffend zeigt.",
-      "Außerdem ist der Jahresabschluss schlechter mit Vorjahren und anderen Unternehmen {{vergleichbar}}. Deshalb muss die Bilanzpolitik in der Bilanzanalyse aufgedeckt und neutralisiert werden."
+      "Bilanzpolitik bedeutet, dass das Unternehmen unternehmensindividuelle Ziele umsetzt, also sich gezielt reicher oder {{ärmer}} rechnet, zum Beispiel über Wahlrechte.",
+      "Die Bilanzanalyse will das Unternehmen dagegen unter Neutralisierung der Bilanzpolitik nach den Interessen Dritter analysieren.",
+      "Deshalb {{verschleiert}} die Bilanzpolitik den Jahresabschluss aus Sicht des Adressaten und wirkt störend."
      ]
     },
     {
@@ -2262,9 +2282,9 @@
      "titel": "Verständnisfrage 4 (Bilanzanalyse) · Welches Wahlrecht streicht die Bank?",
      "frage": "Nennen Sie ein mögliches Aktivierungswahlrecht für die Handelsbilanz, welches im Rahmen der Vorbereitungsarbeiten für die Bilanzanalyse durch eine Bank „gestrichen“ wird (also nicht als VG übernommen wird). Begründen Sie dies.",
      "s": [
-      "Die Bank streicht zum Beispiel aktivierte {{Entwicklungskosten}}, also selbst geschaffene immaterielle Vermögensgegenstände (Wahlrecht nach § 248 Abs. 2 HGB).",
-      "Ob aus der Entwicklung künftig Umsätze entstehen, ist {{unsicher}}, und im Insolvenzfall lässt sich der Wert kaum verkaufen.",
-      "Deshalb werden die Entwicklungskosten mit dem {{Eigenkapital}} verrechnet. Das bedeutet, Bilanzsumme und Eigenkapital sinken."
+      "Die Bank streicht zum Beispiel aktivierte {{Entwicklungskosten}} (Wahlrecht nach § 248 Abs. 2 HGB), alternativ die aktiven latenten Steuern.",
+      "Die Entwicklungskosten werden auf der Aktivseite gestrichen und mit dem {{Eigenkapital}} verrechnet.",
+      "Grund: Entwicklungskosten sind kein Vermögensgegenstand, den man bei {{Zerschlagung}} des Unternehmens verkaufen kann, anders als zum Beispiel eine Maschine."
      ]
     }
    ]
@@ -2284,15 +2304,15 @@
     },
     {
      "typ": "text",
-     "inhalt": "Die Strukturbilanz ist eine für die Analyse aufbereitete Bilanz: Die Aktiva werden nach Liquidierbarkeit und die Passiva nach Fristigkeit geordnet."
+     "inhalt": "Die Strukturbilanz ist eine Vereinfachung der Ausgangsbilanz nach HGB."
     },
     {
      "typ": "text",
-     "inhalt": "Unsichere Posten werden gestrichen oder umgegliedert, deshalb wird die Bilanzpolitik neutralisiert."
+     "inhalt": "Ihre Funktion ist es, das wirtschaftliche beziehungsweise bilanzanalytische Eigenkapital zu ermitteln."
     },
     {
      "typ": "text",
-     "inhalt": "Die Funktion der Strukturbilanz ist es, Jahresabschlüsse vergleichbar zu machen und eine Grundlage für die Kennzahlenanalyse zu schaffen."
+     "inhalt": "Außerdem ist die Strukturbilanz die Basis für die Kennzahlenberechnung."
     },
     {
      "typ": "frage",
@@ -2305,11 +2325,11 @@
     },
     {
      "typ": "text",
-     "inhalt": "Der **aktive Rechnungsabgrenzungsposten** wird dem Umlaufvermögen zugeordnet, wenn er kurzfristig ist, zum Beispiel vorausbezahlte Miete."
+     "inhalt": "Der **aktive Rechnungsabgrenzungsposten** wird nach Fristigkeit auf der Aktivseite umgegliedert, also zum kurzfristigen oder langfristigen Vermögen."
     },
     {
      "typ": "text",
-     "inhalt": "Der **passive Rechnungsabgrenzungsposten** wird dem kurzfristigen Fremdkapital zugeordnet, weil das Unternehmen das Geld schon erhalten hat und die Leistung im Folgejahr schuldet. Die Umgliederung ändert das Eigenkapital nicht."
+     "inhalt": "Der **passive Rechnungsabgrenzungsposten** wird nach Fristigkeit auf der Passivseite umgegliedert, also zum kurzfristigen oder langfristigen Fremdkapital. Die Umgliederung ändert das Eigenkapital nicht."
     },
     {
      "typ": "frage",
@@ -2344,6 +2364,10 @@
     {
      "typ": "text",
      "inhalt": "Die Bank streicht die Entwicklungskosten in der Strukturbilanz wieder, weil künftige Umsätze unsicher sind. Das bedeutet, Eigenkapital und Eigenkapitalquote sinken, und der Effekt der Bilanzpolitik wird rückgängig gemacht."
+    },
+    {
+     "typ": "text",
+     "inhalt": "Im Ergebnis hätte man sich die Aktivierung des Prototyps sparen können."
     }
    ],
    "karten": [
@@ -2354,9 +2378,9 @@
      "titel": "Verständnisfrage 5 (Bilanzanalyse) · Funktion der Strukturbilanz",
      "frage": "Welche Funktion hat die Erstellung einer Strukturbilanz?",
      "s": [
-      "Die Strukturbilanz ist eine für die Analyse aufbereitete Bilanz: Die Aktiva werden nach Liquidierbarkeit und die Passiva nach {{Fristigkeit}} geordnet.",
-      "Unsichere Posten werden gestrichen oder umgegliedert, deshalb wird die {{Bilanzpolitik}} neutralisiert.",
-      "Die Funktion der Strukturbilanz ist es, Jahresabschlüsse {{vergleichbar}} zu machen und eine Grundlage für die Kennzahlenanalyse zu schaffen."
+      "Die Strukturbilanz ist eine {{Vereinfachung}} der Ausgangsbilanz nach HGB.",
+      "Ihre Funktion ist es, das wirtschaftliche beziehungsweise bilanzanalytische {{Eigenkapital}} zu ermitteln.",
+      "Außerdem ist die Strukturbilanz die Basis für die {{Kennzahlen}}berechnung."
      ]
     },
     {
@@ -2367,8 +2391,8 @@
      "frage": "Erläutern Sie die Behandlung von aktiven u. passiven RAP im Rahmen der Erstellung einer Strukturbilanz.",
      "s": [
       "In der Strukturbilanz werden die Posten nach {{Fristigkeit}} sortiert, deshalb werden die Rechnungsabgrenzungsposten umgegliedert.",
-      "Der **aktive Rechnungsabgrenzungsposten** wird dem {{Umlaufvermögen}} zugeordnet, wenn er kurzfristig ist, zum Beispiel vorausbezahlte Miete.",
-      "Der **passive Rechnungsabgrenzungsposten** wird dem kurzfristigen {{Fremdkapital}} zugeordnet, weil das Unternehmen das Geld schon erhalten hat und die Leistung im Folgejahr schuldet. Die Umgliederung ändert das Eigenkapital nicht."
+      "Der **aktive Rechnungsabgrenzungsposten** wird nach Fristigkeit auf der {{Aktivseite}} umgegliedert, also zum kurzfristigen oder langfristigen Vermögen.",
+      "Der **passive Rechnungsabgrenzungsposten** wird nach Fristigkeit auf der {{Passivseite}} umgegliedert, also zum kurzfristigen oder langfristigen Fremdkapital. Die Umgliederung ändert das Eigenkapital nicht."
      ]
     },
     {
@@ -2392,7 +2416,8 @@
      "s": [
       "Die **Bilanzpolitik** will das Unternehmen möglichst gut darstellen, die **Bilanzanalyse** will die tatsächliche Lage zeigen. Deshalb stehen beide in einem {{Zielkonflikt}}.",
       "Beispiel: Das Unternehmen aktiviert Entwicklungskosten für einen Prototyp, um Gewinn und Eigenkapital zu {{erhöhen}}.",
-      "Die Bank {{streicht}} die Entwicklungskosten in der Strukturbilanz wieder, weil künftige Umsätze unsicher sind. Das bedeutet, Eigenkapital und Eigenkapitalquote sinken, und der Effekt der Bilanzpolitik wird rückgängig gemacht."
+      "Die Bank {{streicht}} die Entwicklungskosten in der Strukturbilanz wieder, weil künftige Umsätze unsicher sind. Das bedeutet, Eigenkapital und Eigenkapitalquote sinken, und der Effekt der Bilanzpolitik wird rückgängig gemacht.",
+      "Im Ergebnis hätte man sich die Aktivierung des Prototyps {{sparen}} können."
      ]
     }
    ]
@@ -2487,11 +2512,11 @@
     },
     {
      "typ": "text",
-     "inhalt": "Eine Kennzahl ist die **Anlagenintensität** = Anlagevermögen ÷ Gesamtvermögen × 100. Ziel ist zu zeigen, wie anlageintensiv und damit wie flexibel das Unternehmen ist. Eine hohe Anlagenintensität bedeutet viel langfristig gebundenes Kapital und hohe Fixkosten."
+     "inhalt": "Eine Kennzahl ist Anlagevermögen ÷ Gesamtvermögen (**Anlagenintensität**). Ziel ist zu zeigen, wie anlageintensiv und damit wie flexibel das Unternehmen ist."
     },
     {
      "typ": "text",
-     "inhalt": "Eine zweite Kennzahl ist die **Eigenkapitalquote** = Eigenkapital ÷ Gesamtkapital × 100. Ziel ist zu zeigen, wie viel Vermögen eigenfinanziert ist. Eine hohe Eigenkapitalquote bedeutet mehr Sicherheit in Krisen."
+     "inhalt": "Eine zweite Kennzahl ist Vorräte ÷ Umsatz. Ziel ist zu zeigen, wie schnell sich das Lager umschlägt, also wie viel Kapital im Lager gebunden ist."
     },
     {
      "typ": "frage",
@@ -2537,17 +2562,25 @@
      "inhalt": "Kreditgeber wollen aber wissen, ob Zins und Tilgung künftig fristgerecht gezahlt werden. Deshalb braucht die Bilanzanalyse zusätzlich qualitative Kriterien, also „weiche“ Erfolgsfaktoren."
     },
     {
+     "typ": "text",
+     "inhalt": "Beispiel: Die Zahlen sind sehr gut, aber die Unternehmensnachfolge ist nicht geregelt. Dann würde eine Bank einem Unternehmer im fortgeschrittenen Alter kein Darlehen geben."
+    },
+    {
      "typ": "frage",
      "titel": "Verständnisfrage 15 (Bilanzanalyse) · Zwei qualitative Kriterien",
      "inhalt": "Erläutern Sie zwei mögliche qualitative Kriterien mit ihrem jeweiligen Ziel."
     },
     {
      "typ": "text",
-     "inhalt": "Ein Kriterium ist **Management und Strategie**, zum Beispiel die geregelte Unternehmensnachfolge im Familienunternehmen. Ziel ist zu prüfen, ob die Unternehmensführung den Fortbestand des Unternehmens sichert."
+     "inhalt": "Ein Kriterium ist die **Kundenzufriedenheit**. Ziel ist zu prüfen, ob die Kunden wieder kaufen und das Unternehmen deshalb auch künftig Umsätze erzielt."
     },
     {
      "typ": "text",
-     "inhalt": "Ein zweites Kriterium ist **Branche, Produkt und Marktstellung**, zum Beispiel das Produktportfolio und der Wettbewerb. Ziel ist zu prüfen, ob das Unternehmen auch künftig Umsätze erzielt."
+     "inhalt": "Ein zweites Kriterium ist die **Mitarbeiterzufriedenheit**. Ziel ist zu prüfen, ob gute Mitarbeiter bleiben und der künftige Bestand des Unternehmens gesichert ist."
+    },
+    {
+     "typ": "text",
+     "inhalt": "Weitere Kriterien laut Skript sind Qualität, Time to Market, Marktanteil, Wiederkaufrate und die Regelung der Nachfolge im Familienunternehmen."
     }
    ],
    "karten": [
@@ -2558,8 +2591,8 @@
      "titel": "Verständnisfrage 11 (Bilanzanalyse) · Zwei Kennzahlen zur Vermögenslage",
      "frage": "Erläutern Sie zwei mögliche quantitative Kennzahlen zur Vermögensanalyse mit ihrem jeweiligen Ziel.",
      "s": [
-      "Eine Kennzahl ist die **Anlagenintensität** = Anlagevermögen ÷ {{Gesamtvermögen}} × 100. Ziel ist zu zeigen, wie anlageintensiv und damit wie {{flexibel}} das Unternehmen ist. Eine hohe Anlagenintensität bedeutet viel langfristig gebundenes Kapital und hohe Fixkosten.",
-      "Eine zweite Kennzahl ist die **Eigenkapitalquote** = Eigenkapital ÷ {{Gesamtkapital}} × 100. Ziel ist zu zeigen, wie viel Vermögen eigenfinanziert ist. Eine hohe Eigenkapitalquote bedeutet mehr Sicherheit in Krisen."
+      "Eine Kennzahl ist Anlagevermögen ÷ {{Gesamtvermögen}} (**Anlagenintensität**). Ziel ist zu zeigen, wie anlageintensiv und damit wie {{flexibel}} das Unternehmen ist.",
+      "Eine zweite Kennzahl ist Vorräte ÷ {{Umsatz}}. Ziel ist zu zeigen, wie schnell sich das {{Lager}} umschlägt, also wie viel Kapital im Lager gebunden ist."
      ]
     },
     {
@@ -2593,7 +2626,8 @@
      "s": [
       "Quantitative Kennzahlen stammen aus der {{Vergangenheit}}. Deshalb lassen sich aus ihnen künftige Gefährdungen kaum vorhersagen.",
       "Junge Unternehmen und Unternehmen der „New Economy“ haben noch keine langen Zahlenreihen, deshalb versagt die klassische Kennzahlenanalyse dort.",
-      "Kreditgeber wollen aber wissen, ob Zins und Tilgung künftig {{fristgerecht}} gezahlt werden. Deshalb braucht die Bilanzanalyse zusätzlich qualitative Kriterien, also „weiche“ Erfolgsfaktoren."
+      "Kreditgeber wollen aber wissen, ob Zins und Tilgung künftig {{fristgerecht}} gezahlt werden. Deshalb braucht die Bilanzanalyse zusätzlich qualitative Kriterien, also „weiche“ Erfolgsfaktoren.",
+      "Beispiel: Die Zahlen sind sehr gut, aber die {{Unternehmensnachfolge}} ist nicht geregelt. Dann würde eine Bank einem Unternehmer im fortgeschrittenen Alter kein Darlehen geben."
      ]
     },
     {
@@ -2603,8 +2637,9 @@
      "titel": "Verständnisfrage 15 (Bilanzanalyse) · Zwei qualitative Kriterien",
      "frage": "Erläutern Sie zwei mögliche qualitative Kriterien mit ihrem jeweiligen Ziel.",
      "s": [
-      "Ein Kriterium ist **Management und Strategie**, zum Beispiel die geregelte {{Unternehmensnachfolge|Nachfolge}} im Familienunternehmen. Ziel ist zu prüfen, ob die Unternehmensführung den Fortbestand des Unternehmens sichert.",
-      "Ein zweites Kriterium ist **Branche, Produkt und Marktstellung**, zum Beispiel das Produktportfolio und der {{Wettbewerb}}. Ziel ist zu prüfen, ob das Unternehmen auch künftig Umsätze erzielt."
+      "Ein Kriterium ist die **Kundenzufriedenheit**. Ziel ist zu prüfen, ob die Kunden wieder {{kaufen}} und das Unternehmen deshalb auch künftig Umsätze erzielt.",
+      "Ein zweites Kriterium ist die **Mitarbeiterzufriedenheit**. Ziel ist zu prüfen, ob gute Mitarbeiter {{bleiben}} und der künftige Bestand des Unternehmens gesichert ist.",
+      "Weitere Kriterien laut Skript sind Qualität, Time to Market, Marktanteil, Wiederkaufrate und die Regelung der {{Nachfolge}} im Familienunternehmen."
      ]
     }
    ]
