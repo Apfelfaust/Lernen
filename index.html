@@ -867,11 +867,11 @@ function heroHTML(nDue){
   ${plateSVG(left,eaten)}<div class="plcap">${left} Häppchen auf dem Teller${eaten?` · ${eaten} verputzt`:""}</div>`;
 }
 function renderReward(){
-  const r=view.reward, rest=dueCards().length;
+  const r=view.reward, rest=dueCards(r.fid||undefined).length, fn=r.fid&&fach(r.fid)?fach(r.fid).name:"";
   app.innerHTML=`<div class="reward"><div class="rburger">${BURGER(140)}</div><div class="rt">Mmh, lecker!</div>
   <div class="ht2" style="font-size:14px">${r.n} Karten weggefuttert · ${r.ok} richtig auf Anhieb</div>
-  ${rest?`<div class="rq">Noch ein Häppchen?</div><button class="btn-p bite" data-act="more">Ja, her damit</button><button class="btn-s" data-act="full">Satt für jetzt</button>`
-        :`<div class="rq">Teller leer – alles geschafft!</div><button class="btn-p bite" data-act="full">Satt für heute ✓</button>`}
+  ${rest?`<div class="rq">Noch ein Häppchen${fn?` aus ${esc(fn)}`:""}?</div><button class="btn-p bite" data-act="more">Ja, her damit</button><button class="btn-s" data-act="full">Satt für jetzt</button>`
+        :`<div class="rq">${fn?`${esc(fn)}: alles geschafft!`:"Teller leer – alles geschafft!"}</div><button class="btn-p bite" data-act="full">Satt für heute ✓</button>`}
   ${FS?"":`<div class="muted" style="font-size:12px;margin-top:10px">Denk ans Sichern in iCloud (Lernstand).</div>`}</div>`;
 }
 
@@ -892,7 +892,7 @@ function startSession(what,fid,tid,extra){
   else if(what==="rechnen"){q=dueAufgaben(fid);if(!q.length)F.filter(f=>!fid||f.id===fid).forEach(f=>aufgaben(f).forEach(a=>q.push({kind:"a",fid:f.id,id:a.id})));q=shuffle(q)}
   if(!q.length){toast("Nichts fällig");return}
   const hap=(what==="due"||what==="fach");if(what==="due"||what==="fach")q=q.slice(0,HAP);
-  S={q,i:0,hap};
+  S={q,i:0,hap,hfid:what==="fach"?fid:null};
   if(what==="klausur"||what==="themaauf"){S.seq=what+":"+fid+":"+tid;const sv=seqGet(S.seq);if(sv.i>0&&sv.i<q.length){S.i=sv.i;toast("Weiter bei Aufgabe "+(sv.i+1)+" von "+q.length)}}
   prepItem();render();window.scrollTo(0,0);
 }
@@ -927,7 +927,7 @@ function next(requeue){
   S.i++;
   if(S.seq&&S.i>=S.q.length){const o=seqGet(S.seq);const f=S.q.findIndex(x=>!o.done[x.id]||o.done[x.id]==="bad");o.i=f<0?0:f;seqSet(S.seq,o)}
   else if(S.seq)seqSave();
-  if(S.i>=S.q.length){const wasHap=S.hap,cnt={n:S.nCards||0,ok:S.nOk||0};S=null;if(wasHap){hapPlus();view={tab:"home",reward:cnt};if(document.startViewTransition&&!RM.matches){document.documentElement.dataset.vt="fade"}}else toast("Sitzung fertig"+(FS?"":" – denk ans Sichern in iCloud"));render();window.scrollTo(0,0);return}
+  if(S.i>=S.q.length){const wasHap=S.hap,cnt={n:S.nCards||0,ok:S.nOk||0,fid:S.hfid||null};S=null;if(wasHap){hapPlus();view={tab:"home",reward:cnt};if(document.startViewTransition&&!RM.matches){document.documentElement.dataset.vt="fade"}}else toast("Sitzung fertig"+(FS?"":" – denk ans Sichern in iCloud"));render();window.scrollTo(0,0);return}
   prepItem();render();window.scrollTo(0,0);
 }
 const bh=(t,sub)=>`<div><div style="font-size:17px;font-weight:700;line-height:1.3">${esc(t)}</div>${sub?`<div class="muted" style="margin-top:2px">${esc(sub)}</div>`:""}</div>`;
@@ -1221,7 +1221,7 @@ function act(e,b){
   if(a==="rdmode"&&lpFired){lpFired=false;return}
   if(a==="rdmode"){rdMode=(rdMode+1)%3;try{localStorage.setItem("rd",rdMode)}catch(_){}render();toast(["Lesemodus aus","Lesemodus: Gelesenes mit Schatten","Lesemodus: Gelesenes als Textmarker"][rdMode]);return}
   if(a==="endsession"||a==="tab")rdPopClose();
-  if(a==="more"){view={tab:"home"};startSession("due");return}
+  if(a==="more"){const mf=view.reward&&view.reward.fid;view={tab:"home"};startSession(mf?"fach":"due",mf||undefined);return}
   if(a==="full"){view={tab:"home"};render();window.scrollTo(0,0);return}
   if(a==="tab"){view={tab:d.tab};S=null;render();window.scrollTo(0,0);return}
   if(a==="openfach"){view={tab:"faecher",fach:d.fid};render();window.scrollTo(0,0);return}
@@ -1438,7 +1438,7 @@ async function offAll(){try{if(navigator.storage&&navigator.storage.persist)awai
   localStorage.setItem("offfull","1");const I=await offStatus();if(!I){toast("Keine Verbindung – bitte im WLAN starten");return}
   const fail=await offFetch([...I.changed,...I.unknown,...I.missing],"Lade Inhalte");toast(fail?`${fail} Dateien fehlen noch – später nochmal tippen`:"Alles offline verfügbar")}
 // Beim Start: Änderungen erkennen und nachladen (JSON zuerst, damit die App gleich aktuell ist)
-const APPV="v58";
+const APPV="v59";
 async function appStale(R){ // Inhalte sind neuer als die App: App frisch laden statt mit altem Code weiterzumachen
   if(!R||!R.app||R.app===APPV||R.offline)return false;
   if(sessionStorage.getItem("appreload")===R.app){toast("App-Update wird gerade noch verteilt – in ein paar Minuten neu öffnen");return false}

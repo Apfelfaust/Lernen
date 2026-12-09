@@ -531,8 +531,8 @@
       ]
      ],
      "luecken": [
-      "E(r) = r_f + β · {{MP|Marktrisikoprämie}}",
-      "Der Markt hat ein β von {{1|eins}}.",
+      "Nach dem Capital Asset Pricing Model gilt: erwartete Rendite E(r) = risikoloser Zins r_f + Beta β · {{Marktrisikoprämie|MP}}.",
+      "Der Markt selbst hat ein Beta β von {{1|eins}}.",
       "Liegt eine Aktie über der Wertpapierlinie, ist sie {{unterbewertet}}."
      ]
     }
@@ -654,7 +654,7 @@
       "Auch der FW wird auf heute abgezinst; steigt der Zins, sinkt der Unternehmenswert."
      ],
      "luecken": [
-      "Der Fortführungswert ist FW = CFₙ ÷ (i − {{w|Wachstum}})",
+      "Der Fortführungswert FW ist der Cashflow des letzten Planjahres CFₙ geteilt durch Zins i minus {{Wachstumsrate|w|Wachstum}}: FW = CFₙ ÷ (i − w).",
       "Steigt der Zins, {{sinkt|fällt}} der Unternehmenswert."
      ]
     }
@@ -926,7 +926,7 @@
      ],
      "luecken": [
       "Steigt der Marktzins, {{fällt|sinkt}} der Kurs bestehender Anleihen.",
-      "Der Nennwert wird mit (1 + i) hoch {{n}} abgezinst."
+      "Der Nennwert wird mit (1 + Marktzins i) hoch der {{Restlaufzeit|n|Restlaufzeit n}} n abgezinst."
      ]
     }
    ]

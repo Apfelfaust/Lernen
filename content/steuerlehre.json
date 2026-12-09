@@ -640,8 +640,8 @@
       ]
      ],
      "luecken": [
-      "iₛ = i · ({{1 − s|1-s|1 - s}})",
-      "Steuer je Jahr = s · (Rückfluss − {{AfA|Abschreibung}})",
+      "Der Kalkulationszins nach Steuern iₛ ist der Zins vor Steuern i mal (1 − Steuersatz s): iₛ = i · ({{1 − s|1-s|1 - s}}).",
+      "Die Steuer je Jahr ist der Steuersatz s mal (Rückfluss − {{Abschreibung|AfA|Absetzung für Abnutzung}}).",
       "Die Steuern senken die Rückflüsse und den {{Kalkulationszins}}."
      ]
     },
@@ -1495,8 +1495,8 @@
      ],
      "luecken": [
       "Summe der Einkünfte − Altersentlastungsbetrag = {{Gesamtbetrag der Einkünfte|GdE}}",
-      "GdE − Sonderausgaben − außergewöhnliche Belastungen = {{Einkommen}}",
-      "Einkommen − Freibeträge für {{Kinder}} = zvE"
+      "Gesamtbetrag der Einkünfte − Sonderausgaben − außergewöhnliche Belastungen = {{Einkommen}}",
+      "Einkommen − Freibeträge für {{Kinder}} = zu versteuerndes Einkommen"
      ]
     }
    ]
@@ -1748,16 +1748,16 @@
      "titel": "Grenz- vs. Durchschnittssatz",
      "frage": "Was ist der Unterschied zwischen Grenz- und Durchschnittssteuersatz?",
      "kernpunkte": [
-      "Der Grenzsteuersatz ist die Steuer auf den nächsten verdienten Euro.",
-      "Der Durchschnittssteuersatz ist die gesamte Steuer geteilt durch das zvE.",
-      "Der Durchschnittssteuersatz liegt immer darunter, weil die ersten Euro niedriger oder gar nicht besteuert werden.",
-      "Beim Rechnen: zvE und Steuer auf volle Euro abrunden, bei y und z zuerst die Klammer rechnen."
+      "Der Grenzsteuersatz ist der Steuersatz auf den nächsten verdienten Euro.",
+      "Der Durchschnittssteuersatz ist die gesamte Steuer geteilt durch das zu versteuernde Einkommen.",
+      "Der Durchschnittssteuersatz liegt immer unter dem Grenzsteuersatz, weil die ersten Euro niedriger oder gar nicht besteuert werden.",
+      "In den Tarifformeln aus § 32a EStG sind y und z Hilfswerte, zum Beispiel y = (zu versteuerndes Einkommen − 12.348) ÷ 10.000. Deshalb zuerst die Klammer rechnen, dann durch 10.000 teilen."
      ],
      "luecken": [
-      "Der {{Grenzsteuersatz}} ist die Steuer auf den nächsten verdienten Euro.",
-      "Durchschnittssteuersatz = Steuer ÷ {{zvE|zu versteuerndes Einkommen}}.",
-      "Bis zum {{Grundfreibetrag}} zahlt man keine Einkommensteuer.",
-      "Bei y und z zuerst die {{Klammer}} rechnen, dann durch 10.000 teilen."
+      "Der {{Grenzsteuersatz}} ist der Steuersatz auf den nächsten verdienten Euro.",
+      "Der Durchschnittssteuersatz ist die gesamte Steuer geteilt durch das {{zu versteuernde Einkommen|zvE|zu versteuerndes Einkommen}}.",
+      "Bis zum {{Grundfreibetrag}} von 12.348 € zahlt man keine Einkommensteuer (§ 32a Abs. 1 Nr. 1 EStG).",
+      "In den Tarifformeln aus § 32a EStG sind y und z Hilfswerte, zum Beispiel y = (zu versteuerndes Einkommen − 12.348) ÷ 10.000. Deshalb zuerst die {{Klammer}} rechnen, dann durch 10.000 teilen."
      ]
     }
    ]
@@ -2541,7 +2541,7 @@
     {
      "typ": "frage",
      "titel": "Was gilt für Hebesatz und Freibetrag?",
-     "inhalt": "**Hebesatz:** Jede Gemeinde legt ihn selbst fest, mindestens 280 % (§ 16 GewStG). So rechnet Ertel in seinen Lösungen; auf Folie 305 steht noch der alte Wert 200 %.\n**Freibetrag:** 24.500 €, aber nur für Einzelunternehmen und Personengesellschaften."
+     "inhalt": "**Hebesatz:** Jede Gemeinde legt ihn selbst fest, mindestens 280 % (§ 16 Abs. 4 Satz 2 GewStG, gilt ab dem Erhebungszeitraum 2027, vorher 200 %). So rechnet Ertel in seinen Lösungen; auf Folie 305 steht noch der alte Wert 200 %.\n**Freibetrag:** 24.500 €, aber nur für Einzelunternehmen und Personengesellschaften."
     },
     {
      "typ": "frage",

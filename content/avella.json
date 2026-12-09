@@ -927,31 +927,31 @@
     },
     {
      "typ": "text",
-     "inhalt": "Der **Firmenwert** ist der Betrag, den ein Käufer beim Unternehmenskauf über das Reinvermögen hinaus zahlt."
+     "inhalt": "Die **Bilanzierungsgrundsätze** für den Geschäfts- oder Firmenwert sind Ansatz, Erstbewertung, Folgebewertung und Anhang, jeweils nach Handels- und Steuerrecht. Der Geschäfts- oder Firmenwert ist der Betrag, den ein Käufer beim Unternehmenskauf über das Reinvermögen hinaus zahlt, also Kaufpreis minus Zeitwert der Vermögensgegenstände abzüglich der Schulden."
     },
     {
      "typ": "text",
-     "inhalt": "**Ansatz dem Grunde nach:** Ein gekaufter Firmenwert gilt als Vermögensgegenstand, deshalb muss der Firmenwert aktiviert werden (§ 246 Abs. 1 Satz 4 HGB). Ein selbst geschaffener Firmenwert ist nicht einzeln verwertbar, deshalb darf er nicht aktiviert werden."
+     "inhalt": "**Handelsrecht, Ansatz:** Ein gekaufter Firmenwert gilt als zeitlich begrenzt nutzbarer Vermögensgegenstand, deshalb muss er aktiviert werden (§ 246 Abs. 1 Satz 4 HGB). Ein selbst geschaffener Firmenwert darf nicht aktiviert werden, weil er nicht einzeln verwertbar ist."
     },
     {
      "typ": "text",
-     "inhalt": "**Erstbewertung:** Der Firmenwert wird mit den Anschaffungskosten angesetzt. Das bedeutet: Kaufpreis minus Zeitwert der Vermögensgegenstände abzüglich der Schulden."
+     "inhalt": "**Handelsrecht, Erstbewertung:** Angesetzt werden die Anschaffungskosten, also der Unterschiedsbetrag aus Kaufpreis und Zeitwert des Reinvermögens."
     },
     {
      "typ": "text",
-     "inhalt": "**Folgebewertung:** Der Firmenwert nutzt sich ab, deshalb wird er planmäßig über die Nutzungsdauer abgeschrieben. Lässt sich die Nutzungsdauer nicht verlässlich schätzen, sind es 10 Jahre (§ 253 Abs. 3 HGB). Bei dauernder Wertminderung wird außerplanmäßig abgeschrieben, eine spätere Zuschreibung ist verboten (§ 253 Abs. 5 Satz 2 HGB)."
+     "inhalt": "**Handelsrecht, Folgebewertung:** Planmäßige Abschreibung über die Nutzungsdauer, ist sie nicht verlässlich schätzbar über 10 Jahre (§ 253 Abs. 3 HGB). Bei dauernder Wertminderung muss außerplanmäßig abgeschrieben werden, eine spätere Zuschreibung ist verboten (§ 253 Abs. 5 Satz 2 HGB)."
     },
     {
      "typ": "text",
-     "inhalt": "**Anhang:** Der Abschreibungszeitraum muss im Anhang erläutert werden (§ 285 Nr. 13 HGB)."
+     "inhalt": "**Handelsrecht, Anhang:** Der Abschreibungszeitraum muss im Anhang erläutert werden (§ 285 Nr. 13 HGB)."
     },
     {
      "typ": "text",
-     "inhalt": "**Steuerrecht:** Steuerlich wird der Firmenwert über 15 Jahre abgeschrieben (§ 7 Abs. 1 Satz 3 EStG). Ist die Nutzungsdauer in der Handelsbilanz kürzer, zum Beispiel 10 Jahre, ist der Wert in der Handelsbilanz niedriger als in der Steuerbilanz. Deshalb entstehen aktive latente Steuern."
+     "inhalt": "**Steuerrecht:** Auch steuerlich besteht ein Aktivierungsgebot (§ 5 Abs. 2 EStG). Abgeschrieben wird über 15 Jahre (§ 7 Abs. 1 Satz 3 EStG). Eine außerplanmäßige Abschreibung ist ein Wahlrecht, danach besteht ein Wertaufholungsgebot (§ 6 Abs. 1 Nr. 1 Satz 4 EStG)."
     },
     {
      "typ": "text",
-     "inhalt": "Steuerlich ist eine außerplanmäßige Abschreibung ein Wahlrecht, und nach einer außerplanmäßigen Abschreibung besteht ein Wertaufholungsgebot (§ 6 Abs. 1 Nr. 1 Satz 4 EStG)."
+     "inhalt": "**Folge:** Bei 10 Jahren in der Handelsbilanz ist der Wert dort niedriger als in der Steuerbilanz. Deshalb entstehen aktive latente Steuern (§ 274 Abs. 1 Satz 2 HGB)."
     },
     {
      "typ": "frage",
@@ -960,15 +960,15 @@
     },
     {
      "typ": "text",
-     "inhalt": "Der Firmenwert beträgt Kaufpreis minus Zeitwert: 1.150.000 € − 1.000.000 € = 150.000 €. Der Firmenwert muss aktiviert werden (§ 246 Abs. 1 Satz 4 HGB)."
+     "inhalt": "**Erstbewertung am 02.01.01:** Der Firmenwert wird mit den Anschaffungskosten angesetzt, also Kaufpreis minus Zeitwert: 1.150.000 € − 1.000.000 € = 150.000 €. Das gilt für Handels- und Steuerbilanz gleich, der Firmenwert muss aktiviert werden (§ 246 Abs. 1 Satz 4 HGB, § 5 Abs. 2 EStG)."
     },
     {
      "typ": "text",
-     "inhalt": "**Handelsbilanz:** Die Nutzungsdauer ist nicht bekannt, deshalb wird über 10 Jahre abgeschrieben (§ 253 Abs. 3 Satz 3 und 4 HGB). Das bedeutet 15.000 € Abschreibung pro Jahr, Restbuchwert zum 31.12.01 = 135.000 € und zum 31.12.02 = 120.000 €."
+     "inhalt": "**Folgebewertung Handelsbilanz:** Die Nutzungsdauer ist nicht bekannt, deshalb wird über 10 Jahre abgeschrieben (§ 253 Abs. 3 Satz 3 und 4 HGB). Das bedeutet 15.000 € Abschreibung pro Jahr, Restbuchwert zum 31.12.01 = 135.000 € und zum 31.12.02 = 120.000 €."
     },
     {
      "typ": "text",
-     "inhalt": "**Steuerbilanz:** Steuerlich wird über 15 Jahre abgeschrieben (§ 7 Abs. 1 Satz 3 EStG). Das bedeutet 10.000 € pro Jahr, Restbuchwert zum 31.12.01 = 140.000 € und zum 31.12.02 = 130.000 €."
+     "inhalt": "**Folgebewertung Steuerbilanz:** Steuerlich wird über 15 Jahre abgeschrieben (§ 7 Abs. 1 Satz 3 EStG). Das bedeutet 10.000 € pro Jahr, Restbuchwert zum 31.12.01 = 140.000 € und zum 31.12.02 = 130.000 €."
     },
     {
      "typ": "text",
@@ -1061,15 +1061,15 @@
      "titel": "Verständnisfrage 23 · Geschäfts- oder Firmenwert",
      "frage": "Erläutern Sie die Bilanzierungsgrundsätze (Ansatz dem Grunde nach, Erst- und Folgebewertung bzw. mögliche Angabepflichten im Anhang) für die Bilanzposition „Geschäfts- oder Firmenwert“ nach Handels- und Steuerrecht.",
      "s": [
-      "Der **Firmenwert** ist der Betrag, den ein Käufer beim Unternehmenskauf über das {{Reinvermögen}} hinaus zahlt.",
-      "**Ansatz dem Grunde nach:** Ein gekaufter Firmenwert gilt als Vermögensgegenstand, deshalb {{muss}} der Firmenwert aktiviert werden (§ 246 Abs. 1 Satz 4 HGB). Ein selbst geschaffener Firmenwert ist nicht einzeln verwertbar, deshalb darf er {{nicht}} aktiviert werden.",
-      "**Erstbewertung:** Der Firmenwert wird mit den Anschaffungskosten angesetzt. Das bedeutet: Kaufpreis minus {{Zeitwert}} der Vermögensgegenstände abzüglich der Schulden.",
-      "**Folgebewertung:** Der Firmenwert nutzt sich ab, deshalb wird er planmäßig über die Nutzungsdauer abgeschrieben. Lässt sich die Nutzungsdauer nicht verlässlich schätzen, sind es {{10}} Jahre (§ 253 Abs. 3 HGB). Bei dauernder Wertminderung wird außerplanmäßig abgeschrieben, eine spätere Zuschreibung ist {{verboten}} (§ 253 Abs. 5 Satz 2 HGB).",
-      "**Anhang:** Der {{Abschreibungszeitraum}} muss im Anhang erläutert werden (§ 285 Nr. 13 HGB).",
-      "**Steuerrecht:** Steuerlich wird der Firmenwert über {{15}} Jahre abgeschrieben (§ 7 Abs. 1 Satz 3 EStG). Ist die Nutzungsdauer in der Handelsbilanz kürzer, zum Beispiel 10 Jahre, ist der Wert in der Handelsbilanz niedriger als in der Steuerbilanz. Deshalb entstehen {{aktive}} latente Steuern.",
-      "Steuerlich ist eine außerplanmäßige Abschreibung ein Wahlrecht, und nach einer außerplanmäßigen Abschreibung besteht ein {{Wertaufholungsgebot}} (§ 6 Abs. 1 Nr. 1 Satz 4 EStG)."
+      "Die **Bilanzierungsgrundsätze** für den Geschäfts- oder Firmenwert sind Ansatz, Erstbewertung, Folgebewertung und {{Anhang}}, jeweils nach Handels- und Steuerrecht. Der Geschäfts- oder Firmenwert ist der Betrag, den ein Käufer beim Unternehmenskauf über das {{Reinvermögen}} hinaus zahlt, also Kaufpreis minus Zeitwert der Vermögensgegenstände abzüglich der Schulden.",
+      "**Handelsrecht, Ansatz:** Ein gekaufter Firmenwert gilt als zeitlich begrenzt nutzbarer Vermögensgegenstand, deshalb {{muss}} er aktiviert werden (§ 246 Abs. 1 Satz 4 HGB). Ein selbst geschaffener Firmenwert darf {{nicht}} aktiviert werden, weil er nicht einzeln verwertbar ist.",
+      "**Handelsrecht, Erstbewertung:** Angesetzt werden die {{Anschaffungskosten}}, also der Unterschiedsbetrag aus Kaufpreis und Zeitwert des Reinvermögens.",
+      "**Handelsrecht, Folgebewertung:** Planmäßige Abschreibung über die Nutzungsdauer, ist sie nicht verlässlich schätzbar über {{10}} Jahre (§ 253 Abs. 3 HGB). Bei dauernder Wertminderung muss außerplanmäßig abgeschrieben werden, eine spätere Zuschreibung ist {{verboten}} (§ 253 Abs. 5 Satz 2 HGB).",
+      "**Handelsrecht, Anhang:** Der {{Abschreibungszeitraum}} muss im Anhang erläutert werden (§ 285 Nr. 13 HGB).",
+      "**Steuerrecht:** Auch steuerlich besteht ein {{Aktivierungsgebot}} (§ 5 Abs. 2 EStG). Abgeschrieben wird über {{15}} Jahre (§ 7 Abs. 1 Satz 3 EStG). Eine außerplanmäßige Abschreibung ist ein Wahlrecht, danach besteht ein Wertaufholungsgebot (§ 6 Abs. 1 Nr. 1 Satz 4 EStG).",
+      "**Folge:** Bei 10 Jahren in der Handelsbilanz ist der Wert dort niedriger als in der Steuerbilanz. Deshalb entstehen {{aktive}} latente Steuern (§ 274 Abs. 1 Satz 2 HGB)."
      ],
-     "bild": "Du kaufst einen Falafel-Imbiss. Inventar abzüglich Schulden ist 100.000 € wert, du zahlst aber 150.000 € für Stammkunden und Ruf. Die 50.000 € Aufpreis sind der Geschäfts- oder Firmenwert."
+     "bild": "Du kaufst einen Falafel-Imbiss. Das Vermögen abzüglich der Schulden ist 100.000 € wert, du zahlst aber 150.000 € für Stammkunden und Ruf. Die 50.000 € Aufpreis sind der Geschäfts- oder Firmenwert."
     },
     {
      "id": "q24",
@@ -1078,9 +1078,9 @@
      "titel": "Verständnisfrage 24 · Firmenwert rechnen: Jahre 1 und 2",
      "frage": "Die mittelgroße X-GmbH erwirbt am 02.01.01 ein anderes Unternehmen. Der Zeitwert des gekauften Unternehmens beträgt 1 Mio. €, der Kaufpreis 1,15 Mio. €. Gehen Sie auf die Erst- und Folgebewertung der Jahre 1 und 2 ein, wobei auch die steuerlichen Werte zu ermitteln sind. Nutzen Sie u.a. Tabelle (Ergänzung zu Frage 33): Bilanzposten GoF, Wertansätze Handelsbilanz und Steuerbilanz, Differenz, Aktive latente Steuern (Steuersatz 30%), jeweils für 02.01.01 AK, 31.12.01 RBW und 31.12.02 RBW.",
      "s": [
-      "Der Firmenwert beträgt Kaufpreis minus Zeitwert: 1.150.000 € − 1.000.000 € = {{150.000}} €. Der Firmenwert muss aktiviert werden (§ 246 Abs. 1 Satz 4 HGB).",
-      "**Handelsbilanz:** Die Nutzungsdauer ist nicht bekannt, deshalb wird über {{10}} Jahre abgeschrieben (§ 253 Abs. 3 Satz 3 und 4 HGB). Das bedeutet 15.000 € Abschreibung pro Jahr, Restbuchwert zum 31.12.01 = 135.000 € und zum 31.12.02 = {{120.000}} €.",
-      "**Steuerbilanz:** Steuerlich wird über {{15}} Jahre abgeschrieben (§ 7 Abs. 1 Satz 3 EStG). Das bedeutet 10.000 € pro Jahr, Restbuchwert zum 31.12.01 = 140.000 € und zum 31.12.02 = {{130.000}} €.",
+      "**Erstbewertung am 02.01.01:** Der Firmenwert wird mit den Anschaffungskosten angesetzt, also Kaufpreis minus Zeitwert: 1.150.000 € − 1.000.000 € = {{150.000}} €. Das gilt für Handels- und Steuerbilanz gleich, der Firmenwert muss aktiviert werden (§ 246 Abs. 1 Satz 4 HGB, § 5 Abs. 2 EStG).",
+      "**Folgebewertung Handelsbilanz:** Die Nutzungsdauer ist nicht bekannt, deshalb wird über {{10}} Jahre abgeschrieben (§ 253 Abs. 3 Satz 3 und 4 HGB). Das bedeutet 15.000 € Abschreibung pro Jahr, Restbuchwert zum 31.12.01 = 135.000 € und zum 31.12.02 = {{120.000}} €.",
+      "**Folgebewertung Steuerbilanz:** Steuerlich wird über {{15}} Jahre abgeschrieben (§ 7 Abs. 1 Satz 3 EStG). Das bedeutet 10.000 € pro Jahr, Restbuchwert zum 31.12.01 = 140.000 € und zum 31.12.02 = {{130.000}} €.",
       "**Latente Steuern:** Der Wert in der Handelsbilanz ist niedriger, deshalb können {{aktive}} latente Steuern angesetzt werden (Wahlrecht, § 274 Abs. 1 Satz 2 HGB): 30 % × 5.000 € = 1.500 € zum 31.12.01 und 30 % × 10.000 € = {{3.000}} € zum 31.12.02.",
       "Im Anhang ist der Abschreibungszeitraum zu erläutern (§ 285 Nr. 13 HGB)."
      ],
