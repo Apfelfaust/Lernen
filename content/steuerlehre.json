@@ -226,7 +226,7 @@
    "titel": "Wie lassen sich Steuern einteilen?",
    "folien": "94–101",
    "art": "wissen",
-   "relevanz": "mittel",
+   "relevanz": "hoch",
    "ansehen": [
     {
      "typ": "frage",
@@ -241,12 +241,47 @@
     {
      "typ": "frage",
      "titel": "Zählt die persönliche Lage: Personen- oder Objektsteuer?",
-     "inhalt": "Eine **Personensteuer** richtet sich nach der persönlichen Leistungsfähigkeit, zum Beispiel ESt und KSt. Eine **Objektsteuer** knüpft an ein Objekt an, die Leistungsfähigkeit des Eigentümers ist egal. Beispiele sind Gewerbesteuer und Grundsteuer. Diese beiden heißen auch Realsteuern."
+     "inhalt": "Eine **Personensteuer** richtet sich nach der persönlichen Leistungsfähigkeit, zum Beispiel die Einkommensteuer und der Solidaritätszuschlag. Eine **Objektsteuer** knüpft an eine bestimmte Größe wie Ertrag oder Umsatz an, die Leistungsfähigkeit des Steuerpflichtigen steht nicht im Vordergrund. Beispiele auf Folie 99 sind die Gewerbesteuer, die **Umsatzsteuer** und die Grundsteuer. Objektsteuern heißen auch Sach- oder Realsteuern."
     },
     {
      "typ": "frage",
      "titel": "Woran knüpft die Steuer an?",
      "inhalt": "**Ertragsteuern** knüpfen an den Gewinn an: Einkommensteuer, Körperschaftsteuer und Gewerbesteuer. **Verkehr- und Verbrauchsteuern** knüpfen an einen Vorgang oder an den Verbrauch an, zum Beispiel Grunderwerbsteuer, Umsatzsteuer und Energiesteuer."
+    },
+    {
+     "typ": "frage",
+     "titel": "Wie wirkt die Steuer auf das Vermögen? (Folie 96)",
+     "inhalt": "**Verkehrsteuern**, bedeutet die Steuer fällt an, weil ein Vorgang im Rechts- und Wirtschaftsverkehr stattfindet, zum Beispiel ein Kauf. Deshalb wird die Vermögensverwendung besteuert. Beispiele sind Umsatzsteuer, Grunderwerbsteuer und Versicherungsteuer.\n**Verbrauchsteuern**, bedeutet die Steuer fällt auf den Verbrauch bestimmter Güter an. Deshalb wird ebenfalls die Vermögensverwendung besteuert. Beispiele sind Stromsteuer, Kaffeesteuer und Biersteuer.\n**Besitzsteuern**, bedeutet die Steuer knüpft am Vermögen selbst an. Es gibt zwei Arten: Ertragsteuern besteuern den Vermögenszuwachs, Substanzsteuern den Vermögensbestand."
+    },
+    {
+     "typ": "tabelle",
+     "kopf": [
+      "Besitzsteuer",
+      "Was wird besteuert?",
+      "Beispiele"
+     ],
+     "zeilen": [
+      [
+       "Ertragsteuer, auch Ist-Ertragsteuer",
+       "der Vermögenszuwachs, also der Zufluss",
+       "Einkommensteuer, Körperschaftsteuer, Gewerbesteuer"
+      ],
+      [
+       "Substanzsteuer, auch Soll-Ertragsteuer",
+       "der Vermögensbestand",
+       "Grundsteuer, Vermögensteuer"
+      ]
+     ]
+    },
+    {
+     "typ": "frage",
+     "titel": "Was heißt Ist-Ertrag und Soll-Ertrag? (Folie 96–98)",
+     "inhalt": "**Ist-Ertragsteuer**, bedeutet besteuert wird der tatsächlich erzielte Ertrag. Deshalb sind Einkommensteuer, Körperschaftsteuer und Gewerbesteuer Ist-Ertragsteuern.\n**Soll-Ertragsteuer**, bedeutet besteuert wird der Ertrag, den das Vermögen erzielen sollte, egal ob er tatsächlich entsteht. Deshalb sind Substanzsteuern wie die Grundsteuer und die Vermögensteuer Soll-Ertragsteuern. Ertels Beispiel auf Folie 98 ist die Erntesteuer im alten Ägypten: Besteuert wurde nicht die tatsächliche Ernte, sondern die nach dem Nilhochwasser erwartete Ernte."
+    },
+    {
+     "typ": "achtung",
+     "titel": "Achtung: Typische Wahr-oder-falsch-Aussage",
+     "inhalt": "„Die Vermögensteuer ist eine Ist-Ertragsteuer“ ist falsch. Die Vermögensteuer besteuert den Vermögensbestand, deshalb ist sie eine Substanzsteuer und damit eine Soll-Ertragsteuer (Folie 96). Diese Aussage hat ein alter Jahrgang ausdrücklich als sichere Wahr-oder-falsch-Frage markiert."
     },
     {
      "typ": "achtung",
@@ -291,6 +326,45 @@
       "Bei einer {{indirekten}} Steuer zahlt ein anderer, als wer sie am Ende trägt.",
       "Gewerbesteuer und Grundsteuer heißen auch {{Realsteuern|Objektsteuern}}.",
       "Ertragsteuern knüpfen an den {{Gewinn}} an."
+     ]
+    },
+    {
+     "id": "steuerarten-2",
+     "titel": "Verkehr-, Verbrauch- und Besitzsteuern",
+     "frage": "Wie lassen sich Steuern nach ihrer Wirkung auf das Vermögen einteilen, und was unterscheidet Ist-Ertragsteuern von Soll-Ertragsteuern? (Folie 96)",
+     "kernpunkte": [
+      "Verkehrsteuern fallen auf Vorgänge im Rechts- und Wirtschaftsverkehr an, zum Beispiel die Umsatzsteuer und die Grunderwerbsteuer. Sie besteuern die Vermögensverwendung.",
+      "Verbrauchsteuern fallen auf den Verbrauch bestimmter Güter an, zum Beispiel die Stromsteuer. Sie besteuern ebenfalls die Vermögensverwendung.",
+      "Besitzsteuern knüpfen am Vermögen an. Ertragsteuern besteuern den Zuwachs, Substanzsteuern den Bestand.",
+      "Ertragsteuern wie die Einkommensteuer sind Ist-Ertragsteuern, weil der tatsächliche Ertrag besteuert wird.",
+      "Substanzsteuern wie die Vermögensteuer und die Grundsteuer sind Soll-Ertragsteuern, weil der Ertrag besteuert wird, den das Vermögen erzielen sollte."
+     ],
+     "zuordnen": [
+      [
+       "Umsatzsteuer",
+       "Verkehrsteuer: fällt an, weil ein Kauf oder eine Leistung stattfindet"
+      ],
+      [
+       "Stromsteuer",
+       "Verbrauchsteuer: fällt auf den Verbrauch eines bestimmten Guts an"
+      ],
+      [
+       "Einkommensteuer",
+       "Ist-Ertragsteuer: besteuert den tatsächlichen Vermögenszuwachs"
+      ],
+      [
+       "Vermögensteuer",
+       "Soll-Ertragsteuer: besteuert den Vermögensbestand, egal welcher Ertrag tatsächlich entsteht"
+      ]
+     ],
+     "luecken": [
+      "Verkehr- und Verbrauchsteuern besteuern die {{Vermögensverwendung}}.",
+      "Ertragsteuern besteuern den Vermögens{{zuwachs}}, Substanzsteuern den Vermögensbestand.",
+      "Die Vermögensteuer ist eine {{Soll-Ertragsteuer|Substanzsteuer}}.",
+      "Die Umsatzsteuer ist eine {{Objektsteuer|Realsteuer|Sachsteuer}}, weil sie am Umsatz und nicht an der Leistungsfähigkeit ansetzt (Folie 99)."
+     ],
+     "klausur": [
+      "Die Vermögensteuer, bedeutet eine Steuer auf den Vermögensbestand, deshalb ist sie eine Substanzsteuer und damit eine Soll-Ertragsteuer. Die Aussage „Die Vermögensteuer ist eine Ist-Ertragsteuer“ ist deshalb falsch."
      ]
     }
    ]
@@ -804,7 +878,7 @@
    "id": "est-merkmale",
    "ast": "Einkommensteuer: Wer und was?",
    "titel": "Was kennzeichnet die Einkommensteuer?",
-   "folien": "141–143",
+   "folien": "141–143, 187",
    "art": "wissen",
    "relevanz": "mittel",
    "ansehen": [
@@ -827,6 +901,32 @@
      "typ": "frage",
      "titel": "Wo ist sie geregelt?",
      "inhalt": "Im EStG und in den Verordnungen EStDV und LStDV. Für die Verwaltung gelten außerdem Richtlinien (EStR), BMF-Schreiben und Hinweise (EStH) – in dieser Rangfolge."
+    },
+    {
+     "typ": "frage",
+     "titel": "Was bedeutet Abschnittsbesteuerung? (Folie 187)",
+     "inhalt": "**Abschnittsbesteuerung**, bedeutet die Einkommensteuer wird für feste Zeitabschnitte festgesetzt, nämlich für jedes Kalenderjahr als Veranlagungszeitraum (§ 2 Abs. 7 Satz 1 und § 25 Abs. 1 EStG). Deshalb wird jedes Jahr für sich besteuert.\nFolge: Freibeträge, Freigrenzen und Pauschbeträge gibt es als **Jahresbeträge**. Zeitanteilig aufgeteilt werden sie nur, wenn das Gesetz das ausdrücklich anordnet.\nAusnahme: Beim Verlustrücktrag und Verlustvortrag wird die Abschnittsbesteuerung durchbrochen (§ 10d EStG), weil ein Verlust in ein anderes Jahr übertragen wird."
+    },
+    {
+     "typ": "tabelle",
+     "kopf": [
+      "Zeitraum",
+      "Bedeutung"
+     ],
+     "zeilen": [
+      [
+       "Veranlagungszeitraum",
+       "immer das Kalenderjahr (§ 25 Abs. 1 EStG)"
+      ],
+      [
+       "Bemessungszeitraum",
+       "stimmt immer mit dem Veranlagungszeitraum überein (§ 2 Abs. 5 EStG)"
+      ],
+      [
+       "Ermittlungszeitraum",
+       "Zeitraum, in dem die Einkünfte erzielt werden: bei Gewerbebetrieb das Wirtschaftsjahr, das vom Kalenderjahr abweichen kann; bei Überschusseinkünften das Kalenderjahr nach Zufluss und Abfluss (§ 11 EStG)"
+      ]
+     ]
     }
    ],
    "puzzle": [
@@ -866,6 +966,43 @@
       "Die Einkommensteuer ist eine {{direkte}} Steuer.",
       "Eine Nachzahlung folgt {{einen Monat|1 Monat|ein Monat}} nach dem Steuerbescheid.",
       "Die Lohnsteuer ist eine {{Abzugsteuer|Quellensteuer}}."
+     ]
+    },
+    {
+     "id": "est-merkmale-2",
+     "titel": "Abschnittsbesteuerung",
+     "frage": "Was versteht man unter dem Prinzip der Abschnittsbesteuerung, und wann wird es durchbrochen? (Folie 187)",
+     "kernpunkte": [
+      "Die Einkommensteuer ist eine Jahressteuer, Veranlagungszeitraum ist immer das Kalenderjahr (§ 2 Abs. 7 Satz 1 und § 25 Abs. 1 EStG).",
+      "Abschnittsbesteuerung bedeutet, dass jedes Kalenderjahr für sich besteuert wird.",
+      "Freibeträge, Freigrenzen und Pauschbeträge gibt es deshalb als Jahresbeträge. Zeitanteilig werden sie nur aufgeteilt, wenn das Gesetz es ausdrücklich anordnet.",
+      "Durchbrochen wird die Abschnittsbesteuerung beim Verlustrücktrag und Verlustvortrag (§ 10d EStG)."
+     ],
+     "zuordnen": [
+      [
+       "Veranlagungszeitraum",
+       "immer das Kalenderjahr (§ 25 Abs. 1 EStG)"
+      ],
+      [
+       "Jahresbeträge",
+       "Freibeträge und Pauschbeträge gibt es für das ganze Jahr, nicht zeitanteilig"
+      ],
+      [
+       "Verlustrücktrag und Verlustvortrag",
+       "Ausnahme, die die Abschnittsbesteuerung durchbricht (§ 10d EStG)"
+      ],
+      [
+       "Ermittlungszeitraum",
+       "Zeitraum, in dem die Einkünfte erzielt werden, zum Beispiel ein abweichendes Wirtschaftsjahr"
+      ]
+     ],
+     "luecken": [
+      "Veranlagungszeitraum ist immer das {{Kalenderjahr}} (§ 25 Abs. 1 EStG).",
+      "Freibeträge werden als {{Jahresbeträge|Jahresbetrag}} gewährt.",
+      "Beim Verlustrücktrag und Verlustvortrag wird die Abschnittsbesteuerung {{durchbrochen|unterbrochen}} (§ 10d EStG)."
+     ],
+     "klausur": [
+      "Die Abschnittsbesteuerung, bedeutet jedes Kalenderjahr wird als eigener Veranlagungszeitraum besteuert (§ 2 Abs. 7 Satz 1 und § 25 Abs. 1 EStG), deshalb werden Freibeträge als Jahresbeträge gewährt. Durchbrochen wird sie nur beim Verlustabzug (§ 10d EStG)."
      ]
     }
    ]
@@ -1205,7 +1342,7 @@
    "id": "einkunftsarten",
    "ast": "Einkommensteuer: Wer und was?",
    "titel": "Welche Einkünfte werden besteuert? (Die sieben Einkunftsarten)",
-   "folien": "220–226",
+   "folien": "83–86, 220–228",
    "art": "wissen",
    "relevanz": "kern",
    "ansehen": [
@@ -1334,6 +1471,41 @@
     },
     {
      "typ": "frage",
+     "titel": "Totalerfolgslücke und Periodisierungslücke (Folie 83–84)",
+     "inhalt": "**Totalerfolgslücke**, bedeutet ein Erfolg wird bei den Gewinneinkünften besteuert, bei den Überschusseinkünften aber nie. Der Unterschied kehrt sich nie um, deshalb ist er „total“. Beispiel: Der Gewinn aus dem Verkauf einer Immobilie im Betriebsvermögen ist immer steuerpflichtig. Bei einer privat gehaltenen Immobilie ist er nach mehr als 10 Jahren steuerfrei (§ 22 Nr. 2 EStG in Verbindung mit § 23 Abs. 1 Satz 1 Nr. 1 EStG).\n**Periodisierungslücke**, bedeutet ein Erfolg wird in beiden Gruppen besteuert, aber in unterschiedlichen Jahren. Grund sind die unterschiedlichen Ermittlungsmethoden: Bei den Gewinneinkünften zählt die wirtschaftliche Zugehörigkeit, bei den Überschusseinkünften der Zufluss (§ 11 EStG). Deshalb ist der Unterschied nur eine Frage des „wann“, nicht des „ob“."
+    },
+    {
+     "typ": "tabelle",
+     "kopf": [
+      "",
+      "Totalerfolgslücke",
+      "Periodisierungslücke"
+     ],
+     "zeilen": [
+      [
+       "Frage",
+       "ob besteuert wird",
+       "wann besteuert wird"
+      ],
+      [
+       "Ursache",
+       "unterschiedliche Erfassung steuerlicher Vorgänge",
+       "unterschiedliche Ermittlungsmethoden"
+      ],
+      [
+       "Beispiel",
+       "Immobilienverkauf nach mehr als 10 Jahren",
+       "Februarmiete wird schon im November gezahlt"
+      ],
+      [
+       "Gleicht sich aus?",
+       "nie",
+       "ja, über die Jahre"
+      ]
+     ]
+    },
+    {
+     "typ": "frage",
      "titel": "Wann liegt ein Gewerbebetrieb vor?",
      "inhalt": "**Gewerbebetrieb**, bedeutet eine Tätigkeit erfüllt alle vier positiven Merkmale und keines der drei negativen (§ 15 Abs. 2 EStG). Fehlt nur ein Merkmal, liegt deshalb kein Gewerbebetrieb vor."
     },
@@ -1423,6 +1595,127 @@
       "Ein Gewerbebetrieb liegt nur vor, wenn {{alle vier|alle}} Merkmale erfüllt sind.",
       "Reine {{Vermögensverwaltung}} ist kein Gewerbebetrieb."
      ]
+    },
+    {
+     "id": "einkunftsarten-3",
+     "titel": "Totalerfolgslücke und Periodisierungslücke",
+     "frage": "Was ist unter der Totalerfolgslücke und der Periodisierungslücke zu verstehen, und weshalb können diese überhaupt entstehen? (Folie 83–84)",
+     "kernpunkte": [
+      "Beide Lücken entstehen durch den Dualismus der Einkunftsarten, also weil Gewinneinkünfte und Überschusseinkünfte unterschiedlich ermittelt werden.",
+      "Die Totalerfolgslücke betrifft die Frage, ob ein Erfolg besteuert wird. Der Unterschied gleicht sich nie aus.",
+      "Beispiel Totalerfolgslücke: Der Verkauf einer Immobilie im Betriebsvermögen ist immer steuerpflichtig, der Verkauf einer privaten Immobilie nach mehr als 10 Jahren steuerfrei (§ 23 Abs. 1 Satz 1 Nr. 1 EStG).",
+      "Die Periodisierungslücke betrifft nur die Frage, wann ein Erfolg besteuert wird. Gewinneinkünfte folgen der wirtschaftlichen Zugehörigkeit, Überschusseinkünfte dem Zufluss (§ 11 EStG)."
+     ],
+     "zuordnen": [
+      [
+       "Totalerfolgslücke",
+       "Ein Erfolg wird in einer Gruppe besteuert, in der anderen nie"
+      ],
+      [
+       "Periodisierungslücke",
+       "Ein Erfolg wird in beiden Gruppen besteuert, aber in unterschiedlichen Jahren"
+      ],
+      [
+       "Gewinneinkünfte",
+       "Erfassung nach wirtschaftlicher Zugehörigkeit, zum Beispiel über einen Rechnungsabgrenzungsposten"
+      ],
+      [
+       "Überschusseinkünfte",
+       "Erfassung beim Zufluss oder Abfluss (§ 11 EStG)"
+      ]
+     ],
+     "luecken": [
+      "Die Totalerfolgslücke betrifft die Frage, {{ob}} ein Erfolg besteuert wird.",
+      "Die Periodisierungslücke betrifft nur die Frage, {{wann}} ein Erfolg besteuert wird.",
+      "Eine private Immobilie kann nach mehr als {{10|zehn}} Jahren steuerfrei verkauft werden (§ 23 Abs. 1 Satz 1 Nr. 1 EStG)."
+     ],
+     "klausur": [
+      "Die Totalerfolgslücke, bedeutet ein Erfolg wird bei den Gewinneinkünften besteuert und bei den Überschusseinkünften nie, deshalb gleicht sich der Unterschied nicht aus.",
+      "Die Periodisierungslücke, bedeutet ein Erfolg wird in beiden Gruppen besteuert, aber wegen der unterschiedlichen Ermittlungsmethoden in unterschiedlichen Jahren, deshalb ist sie nur eine Frage des Zeitpunkts."
+     ]
+    },
+    {
+     "id": "fall-periodisierung",
+     "typ": "fall",
+     "titel": "Februarmiete im November gezahlt",
+     "folien": "85–86",
+     "sachverhalt": "Die Miete für Februar 02 i.H.v. EUR 1.000 wird im November 01 bereits vom Mieter an Sie als Vermieter gezahlt.\nWann ist die Miete bei Ihnen als Vermieter zu berücksichtigen, wenn\na) Sie die Vermietung der Immobilie über Ihre Einzelunternehmung oder über Ihre Kapitalgesellschaft bzw.\nb) Sie die Vermietung der im Privatvermögen gehaltenen Immobilie als Privatperson vornehmen?",
+     "frage": "In welchem Veranlagungszeitraum wird die Miete jeweils erfasst?",
+     "loesung": [
+      [
+       "Fall a)",
+       "Die Vermietung gehört zu den Gewinneinkünften. Dort zählt die wirtschaftliche Zugehörigkeit, und die Miete gehört wirtschaftlich zum Februar 02. Deshalb wird im Jahr 01 ein passiver Rechnungsabgrenzungsposten gebildet. Buchungen im Jahr 01: Bank an Mietertrag 1.000 € sowie Mietertrag an passiven Rechnungsabgrenzungsposten 1.000 €. Gewinn im Jahr 01: 1.000 € − 1.000 € = 0 €."
+      ],
+      [
+       "Fall a), Jahr 02",
+       "Der passive Rechnungsabgrenzungsposten wird aufgelöst. Buchung: passiver Rechnungsabgrenzungsposten an Mietertrag 1.000 €. Gewinn im Jahr 02: 1.000 €."
+      ],
+      [
+       "Fall b)",
+       "Die Vermietung aus dem Privatvermögen gehört zu den Überschusseinkünften. Dort zählt der Zufluss (§ 11 Abs. 1 Satz 1 EStG), und die Miete ist im November 01 zugeflossen. Deshalb beträgt der Überschuss im Jahr 01 1.000 € und im Jahr 02 0 €."
+      ]
+     ],
+     "tab": {
+      "kopf": [
+       "",
+       "Jahr 01",
+       "Jahr 02"
+      ],
+      "zeilen": [
+       [
+        "Fall a) Gewinneinkunftsart",
+        "0 €",
+        "1.000 €"
+       ],
+       [
+        "Fall b) Überschusseinkunftsart",
+        "1.000 €",
+        "0 €"
+       ]
+      ]
+     },
+     "ergebnis": "Die Miete wird in beiden Fällen besteuert, aber in unterschiedlichen Jahren. Das ist die Periodisierungslücke.",
+     "merke": "Die 10-Tage-Regel (§ 11 Abs. 1 Satz 2 EStG) greift hier nicht, weil die Zahlung im November weit außerhalb des Zeitraums vom 22.12. bis 10.1. liegt."
+    },
+    {
+     "id": "fall-kunstsammler",
+     "typ": "fall",
+     "titel": "Kunstliebhaber M: Gewerblichkeit oder Vermögensverwaltung?",
+     "folien": "227–228",
+     "sachverhalt": "Kunstliebhaber M verfügt in seinem steuerlichen Privatvermögen über eine umfangreiche Kunstsammlung. Sämtliche Gemälde wurden in den Jahren zwischen 1995 und 2015 erworben.\nIn der Vergangenheit hat M aufgrund seines üppigen und ausschweifenden Lebensstils immer wieder einzelne Kunstgegenstände veräußert, um somit akute Liquiditätsengpässe zu überbrücken.\nMit sämtlichen Veräußerungen erzielte M einen Veräußerungsgewinn.\nDie Marktpreise sämtlicher Gemälde sind seit Erwerb (teilweise beträchtlich) gestiegen.\nIm September 2024 hat Herr M erneut einen akuten Liquiditätsengpass.\nDeshalb plant Herr M die kurzfristige Veräußerung mehrerer Kunstgegenstände innerhalb weniger Monate an professionelle Kunsthändler und Auktionshäuser.",
+     "frage": "Handelt es sich bei dem Erwerb und der Veräußerung von Kunstgegenständen durch M (noch) um private Vermögensverwaltung oder wird bereits die Grenze zur Gewerblichkeit überschritten?",
+     "loesung": [
+      [
+       "Vorgehen",
+       "Alle sieben Abgrenzungskriterien müssen kumulativ erfüllt sein (§ 15 Abs. 2 Satz 1 EStG, § 14 Satz 3 AO). Deshalb wird jedes Kriterium einzeln geprüft."
+      ],
+      [
+       "Selbständigkeit",
+       "M handelt auf eigene Rechnung und eigene Gefahr. Erfüllt."
+      ],
+      [
+       "Nachhaltigkeit",
+       "M verkauft eher ohne Wiederholungsabsicht, nur aus Gründen der privaten Lebensführung. Beim Kauf der Gemälde hatte er keine Verkaufsabsicht. Eher nicht erfüllt, aber umstritten."
+      ],
+      [
+       "Teilnahme am allgemeinen wirtschaftlichen Verkehr",
+       "M verkauft gegen Entgelt am Markt und für Dritte erkennbar. Erfüllt."
+      ],
+      [
+       "Gewinnerzielungsabsicht",
+       "Alle bisherigen Verkäufe brachten Gewinn, und die Preise sind gestiegen. Deshalb ist von einem positiven Totalgewinn auszugehen, es liegt keine Liebhaberei vor. Erfüllt."
+      ],
+      [
+       "Keine Land- und Forstwirtschaft, keine selbständige Arbeit",
+       "Der Verkauf von Kunst ist beides nicht. Erfüllt."
+      ],
+      [
+       "Rahmen der Vermögensverwaltung überschritten?",
+       "Erst bei besonderen Umständen, zum Beispiel Fachausbildung, Büroräume, Buchführung oder hohe Fremdfinanzierung. Die Zahl der Verkäufe und der Wert der Bilder sind nicht entscheidend. Eher nicht erfüllt."
+      ]
+     ],
+     "ergebnis": "In der Gesamtschau sprechen einzelne Gründe gegen eine Gewerblichkeit, vor allem fehlende Nachhaltigkeit und kein Überschreiten der Vermögensverwaltung. Eine exakte Lösung gibt es laut Ertel nicht, entscheidend ist eine saubere Prüfung aller sieben Kriterien.",
+     "merke": "Die Lösung auf Folie 228 bleibt im aktuellen Skript leer und wird in der Vorlesung ergänzt. Die Lösung hier stammt aus den Unterlagen des alten Jahrgangs."
     }
    ]
   },
@@ -1707,6 +2000,11 @@
      "inhalt": "zvE und Steuer werden auf volle Euro abgerundet. Bei y und z immer zuerst die Klammer rechnen, dann durch 10.000 teilen.",
      "falsch": "z = zvE − 17.799 ÷ 10.000",
      "richtig": "z = (zvE − 17.799) ÷ 10.000"
+    },
+    {
+     "typ": "frage",
+     "titel": "Was ist die kalte Progression? (Folie 203–204)",
+     "inhalt": "**Kalte Progression**, bedeutet der Staat nimmt mehr Steuern ein, weil eine Gehaltserhöhung nur die Inflation ausgleicht, wegen des progressiven Tarifs aber trotzdem die Durchschnittsbelastung steigt. Deshalb hat man bei nominell höherem Gehalt real weniger Geld in der Tasche. Ertel nennt das eine „schleichende Steuererhöhung“.\nAusgleich: Der Grundfreibetrag und die übrigen Tarifeckwerte müssen mindestens um die Preisentwicklung nach rechts verschoben werden."
     }
    ],
    "puzzle": [
@@ -1758,6 +2056,43 @@
       "Der Durchschnittssteuersatz ist die gesamte Steuer geteilt durch das {{zu versteuernde Einkommen|zvE|zu versteuerndes Einkommen}}.",
       "Bis zum {{Grundfreibetrag}} von 12.348 € zahlt man keine Einkommensteuer (§ 32a Abs. 1 Nr. 1 EStG).",
       "In den Tarifformeln aus § 32a EStG sind y und z Hilfswerte, zum Beispiel y = (zu versteuerndes Einkommen − 12.348) ÷ 10.000. Deshalb zuerst die {{Klammer}} rechnen, dann durch 10.000 teilen."
+     ]
+    },
+    {
+     "id": "tarif-3",
+     "titel": "Kalte Progression",
+     "frage": "Was versteht man unter der kalten Progression, und wie kann man ihr im Tarif begegnen? (Folie 204)",
+     "kernpunkte": [
+      "Kalte Progression bezeichnet Steuermehreinnahmen, die entstehen, wenn Einkommenserhöhungen nur die Inflation ausgleichen.",
+      "Wegen des progressiven Einkommensteuertarifs steigt dabei die Durchschnittsbelastung, obwohl das Realeinkommen gleich bleibt.",
+      "Deshalb hat man bei nominell höherem Gehalt real weniger Geld, eine Art schleichende Steuererhöhung.",
+      "Ausgleich: Grundfreibetrag und Tarifeckwerte mindestens um die Preisentwicklung nach rechts verschieben."
+     ],
+     "zuordnen": [
+      [
+       "Kalte Progression",
+       "Steuermehreinnahmen, weil eine reine Inflationsanpassung des Gehalts in einen höheren Durchschnittssteuersatz führt"
+      ],
+      [
+       "Ursache",
+       "der progressive Einkommensteuertarif"
+      ],
+      [
+       "Folge",
+       "bei gleichem Realeinkommen steigt die Durchschnittsbelastung"
+      ],
+      [
+       "Gegenmittel",
+       "Grundfreibetrag und Tarifeckwerte um die Inflation nach rechts verschieben"
+      ]
+     ],
+     "luecken": [
+      "Die kalte Progression entsteht wegen des {{progressiven}} Einkommensteuertarifs.",
+      "Bei unverändertem {{Realeinkommen}} steigt die Durchschnittsbelastung.",
+      "Gegenmittel: Den {{Grundfreibetrag}} und die übrigen Tarifeckwerte nach rechts verschieben."
+     ],
+     "klausur": [
+      "Die kalte Progression, bedeutet eine Gehaltserhöhung gleicht nur die Inflation aus, führt aber wegen des progressiven Tarifs zu einer höheren Durchschnittsbelastung, deshalb sinkt das Nettoeinkommen real."
      ]
     }
    ]
@@ -5516,6 +5851,132 @@
    "richtig": 0,
    "weg": [
     "Wahr. Eine Steuer ist entscheidungsneutral, wenn sie die Rangfolge der Alternativen nicht verändert. Deshalb wählt man mit und ohne Steuer dieselbe Investition."
+   ]
+  },
+  {
+   "id": "wf-25",
+   "thema": "steuerarten",
+   "titel": "Wahr oder falsch?",
+   "text": "Die Vermögensteuer ist eine Ist-Ertragsteuer.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Falsch. Die Vermögensteuer besteuert den Vermögensbestand. Deshalb ist sie eine Substanzsteuer und damit eine Soll-Ertragsteuer (Folie 96)."
+   ]
+  },
+  {
+   "id": "wf-26",
+   "thema": "steuerarten",
+   "titel": "Wahr oder falsch?",
+   "text": "Die Einkommensteuer ist eine Besitzsteuer.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Wahr. Die Einkommensteuer ist eine Ertragsteuer, und Ertragsteuern gehören zu den Besitzsteuern. Sie besteuert den Vermögenszuwachs (Folie 96)."
+   ]
+  },
+  {
+   "id": "wf-27",
+   "thema": "steuerarten",
+   "titel": "Wahr oder falsch?",
+   "text": "Die Umsatzsteuer ist eine Verkehrsteuer.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Wahr. Die Umsatzsteuer fällt an, weil ein Vorgang im Wirtschaftsverkehr stattfindet, also ein Kauf oder eine Leistung (Folie 96)."
+   ]
+  },
+  {
+   "id": "wf-28",
+   "thema": "steuerarten",
+   "titel": "Wahr oder falsch?",
+   "text": "Die Umsatzsteuer ist eine Personensteuer, weil sie von Personen getragen wird.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Falsch. Die Umsatzsteuer ist eine Objektsteuer. Sie setzt am Umsatz an, nicht an der persönlichen Leistungsfähigkeit (Folie 99)."
+   ]
+  },
+  {
+   "id": "wf-29",
+   "thema": "einkunftsarten",
+   "titel": "Wahr oder falsch?",
+   "text": "Die Periodisierungslücke führt dazu, dass ein Erfolg bei den Überschusseinkünften dauerhaft nicht besteuert wird.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Falsch. Bei der Periodisierungslücke wird der Erfolg in beiden Gruppen besteuert, nur in unterschiedlichen Jahren. Dauerhaft nicht besteuert wird er nur bei der Totalerfolgslücke (Folie 83–84)."
+   ]
+  },
+  {
+   "id": "wf-30",
+   "thema": "einkunftsarten",
+   "titel": "Wahr oder falsch?",
+   "text": "Der Verkauf einer privat gehaltenen Immobilie nach mehr als 10 Jahren ist steuerfrei, im Betriebsvermögen aber steuerpflichtig. Das ist ein Beispiel für die Totalerfolgslücke.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Wahr. Der Unterschied kehrt sich nie um, deshalb ist er total (§ 23 Abs. 1 Satz 1 Nr. 1 EStG, Folie 83)."
+   ]
+  },
+  {
+   "id": "wf-31",
+   "thema": "einkunftsarten",
+   "titel": "Wahr oder falsch?",
+   "text": "Für die Gewerblichkeit reicht es, wenn die meisten der sieben Abgrenzungskriterien erfüllt sind.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Falsch. Alle sieben Kriterien müssen kumulativ erfüllt sein (§ 15 Abs. 2 Satz 1 EStG, Folie 225)."
+   ]
+  },
+  {
+   "id": "wf-32",
+   "thema": "est-merkmale",
+   "titel": "Wahr oder falsch?",
+   "text": "Wegen der Abschnittsbesteuerung werden Freibeträge grundsätzlich zeitanteilig gewährt, wenn die Steuerpflicht nur einen Teil des Jahres besteht.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 1,
+   "weg": [
+    "Falsch. Freibeträge werden als Jahresbeträge gewährt. Zeitanteilig aufgeteilt wird nur, wenn das Gesetz es ausdrücklich anordnet (Folie 187)."
+   ]
+  },
+  {
+   "id": "wf-33",
+   "thema": "tarif",
+   "titel": "Wahr oder falsch?",
+   "text": "Kalte Progression bedeutet, dass bei unverändertem Realeinkommen die Durchschnittsbelastung steigt.",
+   "optionen": [
+    "Wahr",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "weg": [
+    "Wahr. Eine Gehaltserhöhung, die nur die Inflation ausgleicht, führt wegen des progressiven Tarifs zu einer höheren Durchschnittsbelastung (Folie 204)."
    ]
   },
   {
