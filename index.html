@@ -917,7 +917,7 @@ function prepItem(){
   const it=cur(); S.ui={};
   if(it.kind==="k"){
     it.t=thema(it.fid,it.tid); it.k=karte(it.fid,it.tid,it.cid); it.stage=stageOf(it.fid,it.t,it.k);
-    if(it.k.typ==="muster"){if(it.stage===3){S.ui.pool=shuffle(it.k.s.map((x,i)=>i));S.ui.ord=[];S.ui.err=0;S.ui.bad=null}}
+    if(it.k.typ==="muster"){if(it.stage===3){const n=it.k.s.length;let l=shuffle(it.k.s.map((x,i)=>i));for(let t=0;t<9&&n>1&&l.every((v,j)=>v===j);t++)l=shuffle(l);S.ui.list=l;S.ui.err=0;S.ui.res=null;S.ui.done=false}}
     else if(it.stage===2){S.ui.right=shuffle(it.k.zuordnen.map((p,i)=>i));S.ui.order=shuffle(it.k.zuordnen.map((p,i)=>i));S.ui.pos=0;S.ui.matched={};S.ui.err=0;S.ui.bad=null}
   }else it.a=aufgaben(fach(it.fid)).find(x=>x.id===it.id);
 }
@@ -978,15 +978,15 @@ function renderMuster(it,f,h,H){
     }else{const nOk=u.res.filter(Boolean).length,n=u.res.length;
       h+=`<div class="fb ${nOk===n?"ok":"bad"}">${nOk} von ${n} Lücken richtig.</div>`+rateBar(nOk===n?"good":nOk>=n/2?"hard":"again");}
   }else if(it.stage===3){
-    const done=u.ord.length===k.s.length;
-    h+=`<div class="card" style="display:flex;flex-direction:column;gap:8px"><b style="font-size:15px">Bring die Sätze der Klausurantwort in die richtige Reihenfolge.</b><span class="muted">Tippe die Sätze nacheinander an.</span>`;
-    k.s.forEach((x,i)=>{const ok=i<u.ord.length;
-      h+=`<div class="row" style="gap:10px;align-items:flex-start"><span style="flex:none;width:26px;height:26px;border-radius:13px;background:${ok?"#2E9E5B":"var(--line)"};color:${ok?"#fff":"var(--sub)"};font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:6px">${i+1}</span><div style="flex:1;border:1.5px ${ok?"solid #2E9E5B":"dashed var(--line)"};background:${ok?"#EEF8F2":"transparent"};border-radius:12px;padding:8px 11px;min-height:38px;font-size:14px;line-height:1.45">${ok?abk(rt(mPlain(x)),fid):""}</div></div>`});
-    h+=`</div>`;
+    const done=u.done;
+    h+=`<div class="card" style="display:flex;flex-direction:column;gap:8px"><b style="font-size:15px">Bring die Sätze der Klausurantwort in die richtige Reihenfolge.</b><span class="muted">${done?"Geschafft.":"Halte einen Satz am Griff ⠿ fest und zieh ihn an die richtige Stelle. Dann prüfen."}</span><div id="bauL" style="display:flex;flex-direction:column;gap:8px;margin-top:4px">`;
+    u.list.forEach((i,p)=>{const r=u.res?u.res[p]:null;
+      h+=`<div class="bitem${done?" lock":""}" data-i="${i}" style="display:flex;align-items:stretch;gap:0;border-radius:12px;background:${r===true?"#EEF8F2":r===false?"var(--red-l)":"#fff"};border:1.5px solid ${r===true?"#2E9E5B":r===false?"var(--red-b)":"#D5DAE1"}"><div class="bhandle" aria-label="Satz verschieben" style="flex:none;width:44px;display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--sub);cursor:${done?"default":"grab"};touch-action:none;user-select:none;-webkit-user-select:none">${done?`<span style="font-size:13px;font-weight:700;color:#2E9E5B">${p+1}</span>`:"⠿"}</div><div style="flex:1;padding:9px 11px 9px 0;font-size:14px;line-height:1.45">${abk(rt(mPlain(k.s[i])),fid)}</div></div>`});
+    h+=`</div></div>`;
     if(!done){
-      h+=`<div class="card" style="display:flex;flex-direction:column;gap:8px"><div class="lab" style="margin:0">Übrige Sätze</div>${u.pool.filter(i=>i>=u.ord.length).map(i=>`<button data-act="bau" data-i="${i}" style="text-align:left;font-weight:400;font-size:14px;line-height:1.45;padding:10px 12px;${u.bad===i?"border:2px solid var(--red-b);background:var(--red-l)":""}">${abk(rt(mPlain(k.s[i])),fid)}</button>`).join("")}</div>`;
-      if(u.bad!=null)h+=`<div class="muted" style="text-align:center">Dieser Satz kommt später. Welcher Satz ist jetzt dran?</div>`;
-    }else h+=`<div class="fb ${u.err?"bad":"ok"}">${u.err?u.err+" Fehlversuch"+(u.err>1?"e":"")+" – schau dir die Reihenfolge nochmal an.":"Reihenfolge stimmt."}</div>`+rateBar(u.err>2?"again":u.err?"hard":"good");
+      if(u.res){const nOk=u.res.filter(Boolean).length;h+=`<div class="muted" style="text-align:center">${nOk} von ${u.res.length} Sätzen stehen richtig. Die roten Sätze stehen noch an der falschen Stelle.</div>`}
+      h+=`<button class="btn-p" data-act="baucheck">Reihenfolge prüfen</button>`;
+    }else h+=`<div class="fb ${u.err?"bad":"ok"}">${u.err?u.err+" Fehlversuch"+(u.err>1?"e":"")+" – schau dir die Reihenfolge nochmal an.":"Reihenfolge stimmt beim ersten Versuch."}</div>`+rateBar(u.err>2?"again":u.err?"hard":"good");
   }else{
     h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px"><label class="muted" style="display:flex;flex-direction:column;gap:6px">Deine Antwort (tippen oder diktieren)<textarea id="ans" ${u.revealed?"readonly":""}>${esc(u.ans||"")}</textarea></label>`;
     if(!u.revealed)h+=`<button data-act="mhelp">${u.help?"Satzanfänge ausblenden":"Hilfe: Satzanfänge zeigen"}</button>`;
@@ -1193,7 +1193,7 @@ document.addEventListener("contextmenu",e=>{if(e.target.closest(".rdbtn"))e.prev
 document.addEventListener("click",e=>{const d=$("#rdpop");if(d&&!e.target.closest("#rdpop")&&!e.target.closest(".rdbtn")){rdPopClose()}},true);
 
 let ry=null,racc=0;
-document.addEventListener("touchstart",e=>{ry=rdActive()&&!e.target.closest("button,#zbar,input,textarea,.rate,#rdpop")?e.touches[0].clientY:null;racc=0},{passive:true});
+document.addEventListener("touchstart",e=>{ry=rdActive()&&!e.target.closest("button,#zbar,input,textarea,.rate,#rdpop,.bhandle")?e.touches[0].clientY:null;racc=0},{passive:true});
 document.addEventListener("touchmove",e=>{if(ry===null)return;const y=e.touches[0].clientY;racc+=ry-y;ry=y;
   const atEnd=S.ui.rdi>=rdWords().length-1&&racc>0, atStart=S.ui.rdi<=0&&racc<0;
   if(atEnd||atStart){return}           // am Ende normal weiterscrollen
@@ -1293,7 +1293,7 @@ function act(e,b){
     u.res=sols.map((alts,i)=>a==="check3"&&norm(u.vals[i]||"")!==""&&alts.some(x=>norm(x)===norm(u.vals[i]||"")));
     u.checked=true;render();return}
   if(a==="qexp"){if(!u.checked)document.querySelectorAll("[data-gap]").forEach(inp=>{u.vals=u.vals||{};u.vals[inp.dataset.gap]=inp.value});const ta=$("#ans");if(ta&&!u.revealed)u.ans=ta.value;u.qx=!u.qx;render();return}
-  if(a==="bau"){const i=+d.i;if(i===u.ord.length){u.ord.push(i);u.bad=null}else{u.bad=i;u.err++}render();return}
+  if(a==="baucheck"){u.res=u.list.map((v,p)=>v===p);if(u.res.every(Boolean))u.done=true;else u.err++;render();return}
   if(a==="mhelp"){u.ans=($("#ans")||{}).value||"";u.help=!u.help;render();return}
   if(a==="reveal4"){u.ans=$("#ans").value;u.revealed=true;u.kp=[];render();return}
   if(a==="fq"){const o=$("#oans"),n=$("#num");if(o)u.val=o.value;if(n&&!u.checked)u.val=n.value;u.fq=!u.fq;render();return}
@@ -1438,7 +1438,7 @@ async function offAll(){try{if(navigator.storage&&navigator.storage.persist)awai
   localStorage.setItem("offfull","1");const I=await offStatus();if(!I){toast("Keine Verbindung – bitte im WLAN starten");return}
   const fail=await offFetch([...I.changed,...I.unknown,...I.missing],"Lade Inhalte");toast(fail?`${fail} Dateien fehlen noch – später nochmal tippen`:"Alles offline verfügbar")}
 // Beim Start: Änderungen erkennen und nachladen (JSON zuerst, damit die App gleich aktuell ist)
-const APPV="v60";
+const APPV="v61";
 async function appStale(R){ // Inhalte sind neuer als die App: App frisch laden statt mit altem Code weiterzumachen
   if(!R||!R.app||R.app===APPV||R.offline)return false;
   if(sessionStorage.getItem("appreload")===R.app){toast("App-Update wird gerade noch verteilt – in ein paar Minuten neu öffnen");return false}
@@ -1487,6 +1487,24 @@ if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(
     K.forEach((k,j)=>el.style["border"+k+"Radius"]=(r[j]*1.6)+"px");el.style.cornerShape="squircle"})};
   let q=false;new MutationObserver(()=>{if(q)return;q=true;requestAnimationFrame(()=>{q=false;fix(document.body)})}).observe(document.body,{childList:true,subtree:true});
   fix(document.body)})();
+
+/* Bauen: Sätze per Drag and Drop sortieren (Maus und Touch) */
+let bd=null;
+document.addEventListener("pointerdown",e=>{const h=e.target.closest(".bhandle");if(!h)return;const el=h.closest(".bitem");if(!el||el.classList.contains("lock"))return;
+  e.preventDefault();bd={el,id:e.pointerId,sy:e.clientY,y:e.clientY,t:null};try{h.setPointerCapture(e.pointerId)}catch(_){}
+  el.style.position="relative";el.style.zIndex="5";el.style.boxShadow="0 8px 22px rgba(20,40,80,.18)";el.style.transition="none";h.style.cursor="grabbing";
+  bd.t=setInterval(()=>{if(!bd)return;const m=70;let v=0;if(bd.y<m)v=-Math.ceil((m-bd.y)/6);else if(bd.y>innerHeight-m)v=Math.ceil((bd.y-innerHeight+m)/6);if(v){const before=scrollY;scrollBy(0,v);const dv=scrollY-before;if(dv){bd.sy-=dv;bdMove()}}},16)});
+function bdMove(){const el=bd.el,G=8;let dy=bd.y-bd.sy;
+  const pr=el.previousElementSibling,nx=el.nextElementSibling,r=el.getBoundingClientRect();
+  if(pr&&dy<0){const pb=pr.getBoundingClientRect();if(r.top<pb.top+pb.height/2){el.parentNode.insertBefore(el,pr);bd.sy-=pb.height+G;dy=bd.y-bd.sy}}
+  if(nx&&dy>0){const nb=nx.getBoundingClientRect();if(r.bottom>nb.top+nb.height/2){el.parentNode.insertBefore(nx,el);bd.sy+=nb.height+G;dy=bd.y-bd.sy}}
+  el.style.transform=`translateY(${dy}px)`}
+document.addEventListener("pointermove",e=>{if(!bd||e.pointerId!==bd.id)return;e.preventDefault();bd.y=e.clientY;bdMove()},{passive:false});
+function bdEnd(e){if(!bd||(e&&e.pointerId!==bd.id))return;clearInterval(bd.t);const L=bd.el.parentNode;bd=null;
+  const u=S&&S.ui;if(!u||!u.list)return;const nl=[...L.querySelectorAll(".bitem")].map(x=>+x.dataset.i);
+  if(nl.join()!==u.list.join()){u.list=nl;u.res=null}render()}
+document.addEventListener("pointerup",bdEnd);document.addEventListener("pointercancel",bdEnd);
+document.addEventListener("touchmove",e=>{if(bd)e.preventDefault()},{passive:false});
 </script>
 </body>
 </html>
