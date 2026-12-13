@@ -979,9 +979,9 @@ function renderMuster(it,f,h,H){
       h+=`<div class="fb ${nOk===n?"ok":"bad"}">${nOk} von ${n} Lücken richtig.</div>`+rateBar(nOk===n?"good":nOk>=n/2?"hard":"again");}
   }else if(it.stage===3){
     const done=u.done;
-    h+=`<div class="card" style="display:flex;flex-direction:column;gap:8px"><b style="font-size:15px">Bring die Sätze der Klausurantwort in die richtige Reihenfolge.</b><span class="muted">${done?"Geschafft.":"Halte einen Satz am Griff ⠿ fest und zieh ihn an die richtige Stelle. Dann prüfen."}</span><div id="bauL" style="display:flex;flex-direction:column;gap:8px;margin-top:4px">`;
+    h+=`<div class="card" style="display:flex;flex-direction:column;gap:8px"><b style="font-size:15px">Bring die Sätze der Klausurantwort in die richtige Reihenfolge.</b><span class="muted">${done?"Geschafft.":"Zieh einen Satz an die richtige Stelle. Auf dem iPhone den Satz kurz gedrückt halten und dann ziehen, oder direkt am Griff ⠿ ziehen. Dann prüfen."}</span><div id="bauL" style="display:flex;flex-direction:column;gap:8px;margin-top:4px">`;
     u.list.forEach((i,p)=>{const r=u.res?u.res[p]:null;
-      h+=`<div class="bitem${done?" lock":""}" data-i="${i}" style="display:flex;align-items:stretch;gap:0;border-radius:12px;background:${r===true?"#EEF8F2":r===false?"var(--red-l)":"#fff"};border:1.5px solid ${r===true?"#2E9E5B":r===false?"var(--red-b)":"#D5DAE1"}"><div class="bhandle" aria-label="Satz verschieben" style="flex:none;width:44px;display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--sub);cursor:${done?"default":"grab"};touch-action:none;user-select:none;-webkit-user-select:none">${done?`<span style="font-size:13px;font-weight:700;color:#2E9E5B">${p+1}</span>`:"⠿"}</div><div style="flex:1;padding:9px 11px 9px 0;font-size:14px;line-height:1.45">${abk(rt(mPlain(k.s[i])),fid)}</div></div>`});
+      h+=`<div class="bitem${done?" lock":""}" data-i="${i}" style="display:flex;align-items:stretch;gap:0;border-radius:12px;cursor:${done?"default":"grab"};user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;background:${r===true?"#EEF8F2":r===false?"var(--red-l)":"#fff"};border:1.5px solid ${r===true?"#2E9E5B":r===false?"var(--red-b)":"#D5DAE1"}"><div class="bhandle" aria-label="Satz verschieben" style="flex:none;width:44px;display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--sub);cursor:${done?"default":"grab"};touch-action:none;user-select:none;-webkit-user-select:none">${done?`<span style="font-size:13px;font-weight:700;color:#2E9E5B">${p+1}</span>`:"⠿"}</div><div style="flex:1;padding:9px 11px 9px 0;font-size:14px;line-height:1.45">${abk(rt(mPlain(k.s[i])),fid)}</div></div>`});
     h+=`</div></div>`;
     if(!done){
       if(u.res){const nOk=u.res.filter(Boolean).length;h+=`<div class="muted" style="text-align:center">${nOk} von ${u.res.length} Sätzen stehen richtig. Die roten Sätze stehen noch an der falschen Stelle.</div>`}
@@ -1438,7 +1438,7 @@ async function offAll(){try{if(navigator.storage&&navigator.storage.persist)awai
   localStorage.setItem("offfull","1");const I=await offStatus();if(!I){toast("Keine Verbindung – bitte im WLAN starten");return}
   const fail=await offFetch([...I.changed,...I.unknown,...I.missing],"Lade Inhalte");toast(fail?`${fail} Dateien fehlen noch – später nochmal tippen`:"Alles offline verfügbar")}
 // Beim Start: Änderungen erkennen und nachladen (JSON zuerst, damit die App gleich aktuell ist)
-const APPV="v61";
+const APPV="v62";
 async function appStale(R){ // Inhalte sind neuer als die App: App frisch laden statt mit altem Code weiterzumachen
   if(!R||!R.app||R.app===APPV||R.offline)return false;
   if(sessionStorage.getItem("appreload")===R.app){toast("App-Update wird gerade noch verteilt – in ein paar Minuten neu öffnen");return false}
@@ -1490,10 +1490,19 @@ if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(
 
 /* Bauen: Sätze per Drag and Drop sortieren (Maus und Touch) */
 let bd=null;
-document.addEventListener("pointerdown",e=>{const h=e.target.closest(".bhandle");if(!h)return;const el=h.closest(".bitem");if(!el||el.classList.contains("lock"))return;
-  e.preventDefault();bd={el,id:e.pointerId,sy:e.clientY,y:e.clientY,t:null};try{h.setPointerCapture(e.pointerId)}catch(_){}
-  el.style.position="relative";el.style.zIndex="5";el.style.boxShadow="0 8px 22px rgba(20,40,80,.18)";el.style.transition="none";h.style.cursor="grabbing";
-  bd.t=setInterval(()=>{if(!bd)return;const m=70;let v=0;if(bd.y<m)v=-Math.ceil((m-bd.y)/6);else if(bd.y>innerHeight-m)v=Math.ceil((bd.y-innerHeight+m)/6);if(v){const before=scrollY;scrollBy(0,v);const dv=scrollY-before;if(dv){bd.sy-=dv;bdMove()}}},16)});
+let bdP=null;
+function bdStart(el,id,y,cap){bd={el,id,sy:y,y,t:null};try{cap.setPointerCapture(id)}catch(_){}
+  el.style.position="relative";el.style.zIndex="5";el.style.boxShadow="0 8px 22px rgba(20,40,80,.18)";el.style.transition="none";el.style.cursor="grabbing";if(navigator.vibrate)navigator.vibrate(15);
+  bd.t=setInterval(()=>{if(!bd)return;const m=70;let v=0;if(bd.y<m)v=-Math.ceil((m-bd.y)/6);else if(bd.y>innerHeight-m)v=Math.ceil((bd.y-innerHeight+m)/6);if(v){const before=scrollY;scrollBy(0,v);const dv=scrollY-before;if(dv){bd.sy-=dv;bdMove()}}},16)}
+document.addEventListener("pointerdown",e=>{const el=e.target.closest(".bitem");if(!el||el.classList.contains("lock")||bd)return;if(e.pointerType==="mouse"&&e.button!==0)return;
+  const onHandle=!!e.target.closest(".bhandle");
+  if(e.pointerType==="mouse"||onHandle){e.preventDefault();bdStart(el,e.pointerId,e.clientY,e.target);return}
+  /* Touch auf dem Text: kurz gedrückt halten startet das Ziehen, sofortiges Wischen scrollt normal */
+  clearTimeout(bdP&&bdP.t);bdP={id:e.pointerId,x:e.clientX,y:e.clientY,el,tg:e.target};el.style.transition="transform .15s";el.style.transform="scale(.98)";
+  bdP.t=setTimeout(()=>{const p=bdP;bdP=null;if(!p)return;p.el.style.transform="";bdStart(p.el,p.id,p.y,p.tg)},220)});
+function bdPcancel(){if(!bdP)return;clearTimeout(bdP.t);bdP.el.style.transform="";bdP=null}
+document.addEventListener("pointermove",e=>{if(bdP&&e.pointerId===bdP.id&&Math.hypot(e.clientX-bdP.x,e.clientY-bdP.y)>8)bdPcancel()});
+["pointerup","pointercancel"].forEach(t=>document.addEventListener(t,e=>{if(bdP&&e.pointerId===bdP.id)bdPcancel()}));
 function bdMove(){const el=bd.el,G=8;let dy=bd.y-bd.sy;
   const pr=el.previousElementSibling,nx=el.nextElementSibling,r=el.getBoundingClientRect();
   if(pr&&dy<0){const pb=pr.getBoundingClientRect();if(r.top<pb.top+pb.height/2){el.parentNode.insertBefore(el,pr);bd.sy-=pb.height+G;dy=bd.y-bd.sy}}
