@@ -65,52 +65,28 @@
    "karten": [
     {
      "id": "spv-grundlagen-1",
+     "typ": "muster",
+     "nr": "spv-grundlagen-1",
+     "lab": "Wiederholungsfrage Ritter · Pflege-Skript S. 71",
      "titel": "Einführung der SPV",
      "frage": "Was war der Grund für die Einführung der SPV im Jahr 1995?",
-     "kernpunkte": [
-      "Die SPV wurde 1995 eingeführt.",
-      "Grund: Reaktion auf die steigende Sozialhilfebedürftigkeit.",
-      "Sie hat nur Teilkasko-Charakter, deckt also nur einen Teil der Kosten.",
-      "Grundsatz: ambulant vor stationär – Pflege möglichst zu Hause."
-     ],
-     "zuordnen": [
-      [
-       "Teilkasko-Charakter",
-       "Die SPV übernimmt nur einen Teil der Pflegekosten, den Rest zahlt der Pflegebedürftige selbst"
-      ],
-      [
-       "ambulant",
-       "Pflege zu Hause, also häuslich"
-      ],
-      [
-       "stationär",
-       "Vollstationäre Pflege im Pflegeheim"
-      ],
-      [
-       "Pflegebericht",
-       "Bericht der Bundesregierung nach § 10 SGB XI alle vier Jahre"
-      ]
-     ],
-     "luecken": [
-      "Die SPV wurde im Jahr {{1995}} eingeführt.",
-      "Sie war eine Reaktion auf die steigende {{Sozialhilfebedürftigkeit}}.",
-      "Der Gesetzgeber folgt dem Grundsatz „{{ambulant}} vor stationär“.",
-      "Der Pflegebericht erscheint alle {{vier|4}} Jahre."
+     "s": [
+      "Die **Soziale Pflegeversicherung** wurde {{1995}} als Reaktion auf die steigende {{Sozialhilfebedürftigkeit}} eingeführt.",
+      "Sie hat nur {{Teilkasko}}-Charakter, deshalb deckt sie nur einen Teil der Pflegekosten.",
+      "Der Grundsatz lautet ambulant vor {{stationär}}, bedeutet Pflege möglichst zu Hause."
      ]
     },
     {
      "id": "spv-grundlagen-2",
+     "typ": "muster",
+     "nr": "spv-grundlagen-2",
+     "lab": "Zusatzfrage Ritter · Pflege-Skript 17–19",
      "titel": "Pflicht für Beamte und Privatversicherte",
      "frage": "Müssen Beamte und privat versicherte Unternehmer eine Pflegeversicherung haben, und wie hoch ist die Leistung?",
-     "kernpunkte": [
-      "Ja, die Pflegeversicherung ist eine Pflichtversicherung.",
-      "Beamte brauchen trotz Beihilfe eine Private Pflegepflicht-Versicherung.",
-      "Privat versicherte Unternehmer ebenfalls.",
-      "Die Leistung ist nur so hoch wie die der SPV."
-     ],
-     "luecken": [
-      "Beamte brauchen eine Private {{Pflegepflicht-Versicherung|Pflegepflichtversicherung}}.",
-      "Die Leistung ist nur so hoch wie die der {{SPV}}."
+     "s": [
+      "Ja, die Pflegeversicherung ist eine {{Pflichtversicherung}}.",
+      "Beamte brauchen trotz {{Beihilfe}} eine private Pflegepflichtversicherung, privat versicherte Unternehmer ebenfalls.",
+      "Die Leistung ist nur so hoch wie die der {{Sozialen Pflegeversicherung|SPV}}."
      ]
     }
    ]
@@ -210,33 +186,16 @@
    "karten": [
     {
      "id": "spv-beitrag-1",
+     "typ": "muster",
+     "nr": "spv-beitrag-1",
+     "lab": "Zusatzfrage Ritter · Pflege-Skript 20",
      "titel": "PV-Beitragssätze",
      "frage": "Wie hoch ist der Beitrag zur Pflegeversicherung mit und ohne Kind, und wer zahlt was?",
-     "kernpunkte": [
-      "Rechtsgrundlage: § 55 SGB XI.",
-      "Mit Kind: 3,6 % gesamt, AG und AN je 1,8 %.",
-      "Ohne Kind: 4,2 %, weil der AN 0,6 % Zuschlag allein zahlt.",
-      "Ab dem 2. Kind unter 25 Jahren: 0,25 % Abschlag je Kind bis zum 5. Kind.",
-      "Höchstens bis zur BBG von 5.812,50 € im Monat (2026)."
-     ],
-     "zuordnen": [
-      [
-       "Zuschlag",
-       "0,6 %, die der kinderlose Arbeitnehmer allein zahlt"
-      ],
-      [
-       "Beitragsbemessungsgrenze",
-       "Einkommen, bis zu dem höchstens Beiträge gezahlt werden: 5.812,50 € im Monat"
-      ],
-      [
-       "§ 55 SGB XI",
-       "Rechtsgrundlage für die Beiträge zur SPV"
-      ]
-     ],
-     "luecken": [
-      "Mit Kind beträgt der Gesamtbeitrag {{3,6 %|3,6}}.",
-      "Kinderlose zahlen einen Zuschlag von {{0,6 %|0,6}}.",
-      "Die BBG liegt 2026 bei {{5.812,50 €|5.812,50|5812,50|5812,5}} im Monat."
+     "s": [
+      "Mit Kind beträgt der Beitrag {{3,6}} %, Arbeitgeber und Arbeitnehmer zahlen je 1,8 % (§ 55 SGB XI).",
+      "Ohne Kind beträgt er {{4,2}} %, weil der Arbeitnehmer einen Zuschlag von {{0,6}} % allein zahlt.",
+      "Ab dem 2. Kind unter 25 Jahren gibt es je Kind {{0,25}} % Abschlag, bis zum 5. Kind.",
+      "Gezahlt wird höchstens bis zur {{Beitragsbemessungsgrenze}} von 5.812,50 € im Monat (2026)."
      ]
     }
    ]
@@ -304,38 +263,17 @@
    "karten": [
     {
      "id": "pflegerisiko-1",
+     "typ": "muster",
+     "nr": "pflegerisiko-1",
+     "lab": "Wiederholungsfrage Ritter · Pflege-Skript S. 71",
      "titel": "Pflege im Vergleich zu anderen Risiken",
-     "frage": "Wie bewerten Sie das Pflegerisiko im Hinblick auf andere versicherungstechnische Risiken?",
-     "kernpunkte": [
-      "Versicherungsrisiko: Eintrittswahrscheinlichkeit berechenbar, Eintritt ungewiss, Schadenausmaß vorab nicht bestimmbar und nicht beeinflussbar.",
-      "Pflege: jeder Pflegegrad hat eigene Eintrittswahrscheinlichkeiten.",
-      "Es gibt Übergangswahrscheinlichkeiten zwischen den Pflegegraden.",
-      "Die Dauer der Pflege bestimmt die Schadenhöhe.",
-      "Der Kunde wählt die Versorgungsart und nach § 75 SGB XI seinen Hilfebedarf – er beeinflusst den Schaden.",
-      "Fazit: Pflege ist weniger berechenbar als Berufsunfähigkeit, Totalschaden am Haus oder Autounfall."
-     ],
-     "zuordnen": [
-      [
-       "Eintrittswahrscheinlichkeit",
-       "Ist bei einem Versicherungsrisiko berechenbar, der Eintritt selbst aber ungewiss"
-      ],
-      [
-       "Übergangswahrscheinlichkeiten",
-       "Wahrscheinlichkeit, von einem Pflegegrad in einen anderen zu wechseln"
-      ],
-      [
-       "§ 75 SGB XI",
-       "Der Pflegebedürftige darf seinen Hilfebedarf selbst wählen"
-      ],
-      [
-       "mehrdimensionales Problem",
-       "So wird das Pflegerisiko wegen seiner vielen Eigenschaften gesehen"
-      ]
-     ],
-     "luecken": [
-      "Beim Versicherungsrisiko ist das {{Schadenausmaß}} vorab nicht bestimmbar.",
-      "Die {{Dauer}} der Pflege ist elementar für die Schadenhöhe.",
-      "Nach § {{75}} SGB XI darf der Pflegebedürftige seinen Hilfebedarf selbst wählen."
+     "frage": "Wie bewerten Sie das Pflegerisiko im Hinblick auf andere versicherungstechnischen Risiken?",
+     "s": [
+      "Das **Pflegerisiko** ist schwerer zu berechnen als andere versicherungstechnische Risiken wie Berufsunfähigkeit, ein Totalschaden am Haus oder ein Autounfall, deshalb ist es ein {{mehrdimensionales}} Problem.",
+      "Ein **Versicherungsrisiko**, bedeutet die Eintrittswahrscheinlichkeit ist berechenbar, der Eintritt ungewiss und das {{Schadenausmaß}} vorab nicht bestimmbar und nicht beeinflussbar.",
+      "Bei der Pflege hat jeder Pflegegrad eigene Eintrittswahrscheinlichkeiten, dazu kommen {{Übergangswahrscheinlichkeiten|Übergangswahrscheinlichkeit}} zwischen den Pflegegraden.",
+      "Die {{Dauer}} der Pflege bestimmt die Schadenhöhe, sie ist aber vorab nicht bekannt.",
+      "Der Pflegebedürftige wählt die Versorgungsart und seinen Hilfebedarf selbst (§ {{75}} SGB XI), deshalb beeinflusst er die Schadenhöhe."
      ]
     }
    ]
@@ -444,38 +382,17 @@
    "karten": [
     {
      "id": "pflegegrade-1",
+     "typ": "muster",
+     "nr": "pflegegrade-1",
+     "lab": "Wiederholungsfrage Ritter · Pflege-Skript S. 71",
      "titel": "Pflegestufen vs. Pflegegrade",
-     "frage": "Bis 2017 führte das Gutachten zu Pflegestufen mit Fokus Zeitaufwand. Worauf liegt der Fokus bei den heutigen Pflegegraden?",
-     "kernpunkte": [
-      "Heute zählt der Grad der Selbstständigkeit und der Fähigkeiten.",
-      "Erfasst werden körperliche, kognitive und psychische Beeinträchtigungen.",
-      "Fünf Pflegegrade statt drei Pflegestufen.",
-      "Zeit war ungeeignet, weil unklar ist, wann eine Tätigkeit „ausreichend“ ist.",
-      "Begutachtung durch den MDK, größtes Modul Selbstversorgung (40 %)."
-     ],
-     "zuordnen": [
-      [
-       "Pflegestufe",
-       "Alte Einstufung bis 2016 nach dem Zeitaufwand in Minuten"
-      ],
-      [
-       "Pflegegrad",
-       "Einstufung seit 2017 nach dem Grad der Selbstständigkeit"
-      ],
-      [
-       "MDK",
-       "Medizinischer Dienst der Krankenkassen, der die Prüfung macht"
-      ],
-      [
-       "EEE",
-       "Gleicher pflegebedingter Eigenanteil im Heim für PG 2 bis 5"
-      ]
-     ],
-     "luecken": [
-      "Bis 2016 war der {{Zeitaufwand}} der Maßstab.",
-      "Heute zählt der Grad der {{Selbstständigkeit}}.",
-      "Es gibt {{fünf|5}} Pflegegrade.",
-      "Das Modul {{Selbstversorgung}} zählt 40 %."
+     "frage": "Bis 2017 führte das Gutachten zu Pflegestufen. Fokus: Zeitaufwand. Aktuell führt das Gutachten zu Pflegegraden. Fokus: ?",
+     "s": [
+      "Bei den heutigen Pflegegraden liegt der Fokus auf dem Grad der {{Selbstständigkeit}} und der Fähigkeiten.",
+      "Erfasst werden körperliche, {{kognitive}} und psychische Beeinträchtigungen.",
+      "Statt drei Pflegestufen gibt es heute {{fünf}} Pflegegrade.",
+      "Der Zeitaufwand war ungeeignet, weil unklar ist, wann eine Tätigkeit {{ausreichend}} erledigt ist.",
+      "Begutachtet wird durch den Medizinischen Dienst, das größte Modul ist die {{Selbstversorgung}} mit 40 %."
      ]
     }
    ]
@@ -594,35 +511,16 @@
    "karten": [
     {
      "id": "spv-leistungen-1",
+     "typ": "muster",
+     "nr": "spv-leistungen-1",
+     "lab": "Zusatzfrage Ritter · Pflege-Skript 23–24, 46–47, 59",
      "titel": "Leistungsarten der SPV",
      "frage": "Welche Leistungsarten zahlt die SPV und wie unterscheiden sie sich?",
-     "kernpunkte": [
-      "Pflegegeld: Angehörige pflegen, monatliche Geldleistung ohne Kostennachweis.",
-      "Pflegesachleistung: ambulanter Pflegedienst, Kasse rechnet direkt ab.",
-      "Vollstationäre Pflege: Kasse zahlt ans Heim, Bewohner trägt EEE, Verpflegung und Investitionskosten.",
-      "Kombination aus Pflegegeld und Sachleistung."
-     ],
-     "zuordnen": [
-      [
-       "Pflegegeld",
-       "Geldleistung, wenn Angehörige pflegen – ohne Kostennachweis"
-      ],
-      [
-       "Pflegesachleistung",
-       "Ein ambulanter Pflegedienst pflegt, die Pflegekasse rechnet direkt ab"
-      ],
-      [
-       "Vollstationäre Pflege",
-       "Die Pflegekasse rechnet direkt mit dem Pflegeheim ab"
-      ],
-      [
-       "Kombination",
-       "Pflegegeld und Pflegesachleistung zusammen"
-      ]
-     ],
-     "luecken": [
-      "Beim {{Pflegegeld}} ist kein Kostennachweis nötig.",
-      "Der Eigenanteil im Heim liegt im ersten Jahr bei rund {{3.108 €|3.108|3108|3108 €}} im Monat."
+     "s": [
+      "**Pflegegeld**, bedeutet Angehörige pflegen, und es gibt eine monatliche Geldleistung ohne {{Kostennachweis}}.",
+      "**Pflegesachleistung**, bedeutet ein ambulanter {{Pflegedienst}} pflegt, und die Kasse rechnet direkt mit ihm ab.",
+      "**Vollstationäre Pflege**, bedeutet die Kasse zahlt an das Heim, der Bewohner trägt den {{einrichtungseinheitlichen Eigenanteil|Eigenanteil}}, die Verpflegung und die Investitionskosten.",
+      "Pflegegeld und Sachleistung können auch {{kombiniert}} werden."
      ]
     }
    ]
@@ -668,18 +566,16 @@
    "karten": [
     {
      "id": "pflege-zahlen-1",
+     "typ": "muster",
+     "nr": "pflege-zahlen-1",
+     "lab": "Zusatzfrage Ritter · Pflege-Skript 29, 50–54",
      "titel": "Pflege in Zahlen",
      "frage": "Wie wahrscheinlich ist es, ein Pflegefall zu werden, und wo werden Pflegebedürftige versorgt?",
-     "kernpunkte": [
-      "3 von 4 Frauen und 2 von 4 Männern sterben als Pflegefall.",
-      "Durchschnittliche Pflegedauer 6 bis 8 Jahre.",
-      "63 % zu Hause durch Angehörige, 21 % durch ambulante Dienste, 16 % im Heim.",
-      "Rund 5,7 Millionen Pflegebedürftige (2023)."
-     ],
-     "luecken": [
-      "{{3}} von 4 Frauen sterben als Pflegefall.",
-      "Die durchschnittliche Pflegedauer liegt bei {{6 bis 8|6-8}} Jahren.",
-      "{{63 %|63}} werden zu Hause überwiegend durch Angehörige versorgt."
+     "s": [
+      "{{3}} von 4 Frauen und 2 von 4 Männern sterben als Pflegefall.",
+      "Die Pflege dauert im Durchschnitt {{6}} bis 8 Jahre.",
+      "{{63}} % werden zu Hause durch Angehörige versorgt, 21 % durch ambulante Dienste und 16 % im Heim.",
+      "Es gibt rund {{5,7}} Millionen Pflegebedürftige (2023)."
      ]
     }
    ]
@@ -767,47 +663,30 @@
    "karten": [
     {
      "id": "pflege-konsequenzen-1",
+     "typ": "muster",
+     "nr": "pflege-konsequenzen-1",
+     "lab": "Zusatzfrage Ritter · Pflege-Skript 22, 62–65",
      "titel": "Konsequenzen fehlender Vorsorge",
      "frage": "Welche Konsequenzen hat eine nicht ausreichende Pflegevorsorge?",
-     "kernpunkte": [
-      "1. Vermögensverlust: Der Eigenanteil zehrt das Ersparte auf.",
-      "2. Sozialhilfe: Ist das Vermögen weg, muss der Staat einspringen.",
-      "3. Familiäre Belastung: Kinder haften, sobald ihr Einkommen über 100.000 € im Jahr liegt (Einzelfallprüfung).",
-      "Beispiel: 100.000 € sind bei 2.000 € Entnahme im Monat im 5. Jahr aufgebraucht."
-     ],
-     "zuordnen": [
-      [
-       "Vermögensverlust",
-       "Der Eigenanteil wird aus dem Ersparten bezahlt, bis es aufgebraucht ist"
-      ],
-      [
-       "Sozialhilfe",
-       "Springt ein, wenn das eigene Vermögen nicht mehr reicht"
-      ],
-      [
-       "Familiäre Belastung",
-       "Kinder haften ab einem Einkommen über 100.000 € im Jahr"
-      ],
-      [
-       "Vermögensschutz",
-       "Zentrales Kaufmotiv für private Pflegevorsorge"
-      ]
-     ],
-     "luecken": [
-      "Kinder haften, sobald ihr Einkommen über {{100.000 €|100.000|100000|100000 €}} im Jahr liegt.",
-      "Das zentrale Kaufmotiv ist der {{Vermögensschutz}}."
+     "s": [
+      "**1. Vermögensverlust**, bedeutet der Eigenanteil zehrt das {{Ersparte}} auf.",
+      "**2. Sozialhilfe**, bedeutet ist das Vermögen aufgebraucht, muss der {{Staat}} einspringen.",
+      "**3. Familiäre Belastung**, bedeutet die Kinder haften, sobald ihr Einkommen über {{100.000}} € im Jahr liegt, nach Einzelfallprüfung.",
+      "Beispiel: 100.000 € sind bei 2.000 € Entnahme im Monat nach 100.000 € ÷ 2.000 € = 50 Monaten aufgebraucht, also im {{5}}. Jahr."
      ]
     },
     {
      "id": "pflege-konsequenzen-2",
+     "typ": "muster",
+     "nr": "pflege-konsequenzen-2",
+     "lab": "Zusatzfrage Ritter · Pflege-Skript 22, 62–65",
      "titel": "Einwand „lieber sparen“",
      "frage": "Ein Kunde sagt: „Ich lege das Geld lieber zur Seite und spare.“ Was entgegnen Sie?",
-     "kernpunkte": [
-      "Beim Sparen wächst das Geld nur langsam.",
-      "Der Pflegefall kann jederzeit eintreten, auch früh.",
-      "Dann reicht das Ersparte nicht.",
-      "Die Versicherung leistet ab Beginn die volle vereinbarte Summe.",
-      "Frühes Eintrittsalter sichert günstige Beiträge."
+     "s": [
+      "Beim Sparen wächst das Geld nur {{langsam}}.",
+      "Der Pflegefall kann aber jederzeit eintreten, auch {{früh}}, dann reicht das Ersparte nicht.",
+      "Die Versicherung leistet dagegen ab Beginn die {{volle}} vereinbarte Summe.",
+      "Ein frühes Eintrittsalter sichert außerdem günstige {{Beiträge}}."
      ]
     }
    ]
@@ -974,51 +853,30 @@
    "karten": [
     {
      "id": "pflege-varianten-1",
+     "typ": "muster",
+     "nr": "pflege-varianten-1",
+     "lab": "Zusatzfrage Ritter · Pflege-Skript 60–61",
      "titel": "Vier private Varianten",
      "frage": "Welche Varianten der privaten Pflegezusatzversicherung gibt es und worin unterscheiden sie sich?",
-     "kernpunkte": [
-      "Pflege-Tagegeld: vereinbarter Tagessatz, ohne Kostennachweis, Höhe frei wählbar.",
-      "Pflege-Bahr: staatlich gefördert, feste Leistung nach Eintrittsalter.",
-      "Pflege-Rente: vereinbarte monatliche Rente.",
-      "Pflege-Kosten: übernimmt Restkosten, nur mit Kostennachweis."
-     ],
-     "zuordnen": [
-      [
-       "Pflege-Tagegeld",
-       "Ein vereinbarter Tagessatz wird gezahlt, ohne Kostennachweis"
-      ],
-      [
-       "Pflege-Bahr",
-       "Staatlich geförderte Variante mit 5 € im Monat"
-      ],
-      [
-       "Pflege-Rente",
-       "Eine vereinbarte monatliche Rente wird gezahlt"
-      ],
-      [
-       "Pflege-Kosten",
-       "Übernimmt die verbleibenden Restkosten gegen Nachweis"
-      ]
-     ],
-     "luecken": [
-      "Nur die Pflege-Kosten-Versicherung verlangt einen {{Kostennachweis}}."
+     "s": [
+      "**Pflege-Tagegeld**, bedeutet ein vereinbarter {{Tagessatz}} ohne Kostennachweis, die Höhe ist frei wählbar.",
+      "**Pflege-Bahr**, bedeutet staatlich {{gefördert}}, mit fester Leistung nach Eintrittsalter.",
+      "**Pflege-Rente**, bedeutet eine vereinbarte monatliche {{Rente}}.",
+      "**Pflege-Kosten**, bedeutet der Versicherer übernimmt die Restkosten, aber nur mit {{Kostennachweis}}."
      ]
     },
     {
      "id": "pflege-varianten-2",
+     "typ": "muster",
+     "nr": "pflege-varianten-2",
+     "lab": "Wiederholungsfrage Ritter · Pflege-Skript S. 71",
      "titel": "Merkmale des Pflege-Bahr",
-     "frage": "Nennen Sie zwei Merkmale der Pflegezusatzvorsorge „FörderBahr“.",
-     "kernpunkte": [
-      "Staatliche Förderung von 5 € im Monat.",
-      "Keine Risikoprüfung – Voraussetzung nur: noch kein Pflegegrad.",
-      "Wartezeit 5 Jahre, entfällt bei Unfall.",
-      "Leistung mindestens 600 € im Monat in PG 5, Höhe nicht frei wählbar.",
-      "Versicherbar ab 18 Jahren."
-     ],
-     "luecken": [
-      "Der Pflege-Bahr wird mit {{5 €|5|5 Euro}} im Monat gefördert.",
-      "Beim Pflege-Bahr gilt eine Wartezeit von {{5|fünf}} Jahren.",
-      "Die Leistung beträgt mindestens {{600 €|600|600 Euro}} im Monat."
+     "frage": "Nennen Sie zwei Merkmale der Pflegezusatzvorsorge „FörderBahr“",
+     "s": [
+      "Ein Merkmal ist die staatliche Förderung von {{5}} € im Monat.",
+      "Ein zweites Merkmal ist, dass es keine {{Risikoprüfung}} gibt, Voraussetzung ist nur, dass noch kein Pflegegrad vorliegt.",
+      "Weitere Merkmale: Die Wartezeit beträgt {{5}} Jahre und entfällt bei Unfall, versicherbar ist man ab 18 Jahren.",
+      "Die Leistung beträgt mindestens {{600}} € im Monat in Pflegegrad 5, die Höhe ist nicht frei wählbar."
      ]
     }
    ]
@@ -1075,31 +933,17 @@
    "karten": [
     {
      "id": "pflege-kaufverhalten-1",
+     "typ": "muster",
+     "nr": "pflege-kaufverhalten-1",
+     "lab": "Zusatzfrage Ritter · Pflege-Skript 32–34, 66–68",
      "titel": "Warum so wenige vorsorgen",
      "frage": "Nennen Sie denkbare Ursachen, warum so wenige Menschen eine Pflegezusatzversicherung abschließen.",
-     "kernpunkte": [
-      "Begrifflichkeit und Darbietung des Produkts.",
-      "Preis.",
-      "Risikowahrnehmung und Emotionen – das Thema wird verdrängt.",
-      "Informationsdefizit und fehlende Kundenansprache.",
-      "Referenzpunkt, Schadeneinfluss, Assistance-Leistung, Risikovermeidung."
-     ],
-     "zuordnen": [
-      [
-       "Vorsorgevollmacht",
-       "Legt fest, wer im Ernstfall für einen entscheidet"
-      ],
-      [
-       "Patientenverfügung",
-       "Legt fest, welche medizinischen Maßnahmen man will oder nicht will"
-      ],
-      [
-       "Testament",
-       "Regelt, wer das Vermögen erbt"
-      ]
-     ],
-     "luecken": [
-      "Mit 40 Jahren kostet das Beispiel {{30,00 €|30|30 €|30,00}} im Monat."
+     "s": [
+      "Eine Ursache sind die Begrifflichkeit und die {{Darbietung}} des Produkts.",
+      "Eine weitere Ursache ist der {{Preis}}.",
+      "Dazu kommen Risikowahrnehmung und Emotionen, deshalb wird das Thema {{verdrängt}}.",
+      "Außerdem gibt es ein {{Informationsdefizit}} und fehlende Kundenansprache.",
+      "Weitere Gründe sind Referenzpunkt, Schadeneinfluss, Assistance-Leistung und {{Risikovermeidung}}."
      ]
     }
    ]
@@ -1155,36 +999,16 @@
    "karten": [
     {
      "id": "gkv-grundlagen-1",
+     "typ": "muster",
+     "nr": "gkv-grundlagen-1",
+     "lab": "Zusatzfrage Ritter · Pflege-Skript 74–75, 80, 84–85",
      "titel": "Prinzipien der GKV",
      "frage": "Nach welchen Prinzipien arbeitet die GKV, und für wen gilt sie?",
-     "kernpunkte": [
-      "Pflichtversicherung für alle, die nicht versicherungsfrei sind; freiwillige Mitgliedschaft möglich.",
-      "Solidaritätsprinzip: Beitrag nach Einkommen, nicht nach Risiko.",
-      "Sachleistungsprinzip nach § 2 SGB V: Behandlung ohne Vorleistung.",
-      "Selbstständige können zwischen GKV und PKV wählen."
-     ],
-     "zuordnen": [
-      [
-       "Solidaritätsprinzip",
-       "Der Beitrag richtet sich nach dem Einkommen, nicht nach dem persönlichen Risiko"
-      ],
-      [
-       "Sachleistungsprinzip",
-       "Versicherte erhalten die Behandlung, ohne selbst Geld vorzustrecken"
-      ],
-      [
-       "Sonderkündigungsrecht",
-       "Besteht, wenn die Kasse ihren Zusatzbeitrag erhebt oder erhöht"
-      ],
-      [
-       "Familienversicherung",
-       "Beitragsfreie Mitversicherung von Kindern in der GKV, wenn beide Eltern gesetzlich versichert sind"
-      ]
-     ],
-     "luecken": [
-      "Die GKV arbeitet nach dem {{Sachleistungsprinzip}}.",
-      "Die Leistung ist in § {{2}} SGB V festgelegt.",
-      "Das Gesetz zur Krankenversicherung der Arbeiter stammt von {{1884}}."
+     "s": [
+      "Die gesetzliche Krankenversicherung ist eine {{Pflichtversicherung}} für alle, die nicht versicherungsfrei sind, eine freiwillige Mitgliedschaft ist möglich.",
+      "Das **Solidaritätsprinzip**, bedeutet der Beitrag richtet sich nach dem {{Einkommen}}, nicht nach dem Risiko.",
+      "Das **Sachleistungsprinzip**, bedeutet der Versicherte wird ohne {{Vorleistung}} behandelt (§ 2 SGB V).",
+      "Selbstständige können zwischen gesetzlicher und {{privater}} Krankenversicherung wählen."
      ]
     }
    ]
@@ -1270,36 +1094,16 @@
    "karten": [
     {
      "id": "gkv-beitrag-1",
+     "typ": "muster",
+     "nr": "gkv-beitrag-1",
+     "lab": "Zusatzfrage Ritter · Pflege-Skript 76–79",
      "titel": "BBG und JAEG",
      "frage": "Was ist der Unterschied zwischen Beitragsbemessungsgrenze und Jahresarbeitsentgeltgrenze?",
-     "kernpunkte": [
-      "BBG: bis zu diesem Einkommen werden höchstens Beiträge gezahlt – 5.812,50 € im Monat (2026).",
-      "JAEG (Versicherungspflichtgrenze): wer darüber verdient, kann sich von der GKV-Pflicht befreien und in die PKV wechseln – 77.400 € im Jahr (2026).",
-      "Die JAEG liegt über der BBG.",
-      "Beitrag: 14,6 % + Ø 2,9 % Zusatzbeitrag, je zur Hälfte AN und AG."
-     ],
-     "zuordnen": [
-      [
-       "Beitragsbemessungsgrenze",
-       "Einkommen, bis zu dem höchstens Beiträge gezahlt werden"
-      ],
-      [
-       "Jahresarbeitsentgeltgrenze",
-       "Ab dieser Grenze kann sich ein Angestellter von der GKV-Pflicht befreien"
-      ],
-      [
-       "Zusatzbeitrag",
-       "Eigener Beitrag jeder Kasse, im Schnitt 2,9 %"
-      ],
-      [
-       "ermäßigter Beitragssatz",
-       "14,0 % ohne Anspruch auf Krankengeld"
-      ]
-     ],
-     "luecken": [
-      "Der allgemeine Beitragssatz beträgt {{14,6 %|14,6}}.",
-      "Der Zusatzbeitrag liegt im Schnitt bei {{2,9 %|2,9}}.",
-      "Die JAEG liegt 2026 bei {{77.400 €|77.400|77400|77400 €}} im Jahr."
+     "s": [
+      "Die **Beitragsbemessungsgrenze**, bedeutet bis zu diesem Einkommen werden höchstens {{Beiträge}} gezahlt, 2026 sind das 5.812,50 € im Monat.",
+      "Die **Jahresarbeitsentgeltgrenze**, auch Versicherungspflichtgrenze, bedeutet wer darüber verdient, kann sich von der Versicherungspflicht befreien und in die {{private}} Krankenversicherung wechseln, 2026 sind das {{77.400}} € im Jahr.",
+      "Die Jahresarbeitsentgeltgrenze liegt {{über}} der Beitragsbemessungsgrenze.",
+      "Der Beitrag beträgt {{14,6}} % plus durchschnittlich 2,9 % Zusatzbeitrag, je zur Hälfte von Arbeitnehmer und Arbeitgeber."
      ]
     }
    ]
@@ -1384,38 +1188,17 @@
    "karten": [
     {
      "id": "gkv-leistungen-1",
+     "typ": "muster",
+     "nr": "gkv-leistungen-1",
+     "lab": "Zusatzfrage Ritter · Pflege-Skript 81–83",
      "titel": "Leistungen und Lücken der GKV",
      "frage": "Was wird von der GKV erstattet und wo hat sie Lücken?",
-     "kernpunkte": [
-      "Vorsorge, Impfungen, Kassenarzt mit freier Arztwahl.",
-      "Krankenhaus: keine freie Wahl, Mehrbettzimmer, 10 € pro Tag für höchstens 28 Tage.",
-      "Medikamente: 10 % Zuzahlung, mindestens 5 €, höchstens 10 €.",
-      "Krankengeld ab der 7. Woche: 70 % brutto, höchstens 90 % netto, maximal 72 Wochen.",
-      "Zahnersatz: nur Festzuschuss, keine Implantate.",
-      "Ausland: nur bis GKV-Sätze, kein Rücktransport; keine Heilpraktiker."
-     ],
-     "zuordnen": [
-      [
-       "Krankengeld",
-       "Ab der 7. Woche 70 % vom Brutto, höchstens 90 % vom Netto"
-      ],
-      [
-       "Festzuschuss",
-       "Leistung der GKV beim Zahnersatz, i. d. R. 50 % der Regelversorgung"
-      ],
-      [
-       "Kinderkrankengeld",
-       "Bis zu 30 Arbeitstage für ein krankes Kind unter 12 Jahren"
-      ],
-      [
-       "Krankenhaus",
-       "10 € Eigenanteil pro Tag, höchstens für 28 Tage im Jahr"
-      ]
-     ],
-     "luecken": [
-      "Krankengeld gibt es höchstens {{72}} Wochen.",
-      "Im Krankenhaus zahlt man {{10 €|10|10 Euro}} pro Tag.",
-      "Für {{Implantate|Implantat}} zahlt die GKV nichts."
+     "s": [
+      "Erstattet werden Vorsorge, Impfungen und der Kassenarzt mit freier {{Arztwahl}}.",
+      "Im Krankenhaus gibt es keine freie Wahl, ein Mehrbettzimmer und eine Zuzahlung von {{10}} € pro Tag für höchstens 28 Tage.",
+      "Bei Medikamenten zahlt man {{10}} % zu, mindestens 5 € und höchstens 10 €.",
+      "Krankengeld gibt es ab der 7. Woche: {{70}} % vom Brutto, höchstens 90 % vom Netto, maximal 72 Wochen.",
+      "Lücken: Beim Zahnersatz gibt es nur einen {{Festzuschuss}} und keine Implantate, im Ausland wird nur bis zu den Sätzen der gesetzlichen Krankenversicherung erstattet, ohne Rücktransport, und Heilpraktiker werden nicht bezahlt."
      ]
     }
    ]
@@ -1496,49 +1279,32 @@
    "karten": [
     {
      "id": "pkv-1",
+     "typ": "muster",
+     "nr": "pkv-1",
+     "lab": "Zusatzfrage Ritter · Pflege-Skript 87–95",
      "titel": "Beitrag und Prinzip der PKV",
      "frage": "Wonach berechnet sich der Beitrag in der PKV, und was passiert bei schlechter Gesundheit?",
-     "kernpunkte": [
-      "Individualprinzip: Beitrag nach persönlichem Risiko.",
-      "Faktoren: Eintrittsalter, Gesundheitszustand, Berufsgruppe, Tarifvariante.",
-      "Schlechte Gesundheit: Beitragszuschlag oder Ablehnung.",
-      "Tipp: kleine Anwartschaft sichert den Gesundheitszustand.",
-      "Altersrückstellung: Mehrbeitrag in jungen Jahren wird verzinslich angelegt und im Alter verbraucht."
-     ],
-     "zuordnen": [
-      [
-       "Individualprinzip",
-       "Der Beitrag richtet sich nach dem persönlichen Risiko"
-      ],
-      [
-       "Altersrückstellung",
-       "Verzinslich angelegter Mehrbeitrag aus jungen Jahren, der im Alter verbraucht wird"
-      ],
-      [
-       "Anwartschaft",
-       "Sichert den heutigen Gesundheitszustand für einen späteren Eintritt"
-      ],
-      [
-       "Teilversicherung",
-       "Sichert nur einen Anteil der Kosten ab, z. B. beim Beamten"
-      ]
-     ],
-     "luecken": [
-      "Die PKV arbeitet nach dem {{Individualprinzip}}.",
-      "Eine kleine {{Anwartschaft}} sichert den Gesundheitszustand.",
-      "Eine Rückkehr in die GKV ist in der Regel nur unter {{55}} Jahren möglich."
+     "s": [
+      "In der privaten Krankenversicherung gilt das {{Individualprinzip}}, bedeutet der Beitrag richtet sich nach dem persönlichen Risiko.",
+      "Die Faktoren sind Eintrittsalter, {{Gesundheitszustand}}, Berufsgruppe und Tarifvariante.",
+      "Bei schlechter Gesundheit gibt es einen Beitrags{{zuschlag}} oder eine Ablehnung.",
+      "Tipp: Eine kleine {{Anwartschaft}} sichert den heutigen Gesundheitszustand.",
+      "Die **Altersrückstellung**, bedeutet der Mehrbeitrag in jungen Jahren wird verzinslich angelegt und im {{Alter}} verbraucht."
      ]
     },
     {
      "id": "pkv-2",
+     "typ": "muster",
+     "nr": "pkv-2",
+     "lab": "Zusatzfrage Ritter · Pflege-Skript 87–95",
      "titel": "Leistungsvorteile der PKV",
      "frage": "Welche Leistungsvorteile hat die PKV gegenüber der GKV?",
-     "kernpunkte": [
-      "Prinzip der Vertragsfreiheit: Leistungsumfang selbst bestimmen.",
-      "Prinzip der Therapiefreiheit: auch innovative Verfahren und Arzneimittel.",
-      "Freie Arzt- und Krankenhauswahl.",
-      "Mehr Zeit beim Arzt, kein Verschieben ins nächste Quartal, Original-Präparate.",
-      "Erstattung über den GOÄ/GOZ-Satz, Beitragsrückerstattung."
+     "s": [
+      "Das Prinzip der **Vertragsfreiheit**, bedeutet der Versicherte bestimmt den {{Leistungsumfang}} selbst.",
+      "Das Prinzip der **Therapiefreiheit**, bedeutet auch {{innovative}} Verfahren und Arzneimittel werden bezahlt.",
+      "Es gibt freie {{Arzt}}- und Krankenhauswahl.",
+      "Dazu kommen mehr Zeit beim Arzt, kein Verschieben ins nächste Quartal und {{Original}}-Präparate.",
+      "Erstattet wird auch über den Satz der Gebührenordnung hinaus, und es gibt eine {{Beitragsrückerstattung}}."
      ]
     }
    ]
@@ -1600,36 +1366,17 @@
    "karten": [
     {
      "id": "beamte-1",
+     "typ": "muster",
+     "nr": "beamte-1",
+     "lab": "Zusatzfrage Ritter · Pflege-Skript 96–97",
      "titel": "Beihilfe und Heilfürsorge",
      "frage": "Wie sind Beamte krankenversichert, und was ist bei der Heilfürsorge zu beachten?",
-     "kernpunkte": [
-      "Beihilfe: Dienstherr zahlt 50 %, Rest über Restkostenversicherung in der PKV.",
-      "Heilfürsorge: 100 % durch den Dienstherrn, z. B. Polizei und Berufsfeuerwehr.",
-      "Bei Pension Umstellung auf Beihilfe → große Anwartschaft abschließen.",
-      "In der GKV gibt es keine Beihilfe (Ausnahme Hamburg, Baden-Württemberg).",
-      "Auch Beamte brauchen eine Pflegepflichtversicherung."
-     ],
-     "zuordnen": [
-      [
-       "Beihilfe",
-       "Der Dienstherr erstattet 50 % der Gesundheitskosten"
-      ],
-      [
-       "Heilfürsorge",
-       "Der Dienstherr übernimmt 100 % der Gesundheitskosten"
-      ],
-      [
-       "Restkostenversicherung",
-       "Private Krankenversicherung für den Teil, den die Beihilfe nicht zahlt"
-      ],
-      [
-       "große Anwartschaft",
-       "Sichert Heilfürsorge-Beamten den Gesundheitszustand für die Pension"
-      ]
-     ],
-     "luecken": [
-      "Bei der Beihilfe zahlt der Dienstherr {{50 %|50}} der Kosten.",
-      "Bei der {{Heilfürsorge}} übernimmt der Dienstherr 100 %."
+     "s": [
+      "Bei der **Beihilfe** zahlt der Dienstherr {{50}} %, der Rest wird über eine Restkostenversicherung in der privaten Krankenversicherung abgesichert.",
+      "Bei der **Heilfürsorge** zahlt der Dienstherr {{100}} %, zum Beispiel bei Polizei und Berufsfeuerwehr.",
+      "Mit der Pension wird auf Beihilfe umgestellt, deshalb sollte man eine große {{Anwartschaft}} abschließen.",
+      "In der gesetzlichen Krankenversicherung gibt es keine Beihilfe, Ausnahmen sind {{Hamburg}} und Baden-Württemberg.",
+      "Auch Beamte brauchen eine {{Pflegepflichtversicherung}}."
      ]
     }
    ]
@@ -1707,38 +1454,17 @@
    "karten": [
     {
      "id": "kv-zusatz-1",
+     "typ": "muster",
+     "nr": "kv-zusatz-1",
+     "lab": "Zusatzfrage Ritter · Pflege-Skript 99–100",
      "titel": "Zusatzversicherungen im Überblick",
      "frage": "Welche privaten Krankenzusatzversicherungen gibt es, und welche GKV-Lücke schließen sie?",
-     "kernpunkte": [
-      "Krankentagegeld: Lücke zwischen Netto und Krankengeld nach der Lohnfortzahlung.",
-      "Auslandsschutz: Rücktransport, Bergung, 100 % der Kosten im Ausland.",
-      "Pflegezusatz.",
-      "Zahn: Zahnersatz inkl. Implantate, professionelle Zahnreinigung.",
-      "Krankenhaus: Tagegeld oder Chefarzt, freie Wahl, Einbettzimmer.",
-      "Brille und Vorsorgeuntersuchungen.",
-      "Für PKV-Versicherte: Beitragsentlastung im Alter."
-     ],
-     "zuordnen": [
-      [
-       "Krankentagegeld",
-       "Schließt nach der Lohnfortzahlung die Lücke zwischen Netto und Krankengeld"
-      ],
-      [
-       "Auslandsschutz",
-       "Zahlt auch den Rücktransport aus dem Ausland"
-      ],
-      [
-       "Krankenhauszusatz",
-       "Chefarzt, freie Krankenhauswahl, Einbettzimmer"
-      ],
-      [
-       "Beitragsentlastung",
-       "Senkt bei der PKV den Beitrag im Alter um einen festen Betrag"
-      ]
-     ],
-     "luecken": [
-      "Das {{Krankentagegeld}} schließt die Lücke zwischen Netto und Krankengeld.",
-      "Der Auslandsschutz zahlt auch den {{Rücktransport}}."
+     "s": [
+      "Das **Krankentagegeld** schließt die Lücke zwischen Netto und {{Krankengeld}} nach der Lohnfortzahlung.",
+      "Der **Auslandsschutz** zahlt Rücktransport, Bergung und {{100}} % der Kosten im Ausland.",
+      "Die **Zahnzusatzversicherung** zahlt Zahnersatz einschließlich {{Implantaten}} und die professionelle Zahnreinigung.",
+      "Die **Krankenhauszusatzversicherung** zahlt Tagegeld oder {{Chefarzt}}, freie Wahl und Einbettzimmer.",
+      "Dazu kommen Pflegezusatz, Brille und {{Vorsorgeuntersuchungen}}, für privat Versicherte auch eine Beitragsentlastung im Alter."
      ]
     }
    ]
@@ -1821,37 +1547,17 @@
    "karten": [
     {
      "id": "zahnersatz-1",
+     "typ": "muster",
+     "nr": "zahnersatz-1",
+     "lab": "Zusatzfrage Ritter · Pflege-Skript 101–105",
      "titel": "100 % beim Zahnersatz",
      "frage": "Ein Zahnzusatztarif wirbt mit „Wir zahlen 100 %“. Was kann das bedeuten, und wo ist die Falle?",
-     "kernpunkte": [
-      "100 % können sich auf Rechnungsbetrag, Restbetrag oder Festzuschuss beziehen.",
-      "Oft (gerade bei alten Verträgen) heißt es: dieselbe Leistung wie die GKV, also Verdopplung des Festzuschusses.",
-      "Bei Implantaten zahlt die GKV 0 € – 100 % von 0 € sind 0 €.",
-      "Auf Knochenaufbau und Anzahl der Implantate achten.",
-      "Abrechnung nach GOÄ/GOZ mit Steigerungssätzen von 1,0 (GKV) bis 3,5 (private Vereinbarung)."
-     ],
-     "zuordnen": [
-      [
-       "Festzuschuss",
-       "Feste Leistung der GKV beim Zahnersatz"
-      ],
-      [
-       "GOZ",
-       "Gebührenordnung für Zahnärzte, legt die Abrechnungshöhe fest"
-      ],
-      [
-       "Steigerungssatz",
-       "Faktor auf die Gebühr: 1,0 GKV bis 3,5 private Vereinbarung"
-      ],
-      [
-       "Implantat",
-       "Zahnersatz, für den die GKV nichts zahlt"
-      ]
-     ],
-     "luecken": [
-      "100 % von {{0 €|0|0 Euro|null}} sind 0 €.",
-      "Die GKV rechnet mit dem Steigerungssatz {{1,0|1}} ab.",
-      "Ärzte rechnen nach der {{GOÄ}} ab."
+     "s": [
+      "„100 %“ kann sich auf den {{Rechnungsbetrag}}, den Restbetrag oder den Festzuschuss beziehen.",
+      "Oft, gerade bei alten Verträgen, bedeutet es dieselbe Leistung wie die gesetzliche Krankenversicherung, also eine {{Verdopplung}} des Festzuschusses.",
+      "Bei Implantaten zahlt die gesetzliche Krankenversicherung {{0}} €, deshalb sind 100 % davon ebenfalls 0 €.",
+      "Man muss auf den {{Knochenaufbau}} und die Anzahl der Implantate achten.",
+      "Abgerechnet wird nach der Gebührenordnung mit Steigerungssätzen von 1,0 bei der gesetzlichen Krankenversicherung bis {{3,5}} bei privater Vereinbarung."
      ]
     },
     {
@@ -1955,31 +1661,16 @@
    "karten": [
     {
      "id": "uv-grundidee-1",
+     "typ": "muster",
+     "nr": "uv-grundidee-1",
+     "lab": "Zusatzfrage Ritter · Unfall-Skript 4–9",
      "titel": "Grundidee der Unfallversicherung",
      "frage": "Wann leistet eine Unfallversicherung, und warum reicht der gesetzliche Schutz oft nicht?",
-     "kernpunkte": [
-      "Leistung nur bei einem Invaliditätsgrad, der durch einen Unfall entstanden ist.",
-      "74,4 % der Unfälle sind nicht gesetzlich abgesichert (Freizeit, Haushalt, Verkehr).",
-      "Nur 25,6 % sind gesetzlich abgesichert (Schule, Arbeit, Arbeitsweg).",
-      "Leistung = Invaliditätsgrad · Grundsumme, ggf. mit Progression."
-     ],
-     "zuordnen": [
-      [
-       "Invaliditätsgrad",
-       "Maß der dauerhaften Beeinträchtigung in Prozent"
-      ],
-      [
-       "Grundsumme",
-       "Vereinbarte Versicherungssumme, auf die der Invaliditätsgrad angewendet wird"
-      ],
-      [
-       "Freizeit",
-       "Häufiger Unfallort, der nicht gesetzlich abgesichert ist"
-      ]
-     ],
-     "luecken": [
-      "{{74,4 %|74,4}} der Unfälle sind nicht gesetzlich abgesichert.",
-      "Für eine Leistung braucht es einen {{Invaliditätsgrad}}, der durch einen Unfall entstanden ist."
+     "s": [
+      "Eine Unfallversicherung leistet nur bei einem {{Invaliditätsgrad}}, der durch einen Unfall entstanden ist.",
+      "{{74,4}} % der Unfälle sind nicht gesetzlich abgesichert, weil sie in Freizeit, Haushalt oder Verkehr passieren.",
+      "Nur 25,6 % sind gesetzlich abgesichert, nämlich in Schule, Arbeit und auf dem {{Arbeitsweg}}.",
+      "Die Leistung beträgt Invaliditätsgrad × {{Grundsumme}}, eventuell mit Progression."
      ]
     }
    ]
@@ -2056,37 +1747,17 @@
    "karten": [
     {
      "id": "guv-grundlagen-1",
+     "typ": "muster",
+     "nr": "guv-grundlagen-1",
+     "lab": "Zusatzfrage Ritter · Unfall-Skript 13–18",
      "titel": "Grundlagen der GUV",
      "frage": "Wer ist gesetzlich unfallversichert, wer zahlt, und welche Fälle sind geschützt?",
-     "kernpunkte": [
-      "Jeder in einem Arbeits- oder Ausbildungsverhältnis, Grundlage SGB VII.",
-      "Der Arbeitgeber zahlt den Beitrag allein an die Berufsgenossenschaft.",
-      "Die BG ist Leistungsträger.",
-      "Geschützt: Arbeitsunfälle, Wegeunfälle, Berufskrankheiten – auch Betriebssport und Betriebsfeiern des Unternehmens.",
-      "Ausgeschlossen: Schäden ohne äußere Einwirkung, in der Regel auch Sachschäden."
-     ],
-     "zuordnen": [
-      [
-       "Berufsgenossenschaft",
-       "Träger der gesetzlichen Unfallversicherung, an die der Arbeitgeber zahlt"
-      ],
-      [
-       "SGB VII",
-       "Gesetzliche Grundlage der Unfallversicherung"
-      ],
-      [
-       "Herzinfarkt",
-       "Am Schreibtisch nicht versichert, weil keine Einwirkung von außen"
-      ],
-      [
-       "Brille",
-       "Wird als beschädigtes Hilfsmittel ausnahmsweise ersetzt"
-      ]
-     ],
-     "luecken": [
-      "Den Beitrag zahlt allein der {{Arbeitgeber}}.",
-      "Leistungsträger ist die {{Berufsgenossenschaft|BG}}.",
-      "Die GUV ist im {{SGB VII|Siebten Buch Sozialgesetzbuch}} geregelt."
+     "s": [
+      "Gesetzlich unfallversichert ist jeder in einem Arbeits- oder {{Ausbildungsverhältnis}}, Grundlage ist das SGB VII.",
+      "Der {{Arbeitgeber}} zahlt den Beitrag allein an die Berufsgenossenschaft.",
+      "Die **Berufsgenossenschaft** ist der {{Leistungsträger}}.",
+      "Geschützt sind Arbeitsunfälle, Wegeunfälle und {{Berufskrankheiten}}, auch Betriebssport und Betriebsfeiern.",
+      "Ausgeschlossen sind Schäden ohne {{äußere}} Einwirkung und in der Regel Sachschäden."
      ]
     }
    ]
@@ -2132,35 +1803,16 @@
    "karten": [
     {
      "id": "guv-definitionen-1",
+     "typ": "muster",
+     "nr": "guv-definitionen-1",
+     "lab": "Zusatzfrage Ritter · Unfall-Skript 21, 27–32",
      "titel": "Drei Versicherungsfälle",
      "frage": "Definieren Sie Arbeitsunfall, Wegeunfall und Berufskrankheit.",
-     "kernpunkte": [
-      "Arbeitsunfall: Unfall infolge der versicherten Tätigkeit.",
-      "Wegeunfall: Unfall auf dem direkten Weg zur oder von der Arbeit.",
-      "Umwege nur bei Unterbringung von Kindern, Fahrgemeinschaft oder Umleitung.",
-      "Berufskrankheit: Erkrankung durch eine Einwirkung, der man beruflich in erheblich höherem Maß ausgesetzt ist als die übrige Bevölkerung (z. B. Tinnitus durch Lärm)."
-     ],
-     "zuordnen": [
-      [
-       "Arbeitsunfall",
-       "Unfall infolge der versicherten Tätigkeit"
-      ],
-      [
-       "Wegeunfall",
-       "Unfall auf dem direkten Weg zur oder von der Arbeit"
-      ],
-      [
-       "Berufskrankheit",
-       "Erkrankung durch eine beruflich deutlich höhere Einwirkung, z. B. Tinnitus durch Lärm"
-      ],
-      [
-       "Umwege",
-       "Nur versichert bei Kinderunterbringung, Fahrgemeinschaft oder Umleitung"
-      ]
-     ],
-     "luecken": [
-      "Umwege sind versichert, wenn eine {{Fahrgemeinschaft}} besteht.",
-      "Ein Beispiel für eine Berufskrankheit ist {{Tinnitus}} durch Lärm."
+     "s": [
+      "Ein **Arbeitsunfall**, bedeutet ein Unfall infolge der {{versicherten}} Tätigkeit.",
+      "Ein **Wegeunfall**, bedeutet ein Unfall auf dem {{direkten}} Weg zur oder von der Arbeit.",
+      "Umwege sind nur versichert bei Unterbringung von {{Kindern}}, Fahrgemeinschaft oder Umleitung.",
+      "Eine **Berufskrankheit**, bedeutet eine Erkrankung durch eine Einwirkung, der man beruflich in {{erheblich}} höherem Maß ausgesetzt ist als die übrige Bevölkerung, zum Beispiel Tinnitus durch Lärm."
      ]
     },
     {
@@ -2314,31 +1966,16 @@
    "karten": [
     {
      "id": "guv-beitrag-1",
+     "typ": "muster",
+     "nr": "guv-beitrag-1",
+     "lab": "Zusatzfrage Ritter · Unfall-Skript 19–20",
      "titel": "BG-Beitrag",
      "frage": "Wie wird der Beitrag zur BG berechnet, und wer zahlt ihn?",
-     "kernpunkte": [
-      "Beitrag = (Lohnsumme · Gefahrklasse · Beitragsfuß) : 1.000.",
-      "Gefahrklasse: Risiko der Branche.",
-      "Beitragsfuß: nach Finanzbedarf der BG, für alle Unternehmen gleich, jährlich neu.",
-      "Zahlt allein der Arbeitgeber; die BG hat keine Gewinnabsicht."
-     ],
-     "zuordnen": [
-      [
-       "Gefahrklasse",
-       "Gibt an, wie gefährlich die Branche ist"
-      ],
-      [
-       "Beitragsfuß",
-       "Wird jährlich nach dem Finanzbedarf der BG festgelegt"
-      ],
-      [
-       "Lohnsumme",
-       "Summe der Entgelte aller Mitarbeiter"
-      ]
-     ],
-     "luecken": [
-      "Der Beitrag wird durch {{1.000|1000}} geteilt.",
-      "Der {{Beitragsfuß}} richtet sich nach dem Finanzbedarf der BG."
+     "s": [
+      "Der Beitrag zur Berufsgenossenschaft beträgt (Lohnsumme × {{Gefahrklasse}} × Beitragsfuß) ÷ 1.000.",
+      "Die **Gefahrklasse** bildet das Risiko der {{Branche}} ab.",
+      "Der **Beitragsfuß** richtet sich nach dem {{Finanzbedarf}} der Berufsgenossenschaft, ist für alle Unternehmen gleich und wird jährlich neu festgelegt.",
+      "Den Beitrag zahlt allein der {{Arbeitgeber}}, und die Berufsgenossenschaft hat keine Gewinnabsicht."
      ]
     }
    ]
@@ -2409,37 +2046,17 @@
    "karten": [
     {
      "id": "guv-leistungen-1",
+     "typ": "muster",
+     "nr": "guv-leistungen-1",
+     "lab": "Zusatzfrage Ritter · Unfall-Skript 22–26",
      "titel": "Leistungen der GUV",
      "frage": "Welche Leistungen erbringt die gesetzliche Unfallversicherung nach einem Arbeitsunfall?",
-     "kernpunkte": [
-      "Wiedereingliederung: Umbau, Hilfsmittel, Arbeitsassistenz, Weiterqualifizierung.",
-      "Verletztengeld: 80 % vom Regelentgelt nach der Lohnfortzahlung, max. 78 Wochen.",
-      "Pflegegeld bei Hilflosigkeit.",
-      "Sterbegeld 1/7 der Bezugsgröße (~5.000 €), Überführungskosten.",
-      "Hinterbliebenenrente max. 80 % des Jahresarbeitsverdienstes, endet bei Wiederheirat."
-     ],
-     "zuordnen": [
-      [
-       "Verletztengeld",
-       "80 % vom Regelentgelt bei Arbeitsunfähigkeit, höchstens 78 Wochen"
-      ],
-      [
-       "Sterbegeld",
-       "Pauschal 1/7 der Bezugsgröße für die Bestattung"
-      ],
-      [
-       "Hinterbliebenenrente",
-       "Höchstens 80 % des Jahresarbeitsverdienstes"
-      ],
-      [
-       "Überführungskosten",
-       "Bei Unfalltod im Ausland"
-      ]
-     ],
-     "luecken": [
-      "Das Verletztengeld beträgt {{80 %|80}} vom Regelentgelt.",
-      "Es wird höchstens {{78}} Wochen gezahlt.",
-      "Das Sterbegeld beträgt {{1/7|ein Siebtel}} der Bezugsgröße."
+     "s": [
+      "Zur **Wiedereingliederung** zahlt sie Umbau, Hilfsmittel, Arbeitsassistenz und {{Weiterqualifizierung}}.",
+      "Das **Verletztengeld** beträgt {{80}} % vom Regelentgelt nach der Lohnfortzahlung, höchstens 78 Wochen.",
+      "Bei Hilflosigkeit gibt es {{Pflegegeld}}.",
+      "Das **Sterbegeld** beträgt ein Siebtel der Bezugsgröße, rund {{5.000}} €, dazu kommen die Überführungskosten.",
+      "Die **Hinterbliebenenrente** beträgt höchstens {{80}} % des Jahresarbeitsverdienstes und endet bei Wiederheirat."
      ]
     }
    ]
@@ -2510,36 +2127,16 @@
    "karten": [
     {
      "id": "puv-unfallbegriff-1",
+     "typ": "muster",
+     "nr": "puv-unfallbegriff-1",
+     "lab": "Zusatzfrage Ritter · Unfall-Skript 37–41",
      "titel": "Unfallbegriff",
      "frage": "Wann liegt in der privaten Unfallversicherung ein Unfall vor, und was umfasst der erweiterte Unfallbegriff?",
-     "kernpunkte": [
-      "§ 178 VVG: plötzlich von außen auf den Körper wirkendes Ereignis, unfreiwillige Gesundheitsschädigung – Eselsbrücke PAUKE.",
-      "Unfreiwilligkeit wird vermutet.",
-      "Erweitert (AUB 2020): erhöhte Kraftanstrengung, Dämpfe und Gase, Tauchunfälle, Rettungsmaßnahmen.",
-      "Meniskus und Bandscheiben sind bei Kraftanstrengung nicht versichert."
-     ],
-     "zuordnen": [
-      [
-       "PAUKE",
-       "Plötzlich, von Außen, Unfreiwillig, auf den Körper einwirkendes Ereignis"
-      ],
-      [
-       "§ 178 VVG",
-       "Gesetzliche Definition des Unfalls in der privaten Unfallversicherung"
-      ],
-      [
-       "erhöhte Kraftanstrengung",
-       "Erweiterung: Verrenkung oder Verletzung von Muskeln, Sehnen, Bändern, Kapseln"
-      ],
-      [
-       "Rettungsmaßnahmen",
-       "Erweiterung: bewusst in Kauf genommene Schäden bei der Rettung von Menschen, Tieren oder Sachen"
-      ]
-     ],
-     "luecken": [
-      "Der Unfall ist in § {{178}} VVG definiert.",
-      "Die {{Unfreiwilligkeit}} wird bis zum Beweis des Gegenteils vermutet.",
-      "Für den {{Meniskus|Bandscheiben|Bandscheibe}} besteht bei Kraftanstrengung kein Schutz."
+     "s": [
+      "Ein **Unfall**, bedeutet ein plötzlich von außen auf den Körper wirkendes Ereignis, durch das man unfreiwillig eine Gesundheitsschädigung erleidet (§ 178 VVG), Eselsbrücke {{PAUKE}}.",
+      "Die {{Unfreiwilligkeit}} wird vermutet.",
+      "Der **erweiterte Unfallbegriff** nach den AUB 2020 umfasst erhöhte {{Kraftanstrengung}}, Dämpfe und Gase, Tauchunfälle und Rettungsmaßnahmen.",
+      "Meniskus und {{Bandscheiben}} sind bei Kraftanstrengung nicht versichert."
      ]
     }
    ]
@@ -2625,39 +2222,18 @@
    "karten": [
     {
      "id": "uv-vergleich-1",
+     "typ": "muster",
+     "nr": "uv-vergleich-1",
+     "lab": "Zusatzfrage Ritter · Unfall-Skript 39",
      "titel": "Privat vs. gesetzlich",
      "frage": "Vergleichen Sie die private und die gesetzliche Unfallversicherung. Wann zahlt wer?",
-     "kernpunkte": [
-      "Träger: privater Versicherer vs. Berufsgenossenschaft.",
-      "Beitrag: Kunde selbst vs. Arbeitgeber.",
-      "Risiko: 2 Gefahrengruppen (A/B) vs. Gefahrklassen der BG.",
-      "Definition: PAUKE vs. PAUKE + Berufskrankheit.",
-      "Geltung: 24 h weltweit vs. nur Arbeitszeit und Arbeitswege in Deutschland.",
-      "Lohnfortzahlung: nein vs. ja.",
-      "Arbeit/Arbeitsweg → BG; Freizeit/Haushalt → nur privat; beide können nebeneinander zahlen."
-     ],
-     "zuordnen": [
-      [
-       "Gefahrengruppe A",
-       "Private UV: nicht körperlich tätig, günstiger"
-      ],
-      [
-       "Gefahrengruppe B",
-       "Private UV: körperlich tätig, teurer"
-      ],
-      [
-       "24 Stunden",
-       "Geltungsdauer der privaten Unfallversicherung"
-      ],
-      [
-       "Arbeitszeit und -wege",
-       "Geltungsdauer der gesetzlichen Unfallversicherung"
-      ]
-     ],
-     "luecken": [
-      "Die private UV gilt {{24|24 Stunden|24 h}} Stunden am Tag.",
-      "Die private UV gilt {{weltweit}}.",
-      "In der gesetzlichen UV zahlt der {{Arbeitgeber}} den Beitrag."
+     "s": [
+      "Träger der privaten Unfallversicherung ist ein privater Versicherer, Träger der gesetzlichen die {{Berufsgenossenschaft}}.",
+      "Den Beitrag zahlt privat der Kunde selbst, gesetzlich der {{Arbeitgeber}}.",
+      "Privat gelten 2 Gefahrengruppen A und B, gesetzlich die {{Gefahrklassen}} der Berufsgenossenschaft.",
+      "Privat gilt der Unfallbegriff PAUKE, gesetzlich PAUKE plus {{Berufskrankheit}}.",
+      "Die private gilt {{24}} Stunden weltweit, die gesetzliche nur in der Arbeitszeit und auf Arbeitswegen in Deutschland, dafür gibt es gesetzlich Lohnfortzahlung.",
+      "Deshalb zahlt bei Arbeit und Arbeitsweg die Berufsgenossenschaft, in Freizeit und Haushalt nur die {{private}}, und beide können nebeneinander zahlen."
      ]
     }
    ]
@@ -2750,37 +2326,17 @@
    "karten": [
     {
      "id": "puv-leistungsarten-1",
+     "typ": "muster",
+     "nr": "puv-leistungsarten-1",
+     "lab": "Zusatzfrage Ritter · Unfall-Skript 42–43",
      "titel": "Wann gibt es eine Unfall-Rente?",
      "frage": "Welche Leistungsarten hat die private Unfallversicherung, und wann bekommt man eine Unfall-Rente?",
-     "kernpunkte": [
-      "Einmalzahlung ab 1 % Invalidität.",
-      "Unfall-Rente ab mindestens 50 % Invalidität, lebenslang monatlich.",
-      "Übergangsleistung, bis die Invalidität feststeht.",
-      "Tagegeld (i. d. R. max. 1 Jahr) und Krankenhaus-Tagegeld.",
-      "Todesfall-Leistung, kosmetische Operationen, Such- und Bergungskosten."
-     ],
-     "zuordnen": [
-      [
-       "Einmalzahlung",
-       "Leistung ab 1 % Invalidität"
-      ],
-      [
-       "Unfall-Rente",
-       "Lebenslange Monatsrente ab mindestens 50 % Invalidität"
-      ],
-      [
-       "Übergangsleistung",
-       "Zahlung, bis die Invalidität feststeht"
-      ],
-      [
-       "Tagegeld",
-       "Betrag pro Tag bei Krankschreibung, in der Regel höchstens 1 Jahr"
-      ]
-     ],
-     "luecken": [
-      "Die Unfall-Rente gibt es ab {{50 %|50}} Invalidität.",
-      "Die Einmalzahlung gibt es ab {{1 %|1}} Invalidität.",
-      "Tagegeld wird in der Regel höchstens {{1 Jahr|ein Jahr|1}} gezahlt."
+     "s": [
+      "Die **Einmalzahlung** gibt es ab {{1}} % Invalidität.",
+      "Die **Unfall-Rente** gibt es ab mindestens {{50}} % Invalidität, lebenslang und monatlich.",
+      "Die **Übergangsleistung** wird gezahlt, bis die {{Invalidität}} feststeht.",
+      "Dazu kommen Tagegeld, in der Regel höchstens 1 Jahr, und {{Krankenhaus}}-Tagegeld.",
+      "Außerdem gibt es Todesfall-Leistung, kosmetische Operationen sowie Such- und {{Bergungskosten}}."
      ]
     }
    ]
@@ -2910,38 +2466,16 @@
    "karten": [
     {
      "id": "gliedertaxe-1",
+     "typ": "muster",
+     "nr": "gliedertaxe-1",
+     "lab": "Zusatzfrage Ritter · Unfall-Skript 5, 44–46",
      "titel": "Invalidität und Fristen",
      "frage": "Wann liegt Invalidität vor, und welche Fristen müssen erfüllt sein?",
-     "kernpunkte": [
-      "Körperliche oder geistige Leistungsfähigkeit unfallbedingt dauerhaft beeinträchtigt.",
-      "Dauerhaft: länger als 3 Jahre, keine Veränderung mehr zu erwarten.",
-      "Innerhalb von 15 Monaten nach dem Unfall eingetreten.",
-      "Innerhalb von 15 Monaten von einem Arzt schriftlich festgestellt.",
-      "Sonst kein Anspruch."
-     ],
-     "zuordnen": [
-      [
-       "Gliedertaxe",
-       "Feste Invaliditätsgrade für den Verlust von Körperteilen und Sinnesorganen"
-      ],
-      [
-       "dauerhaft",
-       "Beeinträchtigung länger als 3 Jahre ohne zu erwartende Veränderung"
-      ],
-      [
-       "15 Monate",
-       "Frist, in der die Invalidität eintreten und ärztlich festgestellt sein muss"
-      ],
-      [
-       "verbesserte Gliedertaxe",
-       "Höhere Sätze, die jeder Anbieter selbst festlegt"
-      ]
-     ],
-     "luecken": [
-      "Dauerhaft heißt länger als {{3|drei}} Jahre.",
-      "Die Invalidität muss innerhalb von {{15}} Monaten festgestellt sein.",
-      "Für den Verlust eines Fußes gelten {{40 %|40}}.",
-      "Für eine Hand gelten {{55 %|55}}."
+     "s": [
+      "**Invalidität**, bedeutet die körperliche oder geistige Leistungsfähigkeit ist unfallbedingt {{dauerhaft}} beeinträchtigt.",
+      "Dauerhaft, bedeutet länger als {{3}} Jahre, und es ist keine Veränderung mehr zu erwarten.",
+      "Die Invalidität muss innerhalb von {{15}} Monaten nach dem Unfall eingetreten sein.",
+      "Sie muss innerhalb von 15 Monaten von einem Arzt {{schriftlich}} festgestellt sein, sonst besteht kein Anspruch."
      ]
     }
    ]
@@ -3071,38 +2605,18 @@
    "karten": [
     {
      "id": "progression-1",
+     "typ": "muster",
+     "nr": "progression-1",
+     "lab": "Zusatzfrage Ritter · Unfall-Skript 7, 47–51",
      "titel": "Progression und Mehrleistung",
      "frage": "Erklären Sie Progression und Mehrleistung und warum eine hohe Grundsumme wichtiger ist als eine hohe Progression.",
-     "kernpunkte": [
-      "Progression: Leistung steigt überproportional zum Invaliditätsgrad, oft erst ab 25 %.",
-      "Beispiel Progression 300: Faktor 1 bis 25 %, 3 von 26–50 %, 4 ab 51 %.",
-      "Mehrleistung: zusätzlich X % der Versicherungssumme ab Y % Invalidität.",
-      "Die meisten Unfälle liegen unter 50 % Invalidität.",
-      "Deshalb lieber hohe Grundsumme mit 350–500 % Progression als kleine Grundsumme mit 1.000 %.",
-      "Grundsumme: 30 J. ca. 6-, 40 J. 5-, 50 J. 4-faches Jahresbrutto bei Vollinvalidität."
-     ],
-     "zuordnen": [
-      [
-       "Progression",
-       "Überproportionaler Anstieg der Leistung mit dem Invaliditätsgrad"
-      ],
-      [
-       "Mehrleistung",
-       "Zusätzlich X % der Versicherungssumme ab einem bestimmten Invaliditätsgrad"
-      ],
-      [
-       "Grundsumme",
-       "Vereinbarte Versicherungssumme ohne Progression"
-      ],
-      [
-       "Vollinvalidität",
-       "100 % Invaliditätsgrad"
-      ]
-     ],
-     "luecken": [
-      "Die Progression greift oft erst ab {{25 %|25}}.",
-      "Mit 30 Jahren empfiehlt man das {{6|sechs}}-Fache des Jahresbruttos.",
-      "Eine ordentliche Grundsumme beginnt bei {{100.000 €|100.000|100000|100000 €}}."
+     "s": [
+      "**Progression**, bedeutet die Leistung steigt {{überproportional}} zum Invaliditätsgrad, oft erst ab 25 %.",
+      "Beispiel Progression 300 %: Faktor 1 bis 25 %, Faktor {{3}} von 26 bis 50 %, Faktor 4 ab 51 %.",
+      "**Mehrleistung**, bedeutet zusätzlich X % der Versicherungssumme ab {{Y}} % Invalidität.",
+      "Die meisten Unfälle liegen unter {{50}} % Invalidität, deshalb wirkt eine hohe Progression selten.",
+      "Deshalb ist eine hohe {{Grundsumme}} mit 350 bis 500 % Progression besser als eine kleine Grundsumme mit 1.000 %.",
+      "Als Grundsumme bei Vollinvalidität rechnet man mit 30 Jahren etwa das {{6}}-fache, mit 40 Jahren das 5-fache und mit 50 Jahren das 4-fache Jahresbrutto."
      ]
     }
    ]
@@ -3148,32 +2662,17 @@
    "karten": [
     {
      "id": "buv-1",
+     "typ": "muster",
+     "nr": "buv-1",
+     "lab": "Zusatzfrage Ritter · Unfall-Skript 53–56",
      "titel": "Betriebliche Unfallversicherung",
      "frage": "Was ist eine betriebliche Unfallversicherung, und was ist steuerlich zu beachten?",
-     "kernpunkte": [
-      "Der Arbeitgeber bietet seinen Mitarbeitenden privaten Unfallschutz an.",
-      "Ergänzt die BG und schließt die Lücke in der Freizeit.",
-      "Für den Arbeitgeber Betriebsausgabe und Personalinstrument.",
-      "Keine Doppelversicherung – Leistung immer on top zur BG.",
-      "Die Leistung ist für den Arbeitnehmer ein geldwerter Vorteil und muss versteuert werden."
-     ],
-     "zuordnen": [
-      [
-       "Betriebsausgabe",
-       "Die Beiträge mindern den Gewinn des Arbeitgebers"
-      ],
-      [
-       "geldwerter Vorteil",
-       "Die Leistung an den Arbeitnehmer muss versteuert werden"
-      ],
-      [
-       "on top",
-       "Die Leistung kommt zusätzlich zur BG-Leistung"
-      ]
-     ],
-     "luecken": [
-      "Für den Arbeitgeber sind die Beiträge eine {{Betriebsausgabe}}.",
-      "Die Leistung ist ein {{geldwerter Vorteil|geldwerter Vorteil}} für den Arbeitnehmer."
+     "s": [
+      "Bei der **betrieblichen Unfallversicherung** bietet der {{Arbeitgeber}} seinen Mitarbeitenden privaten Unfallschutz an.",
+      "Sie ergänzt die Berufsgenossenschaft und schließt die Lücke in der {{Freizeit}}.",
+      "Für den Arbeitgeber ist sie {{Betriebsausgabe}} und ein Personalinstrument.",
+      "Es gibt keine Doppelversicherung, die Leistung kommt immer {{zusätzlich}} zur Berufsgenossenschaft.",
+      "Für den Arbeitnehmer ist die Leistung ein {{geldwerter}} Vorteil und muss versteuert werden."
      ]
     }
    ]

@@ -53,57 +53,29 @@
    "karten": [
     {
      "id": "geschichte-1",
+     "typ": "muster",
+     "nr": "geschichte-1",
+     "lab": "Frage Geiger · V1 Folie 8–12",
      "titel": "GRV: wann und wer?",
      "frage": "Wann ist die gesetzliche Rentenversicherung in Kraft getreten und wer war der Initiator?",
-     "kernpunkte": [
-      "Initiator: Reichskanzler **Otto von Bismarck** (Kaiserliche Botschaft 1881).",
-      "Gesetz betreffend die Invaliditäts- und Altersversicherung: in Kraft am **1.1.1891**.",
-      "Leistungen: Altersrente ab 70, Invaliditätsrente."
-     ],
-     "zuordnen": [
-      [
-       "Bismarck",
-       "Initiator der Sozialversicherung"
-      ],
-      [
-       "1891",
-       "Rentenversicherung tritt in Kraft"
-      ],
-      [
-       "70 Jahre",
-       "Altersgrenze der ersten Altersrente"
-      ]
-     ],
-     "luecken": [
-      "Die gesetzliche Rentenversicherung trat am 1. Januar {{1891}} in Kraft, Initiator war {{Bismarck|Otto von Bismarck}}."
+     "s": [
+      "Die **gesetzliche Rentenversicherung** trat am 1. Januar {{1891}} in Kraft, mit dem Gesetz betreffend die Invaliditäts- und Altersversicherung.",
+      "Initiator war Reichskanzler {{Bismarck|Otto von Bismarck}}, angekündigt mit der Kaiserlichen Botschaft {{1881}}.",
+      "Gezahlt wurden eine Altersrente ab {{70}} Jahren und eine Invaliditätsrente."
      ]
     },
     {
      "id": "geschichte-2",
+     "typ": "muster",
+     "nr": "geschichte-2",
+     "lab": "Frage Geiger · V1 Folie 8–12",
      "titel": "Wahrscheinlichkeitsrechnung",
      "frage": "Welche Rolle spielt die Wahrscheinlichkeitsrechnung für die Lebensversicherung?",
-     "kernpunkte": [
-      "Sie macht den **Zufall messbar** (Pascal/Fermat 1654).",
-      "**Sterbetafeln** zeigen, wie viele Menschen eines Alters sterben (Halley 1693).",
-      "**Gesetz der großen Zahlen** (Bernoulli 1713): Je größer das Kollektiv, desto genauer trifft die Vorhersage.",
-      "Ergebnis: Beiträge können **risikogerecht kalkuliert** werden."
-     ],
-     "zuordnen": [
-      [
-       "Pascal/Fermat 1654",
-       "Zufall messbar machen"
-      ],
-      [
-       "Halley 1693",
-       "Sterbetafel"
-      ],
-      [
-       "Bernoulli 1713",
-       "Gesetz der großen Zahlen"
-      ]
-     ],
-     "luecken": [
-      "Je größer das Kollektiv, desto genauer die Vorhersage – das ist das Gesetz der {{großen Zahlen}}."
+     "s": [
+      "Die **Wahrscheinlichkeitsrechnung**, bedeutet der {{Zufall}} wird messbar, entwickelt von Pascal und Fermat 1654.",
+      "**Sterbetafeln** zeigen, wie viele Menschen eines Alters sterben, die erste stammt von {{Halley}} 1693.",
+      "Das **Gesetz der großen Zahlen** von Bernoulli 1713, bedeutet je größer das {{Kollektiv}}, desto genauer trifft die Vorhersage.",
+      "Deshalb können die Beiträge {{risikogerecht}} kalkuliert werden."
      ]
     }
    ]
@@ -151,44 +123,30 @@
    "karten": [
     {
      "id": "definition-1",
+     "typ": "muster",
+     "nr": "definition-1",
+     "lab": "Frage Geiger · V1 Folie 14–15",
      "titel": "GDV-Definition und Funktionen",
      "frage": "Wie lautet die Definition der LV laut GDV und welche Funktionen erfüllt sie? Erklären Sie die drei Funktionen.",
-     "kernpunkte": [
-      "LV = Oberbegriff für Versicherungen der **Altersvorsorge** und gegen **biometrische Risiken** (Tod, Invalidität).",
-      "**Sicherungsfunktion**: Absicherung der Familie bei Tod, Absicherung der Arbeitskraft, Kreditsicherung.",
-      "**Sparfunktion**: planmäßiger Vermögensaufbau, Altersvorsorge.",
-      "**Steuerliche Funktion**: Beiträge teils absetzbar/gefördert (Rürup, Riester/AVD, bAV), Leistungen günstig besteuert (Ertragsanteil, hälftiger Ertrag)."
-     ],
-     "zuordnen": [
-      [
-       "Sicherungsfunktion",
-       "Tod, Invalidität, Kreditabsicherung"
-      ],
-      [
-       "Sparfunktion",
-       "Altersvorsorge, Vermögensaufbau"
-      ],
-      [
-       "Steuerliche Funktion",
-       "Absetzbarkeit, Zulagen, günstige Besteuerung"
-      ]
-     ],
-     "luecken": [
-      "Lebensversicherung ist der Oberbegriff für Versicherungen der {{Altersvorsorge}} und gegen {{biometrische}} Risiken."
+     "s": [
+      "Die **Lebensversicherung** ist laut GDV der Oberbegriff für Versicherungen der {{Altersvorsorge}} und gegen {{biometrische}} Risiken wie Tod und Invalidität.",
+      "Die **Sicherungsfunktion**, bedeutet die Familie wird beim Tod abgesichert, ebenso die {{Arbeitskraft}} und Kredite.",
+      "Die **Sparfunktion**, bedeutet planmäßiger {{Vermögensaufbau}}, deshalb dient die Lebensversicherung der Altersvorsorge.",
+      "Die **steuerliche Funktion**, bedeutet die Beiträge sind teils absetzbar oder werden gefördert, zum Beispiel bei Rürup, Riester, Altersvorsorgedepot und betrieblicher Altersvorsorge, und die Leistungen werden {{günstig}} besteuert, zum Beispiel mit dem Ertragsanteil oder dem hälftigen Ertrag."
      ]
     },
     {
      "id": "definition-2",
+     "typ": "muster",
+     "nr": "definition-2",
+     "lab": "Frage Geiger · V1 Folie 14–15",
      "titel": "Grundgedanke",
      "frage": "Beschreiben Sie den Grundgedanken der Lebens- und Rentenversicherung in eigenen Worten.",
-     "kernpunkte": [
-      "Eigenverantwortliche Absicherung gegen die **Ungewissheit des Lebens**.",
-      "Risiken: zu früh sterben, lange leben, Arbeitskraft verlieren.",
-      "Viele zahlen in ein **Kollektiv**, die Betroffenen erhalten Leistungen.",
-      "**Summenversicherung**: LV zahlt Kapital, RV wiederkehrende Rente."
-     ],
-     "luecken": [
-      "LV und RV sind {{Summenversicherungen}}: Gezahlt wird die vereinbarte Summe."
+     "s": [
+      "Die Lebens- und Rentenversicherung ist eine eigenverantwortliche Absicherung gegen die {{Ungewissheit}} des Lebens.",
+      "Die Risiken sind, zu früh zu sterben, sehr {{lange}} zu leben oder die Arbeitskraft zu verlieren.",
+      "Viele zahlen in ein {{Kollektiv}} ein, und die Betroffenen erhalten die Leistungen.",
+      "Lebens- und Rentenversicherung sind {{Summenversicherungen}}, deshalb wird die vereinbarte Summe gezahlt: die Lebensversicherung als Kapital, die Rentenversicherung als wiederkehrende Rente."
      ]
     }
    ]
@@ -220,26 +178,15 @@
    "karten": [
     {
      "id": "ziele-1",
+     "typ": "muster",
+     "nr": "ziele-1",
+     "lab": "Frage Geiger · V1 Folie 16–18",
      "titel": "Versorgungsziele",
      "frage": "Nennen Sie die Versorgungsziele der LV und je zwei passende Produkte.",
-     "kernpunkte": [
-      "**Altersversorgung**: private Rentenversicherung, Kapitallebensversicherung.",
-      "**Hinterbliebenenversorgung**: Risikolebensversicherung, Sterbegeldversicherung.",
-      "**Invaliditätsrisiko**: Berufsunfähigkeitsversicherung, Grundfähigkeitsversicherung."
-     ],
-     "zuordnen": [
-      [
-       "Altersversorgung",
-       "Rentenversicherung"
-      ],
-      [
-       "Hinterbliebenenversorgung",
-       "Risikolebensversicherung"
-      ],
-      [
-       "Invalidität",
-       "Berufsunfähigkeitsversicherung"
-      ]
+     "s": [
+      "Das Versorgungsziel **Altersversorgung** erreicht man mit der privaten {{Rentenversicherung}} und der Kapitallebensversicherung.",
+      "Das Versorgungsziel **Hinterbliebenenversorgung** erreicht man mit der {{Risikolebensversicherung}} und der Sterbegeldversicherung.",
+      "Das **Invaliditätsrisiko** sichert man mit der {{Berufsunfähigkeitsversicherung}} und der Grundfähigkeitsversicherung ab."
      ]
     }
    ]
@@ -277,41 +224,30 @@
    "karten": [
     {
      "id": "sozial-1",
+     "typ": "muster",
+     "nr": "sozial-1",
+     "lab": "Frage Geiger · V1 Folie 20–21",
      "titel": "Soziale Sicherung",
      "frage": "Was versteht man unter sozialer Sicherung und wo ist sie gesetzlich geregelt?",
-     "kernpunkte": [
-      "**Sozialstaatsprinzip**, Art. 20 Abs. 1 und Art. 28 Abs. 1 GG.",
-      "Ausgestaltung im **Sozialgesetzbuch**.",
-      "Umfasst alle Sozialversicherungen und beitragsfreie Leistungen.",
-      "Schutz vor Risiken: Krankheit, Arbeitslosigkeit, Alter, Armut."
-     ],
-     "luecken": [
-      "Das Sozialstaatsprinzip steht in Art. {{20}} Abs. 1 GG."
+     "s": [
+      "Die **soziale Sicherung** schützt vor Risiken wie Krankheit, Arbeitslosigkeit, Alter und {{Armut}}.",
+      "Sie beruht auf dem **Sozialstaatsprinzip** (Art. {{20}} Abs. 1 und Art. 28 Abs. 1 GG).",
+      "Ausgestaltet ist sie im {{Sozialgesetzbuch}}.",
+      "Sie umfasst alle Sozialversicherungen und zusätzlich {{beitragsfreie}} Leistungen."
      ]
     },
     {
      "id": "sozial-2",
+     "typ": "muster",
+     "nr": "sozial-2",
+     "lab": "Frage Geiger · V1 Folie 20–21",
      "titel": "Sicherungssysteme abgrenzen",
      "frage": "Geben Sie einen Überblick über die gesetzlichen Sicherungssysteme fürs Alter und grenzen Sie sie ab (wer, was, Finanzierung).",
-     "kernpunkte": [
-      "**DRV**: Arbeitnehmer; Alters-/EM-/Hinterbliebenenrente, Reha; Umlage + Bundeszuschuss.",
-      "**Versorgungswerke**: Kammerberufe (Ärzte, Anwälte); Kapitaldeckung.",
-      "**Beamtenversorgung**: Beamte, Richter, Soldaten; aus Steuermitteln.",
-      "Daneben ALG, Krankengeld, Grundsicherung."
-     ],
-     "zuordnen": [
-      [
-       "DRV",
-       "Umlageverfahren + Bundeszuschuss"
-      ],
-      [
-       "Versorgungswerk",
-       "Kapitaldeckung"
-      ],
-      [
-       "Beamtenversorgung",
-       "Steuermittel"
-      ]
+     "s": [
+      "Die **Deutsche Rentenversicherung** sichert die {{Arbeitnehmer}} ab, mit Alters-, Erwerbsminderungs- und Hinterbliebenenrente sowie Reha, finanziert im Umlageverfahren plus Bundeszuschuss.",
+      "Die **Versorgungswerke** sichern die {{Kammerberufe}} wie Ärzte und Anwälte ab, finanziert im Kapitaldeckungsverfahren.",
+      "Die **Beamtenversorgung** sichert Beamte, Richter und Soldaten ab, finanziert aus {{Steuermitteln}}.",
+      "Daneben gibt es Arbeitslosengeld, Krankengeld und die {{Grundsicherung}}."
      ]
     }
    ]
@@ -349,55 +285,32 @@
    "karten": [
     {
      "id": "svp-1",
+     "typ": "muster",
+     "nr": "svp-1",
+     "lab": "Frage Geiger · V1 Folie 22–23",
      "titel": "Sozial vs. privat",
      "frage": "Grenzen Sie die Sozialversicherung von der privatwirtschaftlichen Versicherung ab. Nennen und beschreiben Sie mindestens vier Punkte.",
-     "kernpunkte": [
-      "**Pflicht vs. Freiwilligkeit**.",
-      "**Leistungen**: gesetzlich vs. vertraglich garantiert.",
-      "**Beitrag**: einkommensabhängig, AN/AG je hälftig vs. risikoabhängig, VN zahlt.",
-      "**Finanzierung**: Umlage vs. Kapitaldeckung.",
-      "**Recht**: SGB/Sozialgericht vs. VVG, VAG/Zivilgericht."
-     ],
-     "zuordnen": [
-      [
-       "Sozialversicherung",
-       "Beitrag nach Einkommen"
-      ],
-      [
-       "Privatversicherung",
-       "Beitrag nach Risiko"
-      ],
-      [
-       "SGB",
-       "Rechtsgrundlage Sozialversicherung"
-      ],
-      [
-       "VVG",
-       "Rechtsgrundlage Privatversicherung"
-      ]
+     "s": [
+      "Die **Sozialversicherung** ist eine {{Pflichtversicherung}}, die private Versicherung ist freiwillig.",
+      "Die Leistungen der Sozialversicherung sind gesetzlich festgelegt, die der privaten Versicherung {{vertraglich}} garantiert.",
+      "Der Beitrag zur Sozialversicherung ist {{einkommensabhängig}} und wird von Arbeitnehmer und Arbeitgeber je zur Hälfte gezahlt, in der privaten Versicherung ist er risikoabhängig und wird vom Versicherungsnehmer gezahlt.",
+      "Die Sozialversicherung finanziert sich im {{Umlageverfahren}}, die private Versicherung im Kapitaldeckungsverfahren.",
+      "Für die Sozialversicherung gelten das Sozialgesetzbuch und das {{Sozialgericht}}, für die private Versicherung das Versicherungsvertragsgesetz, das Versicherungsaufsichtsgesetz und die Zivilgerichte."
      ]
     },
     {
      "id": "svp-2",
+     "typ": "muster",
+     "nr": "svp-2",
+     "lab": "Frage Geiger · V1 Folie 22–23",
      "titel": "Umlage vs. Kapitaldeckung",
      "frage": "Worin unterscheiden sich Kapitaldeckungs- und Umlageverfahren und wo werden sie angewendet?",
-     "kernpunkte": [
-      "**Umlage**: Beiträge von heute zahlen Renten von heute, kein Kapitalstock, Generationenvertrag → GRV.",
-      "**Kapitaldeckung**: individueller Kapitalstock, Leistung aus angespartem Kapital plus Zins → private LV/RV, Versorgungswerke, bAV.",
-      "Umlage ist **demografieanfällig**, Kapitaldeckung **kapitalmarktabhängig**."
-     ],
-     "zuordnen": [
-      [
-       "Umlageverfahren",
-       "Gesetzliche Rentenversicherung"
-      ],
-      [
-       "Kapitaldeckung",
-       "Private Rentenversicherung"
-      ]
-     ],
-     "luecken": [
-      "Beim {{Umlageverfahren}} finanzieren die heutigen Beitragszahler die heutigen Rentner."
+     "s": [
+      "Das **Umlageverfahren**, bedeutet die Beiträge von heute zahlen die {{Renten}} von heute, es gibt keinen Kapitalstock, deshalb spricht man vom Generationenvertrag.",
+      "Angewendet wird es in der {{gesetzlichen Rentenversicherung}}.",
+      "Das **Kapitaldeckungsverfahren**, bedeutet jeder baut einen eigenen {{Kapitalstock}} auf, und die Leistung kommt aus dem angesparten Kapital plus Zins.",
+      "Angewendet wird es in der privaten Lebens- und Rentenversicherung, in den Versorgungswerken und in der {{betrieblichen Altersvorsorge}}.",
+      "Das Umlageverfahren ist anfällig für die {{Demografie}}, das Kapitaldeckungsverfahren für den Kapitalmarkt."
      ]
     }
    ]
@@ -445,88 +358,45 @@
    "karten": [
     {
      "id": "grvl-1",
+     "typ": "muster",
+     "nr": "grvl-1",
+     "lab": "Frage Geiger · V1 Folie 25–29, 35",
      "titel": "Leistungsarten DRV",
      "frage": "Welche Leistungsarten bietet die DRV? Beschreiben Sie kurz inkl. Unterformen.",
-     "kernpunkte": [
-      "**Altersrenten**: Regelalter (67), langjährig (35 J.), besonders langjährig (45 J.), schwerbehindert.",
-      "**Erwerbsminderungsrenten**: voll, teilweise.",
-      "**Hinterbliebenenrenten**: große/kleine Witwenrente, Halb-/Vollwaisenrente.",
-      "**Reha**: medizinisch und beruflich."
-     ],
-     "zuordnen": [
-      [
-       "Regelaltersrente",
-       "ab 67, 5 Jahre Wartezeit"
-      ],
-      [
-       "Langjährig Versicherte",
-       "35 Jahre, ab 63 mit Abschlag"
-      ],
-      [
-       "Besonders langjährig",
-       "45 Jahre, ab 65 ohne Abschlag"
-      ]
+     "s": [
+      "Die **Altersrenten**: Regelaltersrente ab {{67}}, Rente für langjährig Versicherte nach 35 Jahren, für besonders langjährig Versicherte nach {{45}} Jahren und für schwerbehinderte Menschen.",
+      "Die **Erwerbsminderungsrenten**: Rente wegen {{voller}} und wegen teilweiser Erwerbsminderung.",
+      "Die **Hinterbliebenenrenten**: große und kleine {{Witwenrente}} sowie Halbwaisen- und Vollwaisenrente.",
+      "Die **Rehabilitation**: medizinische und {{berufliche}} Reha."
      ]
     },
     {
      "id": "grvl-2",
+     "typ": "muster",
+     "nr": "grvl-2",
+     "lab": "Frage Geiger · V1 Folie 25–29, 35",
      "titel": "Erwerbsminderung",
      "frage": "Erklären Sie volle und halbe Erwerbsminderungsrente mit einem frei erfundenen Beispiel zur Leistungshöhe.",
-     "kernpunkte": [
-      "**Voll**: unter **3 Std.** täglich auf dem allgemeinen Arbeitsmarkt.",
-      "**Halb**: **3 bis unter 6 Std.**",
-      "Halbe Rente = **50 %** der vollen (Rentenartfaktor 0,5).",
-      "Beispiel: voll 1.400 € → halb 700 €.",
-      "Zurechnungszeit bis 67, Abschlag max. 10,8 %."
-     ],
-     "zuordnen": [
-      [
-       "unter 3 Stunden",
-       "volle EM-Rente"
-      ],
-      [
-       "3 bis unter 6 Stunden",
-       "halbe EM-Rente"
-      ],
-      [
-       "6 Stunden und mehr",
-       "keine EM-Rente"
-      ]
-     ],
-     "luecken": [
-      "Teilweise erwerbsgemindert ist, wer zwischen {{3}} und unter {{6}} Stunden täglich arbeiten kann."
+     "s": [
+      "**Voll erwerbsgemindert**, bedeutet man kann auf dem allgemeinen Arbeitsmarkt weniger als {{3}} Stunden täglich arbeiten.",
+      "**Teilweise erwerbsgemindert**, bedeutet man kann {{3}} bis unter {{6}} Stunden täglich arbeiten.",
+      "Die halbe Rente beträgt {{50}} % der vollen Rente, weil der Rentenartfaktor 0,5 ist.",
+      "Beispiel: Die volle Erwerbsminderungsrente beträgt 1.400 €, deshalb beträgt die halbe 1.400 € × 0,5 = {{700}} €.",
+      "Es gilt eine Zurechnungszeit bis 67, der Abschlag beträgt höchstens {{10,8}} %."
      ]
     },
     {
      "id": "grvl-3",
+     "typ": "muster",
+     "nr": "grvl-3",
+     "lab": "Frage Geiger · V1 Folie 25–29, 35",
      "titel": "Hinterbliebene",
      "frage": "Welche Hinterbliebenenleistungen zahlt die DRV, in welcher Höhe und unter welchen Bedingungen?",
-     "kernpunkte": [
-      "**Große Witwenrente 55 %**: ab 47, erwerbsgemindert oder Kind unter 18; unbefristet.",
-      "**Kleine Witwenrente 25 %**: max. 24 Monate.",
-      "**Halbwaise 10 %, Vollwaise 20 %**; bis 18, in Ausbildung bis 27.",
-      "Einkommen über Freibetrag (1.122,53 €) wird zu 40 % angerechnet."
-     ],
-     "zuordnen": [
-      [
-       "Große Witwenrente",
-       "55 %"
-      ],
-      [
-       "Kleine Witwenrente",
-       "25 %"
-      ],
-      [
-       "Halbwaisenrente",
-       "10 %"
-      ],
-      [
-       "Vollwaisenrente",
-       "20 %"
-      ]
-     ],
-     "luecken": [
-      "Die große Witwenrente gibt es ab {{47}} Jahren oder wenn ein Kind unter {{18}} erzogen wird."
+     "s": [
+      "Die **große Witwenrente** beträgt {{55}} % und wird unbefristet gezahlt, wenn der Hinterbliebene mindestens 47 Jahre alt oder erwerbsgemindert ist oder ein Kind unter 18 erzieht.",
+      "Die **kleine Witwenrente** beträgt {{25}} % und wird höchstens 24 Monate gezahlt.",
+      "Die **Halbwaisenrente** beträgt {{10}} %, die Vollwaisenrente 20 %, gezahlt bis 18 und in Ausbildung bis 27.",
+      "Eigenes Einkommen über dem Freibetrag von 1.122,53 € wird zu {{40}} % angerechnet."
      ]
     }
    ]
@@ -563,17 +433,16 @@
    "karten": [
     {
      "id": "grvb-1",
+     "typ": "muster",
+     "nr": "grvb-1",
+     "lab": "Frage Geiger · V1 Folie 30",
      "titel": "Beiträge und BBG",
      "frage": "Wer zahlt die Beiträge zur GRV, wie hoch ist der Beitragssatz und bis zu welcher Höhe werden Beiträge erhoben?",
-     "kernpunkte": [
-      "Beitragssatz **18,6 %**, AN und AG je **9,3 %**.",
-      "Plus **Bundeszuschuss** aus Steuern.",
-      "Beiträge bis zur **Beitragsbemessungsgrenze**: 2026 **101.400 €** p. a.",
-      "Darüber beitragsfrei, aber auch keine weiteren Entgeltpunkte."
-     ],
-     "luecken": [
-      "Der Beitragssatz zur GRV beträgt {{18,6}} %.",
-      "Die Grenze heißt {{Beitragsbemessungsgrenze|BBG}} und liegt 2026 bei {{101.400}} €."
+     "s": [
+      "Der Beitragssatz zur gesetzlichen Rentenversicherung beträgt {{18,6}} %, Arbeitnehmer und Arbeitgeber zahlen je {{9,3}} %.",
+      "Dazu kommt ein {{Bundeszuschuss}} aus Steuermitteln.",
+      "Beiträge werden bis zur {{Beitragsbemessungsgrenze}} erhoben, 2026 sind das {{101.400}} € im Jahr.",
+      "Darüber ist das Einkommen beitragsfrei, deshalb gibt es dafür auch keine weiteren {{Entgeltpunkte}}."
      ]
     }
    ]
@@ -631,50 +500,31 @@
    "karten": [
     {
      "id": "formel-1",
+     "typ": "muster",
+     "nr": "formel-1",
+     "lab": "Frage Geiger · V1 Folie 31–36",
      "titel": "Rentenformel",
      "frage": "Erläutern Sie ausführlich die Grundlagen der Rentenberechnung und die Bestandteile der Rentenformel.",
-     "kernpunkte": [
-      "Rente = **EP × Zugangsfaktor × aktueller Rentenwert × Rentenartfaktor**.",
-      "**EP**: Jahresentgelt ÷ Durchschnittsentgelt (2026: 51.944 €).",
-      "**Zugangsfaktor**: 1,0; −0,3 %/Monat früher (max. 14,4 %), +0,5 %/Monat später.",
-      "**Rentenwert** 2026: 42,52 € je EP, Anpassung jährlich zum 1.7.",
-      "**Rentenartfaktor**: Altersrente 1,0, halbe EM 0,5, große Witwe 0,55."
-     ],
-     "zuordnen": [
-      [
-       "Entgeltpunkte",
-       "Verhältnis eigenes Entgelt zum Durchschnitt"
-      ],
-      [
-       "Zugangsfaktor",
-       "Abschläge und Zuschläge"
-      ],
-      [
-       "Aktueller Rentenwert",
-       "Euro je Entgeltpunkt"
-      ],
-      [
-       "Rentenartfaktor",
-       "Gewichtung nach Rentenart"
-      ]
-     ],
-     "luecken": [
-      "Der aktuelle Rentenwert beträgt 2026 {{42,52}} € je Entgeltpunkt.",
-      "Pro Monat vorzeitigem Rentenbeginn sinkt der Zugangsfaktor um {{0,3}} %."
+     "s": [
+      "Die **Rentenformel** lautet: Monatsrente = Entgeltpunkte × {{Zugangsfaktor}} × aktueller Rentenwert × Rentenartfaktor.",
+      "Die **Entgeltpunkte**, bedeutet eigenes Jahresentgelt geteilt durch das {{Durchschnittsentgelt}} aller Versicherten, 2026 sind das 51.944 €.",
+      "Der **Zugangsfaktor** ist 1,0, er sinkt um {{0,3}} % je Monat früheren Rentenbeginns, höchstens um 14,4 %, und steigt um 0,5 % je Monat späteren Beginns.",
+      "Der **aktuelle Rentenwert** beträgt 2026 {{42,52}} € je Entgeltpunkt und wird jährlich zum 1. Juli angepasst.",
+      "Der **Rentenartfaktor** ist bei der Altersrente {{1,0}}, bei der halben Erwerbsminderungsrente 0,5 und bei der großen Witwenrente 0,55."
      ]
     },
     {
      "id": "formel-2",
+     "typ": "muster",
+     "nr": "formel-2",
+     "lab": "Frage Geiger · V1 Folie 31–36",
      "titel": "Eckrentner",
      "frage": "Was versteht man unter dem Eckrentner?",
-     "kernpunkte": [
-      "Rechengröße: **45 Jahre** Durchschnittsentgelt → **45 EP**.",
-      "**Standardrente** 2026: 45 × 42,52 € = **1.913,40 €** brutto.",
-      "Basis für das **Rentenniveau** (Sicherungsniveau vor Steuern).",
-      "Tatsächliche Durchschnittsrenten liegen deutlich darunter."
-     ],
-     "luecken": [
-      "Der Eckrentner hat {{45}} Entgeltpunkte gesammelt."
+     "s": [
+      "Der **Eckrentner** ist eine Rechengröße, er hat {{45}} Jahre lang das Durchschnittsentgelt verdient und deshalb 45 Entgeltpunkte.",
+      "Seine **Standardrente** beträgt 2026: 45 × 42,52 € = {{1.913,40}} € brutto.",
+      "Er ist die Basis für das {{Rentenniveau}}, also das Sicherungsniveau vor Steuern.",
+      "Die tatsächlichen Durchschnittsrenten liegen deutlich {{darunter}}."
      ]
     }
    ]
@@ -716,27 +566,29 @@
    "karten": [
     {
      "id": "zukunft-1",
+     "typ": "muster",
+     "nr": "zukunft-1",
+     "lab": "Frage Geiger · V1 Folie 24, 38–45",
      "titel": "Herausforderungen GRV",
      "frage": "Wie sieht die Zukunft der DRV aus? Welche Herausforderungen gibt es?",
-     "kernpunkte": [
-      "**Demografie**: weniger Beitragszahler, mehr und länger lebende Rentner.",
-      "**Umlageverfahren** reagiert direkt darauf.",
-      "**Rentenniveau sinkt**, Beitragssatz steigt.",
-      "**Bundeszuschuss** rund 100 Mrd. €, größter Posten im Haushalt.",
-      "Folge: **Versorgungslücke** → private und betriebliche Vorsorge nötig."
+     "s": [
+      "Die größte Herausforderung ist die **Demografie**: Es gibt weniger {{Beitragszahler}} und mehr Rentner, die länger leben.",
+      "Das {{Umlageverfahren}} reagiert direkt darauf, deshalb sinkt das Rentenniveau und der Beitragssatz steigt.",
+      "Der **Bundeszuschuss** beträgt rund {{100}} Milliarden € und ist der größte Posten im Bundeshaushalt.",
+      "Die Folge ist eine {{Versorgungslücke}}, deshalb ist private und betriebliche Vorsorge nötig."
      ]
     },
     {
      "id": "zukunft-2",
+     "typ": "muster",
+     "nr": "zukunft-2",
+     "lab": "Frage Geiger · V1 Folie 24, 38–45",
      "titel": "Renteninformation",
      "frage": "Was steht in der Renteninformation, wer bekommt sie und sind die Werte verbindlich?",
-     "kernpunkte": [
-      "Empfänger: Versicherte ab **27** mit **5 Jahren Beitragszeiten**, jährlich.",
-      "Inhalt: EM-Rente heute, Altersrente aus bisherigen und hochgerechneten Beiträgen, Anpassungsbeispiele, Hinweise zu Kaufkraft und Steuern.",
-      "**Nicht verbindlich** – Prognose, brutto, ohne Inflation."
-     ],
-     "luecken": [
-      "Die Renteninformation erhält, wer {{27}} Jahre alt ist und {{5}} Jahre Beitragszeiten hat."
+     "s": [
+      "Die **Renteninformation** erhalten Versicherte ab {{27}} Jahren mit mindestens {{5}} Jahren Beitragszeiten, jedes Jahr.",
+      "Sie zeigt die Erwerbsminderungsrente heute, die Altersrente aus bisherigen und aus {{hochgerechneten}} Beiträgen, Beispiele zur Rentenanpassung und Hinweise zu Kaufkraft und Steuern.",
+      "Die Werte sind **nicht verbindlich**, weil sie eine {{Prognose}} sind, brutto und ohne Inflation."
      ]
     }
    ]
@@ -774,46 +626,31 @@
    "karten": [
     {
      "id": "personen-1",
+     "typ": "muster",
+     "nr": "personen-1",
+     "lab": "Frage Geiger · V2 Folie 10–11",
      "titel": "Beteiligte Personen",
      "frage": "Welche Personen sind an einem LV/RV-Vertrag beteiligt? Beschreiben Sie jede Rolle.",
-     "kernpunkte": [
-      "**VN**: Vertragspartner, Rechte und Pflichten.",
-      "**Versicherte Person**: Risikoträger, Gesundheitsprüfung, Einwilligung bei Todesfallschutz.",
-      "**Beitragszahler**: meist VN, kann Dritter sein.",
-      "**Bezugsberechtigter**: erhält die Leistung; widerruflich oder unwiderruflich."
-     ],
-     "zuordnen": [
-      [
-       "Versicherungsnehmer",
-       "Vertragspartner des VU"
-      ],
-      [
-       "Versicherte Person",
-       "Risiko liegt auf ihrem Leben"
-      ],
-      [
-       "Bezugsberechtigter",
-       "Erhält die Leistung"
-      ],
-      [
-       "Beitragszahler",
-       "Zahlt die Beiträge"
-      ]
+     "s": [
+      "Der **Versicherungsnehmer** ist der {{Vertragspartner}}, deshalb hat er die Rechte und Pflichten aus dem Vertrag.",
+      "Die **versicherte Person** trägt das Risiko, deshalb wird ihre {{Gesundheit}} geprüft, und beim Todesfallschutz muss sie einwilligen.",
+      "Der **Beitragszahler** ist meist der Versicherungsnehmer, es kann aber auch ein {{Dritter}} sein.",
+      "Der **Bezugsberechtigte** erhält die Leistung, das Bezugsrecht kann widerruflich oder {{unwiderruflich}} sein."
      ]
     },
     {
      "id": "personen-2",
+     "typ": "muster",
+     "nr": "personen-2",
+     "lab": "Frage Geiger · V2 Folie 10–11",
      "titel": "Vertragsschluss",
      "frage": "Wie kommt ein Lebensversicherungsvertrag zustande?",
-     "kernpunkte": [
-      "Beratung und Information **vor** Vertragsschluss (§ 7 VVG).",
-      "**Antrag** des Kunden inkl. Gesundheitsfragen (Anzeigepflicht § 19 VVG).",
-      "**Risikoprüfung** durch das VU (ggf. Arztbericht, Zuschlag, Ausschluss).",
-      "**Annahme** durch Zusendung der Police.",
-      "**30 Tage Widerrufsrecht** (§ 152 VVG)."
-     ],
-     "luecken": [
-      "Das Widerrufsrecht in der Lebensversicherung beträgt {{30}} Tage."
+     "s": [
+      "Vor dem Vertragsschluss wird der Kunde beraten und informiert (§ {{7}} VVG).",
+      "Der Kunde stellt einen **Antrag** und beantwortet die Gesundheitsfragen, dabei gilt die {{Anzeigepflicht}} (§ 19 VVG).",
+      "Der Versicherer führt die {{Risikoprüfung}} durch, eventuell mit Arztbericht, Zuschlag oder Ausschluss.",
+      "Der Versicherer nimmt den Antrag an, indem er die {{Police}} zusendet.",
+      "Danach hat der Kunde {{30}} Tage Widerrufsrecht (§ 152 VVG)."
      ]
     }
    ]
@@ -856,41 +693,30 @@
    "karten": [
     {
      "id": "kalk-1",
+     "typ": "muster",
+     "nr": "kalk-1",
+     "lab": "Frage Geiger · V2 Folie 12–16",
      "titel": "Äquivalenzprinzip",
      "frage": "Wie lautet das Prinzip der Tarifkalkulation? Nennen und beschreiben Sie es.",
-     "kernpunkte": [
-      "**Äquivalenzprinzip**: erwartete Beiträge = erwartete Leistungen + Kosten.",
-      "Bezogen auf das **Kollektiv** (Gesetz der großen Zahlen).",
-      "**Vorsichtige** Kalkulation, weil Beiträge langfristig festliegen.",
-      "Rechtsgrundlage § 138 Abs. 1 VAG; verantwortlich der Aktuar."
-     ],
-     "luecken": [
-      "Nach dem {{Äquivalenzprinzip}} müssen die erwarteten Beiträge den erwarteten Leistungen entsprechen."
+     "s": [
+      "Das Prinzip der Tarifkalkulation ist das {{Äquivalenzprinzip}}, bedeutet die erwarteten Beiträge entsprechen den erwarteten Leistungen plus Kosten.",
+      "Es bezieht sich auf das **Kollektiv**, deshalb gilt das Gesetz der {{großen Zahlen}}.",
+      "Kalkuliert wird {{vorsichtig}}, weil die Beiträge langfristig festliegen.",
+      "Rechtsgrundlage ist § 138 Abs. 1 VAG, verantwortlich ist der {{Aktuar}}."
      ]
     },
     {
      "id": "kalk-2",
+     "typ": "muster",
+     "nr": "kalk-2",
+     "lab": "Frage Geiger · V2 Folie 12–16",
      "titel": "Beitragszusammensetzung",
      "frage": "Woraus setzt sich der Beitrag einer kapitalbildenden LV zusammen? Bilden Sie ein Beispiel mit 100 €.",
-     "kernpunkte": [
-      "**Risikoanteil**: deckt das biometrische Risiko.",
-      "**Sparanteil**: bildet das Deckungskapital.",
-      "**Kostenanteil**: Abschluss- und Verwaltungskosten.",
-      "Beispiel: 100 € = 2 € Risiko + 90 € Sparen + 8 € Kosten."
-     ],
-     "zuordnen": [
-      [
-       "Risikoanteil",
-       "Leistung bei Tod"
-      ],
-      [
-       "Sparanteil",
-       "Aufbau Deckungskapital"
-      ],
-      [
-       "Kostenanteil",
-       "Abschluss und Verwaltung"
-      ]
+     "s": [
+      "Der **Risikoanteil** deckt das {{biometrische}} Risiko.",
+      "Der **Sparanteil** bildet das {{Deckungskapital}}.",
+      "Der **Kostenanteil** deckt die Abschluss- und {{Verwaltungskosten}}.",
+      "Beispiel mit 100 €: 2 € Risikoanteil + {{90}} € Sparanteil + 8 € Kostenanteil = 100 €."
      ]
     }
    ]
@@ -927,30 +753,16 @@
    "karten": [
     {
      "id": "ue-1",
+     "typ": "muster",
+     "nr": "ue-1",
+     "lab": "Frage Geiger · V2 Folie 18–19",
      "titel": "Überschüsse",
      "frage": "Was versteht man unter Überschüssen, wie entstehen sie und darf die LV Kostengewinne behalten?",
-     "kernpunkte": [
-      "Entstehen durch **vorsichtige Kalkulation**.",
-      "Quellen: **Kapitalanlage, Risiko, Kosten**.",
-      "**MindZV**: 90 % / 75 % / 50 % an die Kunden → vom Kostengewinn darf das VU max. **50 %** behalten.",
-      "Verwendung: Bonus, Ansammlung, Beitragsverrechnung; im Bezug dynamische oder Sofortüberschussrente."
-     ],
-     "zuordnen": [
-      [
-       "Kapitalanlageergebnis",
-       "90 %"
-      ],
-      [
-       "Risikoergebnis",
-       "75 %"
-      ],
-      [
-       "Kostenergebnis",
-       "50 %"
-      ]
-     ],
-     "luecken": [
-      "Vom Kostenergebnis müssen mindestens {{50}} % an die Kunden gehen."
+     "s": [
+      "**Überschüsse** entstehen, weil der Versicherer {{vorsichtig}} kalkuliert.",
+      "Die Quellen sind das Kapitalanlageergebnis, das {{Risikoergebnis}} und das Kostenergebnis.",
+      "Nach der Mindestzuführungsverordnung gehen 90 %, 75 % und 50 % an die Kunden, deshalb darf der Versicherer vom Kostengewinn höchstens {{50}} % behalten.",
+      "Verwendet werden die Überschüsse als Bonus, verzinsliche {{Ansammlung}} oder Beitragsverrechnung, im Rentenbezug als dynamische Rente oder Sofortüberschussrente."
      ]
     }
    ]
@@ -998,58 +810,31 @@
    "karten": [
     {
      "id": "schicht-1",
+     "typ": "muster",
+     "nr": "schicht-1",
+     "lab": "Frage Geiger · V2 Folie 24–31, 43–44",
      "titel": "Drei-Schichten-Modell",
      "frage": "Beschreiben und charakterisieren Sie das Drei-Schichten-Modell.",
-     "kernpunkte": [
-      "Seit **Alterseinkünftegesetz 2005**, Einteilung nach **steuerlicher Behandlung**.",
-      "**1. Schicht**: GRV, Versorgungswerke, Rürup – nur lebenslange Rente, nicht vererbbar/beleihbar/kapitalisierbar.",
-      "**2. Schicht**: bAV, Riester, ab 2027 AVD – staatlich gefördert.",
-      "**3. Schicht**: private Vorsorge aus Netto – flexibel, keine Förderung."
-     ],
-     "zuordnen": [
-      [
-       "1. Schicht",
-       "Basisversorgung: GRV, Rürup"
-      ],
-      [
-       "2. Schicht",
-       "Zusatzversorgung: bAV, Riester"
-      ],
-      [
-       "3. Schicht",
-       "Privatvorsorge aus versteuertem Einkommen"
-      ]
-     ],
-     "luecken": [
-      "Das Drei-Schichten-Modell gilt seit dem {{Alterseinkünftegesetz}} 2005."
+     "s": [
+      "Das **Drei-Schichten-Modell** gilt seit dem {{Alterseinkünftegesetz}} 2005 und teilt die Altersvorsorge nach der {{steuerlichen}} Behandlung ein.",
+      "Die **1. Schicht** umfasst gesetzliche Rentenversicherung, Versorgungswerke und Rürup, sie zahlt nur eine {{lebenslange}} Rente und ist nicht vererbbar, beleihbar oder kapitalisierbar.",
+      "Die **2. Schicht** umfasst betriebliche Altersvorsorge, Riester und ab 2027 das Altersvorsorgedepot, sie wird {{staatlich}} gefördert.",
+      "Die **3. Schicht** ist die private Vorsorge aus dem {{Nettoeinkommen}}, sie ist flexibel, wird aber nicht gefördert."
      ]
     },
     {
      "id": "schicht-2",
+     "typ": "muster",
+     "nr": "schicht-2",
+     "lab": "Frage Geiger · V2 Folie 24–31, 43–44",
      "titel": "Steuern je Schicht",
      "frage": "Wie werden Beiträge und Leistungen in den drei Schichten steuerlich behandelt? Gehen Sie auf Ertragsanteil und Kohortenprinzip ein.",
-     "kernpunkte": [
-      "**1. Schicht**: Beiträge 100 % absetzbar bis Höchstbetrag; Rente nachgelagert, **Kohortenprinzip** (2026: 84 %, 2058: 100 %), Freibetrag in Euro eingefroren.",
-      "**2. Schicht**: Beiträge gefördert; Leistung voll nachgelagert (§ 22 Nr. 5 EStG).",
-      "**3. Schicht**: Beiträge aus Netto; Rente mit **Ertragsanteil** (67 → 17 %); Kapital: Ertrag, ggf. hälftig nach 12/62."
-     ],
-     "zuordnen": [
-      [
-       "Kohortenprinzip",
-       "1. Schicht"
-      ],
-      [
-       "Ertragsanteil",
-       "3. Schicht (Rente)"
-      ],
-      [
-       "Voll nachgelagert",
-       "2. Schicht"
-      ]
-     ],
-     "luecken": [
-      "Bei Rentenbeginn mit 67 beträgt der Ertragsanteil {{17}} %.",
-      "Ab dem Jahr {{2058}} sind Basisrenten zu 100 % steuerpflichtig."
+     "s": [
+      "**1. Schicht**: Die Beiträge sind zu {{100}} % bis zum Höchstbetrag absetzbar, die Rente wird nachgelagert besteuert.",
+      "Dabei gilt das {{Kohortenprinzip}}, bedeutet der steuerpflichtige Anteil hängt vom Jahr des Rentenbeginns ab, 2026 sind es 84 %, ab {{2058}} 100 %, und der Freibetrag bleibt in Euro eingefroren.",
+      "**2. Schicht**: Die Beiträge werden gefördert, deshalb wird die Leistung voll {{nachgelagert}} besteuert (§ 22 Nr. 5 EStG).",
+      "**3. Schicht**: Die Beiträge kommen aus dem Netto, deshalb wird die Rente nur mit dem {{Ertragsanteil}} besteuert, bei Rentenbeginn mit 67 sind das {{17}} %.",
+      "Bei Kapitalauszahlung wird der Ertrag besteuert, nach 12 Jahren Laufzeit und Auszahlung ab 62 nur der {{hälftige}} Ertrag."
      ]
     }
    ]
@@ -1102,66 +887,44 @@
    "karten": [
     {
      "id": "ruerup-1",
+     "typ": "muster",
+     "nr": "ruerup-1",
+     "lab": "Frage Geiger · V2 Folie 34–44",
      "titel": "Förderung",
      "frage": "Wie wird die Rürup-Rente staatlich gefördert? Wie hoch ist der steuerlich absetzbare Maximalbeitrag?",
-     "kernpunkte": [
-      "**Keine Zulagen**, nur Steuerförderung.",
-      "Beiträge zu **100 %** als Sonderausgaben absetzbar.",
-      "Höchstbetrag 2026: **30.826 € ledig / 61.652 € verheiratet**, abzüglich GRV-Beiträge.",
-      "Rente **nachgelagert** mit persönlichem Steuersatz, Kohortenprinzip."
-     ],
-     "luecken": [
-      "Der Rürup-Höchstbetrag 2026 beträgt {{30.826}} € für Ledige und {{61.652}} € für Verheiratete."
+     "s": [
+      "Die Rürup-Rente erhält **keine Zulagen**, sie wird nur {{steuerlich}} gefördert.",
+      "Die Beiträge sind zu {{100}} % als Sonderausgaben absetzbar.",
+      "Der Höchstbetrag 2026 beträgt {{30.826}} € für Ledige und {{61.652}} € für Verheiratete, abzüglich der Beiträge zur gesetzlichen Rentenversicherung.",
+      "Die Rente wird {{nachgelagert}} mit dem persönlichen Steuersatz besteuert, nach dem Kohortenprinzip."
      ]
     },
     {
      "id": "ruerup-2",
+     "typ": "muster",
+     "nr": "ruerup-2",
+     "lab": "Frage Geiger · V2 Folie 34–44",
      "titel": "Vorteile und Einschränkungen",
      "frage": "Nennen Sie Vorteile und mögliche Einschränkungen der Rürup-Rente.",
-     "kernpunkte": [
-      "Vorteil: **steuerliche Absetzbarkeit** (100 %).",
-      "Vorteil: **Insolvenzschutz** bei Privatinsolvenz, Hartz-IV-sicher.",
-      "Einschränkung: nicht **beleihbar**, nicht **veräußerbar**, nicht **vererbbar**.",
-      "Einschränkung: **keine Kapitalisierung**, nur lebenslange Rente ab 62."
-     ],
-     "zuordnen": [
-      [
-       "Vorteil",
-       "100 % steuerlich absetzbar"
-      ],
-      [
-       "Vorteil",
-       "Insolvenzschutz"
-      ],
-      [
-       "Einschränkung",
-       "keine Kapitalauszahlung"
-      ]
+     "s": [
+      "Ein Vorteil ist die **steuerliche Absetzbarkeit** der Beiträge zu {{100}} %.",
+      "Ein zweiter Vorteil ist der {{Insolvenzschutz}}, deshalb ist das Vermögen bei Privatinsolvenz geschützt und Hartz-IV-sicher, heute Bürgergeld.",
+      "Eine Einschränkung ist, dass die Rürup-Rente nicht {{beleihbar}}, nicht veräußerbar und nicht vererbbar ist.",
+      "Eine zweite Einschränkung ist, dass es **keine Kapitalisierung** gibt, sondern nur eine lebenslange Rente frühestens ab {{62}}."
      ]
     },
     {
      "id": "ruerup-3",
+     "typ": "muster",
+     "nr": "ruerup-3",
+     "lab": "Frage Geiger · V2 Folie 34–44",
      "titel": "Abgrenzung 3. Schicht",
      "frage": "Wie lässt sich die Rürup-Rente von der dritten Schicht abgrenzen? Nennen Sie mindestens drei Kriterien.",
-     "kernpunkte": [
-      "**Kapitalwahlrecht**: Rürup nein, 3. Schicht ja.",
-      "**Steuer**: Rürup absetzbar/nachgelagert, 3. Schicht aus Netto/Ertragsanteil.",
-      "**Insolvenzschutz**: Rürup ja, 3. Schicht nein.",
-      "**Vererbbarkeit/Flexibilität**: Rürup eingeschränkt, 3. Schicht frei."
-     ],
-     "zuordnen": [
-      [
-       "Kapitalwahlrecht",
-       "nur 3. Schicht"
-      ],
-      [
-       "Insolvenzschutz",
-       "nur Rürup"
-      ],
-      [
-       "Ertragsanteilsbesteuerung",
-       "3. Schicht"
-      ]
+     "s": [
+      "**Kapitalwahlrecht**: Bei Rürup gibt es keins, in der 3. Schicht {{schon|ja}}.",
+      "**Steuer**: Rürup-Beiträge sind absetzbar und die Rente wird nachgelagert besteuert, in der 3. Schicht zahlt man aus dem Netto und versteuert nur den {{Ertragsanteil}}.",
+      "**Insolvenzschutz**: Rürup ist geschützt, die 3. Schicht {{nicht}}.",
+      "**Flexibilität**: Rürup ist bei Vererbbarkeit und Verfügung eingeschränkt, die 3. Schicht ist {{frei}}."
      ]
     }
    ]
@@ -1209,89 +972,59 @@
    "karten": [
     {
      "id": "riester-1",
+     "typ": "muster",
+     "nr": "riester-1",
+     "lab": "Frage Geiger · V3 Folie 2–13",
      "titel": "Förderung",
      "frage": "Wie wird die Riester-Rente staatlich gefördert?",
-     "kernpunkte": [
-      "**Zulagen**: Grundzulage 175 €, Kinder 185 €/300 €, Berufseinsteigerbonus 200 €.",
-      "**Sonderausgabenabzug** bis 2.100 € (§ 10a EStG), Günstigerprüfung.",
-      "**Mindesteigenbeitrag**: 4 % Vorjahresbrutto minus Zulagen, mind. 60 €.",
-      "Leistung voll nachgelagert besteuert."
-     ],
-     "zuordnen": [
-      [
-       "Grundzulage",
-       "175 €"
-      ],
-      [
-       "Kinderzulage ab 2008",
-       "300 €"
-      ],
-      [
-       "Berufseinsteigerbonus",
-       "200 €"
-      ],
-      [
-       "Max. Sonderausgabenabzug",
-       "2.100 €"
-      ]
+     "s": [
+      "Die Riester-Rente wird mit **Zulagen** gefördert: Grundzulage {{175}} €, Kinderzulage 185 € oder 300 € und Berufseinsteigerbonus 200 €.",
+      "Dazu kommt der **Sonderausgabenabzug** bis {{2.100}} € (§ 10a EStG), das Finanzamt prüft in der Günstigerprüfung, ob Zulage oder Abzug mehr bringt.",
+      "Für die volle Zulage gilt der **Mindesteigenbeitrag**: {{4}} % des Vorjahresbruttos minus Zulagen, mindestens 60 €.",
+      "Die Leistung wird voll {{nachgelagert}} besteuert."
      ]
     },
     {
      "id": "riester-2",
+     "typ": "muster",
+     "nr": "riester-2",
+     "lab": "Frage Geiger · V3 Folie 2–13",
      "titel": "Neugeschäft rückläufig",
      "frage": "Wieso ist das Neugeschäft bei der Riester-Rentenversicherung rückläufig?",
-     "kernpunkte": [
-      "Pflicht zur **100-%-Beitragsgarantie**.",
-      "**Rechnungszins 0,25 %** seit 2022 → Garantie nach Kosten nicht darstellbar.",
-      "Viele Anbieter haben **Neugeschäft eingestellt**.",
-      "Kritik: hohe Kosten, komplex, intransparent.",
-      "Ablösung durch **Altersvorsorgedepot** ab 2027."
-     ],
-     "luecken": [
-      "Seit 2022 lag der Höchstrechnungszins bei {{0,25}} %."
+     "s": [
+      "Riester-Verträge müssen eine {{100}}-%-Beitragsgarantie bieten.",
+      "Seit 2022 liegt der Rechnungszins bei {{0,25}} %, deshalb lässt sich die Garantie nach Kosten nicht mehr darstellen.",
+      "Viele Anbieter haben deshalb das {{Neugeschäft}} eingestellt.",
+      "Dazu kommt Kritik an hohen Kosten und daran, dass Riester komplex und {{intransparent}} ist.",
+      "Ab 2027 wird Riester durch das {{Altersvorsorgedepot}} abgelöst."
      ]
     },
     {
      "id": "riester-3",
+     "typ": "muster",
+     "nr": "riester-3",
+     "lab": "Frage Geiger · V3 Folie 2–13",
      "titel": "Personenkreise",
      "frage": "Nennen Sie jeweils drei Beispiele für begünstigte und nicht begünstigte Personen bei der Riester-Rente. Wo ist das geregelt?",
-     "kernpunkte": [
-      "Geregelt in **§ 10a Abs. 1 EStG**.",
-      "Begünstigt: Arbeitnehmer (GRV-pflichtig), Beamte, Kindererziehende, ALG-I-Bezieher.",
-      "Nicht begünstigt: freiwillig Versicherte, nicht pflichtversicherte Selbständige, Mitglieder von Versorgungswerken, Altersrentner.",
-      "Mittelbar: Ehegatte (§ 79 EStG)."
-     ],
-     "zuordnen": [
-      [
-       "Beamter",
-       "begünstigt"
-      ],
-      [
-       "Kindererziehende",
-       "begünstigt"
-      ],
-      [
-       "Rechtsanwalt im Versorgungswerk",
-       "nicht begünstigt"
-      ],
-      [
-       "Freiwillig Versicherter",
-       "nicht begünstigt"
-      ]
+     "s": [
+      "Geregelt ist der begünstigte Personenkreis in § {{10a}} Abs. 1 EStG.",
+      "**Begünstigt** sind zum Beispiel rentenversicherungspflichtige {{Arbeitnehmer}}, Beamte, Kindererziehende und Bezieher von Arbeitslosengeld I.",
+      "**Nicht begünstigt** sind zum Beispiel freiwillig Versicherte, nicht pflichtversicherte Selbständige, Mitglieder von {{Versorgungswerken}} und Altersrentner.",
+      "**Mittelbar** begünstigt ist der {{Ehegatte}} eines Begünstigten (§ 79 EStG)."
      ]
     },
     {
      "id": "riester-4",
+     "typ": "muster",
+     "nr": "riester-4",
+     "lab": "Frage Geiger · V3 Folie 2–13",
      "titel": "Dauerzulagenantrag",
      "frage": "Was versteht man unter einem Dauerzulagenantrag?",
-     "kernpunkte": [
-      "Vollmacht an den **Anbieter**, Zulagen **jährlich automatisch** zu beantragen.",
-      "Antrag geht an die **ZfA** (Zentrale Zulagenstelle).",
-      "Gilt bis auf **Widerruf**.",
-      "Kunde muss **Änderungen melden**, sonst Rückforderung."
-     ],
-     "luecken": [
-      "Die Zulagen werden bei der {{ZfA|Zentralen Zulagenstelle}} beantragt."
+     "s": [
+      "Der **Dauerzulagenantrag**, bedeutet der Kunde bevollmächtigt den {{Anbieter}}, die Zulagen jedes Jahr automatisch zu beantragen.",
+      "Der Antrag geht an die {{Zentrale Zulagenstelle|ZfA|Zentralen Zulagenstelle}}.",
+      "Er gilt bis auf {{Widerruf}}.",
+      "Der Kunde muss Änderungen {{melden}}, sonst werden Zulagen zurückgefordert."
      ]
     }
    ]
@@ -1334,47 +1067,28 @@
    "karten": [
     {
      "id": "avd-1",
+     "typ": "muster",
+     "nr": "avd-1",
+     "lab": "Frage Geiger · V3 Folie 20–39",
      "titel": "Förderung AVD",
      "frage": "Wie hoch sind die Förderungen beim Altersvorsorgedepot?",
-     "kernpunkte": [
-      "Grundzulage **50 %** bis 360 € Eigenbeitrag (= 180 €).",
-      "Darüber **25 %** bis 1.800 € → max. **540 €**.",
-      "Kinderzulage **300 €** p. a. je Kind (100 % Förderung).",
-      "**200 €** Berufseinsteigerbonus bis 25.",
-      "**Steuerrückerstattung** über Sonderausgabenabzug."
-     ],
-     "zuordnen": [
-      [
-       "Bis 360 € Eigenbeitrag",
-       "50 % Zulage"
-      ],
-      [
-       "360 € bis 1.800 €",
-       "25 % Zulage"
-      ],
-      [
-       "Je Kind",
-       "bis 300 €"
-      ],
-      [
-       "Unter 25",
-       "200 € Bonus"
-      ]
-     ],
-     "luecken": [
-      "Die maximale Grundzulage beim AVD beträgt {{540}} €."
+     "s": [
+      "Die **Grundzulage** beträgt {{50}} % auf die ersten 360 € Eigenbeitrag, also 180 €.",
+      "Darüber gibt es {{25}} % bis 1.800 € Eigenbeitrag, deshalb beträgt die Grundzulage höchstens 180 € + 360 € = {{540}} €.",
+      "Die **Kinderzulage** beträgt {{300}} € im Jahr je Kind, das ist eine Förderung von 100 %.",
+      "Dazu kommen ein **Berufseinsteigerbonus** von {{200}} € bis 25 Jahre und eine Steuerrückerstattung über den Sonderausgabenabzug."
      ]
     },
     {
      "id": "avd-2",
+     "typ": "muster",
+     "nr": "avd-2",
+     "lab": "Frage Geiger · V3 Folie 20–39",
      "titel": "Neuer Personenkreis",
      "frage": "Welche Personengruppen können das AVD nutzen, die die Riester-Rente nicht nutzen konnten?",
-     "kernpunkte": [
-      "**Selbständige** mit Einkünften nach **§ 15 oder § 18 EStG**.",
-      "**Pflichtmitglieder berufsständischer Versorgungswerke** (z. B. Ärzte, Anwälte)."
-     ],
-     "luecken": [
-      "Neu förderberechtigt sind Selbständige nach § {{15}} und § {{18}} EStG."
+     "s": [
+      "Neu förderberechtigt sind **Selbständige** mit Einkünften nach § {{15}} oder § {{18}} EStG.",
+      "Außerdem die **Pflichtmitglieder berufsständischer** {{Versorgungswerke}}, zum Beispiel Ärzte und Anwälte."
      ]
     }
    ]
@@ -1432,117 +1146,70 @@
    "karten": [
     {
      "id": "bav-1",
+     "typ": "muster",
+     "nr": "bav-1",
+     "lab": "Frage Geiger · V3 Folie 42–65",
      "titel": "Definition und Wege",
      "frage": "Wann liegt eine bAV vor und welche Durchführungswege gibt es? Ordnen Sie sie den versicherungsförmigen und nicht versicherungsförmigen Wegen zu.",
-     "kernpunkte": [
-      "§ 1 Abs. 1 BetrAVG: **AG sagt Leistungen** der Alters-, Invaliditäts- oder Hinterbliebenenversorgung **aus Anlass des Arbeitsverhältnisses** zu.",
-      "Versicherungsförmig: **Direktversicherung, Pensionskasse, Pensionsfonds**.",
-      "Nicht versicherungsförmig: **Unterstützungskasse, Direktzusage**."
-     ],
-     "zuordnen": [
-      [
-       "Direktversicherung",
-       "versicherungsförmig"
-      ],
-      [
-       "Pensionskasse",
-       "versicherungsförmig"
-      ],
-      [
-       "Pensionsfonds",
-       "versicherungsförmig"
-      ],
-      [
-       "Unterstützungskasse",
-       "nicht versicherungsförmig"
-      ],
-      [
-       "Direktzusage",
-       "nicht versicherungsförmig"
-      ]
+     "s": [
+      "Eine **betriebliche Altersvorsorge** liegt vor, wenn der {{Arbeitgeber}} Leistungen der Alters-, Invaliditäts- oder Hinterbliebenenversorgung aus Anlass des {{Arbeitsverhältnisses}} zusagt (§ 1 Abs. 1 BetrAVG).",
+      "**Versicherungsförmig** sind die Direktversicherung, die {{Pensionskasse}} und der Pensionsfonds.",
+      "**Nicht versicherungsförmig** sind die {{Unterstützungskasse}} und die Direktzusage."
      ]
     },
     {
      "id": "bav-2",
+     "typ": "muster",
+     "nr": "bav-2",
+     "lab": "Frage Geiger · V3 Folie 42–65",
      "titel": "Entgeltumwandlung",
      "frage": "Was bedeutet der Entgeltumwandlungsanspruch? Erklären Sie die Rahmenbedingungen.",
-     "kernpunkte": [
-      "Rechtsanspruch nach **§ 1a BetrAVG** für GRV-pflichtversicherte AN.",
-      "Bis **4 % der BBG** (2026: **4.056 €**).",
-      "**AG bestimmt** Durchführungsweg und Anbieter; sonst Direktversicherung.",
-      "**15 % AG-Zuschuss**, soweit SV gespart wird.",
-      "Tarifvertrag hat Vorrang."
-     ],
-     "luecken": [
-      "Der Anspruch auf Entgeltumwandlung steht in § {{1a}} BetrAVG.",
-      "2026 können bis zu {{4.056}} € umgewandelt werden."
+     "s": [
+      "Der **Entgeltumwandlungsanspruch**, bedeutet rentenversicherungspflichtige Arbeitnehmer haben einen Rechtsanspruch, Gehalt in betriebliche Altersvorsorge umzuwandeln (§ {{1a}} BetrAVG).",
+      "Umgewandelt werden können bis {{4}} % der Beitragsbemessungsgrenze, 2026 sind das {{4.056}} €.",
+      "Der **Arbeitgeber bestimmt** Durchführungsweg und Anbieter, sonst gilt die {{Direktversicherung}}.",
+      "Der Arbeitgeber muss {{15}} % Zuschuss zahlen, soweit er Sozialversicherungsbeiträge spart, und ein Tarifvertrag hat Vorrang."
      ]
     },
     {
      "id": "bav-3",
+     "typ": "muster",
+     "nr": "bav-3",
+     "lab": "Frage Geiger · V3 Folie 42–65",
      "titel": "Vorteile AG und AN",
      "frage": "Nennen Sie die Vorteile einer bAV aus Sicht von Arbeitgeber und Arbeitnehmer.",
-     "kernpunkte": [
-      "AG: **Mitarbeiterbindung**, Image, weniger Lohnnebenkosten, Betriebsausgabe, Pflicht erfüllt.",
-      "AN: **Steuer- und SV-Ersparnis**, AG-Zuschuss, günstige Kollektivtarife, zusätzliche Rente, Absicherung Familie/BU."
-     ],
-     "zuordnen": [
-      [
-       "Mitarbeiterbindung",
-       "Arbeitgeber"
-      ],
-      [
-       "Steuer- und SV-Ersparnis",
-       "Arbeitnehmer"
-      ],
-      [
-       "Geringere Lohnnebenkosten",
-       "Arbeitgeber"
-      ],
-      [
-       "Kollektivtarif ohne Gesundheitsprüfung",
-       "Arbeitnehmer"
-      ]
+     "s": [
+      "Für den **Arbeitgeber**: {{Mitarbeiterbindung}}, besseres Image, weniger Lohnnebenkosten, die Beiträge sind Betriebsausgabe, und er erfüllt seine gesetzliche Pflicht.",
+      "Für den **Arbeitnehmer**: Ersparnis bei Steuern und {{Sozialversicherung}}, Zuschuss vom Arbeitgeber, günstige Kollektivtarife, eine zusätzliche Rente und die Absicherung von Familie und Berufsunfähigkeit."
      ]
     },
     {
      "id": "bav-4",
+     "typ": "muster",
+     "nr": "bav-4",
+     "lab": "Frage Geiger · V3 Folie 42–65",
      "titel": "BRSG",
      "frage": "Was ist das BRSG und welche Ziele verfolgt die Bundesregierung damit?",
-     "kernpunkte": [
-      "**Betriebsrentenstärkungsgesetz**, 2018.",
-      "Ziel: **Verbreitung der bAV**, besonders in **KMU** und bei **Geringverdienern**.",
-      "Sozialpartnermodell mit **reiner Beitragszusage**, Opting-out.",
-      "**15 % Zuschuss** verpflichtend, **§ 100 EStG** Förderbetrag, 8 % steuerfrei."
-     ],
-     "luecken": [
-      "Das BRSG trat {{2018}} in Kraft."
+     "s": [
+      "Das **BRSG** ist das Betriebsrentenstärkungsgesetz von {{2018}}.",
+      "Ziel ist die Verbreitung der betrieblichen Altersvorsorge, besonders in kleinen und mittleren Unternehmen und bei {{Geringverdienern}}.",
+      "Dafür gibt es das Sozialpartnermodell mit {{reiner}} Beitragszusage und Opting-out.",
+      "Außerdem wurden der {{15}}-%-Zuschuss Pflicht, der Förderbetrag nach § 100 EStG eingeführt und die Steuerfreiheit auf 8 % angehoben."
      ]
     },
     {
      "id": "bav-5",
+     "typ": "muster",
+     "nr": "bav-5",
+     "lab": "Frage Geiger · V3 Folie 42–65",
      "titel": "Direktversicherung",
      "frage": "Wie funktioniert eine Direktversicherung vom Abschluss bis zur Auszahlung? Gehen Sie auf Steuer- und SV-Rahmen ein.",
-     "kernpunkte": [
-      "**AG = VN**, AN = versicherte Person und Bezugsberechtigter.",
-      "Beitrag aus **Brutto**: **8 % BBG steuerfrei**, **4 % SV-frei** (§ 3 Nr. 63 EStG).",
-      "AG: Betriebsausgabe, kein Bilanzausweis, 15 % Zuschuss.",
-      "Auszahlung: **voll steuerpflichtig** (§ 22 Nr. 5 EStG), **KV/PV-pflichtig** (Freibetrag 197,75 €).",
-      "Bei Jobwechsel privat oder beim neuen AG fortführbar."
-     ],
-     "zuordnen": [
-      [
-       "Einzahlung bis 8 % BBG",
-       "steuerfrei"
-      ],
-      [
-       "Einzahlung bis 4 % BBG",
-       "sozialversicherungsfrei"
-      ],
-      [
-       "Auszahlung",
-       "§ 22 Nr. 5 EStG voll steuerpflichtig"
-      ]
+     "s": [
+      "Bei der **Direktversicherung** ist der Arbeitgeber {{Versicherungsnehmer}}, der Arbeitnehmer ist versicherte Person und Bezugsberechtigter.",
+      "Der Beitrag kommt aus dem Brutto: {{8}} % der Beitragsbemessungsgrenze sind steuerfrei und 4 % sozialversicherungsfrei (§ 3 Nr. 63 EStG).",
+      "Für den Arbeitgeber ist der Beitrag Betriebsausgabe, er erscheint nicht in der {{Bilanz}}, und er zahlt 15 % Zuschuss.",
+      "Die Auszahlung ist voll {{steuerpflichtig}} (§ 22 Nr. 5 EStG) und kranken- und pflegeversicherungspflichtig, mit einem Freibetrag von 197,75 €.",
+      "Bei einem Jobwechsel kann der Vertrag privat oder beim neuen Arbeitgeber {{fortgeführt}} werden."
      ]
     }
    ]
@@ -1585,43 +1252,32 @@
    "karten": [
     {
      "id": "p3-1",
+     "typ": "muster",
+     "nr": "p3-1",
+     "lab": "Frage Geiger · V2 Folie 21, 25, 31",
      "titel": "Anlageformen",
      "frage": "Bei der Rentenversicherung in der 3. Schicht gibt es verschiedene Anlageformen. Welche kennen Sie und wie unterscheiden sie sich?",
-     "kernpunkte": [
-      "**Klassisch mit Garantie**: Garantiezins + Überschüsse, Sicherungsvermögen.",
-      "**Klassisch ohne Garantiezins**: nur Beitragserhalt garantiert.",
-      "**Index/Hybrid**: Sicherheit + Indexbeteiligung.",
-      "**Fondsgebunden/ETF**: keine Garantie, höchste Chance und Risiko.",
-      "Unterschied: Garantie, Rendite, Risiko, Kosten."
-     ],
-     "zuordnen": [
-      [
-       "Klassisch mit Garantie",
-       "Garantiezins"
-      ],
-      [
-       "Indexpolice",
-       "Indexbeteiligung mit Sicherheitsbaustein"
-      ],
-      [
-       "Fondsgebunden",
-       "keine Garantie, volle Chance"
-      ]
+     "s": [
+      "**Klassisch mit Garantie**, bedeutet Garantiezins plus Überschüsse, angelegt im {{Sicherungsvermögen}}.",
+      "**Klassisch ohne Garantiezins**, bedeutet nur der {{Beitragserhalt}} ist garantiert.",
+      "**Index oder Hybrid**, bedeutet Sicherheit plus Beteiligung an einem {{Index}}.",
+      "**Fondsgebunden oder ETF**, bedeutet keine Garantie, dafür die höchste {{Chance}} und das höchste Risiko.",
+      "Die Formen unterscheiden sich also bei Garantie, Rendite, {{Risiko}} und Kosten."
      ]
     },
     {
      "id": "p3-2",
+     "typ": "muster",
+     "nr": "p3-2",
+     "lab": "Frage Geiger · V2 Folie 21, 25, 31",
      "titel": "Steuern 3. Schicht",
      "frage": "Wie werden Beiträge und Leistungen der 3. Schicht steuer- und sozialversicherungsrechtlich behandelt? Was ist das Privileg der hälftigen Ertragsbesteuerung?",
-     "kernpunkte": [
-      "Beiträge aus **Netto**, nicht absetzbar.",
-      "Rente: **Ertragsanteil** (67 → 17 %).",
-      "Kapital: Ertrag; normal **25 % Abgeltungsteuer**.",
-      "**12/62**: 12 Jahre Laufzeit, Auszahlung ab 62 → **halber Ertrag** mit persönlichem Steuersatz.",
-      "Keine KV/PV-Beiträge für Pflichtversicherte (KVdR)."
-     ],
-     "luecken": [
-      "Nach der 12/62-Regel muss der Vertrag mindestens {{12}} Jahre laufen und die Auszahlung nach dem {{62}}. Geburtstag erfolgen."
+     "s": [
+      "Die Beiträge der 3. Schicht kommen aus dem {{Netto}} und sind nicht absetzbar.",
+      "Eine Rente wird nur mit dem **Ertragsanteil** besteuert, bei Rentenbeginn mit 67 sind das {{17}} %.",
+      "Bei Kapitalauszahlung wird der Ertrag besteuert, normal mit {{25}} % Abgeltungsteuer.",
+      "Das **Privileg der hälftigen Ertragsbesteuerung**, bedeutet nach mindestens {{12}} Jahren Laufzeit und Auszahlung ab dem {{62}}. Geburtstag wird nur der halbe Ertrag mit dem persönlichen Steuersatz versteuert.",
+      "Für Pflichtversicherte in der Krankenversicherung der Rentner fallen keine {{Kranken}}- und Pflegeversicherungsbeiträge an."
      ]
     }
    ]
@@ -1689,95 +1345,69 @@
    "karten": [
     {
      "id": "ak-1",
+     "typ": "muster",
+     "nr": "ak-1",
+     "lab": "Frage Geiger · V1 Folie 17",
      "titel": "BU vs. EU",
      "frage": "Welche Möglichkeiten zur Arbeitskraftabsicherung gibt es? Nennen Sie zwei und grenzen Sie sie ab.",
-     "kernpunkte": [
-      "**BU**: zuletzt ausgeübter Beruf, mind. 50 %, mind. 6 Monate.",
-      "**EU**: kein Beruf mehr als 3 Std. täglich – strenger, günstiger.",
-      "Weitere: Grundfähigkeit, Dread-Disease, Unfall.",
-      "Basis: gesetzliche EM-Rente."
-     ],
-     "zuordnen": [
-      [
-       "BU-Versicherung",
-       "bezogen auf den zuletzt ausgeübten Beruf"
-      ],
-      [
-       "EU-Versicherung",
-       "bezogen auf jede Tätigkeit"
-      ],
-      [
-       "Grundfähigkeitsversicherung",
-       "Verlust körperlicher Fähigkeiten"
-      ]
+     "s": [
+      "Die **Berufsunfähigkeitsversicherung**, bedeutet sie zahlt, wenn man den {{zuletzt}} ausgeübten Beruf zu mindestens 50 % für voraussichtlich mindestens 6 Monate nicht mehr ausüben kann.",
+      "Die **Erwerbsunfähigkeitsversicherung**, bedeutet sie zahlt erst, wenn man in {{keinem}} Beruf mehr als 3 Stunden täglich arbeiten kann, deshalb ist sie strenger, aber günstiger.",
+      "Weitere Möglichkeiten sind die Grundfähigkeitsversicherung, die Dread-Disease-Versicherung und die {{Unfallversicherung}}.",
+      "Die Basis ist die gesetzliche {{Erwerbsminderungsrente}}."
      ]
     },
     {
      "id": "ak-2",
+     "typ": "muster",
+     "nr": "ak-2",
+     "lab": "Frage Geiger · ohne Folie",
      "titel": "Berufsunfähigkeit",
      "frage": "Was bedeutet Berufsunfähigkeit?",
-     "kernpunkte": [
-      "Zuletzt ausgeübter Beruf kann nicht mehr ausgeübt werden.",
-      "Ursache: Krankheit, Körperverletzung, Kräfteverfall.",
-      "Voraussichtlich dauerhaft, meist **6 Monate** (§ 172 VVG).",
-      "Leistung meist ab **50 % BU-Grad**."
-     ],
-     "luecken": [
-      "Üblicherweise leistet die BU ab einem BU-Grad von {{50}} %."
+     "s": [
+      "**Berufsunfähigkeit**, bedeutet man kann den {{zuletzt}} ausgeübten Beruf nicht mehr ausüben.",
+      "Ursache sind Krankheit, Körperverletzung oder {{Kräfteverfall}}.",
+      "Der Zustand ist voraussichtlich dauerhaft, meist sind {{6}} Monate vereinbart (§ 172 VVG).",
+      "Geleistet wird meist ab einem Berufsunfähigkeitsgrad von {{50}} %."
      ]
     },
     {
      "id": "ak-3",
+     "typ": "muster",
+     "nr": "ak-3",
+     "lab": "Frage Geiger · ohne Folie",
      "titel": "Verweisung",
      "frage": "Was ist der Unterschied zwischen abstrakter und konkreter Verweisbarkeit?",
-     "kernpunkte": [
-      "**Abstrakt**: Verweis auf jeden Beruf, den man ausüben **könnte**.",
-      "**Konkret**: nur auf einen Beruf, den man **tatsächlich ausübt** und der der bisherigen **Lebensstellung** entspricht.",
-      "Gute Tarife verzichten auf abstrakte Verweisung."
-     ],
-     "zuordnen": [
-      [
-       "Abstrakte Verweisung",
-       "Beruf, den man ausüben könnte"
-      ],
-      [
-       "Konkrete Verweisung",
-       "Beruf, den man tatsächlich ausübt"
-      ]
+     "s": [
+      "**Abstrakte Verweisung**, bedeutet der Versicherer darf auf jeden Beruf verweisen, den man ausüben {{könnte}}.",
+      "**Konkrete Verweisung**, bedeutet er darf nur auf einen Beruf verweisen, den man {{tatsächlich}} ausübt und der der bisherigen Lebensstellung entspricht.",
+      "Gute Tarife {{verzichten}} deshalb auf die abstrakte Verweisung."
      ]
     },
     {
      "id": "ak-4",
+     "typ": "muster",
+     "nr": "ak-4",
+     "lab": "Frage Geiger · ohne Folie",
      "titel": "Zielgruppe und Höhe",
      "frage": "Wer sollte eine Arbeitskraftabsicherung abschließen und welche Kriterien sind für die BU-Rentenhöhe wichtig?",
-     "kernpunkte": [
-      "Jeder, der von **Arbeitseinkommen** lebt; v. a. **junge Menschen**, Familien, Alleinverdiener, Selbständige.",
-      "Höhe: ca. **70–80 % des Netto**.",
-      "Laufende Kosten, bestehende Absicherung, KV/PV und Steuern, Altersvorsorge, Inflation."
+     "s": [
+      "Abschließen sollte jeder, der von seinem {{Arbeitseinkommen}} lebt, vor allem junge Menschen, Familien, Alleinverdiener und Selbständige.",
+      "Die Rente sollte etwa {{70}} bis 80 % des Nettoeinkommens betragen.",
+      "Für die Höhe wichtig sind die laufenden Kosten, die bestehende Absicherung, Kranken- und Pflegeversicherung sowie Steuern, die weitere Altersvorsorge und die {{Inflation}}."
      ]
     },
     {
      "id": "ak-5",
+     "typ": "muster",
+     "nr": "ak-5",
+     "lab": "Frage Geiger · ohne Folie",
      "titel": "Beitrag, Annahme, Dynamik",
      "frage": "Welche Merkmale bestimmen den BU-Beitrag, was ist Voraussetzung für die Annahme und was halten Sie von einer Dynamik?",
-     "kernpunkte": [
-      "Beitrag: **Beruf**, **Eintrittsalter**, **Gesundheit**, Hobbys, Rentenhöhe, **Laufzeit/Endalter**, Dynamik, Raucher.",
-      "Annahme: wahrheitsgemäße **Gesundheitsfragen** (§ 19 VVG), **Risikoprüfung** → normal, Zuschlag, Ausschluss, Ablehnung.",
-      "Dynamik: Rente steigt **ohne Gesundheitsprüfung**, **Inflationsschutz** → sinnvoll, besonders bei langer Laufzeit."
-     ],
-     "zuordnen": [
-      [
-       "Beitragsdynamik",
-       "Erhöhung ohne neue Gesundheitsprüfung"
-      ],
-      [
-       "Leistungsdynamik",
-       "Rente steigt im Leistungsfall"
-      ],
-      [
-       "Anzeigepflicht",
-       "§ 19 VVG"
-      ]
+     "s": [
+      "Den Beitrag bestimmen vor allem der {{Beruf}}, das Eintrittsalter und die Gesundheit, dazu Hobbys, Rentenhöhe, Laufzeit bis zum Endalter, Dynamik und ob man raucht.",
+      "Voraussetzung für die Annahme sind wahrheitsgemäß beantwortete {{Gesundheitsfragen}} (§ 19 VVG) und die Risikoprüfung, deren Ergebnis normal, Zuschlag, Ausschluss oder Ablehnung sein kann.",
+      "Eine **Dynamik**, bedeutet die Rente steigt ohne erneute {{Gesundheitsprüfung}}, deshalb schützt sie vor Inflation und ist besonders bei langer Laufzeit sinnvoll."
      ]
     }
    ]
@@ -1819,31 +1449,16 @@
    "karten": [
     {
      "id": "tod-1",
+     "typ": "muster",
+     "nr": "tod-1",
+     "lab": "Frage Geiger · V1 Folie 16–17",
      "titel": "Todesfallabsicherung",
      "frage": "Welche Formen der Todesfallabsicherung gibt es?",
-     "kernpunkte": [
-      "**Risiko-LV konstant**: Familienabsicherung.",
-      "**Linear fallend**: Ratenkredit.",
-      "**Annuitätisch fallend**: Restschuld eines Annuitätendarlehens (Immobilie).",
-      "**Verbundene Leben**, **Kapital-LV**, **Sterbegeldversicherung**, Restschuldversicherung."
-     ],
-     "zuordnen": [
-      [
-       "Konstante Summe",
-       "Familienabsicherung"
-      ],
-      [
-       "Annuitätisch fallend",
-       "Baufinanzierung"
-      ],
-      [
-       "Sterbegeld",
-       "Bestattungskosten"
-      ],
-      [
-       "Verbundene Leben",
-       "Leistung beim ersten Tod"
-      ]
+     "s": [
+      "Die **Risikolebensversicherung mit konstanter Summe** dient der Absicherung der {{Familie}}.",
+      "Die **linear fallende** Risikolebensversicherung sichert einen {{Ratenkredit}} ab.",
+      "Die **annuitätisch fallende** Risikolebensversicherung sichert die Restschuld eines {{Annuitätendarlehens}} ab, zum Beispiel für eine Immobilie.",
+      "Weitere Formen sind die Versicherung auf verbundene Leben, die Kapitallebensversicherung, die {{Sterbegeldversicherung}} und die Restschuldversicherung."
      ]
     }
    ]

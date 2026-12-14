@@ -951,10 +951,10 @@ function mAnsHTML(k,fid){
   return `<div class="lab">Klausurantwort</div>${k.s.map(x=>`<p class="txt">${abk(rt(mPlain(x)),fid)}</p>`).join("")}${k.tab?mTab(k.tab):""}`;
 }
 function mTab(t){return `<div class="mxw"><table class="mx"><tr>${t.kopf.map(c=>`<th>${rt(c)}</th>`).join("")}</tr>${t.zeilen.map(r=>`<tr>${r.map(c=>`<td>${rt(c)}</td>`).join("")}</tr>`).join("")}</table></div>`}
-function mFrage(k,fid){return `<div class="card" style="display:flex;flex-direction:column;gap:8px"><div class="lab" style="margin:0">${esc(k.nr.startsWith("Fall")||k.nr==="K"?"Avella":"Verständnisfrage "+k.nr)}</div><b style="font-size:16px;line-height:1.4">${abk(esc(k.frage),fid)}</b></div>`}
+function mFrage(k,fid){return `<div class="card" style="display:flex;flex-direction:column;gap:8px"><div class="lab" style="margin:0">${esc(k.lab?k.lab:k.nr.startsWith("Fall")||k.nr==="K"?"Avella":"Verständnisfrage "+k.nr)}</div><b style="font-size:16px;line-height:1.4">${abk(esc(k.frage),fid)}</b></div>`}
 function renderMuster(it,f,h,H){
   const k=it.k,u=S.ui,fid=it.fid;
-  const lab=k.nr.startsWith("Fall")?k.nr:k.nr==="K"?"Zusatzfrage":k.nr.startsWith("BA")?"Verständnisfrage "+k.nr.slice(3)+" · Bilanzanalyse":"Verständnisfrage "+k.nr;
+  const lab=k.lab?k.lab:k.nr.startsWith("Fall")?k.nr:k.nr==="K"?"Zusatzfrage":k.nr.startsWith("BA")?"Verständnisfrage "+k.nr.slice(3)+" · Bilanzanalyse":"Verständnisfrage "+k.nr;
   H=`<div class="lab" style="margin:0 0 4px">${esc(lab)}</div><div class="mq">${abk(esc(k.frage),fid)}</div><div id="mqh" class="muted" style="font-size:12px;margin-top:3px;display:none">Gedrückt halten, um die ganze Frage zu lesen</div>`;
   if(it.stage===1){
     if(k.bild)h+=`<div class="bsp"><div class="bh">Zum Vorstellen</div>${abk(rt(k.bild),fid)}</div>`;
@@ -1438,7 +1438,7 @@ async function offAll(){try{if(navigator.storage&&navigator.storage.persist)awai
   localStorage.setItem("offfull","1");const I=await offStatus();if(!I){toast("Keine Verbindung – bitte im WLAN starten");return}
   const fail=await offFetch([...I.changed,...I.unknown,...I.missing],"Lade Inhalte");toast(fail?`${fail} Dateien fehlen noch – später nochmal tippen`:"Alles offline verfügbar")}
 // Beim Start: Änderungen erkennen und nachladen (JSON zuerst, damit die App gleich aktuell ist)
-const APPV="v62";
+const APPV="v63";
 async function appStale(R){ // Inhalte sind neuer als die App: App frisch laden statt mit altem Code weiterzumachen
   if(!R||!R.app||R.app===APPV||R.offline)return false;
   if(sessionStorage.getItem("appreload")===R.app){toast("App-Update wird gerade noch verteilt – in ein paar Minuten neu öffnen");return false}
