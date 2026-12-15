@@ -59,8 +59,8 @@
      "titel": "GRV: wann und wer?",
      "frage": "Wann ist die gesetzliche Rentenversicherung in Kraft getreten und wer war der Initiator?",
      "s": [
-      "Die **gesetzliche Rentenversicherung** trat am 1. Januar {{1891}} in Kraft, mit dem Gesetz betreffend die Invaliditäts- und Altersversicherung.",
-      "Initiator war Reichskanzler {{Bismarck|Otto von Bismarck}}, angekündigt mit der Kaiserlichen Botschaft {{1881}}.",
+      "Die gesetzliche Rentenversicherung trat am 1. Januar **{{1891}}** in Kraft, mit dem Gesetz betreffend die Invaliditäts- und Altersversicherung.",
+      "Initiator war Reichskanzler **{{Bismarck|Otto von Bismarck}}**, angekündigt mit der Kaiserlichen Botschaft {{1881}}.",
       "Gezahlt wurden eine Altersrente ab {{70}} Jahren und eine Invaliditätsrente."
      ]
     },
@@ -72,10 +72,10 @@
      "titel": "Wahrscheinlichkeitsrechnung",
      "frage": "Welche Rolle spielt die Wahrscheinlichkeitsrechnung für die Lebensversicherung?",
      "s": [
-      "Die **Wahrscheinlichkeitsrechnung**, bedeutet der {{Zufall}} wird messbar, entwickelt von Pascal und Fermat 1654.",
-      "**Sterbetafeln** zeigen, wie viele Menschen eines Alters sterben, die erste stammt von {{Halley}} 1693.",
-      "Das **Gesetz der großen Zahlen** von Bernoulli 1713, bedeutet je größer das {{Kollektiv}}, desto genauer trifft die Vorhersage.",
-      "Deshalb können die Beiträge {{risikogerecht}} kalkuliert werden."
+      "Die Wahrscheinlichkeitsrechnung, bedeutet der **{{Zufall}}** wird messbar, entwickelt von Pascal und Fermat 1654.",
+      "**{{Sterbetafeln|Sterbetafel}}** zeigen, wie viele Menschen eines Alters sterben, die erste stammt von Halley 1693.",
+      "Das **{{Gesetz der großen Zahlen|Gesetz der grossen Zahlen}}** von Bernoulli 1713, bedeutet je größer das {{Kollektiv}}, desto genauer trifft die Vorhersage.",
+      "Deshalb können die Beiträge **{{risikogerecht}}** kalkuliert werden."
      ]
     }
    ]
@@ -129,10 +129,10 @@
      "titel": "GDV-Definition und Funktionen",
      "frage": "Wie lautet die Definition der LV laut GDV und welche Funktionen erfüllt sie? Erklären Sie die drei Funktionen.",
      "s": [
-      "Die **Lebensversicherung** ist laut GDV der Oberbegriff für Versicherungen der {{Altersvorsorge}} und gegen {{biometrische}} Risiken wie Tod und Invalidität.",
-      "Die **Sicherungsfunktion**, bedeutet die Familie wird beim Tod abgesichert, ebenso die {{Arbeitskraft}} und Kredite.",
-      "Die **Sparfunktion**, bedeutet planmäßiger {{Vermögensaufbau}}, deshalb dient die Lebensversicherung der Altersvorsorge.",
-      "Die **steuerliche Funktion**, bedeutet die Beiträge sind teils absetzbar oder werden gefördert, zum Beispiel bei Rürup, Riester, Altersvorsorgedepot und betrieblicher Altersvorsorge, und die Leistungen werden {{günstig}} besteuert, zum Beispiel mit dem Ertragsanteil oder dem hälftigen Ertrag."
+      "Die Lebensversicherung ist laut GDV der Oberbegriff für Versicherungen der **{{Altersvorsorge}}** und gegen **{{biometrische}}** Risiken wie Tod und Invalidität.",
+      "Die **{{Sicherungsfunktion}}**, bedeutet die Familie wird beim Tod abgesichert, ebenso die Arbeitskraft und Kredite.",
+      "Die **{{Sparfunktion}}**, bedeutet planmäßiger Vermögensaufbau, deshalb sorgt man damit fürs Alter vor.",
+      "Die **{{steuerliche Funktion|Steuerfunktion|steuerliche}}**, bedeutet die Beiträge sind teils absetzbar oder werden gefördert, zum Beispiel bei Rürup, Riester, Altersvorsorgedepot und betrieblicher Altersvorsorge, und die Leistungen werden günstig besteuert, zum Beispiel mit dem Ertragsanteil oder dem hälftigen Ertrag."
      ]
     },
     {
@@ -143,10 +143,10 @@
      "titel": "Grundgedanke",
      "frage": "Beschreiben Sie den Grundgedanken der Lebens- und Rentenversicherung in eigenen Worten.",
      "s": [
-      "Die Lebens- und Rentenversicherung ist eine eigenverantwortliche Absicherung gegen die {{Ungewissheit}} des Lebens.",
-      "Die Risiken sind, zu früh zu sterben, sehr {{lange}} zu leben oder die Arbeitskraft zu verlieren.",
-      "Viele zahlen in ein {{Kollektiv}} ein, und die Betroffenen erhalten die Leistungen.",
-      "Lebens- und Rentenversicherung sind {{Summenversicherungen}}, deshalb wird die vereinbarte Summe gezahlt: die Lebensversicherung als Kapital, die Rentenversicherung als wiederkehrende Rente."
+      "Die Lebens- und Rentenversicherung ist eine eigenverantwortliche Absicherung gegen die **{{Ungewissheit}}** des Lebens.",
+      "Die Risiken sind, zu {{früh}} zu sterben, sehr {{lange}} zu leben oder die {{Arbeitskraft}} zu verlieren.",
+      "Viele zahlen in ein **{{Kollektiv}}** ein, und die Betroffenen erhalten die Leistungen.",
+      "Lebens- und Rentenversicherung sind **{{Summenversicherungen|Summenversicherung}}**, deshalb wird die vereinbarte Summe gezahlt: die Lebensversicherung als {{Kapital}}, die Rentenversicherung als wiederkehrende Rente."
      ]
     }
    ]
@@ -184,9 +184,9 @@
      "titel": "Versorgungsziele",
      "frage": "Nennen Sie die Versorgungsziele der LV und je zwei passende Produkte.",
      "s": [
-      "Das Versorgungsziel **Altersversorgung** erreicht man mit der privaten {{Rentenversicherung}} und der Kapitallebensversicherung.",
-      "Das Versorgungsziel **Hinterbliebenenversorgung** erreicht man mit der {{Risikolebensversicherung}} und der Sterbegeldversicherung.",
-      "Das **Invaliditätsrisiko** sichert man mit der {{Berufsunfähigkeitsversicherung}} und der Grundfähigkeitsversicherung ab."
+      "Das Versorgungsziel **{{Altersversorgung|Altersvorsorge}}** erreicht man mit der privaten {{Rentenversicherung}} und der Kapitallebensversicherung.",
+      "Das Versorgungsziel **{{Hinterbliebenenversorgung|Hinterbliebenenabsicherung}}** erreicht man mit der {{Risikolebensversicherung}} und der Sterbegeldversicherung.",
+      "Das **{{Invaliditätsrisiko|Invalidität|Invaliditätsabsicherung|Arbeitskraftabsicherung}}** sichert man mit der {{Berufsunfähigkeitsversicherung|BU-Versicherung|BU}} und der Grundfähigkeitsversicherung ab."
      ]
     }
    ]
@@ -230,9 +230,9 @@
      "titel": "Soziale Sicherung",
      "frage": "Was versteht man unter sozialer Sicherung und wo ist sie gesetzlich geregelt?",
      "s": [
-      "Die **soziale Sicherung** schützt vor Risiken wie Krankheit, Arbeitslosigkeit, Alter und {{Armut}}.",
-      "Sie beruht auf dem **Sozialstaatsprinzip** (Art. {{20}} Abs. 1 und Art. 28 Abs. 1 GG).",
-      "Ausgestaltet ist sie im {{Sozialgesetzbuch}}.",
+      "Die soziale Sicherung schützt vor Risiken wie Krankheit, {{Arbeitslosigkeit}}, Alter und Armut.",
+      "Sie beruht auf dem **{{Sozialstaatsprinzip}}** (Art. {{20}} Abs. 1 und Art. 28 Abs. 1 Grundgesetz).",
+      "Ausgestaltet ist sie im **{{Sozialgesetzbuch|SGB}}**.",
       "Sie umfasst alle Sozialversicherungen und zusätzlich {{beitragsfreie}} Leistungen."
      ]
     },
@@ -244,9 +244,9 @@
      "titel": "Sicherungssysteme abgrenzen",
      "frage": "Geben Sie einen Überblick über die gesetzlichen Sicherungssysteme fürs Alter und grenzen Sie sie ab (wer, was, Finanzierung).",
      "s": [
-      "Die **Deutsche Rentenversicherung** sichert die {{Arbeitnehmer}} ab, mit Alters-, Erwerbsminderungs- und Hinterbliebenenrente sowie Reha, finanziert im Umlageverfahren plus Bundeszuschuss.",
-      "Die **Versorgungswerke** sichern die {{Kammerberufe}} wie Ärzte und Anwälte ab, finanziert im Kapitaldeckungsverfahren.",
-      "Die **Beamtenversorgung** sichert Beamte, Richter und Soldaten ab, finanziert aus {{Steuermitteln}}.",
+      "Die **{{Deutsche Rentenversicherung|gesetzliche Rentenversicherung|DRV|GRV}}** sichert die Arbeitnehmer ab, mit Alters-, Erwerbsminderungs- und Hinterbliebenenrente sowie Reha, finanziert im {{Umlageverfahren}} plus Bundeszuschuss.",
+      "Die **{{Versorgungswerke|Versorgungswerk|berufsständischen Versorgungswerke}}** sichern die Kammerberufe wie Ärzte und Anwälte ab, finanziert im {{Kapitaldeckungsverfahren}}.",
+      "Die **{{Beamtenversorgung}}** sichert Beamte, Richter und Soldaten ab, finanziert aus {{Steuermitteln|Steuern}}.",
       "Daneben gibt es Arbeitslosengeld, Krankengeld und die {{Grundsicherung}}."
      ]
     }
@@ -291,11 +291,11 @@
      "titel": "Sozial vs. privat",
      "frage": "Grenzen Sie die Sozialversicherung von der privatwirtschaftlichen Versicherung ab. Nennen und beschreiben Sie mindestens vier Punkte.",
      "s": [
-      "Die **Sozialversicherung** ist eine {{Pflichtversicherung}}, die private Versicherung ist freiwillig.",
-      "Die Leistungen der Sozialversicherung sind gesetzlich festgelegt, die der privaten Versicherung {{vertraglich}} garantiert.",
-      "Der Beitrag zur Sozialversicherung ist {{einkommensabhängig}} und wird von Arbeitnehmer und Arbeitgeber je zur Hälfte gezahlt, in der privaten Versicherung ist er risikoabhängig und wird vom Versicherungsnehmer gezahlt.",
-      "Die Sozialversicherung finanziert sich im {{Umlageverfahren}}, die private Versicherung im Kapitaldeckungsverfahren.",
-      "Für die Sozialversicherung gelten das Sozialgesetzbuch und das {{Sozialgericht}}, für die private Versicherung das Versicherungsvertragsgesetz, das Versicherungsaufsichtsgesetz und die Zivilgerichte."
+      "**Teilnahme**: Die Sozialversicherung ist eine {{Pflichtversicherung}}, die private Versicherung ist freiwillig.",
+      "**Leistung**: In der Sozialversicherung ist sie {{gesetzlich}} festgelegt, in der privaten Versicherung {{vertraglich}} garantiert.",
+      "**Beitrag**: In der Sozialversicherung ist er {{einkommensabhängig}} und wird von Arbeitnehmer und Arbeitgeber je zur Hälfte gezahlt, in der privaten Versicherung ist er {{risikoabhängig}} und wird vom Versicherungsnehmer gezahlt.",
+      "**Finanzierung**: Die Sozialversicherung finanziert sich im {{Umlageverfahren}}, die private Versicherung im {{Kapitaldeckungsverfahren}}.",
+      "**Recht**: Für die Sozialversicherung gelten das {{Sozialgesetzbuch|SGB}} und das Sozialgericht, für die private Versicherung das Versicherungsvertragsgesetz, das Versicherungsaufsichtsgesetz und die Zivilgerichte."
      ]
     },
     {
@@ -306,11 +306,11 @@
      "titel": "Umlage vs. Kapitaldeckung",
      "frage": "Worin unterscheiden sich Kapitaldeckungs- und Umlageverfahren und wo werden sie angewendet?",
      "s": [
-      "Das **Umlageverfahren**, bedeutet die Beiträge von heute zahlen die {{Renten}} von heute, es gibt keinen Kapitalstock, deshalb spricht man vom Generationenvertrag.",
-      "Angewendet wird es in der {{gesetzlichen Rentenversicherung}}.",
-      "Das **Kapitaldeckungsverfahren**, bedeutet jeder baut einen eigenen {{Kapitalstock}} auf, und die Leistung kommt aus dem angesparten Kapital plus Zins.",
-      "Angewendet wird es in der privaten Lebens- und Rentenversicherung, in den Versorgungswerken und in der {{betrieblichen Altersvorsorge}}.",
-      "Das Umlageverfahren ist anfällig für die {{Demografie}}, das Kapitaldeckungsverfahren für den Kapitalmarkt."
+      "Das **{{Umlageverfahren}}**, bedeutet die Beiträge von heute zahlen die Renten von heute, es gibt keinen Kapitalstock, deshalb spricht man vom {{Generationenvertrag}}.",
+      "Angewendet wird es in der {{gesetzlichen Rentenversicherung|GRV|Deutschen Rentenversicherung|DRV}}.",
+      "Das **{{Kapitaldeckungsverfahren}}**, bedeutet jeder baut einen eigenen Kapitalstock auf, und die Leistung kommt aus dem angesparten Kapital plus Zins.",
+      "Angewendet wird es in der privaten Lebens- und Rentenversicherung, in den {{Versorgungswerken}} und in der betrieblichen Altersvorsorge.",
+      "Das erste Verfahren ist anfällig für die {{Demografie|demografische Entwicklung|demografischen Wandel}}, das zweite für den {{Kapitalmarkt}}."
      ]
     }
    ]
@@ -364,10 +364,10 @@
      "titel": "Leistungsarten DRV",
      "frage": "Welche Leistungsarten bietet die DRV? Beschreiben Sie kurz inkl. Unterformen.",
      "s": [
-      "Die **Altersrenten**: Regelaltersrente ab {{67}}, Rente für langjährig Versicherte nach 35 Jahren, für besonders langjährig Versicherte nach {{45}} Jahren und für schwerbehinderte Menschen.",
-      "Die **Erwerbsminderungsrenten**: Rente wegen {{voller}} und wegen teilweiser Erwerbsminderung.",
-      "Die **Hinterbliebenenrenten**: große und kleine {{Witwenrente}} sowie Halbwaisen- und Vollwaisenrente.",
-      "Die **Rehabilitation**: medizinische und {{berufliche}} Reha."
+      "Die **{{Altersrenten|Altersrente}}**: Regelaltersrente ab {{67}}, Rente für langjährig Versicherte nach 35 Jahren, für besonders langjährig Versicherte nach 45 Jahren und für schwerbehinderte Menschen.",
+      "Die **{{Erwerbsminderungsrenten|Erwerbsminderungsrente}}**: volle und teilweise, je nachdem, wie viele Stunden man noch arbeiten kann.",
+      "Die **{{Hinterbliebenenrenten|Hinterbliebenenrente}}**: große und kleine Witwenrente sowie Halbwaisen- und Vollwaisenrente.",
+      "Die **{{Rehabilitation|Reha}}**: medizinische und berufliche Leistungen, damit man wieder arbeiten kann."
      ]
     },
     {
@@ -380,9 +380,9 @@
      "s": [
       "**Voll erwerbsgemindert**, bedeutet man kann auf dem allgemeinen Arbeitsmarkt weniger als {{3}} Stunden täglich arbeiten.",
       "**Teilweise erwerbsgemindert**, bedeutet man kann {{3}} bis unter {{6}} Stunden täglich arbeiten.",
-      "Die halbe Rente beträgt {{50}} % der vollen Rente, weil der Rentenartfaktor 0,5 ist.",
+      "Die halbe Rente beträgt 50 % der vollen Rente, weil der **{{Rentenartfaktor}}** 0,5 ist.",
       "Beispiel: Die volle Erwerbsminderungsrente beträgt 1.400 €, deshalb beträgt die halbe 1.400 € × 0,5 = {{700}} €.",
-      "Es gilt eine Zurechnungszeit bis 67, der Abschlag beträgt höchstens {{10,8}} %."
+      "Es gilt eine **{{Zurechnungszeit}}** bis 67, der Abschlag beträgt höchstens {{10,8}} %."
      ]
     },
     {
@@ -393,10 +393,10 @@
      "titel": "Hinterbliebene",
      "frage": "Welche Hinterbliebenenleistungen zahlt die DRV, in welcher Höhe und unter welchen Bedingungen?",
      "s": [
-      "Die **große Witwenrente** beträgt {{55}} % und wird unbefristet gezahlt, wenn der Hinterbliebene mindestens 47 Jahre alt oder erwerbsgemindert ist oder ein Kind unter 18 erzieht.",
-      "Die **kleine Witwenrente** beträgt {{25}} % und wird höchstens 24 Monate gezahlt.",
-      "Die **Halbwaisenrente** beträgt {{10}} %, die Vollwaisenrente 20 %, gezahlt bis 18 und in Ausbildung bis 27.",
-      "Eigenes Einkommen über dem Freibetrag von 1.122,53 € wird zu {{40}} % angerechnet."
+      "Die große **{{Witwenrente|Witwerrente}}** beträgt {{55}} % und wird unbefristet gezahlt, wenn der Hinterbliebene mindestens 47 Jahre alt oder erwerbsgemindert ist oder ein Kind unter 18 erzieht.",
+      "Die **kleine** beträgt {{25}} % und wird höchstens {{24}} Monate gezahlt.",
+      "Die **{{Halbwaisenrente}}** beträgt {{10}} %, die Vollwaisenrente 20 %, gezahlt bis 18 und in Ausbildung bis 27.",
+      "Eigenes Einkommen über dem {{Freibetrag}} von 1.122,53 € wird zu {{40}} % angerechnet."
      ]
     }
    ]
@@ -439,9 +439,10 @@
      "titel": "Beiträge und BBG",
      "frage": "Wer zahlt die Beiträge zur GRV, wie hoch ist der Beitragssatz und bis zu welcher Höhe werden Beiträge erhoben?",
      "s": [
-      "Der Beitragssatz zur gesetzlichen Rentenversicherung beträgt {{18,6}} %, Arbeitnehmer und Arbeitgeber zahlen je {{9,3}} %.",
-      "Dazu kommt ein {{Bundeszuschuss}} aus Steuermitteln.",
-      "Beiträge werden bis zur {{Beitragsbemessungsgrenze}} erhoben, 2026 sind das {{101.400}} € im Jahr.",
+      "Der **Beitragssatz** zur gesetzlichen Rentenversicherung beträgt {{18,6}} %.",
+      "Arbeitnehmer und Arbeitgeber zahlen je {{9,3}} %, also je zur Hälfte.",
+      "Dazu kommt ein **{{Bundeszuschuss}}** aus Steuermitteln.",
+      "Beiträge werden bis zur **{{Beitragsbemessungsgrenze|BBG}}** erhoben, 2026 sind das {{101.400}} € im Jahr.",
       "Darüber ist das Einkommen beitragsfrei, deshalb gibt es dafür auch keine weiteren {{Entgeltpunkte}}."
      ]
     }
@@ -506,11 +507,11 @@
      "titel": "Rentenformel",
      "frage": "Erläutern Sie ausführlich die Grundlagen der Rentenberechnung und die Bestandteile der Rentenformel.",
      "s": [
-      "Die **Rentenformel** lautet: Monatsrente = Entgeltpunkte × {{Zugangsfaktor}} × aktueller Rentenwert × Rentenartfaktor.",
-      "Die **Entgeltpunkte**, bedeutet eigenes Jahresentgelt geteilt durch das {{Durchschnittsentgelt}} aller Versicherten, 2026 sind das 51.944 €.",
-      "Der **Zugangsfaktor** ist 1,0, er sinkt um {{0,3}} % je Monat früheren Rentenbeginns, höchstens um 14,4 %, und steigt um 0,5 % je Monat späteren Beginns.",
-      "Der **aktuelle Rentenwert** beträgt 2026 {{42,52}} € je Entgeltpunkt und wird jährlich zum 1. Juli angepasst.",
-      "Der **Rentenartfaktor** ist bei der Altersrente {{1,0}}, bei der halben Erwerbsminderungsrente 0,5 und bei der großen Witwenrente 0,55."
+      "Die **Rentenformel** lautet: Monatsrente = {{Entgeltpunkte}} × {{Zugangsfaktor}} × {{aktueller Rentenwert|Rentenwert|aktuellem Rentenwert}} × {{Rentenartfaktor}}.",
+      "Die **{{Entgeltpunkte}}**, bedeutet eigenes Jahresentgelt geteilt durch das {{Durchschnittsentgelt}} aller Versicherten, 2026 sind das 51.944 €.",
+      "Der **{{Zugangsfaktor}}** ist 1,0, er sinkt um {{0,3}} % je Monat früheren Rentenbeginns, höchstens um 14,4 %, und steigt um 0,5 % je Monat späteren Beginns.",
+      "Der **{{aktuelle Rentenwert|Rentenwert}}** beträgt 2026 {{42,52}} € je Entgeltpunkt und wird jährlich zum 1. Juli angepasst.",
+      "Der **{{Rentenartfaktor}}** ist bei der Altersrente {{1,0|1}}, bei der halben Erwerbsminderungsrente 0,5 und bei der großen Witwenrente 0,55."
      ]
     },
     {
@@ -521,10 +522,10 @@
      "titel": "Eckrentner",
      "frage": "Was versteht man unter dem Eckrentner?",
      "s": [
-      "Der **Eckrentner** ist eine Rechengröße, er hat {{45}} Jahre lang das Durchschnittsentgelt verdient und deshalb 45 Entgeltpunkte.",
-      "Seine **Standardrente** beträgt 2026: 45 × 42,52 € = {{1.913,40}} € brutto.",
-      "Er ist die Basis für das {{Rentenniveau}}, also das Sicherungsniveau vor Steuern.",
-      "Die tatsächlichen Durchschnittsrenten liegen deutlich {{darunter}}."
+      "Der **Eckrentner** ist eine Rechengröße, er hat {{45}} Jahre lang das {{Durchschnittsentgelt}} verdient und deshalb genau so viele Entgeltpunkte.",
+      "Seine **{{Standardrente}}** beträgt 2026: 45 × 42,52 € = 1.913,40 € brutto.",
+      "Er ist die Basis für das **{{Rentenniveau}}**, also das Sicherungsniveau vor Steuern.",
+      "Die tatsächlichen Durchschnittsrenten liegen deutlich darunter."
      ]
     }
    ]
@@ -572,10 +573,10 @@
      "titel": "Herausforderungen GRV",
      "frage": "Wie sieht die Zukunft der DRV aus? Welche Herausforderungen gibt es?",
      "s": [
-      "Die größte Herausforderung ist die **Demografie**: Es gibt weniger {{Beitragszahler}} und mehr Rentner, die länger leben.",
-      "Das {{Umlageverfahren}} reagiert direkt darauf, deshalb sinkt das Rentenniveau und der Beitragssatz steigt.",
-      "Der **Bundeszuschuss** beträgt rund {{100}} Milliarden € und ist der größte Posten im Bundeshaushalt.",
-      "Die Folge ist eine {{Versorgungslücke}}, deshalb ist private und betriebliche Vorsorge nötig."
+      "Die größte Herausforderung ist die **{{Demografie|demografische Entwicklung|demografischer Wandel}}**: Es gibt weniger Beitragszahler und mehr Rentner, die länger leben.",
+      "Das {{Umlageverfahren}} reagiert direkt darauf, deshalb sinkt das {{Rentenniveau}} und der Beitragssatz steigt.",
+      "Der **{{Bundeszuschuss}}** beträgt rund {{100}} Milliarden € und ist der größte Posten im Bundeshaushalt.",
+      "Die Folge ist eine **{{Versorgungslücke}}**, deshalb ist private und betriebliche Vorsorge nötig."
      ]
     },
     {
@@ -587,8 +588,8 @@
      "frage": "Was steht in der Renteninformation, wer bekommt sie und sind die Werte verbindlich?",
      "s": [
       "Die **Renteninformation** erhalten Versicherte ab {{27}} Jahren mit mindestens {{5}} Jahren Beitragszeiten, jedes Jahr.",
-      "Sie zeigt die Erwerbsminderungsrente heute, die Altersrente aus bisherigen und aus {{hochgerechneten}} Beiträgen, Beispiele zur Rentenanpassung und Hinweise zu Kaufkraft und Steuern.",
-      "Die Werte sind **nicht verbindlich**, weil sie eine {{Prognose}} sind, brutto und ohne Inflation."
+      "Sie zeigt die {{Erwerbsminderungsrente}} heute, die {{Altersrente}} aus bisherigen und aus hochgerechneten Beiträgen, Beispiele zur Rentenanpassung und Hinweise zu Kaufkraft und Steuern.",
+      "Die Werte sind **{{nicht verbindlich|unverbindlich|nicht}}**, weil sie eine {{Prognose}} sind, brutto und ohne Inflation."
      ]
     }
    ]
@@ -632,10 +633,10 @@
      "titel": "Beteiligte Personen",
      "frage": "Welche Personen sind an einem LV/RV-Vertrag beteiligt? Beschreiben Sie jede Rolle.",
      "s": [
-      "Der **Versicherungsnehmer** ist der {{Vertragspartner}}, deshalb hat er die Rechte und Pflichten aus dem Vertrag.",
-      "Die **versicherte Person** trägt das Risiko, deshalb wird ihre {{Gesundheit}} geprüft, und beim Todesfallschutz muss sie einwilligen.",
-      "Der **Beitragszahler** ist meist der Versicherungsnehmer, es kann aber auch ein {{Dritter}} sein.",
-      "Der **Bezugsberechtigte** erhält die Leistung, das Bezugsrecht kann widerruflich oder {{unwiderruflich}} sein."
+      "Der **{{Versicherungsnehmer|VN}}** ist der Vertragspartner, deshalb hat er die Rechte und Pflichten aus dem Vertrag.",
+      "Die **{{versicherte Person}}** trägt das Risiko, deshalb wird ihre Gesundheit geprüft, und beim Todesfallschutz muss sie {{einwilligen|zustimmen}}.",
+      "Der **{{Beitragszahler}}** ist meist der Vertragspartner selbst, es kann aber auch ein Dritter sein.",
+      "Der **{{Bezugsberechtigte}}** erhält die Leistung im Leistungsfall, das kann widerruflich oder unwiderruflich festgelegt sein."
      ]
     },
     {
@@ -646,11 +647,11 @@
      "titel": "Vertragsschluss",
      "frage": "Wie kommt ein Lebensversicherungsvertrag zustande?",
      "s": [
-      "Vor dem Vertragsschluss wird der Kunde beraten und informiert (§ {{7}} VVG).",
-      "Der Kunde stellt einen **Antrag** und beantwortet die Gesundheitsfragen, dabei gilt die {{Anzeigepflicht}} (§ 19 VVG).",
-      "Der Versicherer führt die {{Risikoprüfung}} durch, eventuell mit Arztbericht, Zuschlag oder Ausschluss.",
-      "Der Versicherer nimmt den Antrag an, indem er die {{Police}} zusendet.",
-      "Danach hat der Kunde {{30}} Tage Widerrufsrecht (§ 152 VVG)."
+      "Vor dem Vertragsschluss wird der Kunde **{{beraten}}** und informiert (§ 6 und § 7 VVG).",
+      "Der Kunde stellt einen **{{Antrag}}** und beantwortet die Gesundheitsfragen, dabei gilt die {{Anzeigepflicht|vorvertragliche Anzeigepflicht}} (§ 19 VVG).",
+      "Der Versicherer führt die **{{Risikoprüfung}}** durch, eventuell mit Arztbericht, Zuschlag oder Ausschluss.",
+      "Der Versicherer nimmt das Angebot an, indem er die **{{Police|Versicherungsschein}}** zusendet.",
+      "Danach hat der Kunde {{30}} Tage {{Widerrufsrecht|Widerruf}} (§ 152 VVG)."
      ]
     }
    ]
@@ -699,10 +700,10 @@
      "titel": "Äquivalenzprinzip",
      "frage": "Wie lautet das Prinzip der Tarifkalkulation? Nennen und beschreiben Sie es.",
      "s": [
-      "Das Prinzip der Tarifkalkulation ist das {{Äquivalenzprinzip}}, bedeutet die erwarteten Beiträge entsprechen den erwarteten Leistungen plus Kosten.",
-      "Es bezieht sich auf das **Kollektiv**, deshalb gilt das Gesetz der {{großen Zahlen}}.",
+      "Das Prinzip der Tarifkalkulation ist das **{{Äquivalenzprinzip}}**, bedeutet die erwarteten Beiträge entsprechen den erwarteten {{Leistungen}} plus Kosten.",
+      "Es bezieht sich auf das **{{Kollektiv}}**, deshalb gilt das Gesetz der großen Zahlen.",
       "Kalkuliert wird {{vorsichtig}}, weil die Beiträge langfristig festliegen.",
-      "Rechtsgrundlage ist § 138 Abs. 1 VAG, verantwortlich ist der {{Aktuar}}."
+      "Rechtsgrundlage ist § 138 Abs. 1 VAG, verantwortlich ist der {{Aktuar|Verantwortliche Aktuar|verantwortliche Aktuar}}."
      ]
     },
     {
@@ -713,10 +714,10 @@
      "titel": "Beitragszusammensetzung",
      "frage": "Woraus setzt sich der Beitrag einer kapitalbildenden LV zusammen? Bilden Sie ein Beispiel mit 100 €.",
      "s": [
-      "Der **Risikoanteil** deckt das {{biometrische}} Risiko.",
-      "Der **Sparanteil** bildet das {{Deckungskapital}}.",
-      "Der **Kostenanteil** deckt die Abschluss- und {{Verwaltungskosten}}.",
-      "Beispiel mit 100 €: 2 € Risikoanteil + {{90}} € Sparanteil + 8 € Kostenanteil = 100 €."
+      "Der **{{Risikoanteil}}** deckt das biometrische Risiko.",
+      "Der **{{Sparanteil}}** bildet das {{Deckungskapital}}.",
+      "Der **{{Kostenanteil}}** deckt die Abschluss- und Verwaltungskosten.",
+      "Beispiel mit 100 €: 2 € für das Risiko + {{90}} € zum Sparen + 8 € für die Kosten = 100 €."
      ]
     }
    ]
@@ -760,9 +761,9 @@
      "frage": "Was versteht man unter Überschüssen, wie entstehen sie und darf die LV Kostengewinne behalten?",
      "s": [
       "**Überschüsse** entstehen, weil der Versicherer {{vorsichtig}} kalkuliert.",
-      "Die Quellen sind das Kapitalanlageergebnis, das {{Risikoergebnis}} und das Kostenergebnis.",
-      "Nach der Mindestzuführungsverordnung gehen 90 %, 75 % und 50 % an die Kunden, deshalb darf der Versicherer vom Kostengewinn höchstens {{50}} % behalten.",
-      "Verwendet werden die Überschüsse als Bonus, verzinsliche {{Ansammlung}} oder Beitragsverrechnung, im Rentenbezug als dynamische Rente oder Sofortüberschussrente."
+      "Die Quellen sind das {{Kapitalanlageergebnis}}, das {{Risikoergebnis}} und das {{Kostenergebnis}}.",
+      "Nach der {{Mindestzuführungsverordnung|MindZV}} gehen 90 %, 75 % und 50 % an die Kunden, deshalb darf der Versicherer vom Kostengewinn höchstens **{{50}}** % behalten.",
+      "Verwendet werden die Überschüsse als {{Bonus}}, verzinsliche Ansammlung oder Beitragsverrechnung, im Rentenbezug als dynamische Rente oder Sofortüberschussrente."
      ]
     }
    ]
@@ -816,10 +817,10 @@
      "titel": "Drei-Schichten-Modell",
      "frage": "Beschreiben und charakterisieren Sie das Drei-Schichten-Modell.",
      "s": [
-      "Das **Drei-Schichten-Modell** gilt seit dem {{Alterseinkünftegesetz}} 2005 und teilt die Altersvorsorge nach der {{steuerlichen}} Behandlung ein.",
-      "Die **1. Schicht** umfasst gesetzliche Rentenversicherung, Versorgungswerke und Rürup, sie zahlt nur eine {{lebenslange}} Rente und ist nicht vererbbar, beleihbar oder kapitalisierbar.",
-      "Die **2. Schicht** umfasst betriebliche Altersvorsorge, Riester und ab 2027 das Altersvorsorgedepot, sie wird {{staatlich}} gefördert.",
-      "Die **3. Schicht** ist die private Vorsorge aus dem {{Nettoeinkommen}}, sie ist flexibel, wird aber nicht gefördert."
+      "Das Drei-Schichten-Modell gilt seit dem {{Alterseinkünftegesetz}} 2005 und teilt die Altersvorsorge nach der **{{steuerlichen}}** Behandlung ein.",
+      "Die **1. Schicht** ist die **{{Basisversorgung}}**: gesetzliche Rentenversicherung, Versorgungswerke und {{Rürup|Rürup-Rente|Basisrente}}, sie zahlt nur eine lebenslange Rente und ist nicht vererbbar, beleihbar oder kapitalisierbar.",
+      "Die **2. Schicht** ist die **{{Zusatzversorgung|kapitalgedeckte Zusatzversorgung}}**: betriebliche Altersvorsorge, {{Riester|Riester-Rente}} und ab 2027 das Altersvorsorgedepot, sie wird staatlich gefördert.",
+      "Die **3. Schicht** ist die **{{private Vorsorge|Privatvorsorge|private Altersvorsorge}}** aus dem {{Nettoeinkommen|Netto}}, sie ist flexibel, wird aber nicht gefördert."
      ]
     },
     {
@@ -830,11 +831,11 @@
      "titel": "Steuern je Schicht",
      "frage": "Wie werden Beiträge und Leistungen in den drei Schichten steuerlich behandelt? Gehen Sie auf Ertragsanteil und Kohortenprinzip ein.",
      "s": [
-      "**1. Schicht**: Die Beiträge sind zu {{100}} % bis zum Höchstbetrag absetzbar, die Rente wird nachgelagert besteuert.",
-      "Dabei gilt das {{Kohortenprinzip}}, bedeutet der steuerpflichtige Anteil hängt vom Jahr des Rentenbeginns ab, 2026 sind es 84 %, ab {{2058}} 100 %, und der Freibetrag bleibt in Euro eingefroren.",
+      "**1. Schicht**: Die Beiträge sind zu {{100}} % bis zum Höchstbetrag absetzbar, die Rente wird {{nachgelagert}} besteuert.",
+      "Dabei gilt das **Kohortenprinzip**, bedeutet der steuerpflichtige Anteil hängt vom Jahr des {{Rentenbeginns|Rentenbeginn}} ab, 2026 sind es 84 %, ab {{2058}} 100 %, und der Freibetrag bleibt in Euro eingefroren.",
       "**2. Schicht**: Die Beiträge werden gefördert, deshalb wird die Leistung voll {{nachgelagert}} besteuert (§ 22 Nr. 5 EStG).",
-      "**3. Schicht**: Die Beiträge kommen aus dem Netto, deshalb wird die Rente nur mit dem {{Ertragsanteil}} besteuert, bei Rentenbeginn mit 67 sind das {{17}} %.",
-      "Bei Kapitalauszahlung wird der Ertrag besteuert, nach 12 Jahren Laufzeit und Auszahlung ab 62 nur der {{hälftige}} Ertrag."
+      "**3. Schicht**: Die Beiträge kommen aus dem Netto, deshalb wird die Rente nur mit dem **{{Ertragsanteil}}** besteuert, bei Rentenbeginn mit 67 sind das {{17}} %.",
+      "Bei Kapitalauszahlung wird der Ertrag besteuert, nach 12 Jahren Laufzeit und Auszahlung ab 62 nur der {{hälftige|halbe}} Ertrag."
      ]
     }
    ]
@@ -893,9 +894,9 @@
      "titel": "Förderung",
      "frage": "Wie wird die Rürup-Rente staatlich gefördert? Wie hoch ist der steuerlich absetzbare Maximalbeitrag?",
      "s": [
-      "Die Rürup-Rente erhält **keine Zulagen**, sie wird nur {{steuerlich}} gefördert.",
-      "Die Beiträge sind zu {{100}} % als Sonderausgaben absetzbar.",
-      "Der Höchstbetrag 2026 beträgt {{30.826}} € für Ledige und {{61.652}} € für Verheiratete, abzüglich der Beiträge zur gesetzlichen Rentenversicherung.",
+      "Die Rürup-Rente erhält keine Zulagen, sie wird nur **{{steuerlich}}** gefördert.",
+      "Die Beiträge sind zu {{100}} % als **{{Sonderausgaben}}** absetzbar.",
+      "Der **Höchstbetrag** 2026 beträgt {{30.826}} € für Ledige und 61.652 € für Verheiratete, abzüglich der Beiträge zur gesetzlichen Rentenversicherung.",
       "Die Rente wird {{nachgelagert}} mit dem persönlichen Steuersatz besteuert, nach dem Kohortenprinzip."
      ]
     },
@@ -907,10 +908,10 @@
      "titel": "Vorteile und Einschränkungen",
      "frage": "Nennen Sie Vorteile und mögliche Einschränkungen der Rürup-Rente.",
      "s": [
-      "Ein Vorteil ist die **steuerliche Absetzbarkeit** der Beiträge zu {{100}} %.",
-      "Ein zweiter Vorteil ist der {{Insolvenzschutz}}, deshalb ist das Vermögen bei Privatinsolvenz geschützt und Hartz-IV-sicher, heute Bürgergeld.",
-      "Eine Einschränkung ist, dass die Rürup-Rente nicht {{beleihbar}}, nicht veräußerbar und nicht vererbbar ist.",
-      "Eine zweite Einschränkung ist, dass es **keine Kapitalisierung** gibt, sondern nur eine lebenslange Rente frühestens ab {{62}}."
+      "Ein Vorteil ist, dass die Beiträge zu 100 % **{{steuerlich}}** absetzbar sind.",
+      "Ein zweiter Vorteil ist der **{{Insolvenzschutz}}**, deshalb ist das Vermögen bei einer Pleite geschützt und wird beim Bürgergeld nicht angerechnet.",
+      "Eine Einschränkung ist, dass die Rürup-Rente nicht {{vererbbar}}, nicht {{beleihbar}} und nicht veräußerbar ist.",
+      "Eine zweite Einschränkung ist, dass es keine **{{Kapitalisierung|Kapitalauszahlung|Kapitalwahlrecht}}** gibt, sondern nur eine lebenslange Rente frühestens ab {{62}}."
      ]
     },
     {
@@ -921,10 +922,10 @@
      "titel": "Abgrenzung 3. Schicht",
      "frage": "Wie lässt sich die Rürup-Rente von der dritten Schicht abgrenzen? Nennen Sie mindestens drei Kriterien.",
      "s": [
-      "**Kapitalwahlrecht**: Bei Rürup gibt es keins, in der 3. Schicht {{schon|ja}}.",
-      "**Steuer**: Rürup-Beiträge sind absetzbar und die Rente wird nachgelagert besteuert, in der 3. Schicht zahlt man aus dem Netto und versteuert nur den {{Ertragsanteil}}.",
-      "**Insolvenzschutz**: Rürup ist geschützt, die 3. Schicht {{nicht}}.",
-      "**Flexibilität**: Rürup ist bei Vererbbarkeit und Verfügung eingeschränkt, die 3. Schicht ist {{frei}}."
+      "**{{Kapitalwahlrecht|Kapitalwahl|Kapitalauszahlung}}**: Bei Rürup gibt es nur eine Rente, in der 3. Schicht kann man sich auch Kapital auszahlen lassen.",
+      "**{{Steuer|Steuern|Besteuerung}}**: Rürup-Beiträge sind absetzbar und die Rente wird nachgelagert besteuert, in der 3. Schicht zahlt man aus dem Netto und versteuert nur den {{Ertragsanteil}}.",
+      "**{{Insolvenzschutz}}**: Rürup ist bei Pleite und Bürgergeld geschützt, die 3. Schicht nicht.",
+      "**{{Flexibilität}}**: Rürup ist nicht vererbbar und nicht frei verfügbar, die 3. Schicht ist frei."
      ]
     }
    ]
@@ -978,9 +979,9 @@
      "titel": "Förderung",
      "frage": "Wie wird die Riester-Rente staatlich gefördert?",
      "s": [
-      "Die Riester-Rente wird mit **Zulagen** gefördert: Grundzulage {{175}} €, Kinderzulage 185 € oder 300 € und Berufseinsteigerbonus 200 €.",
-      "Dazu kommt der **Sonderausgabenabzug** bis {{2.100}} € (§ 10a EStG), das Finanzamt prüft in der Günstigerprüfung, ob Zulage oder Abzug mehr bringt.",
-      "Für die volle Zulage gilt der **Mindesteigenbeitrag**: {{4}} % des Vorjahresbruttos minus Zulagen, mindestens 60 €.",
+      "Die Riester-Rente wird mit **{{Zulagen|Zulage}}** gefördert: Grundzulage {{175}} €, Kinderzulage 185 € oder 300 € und Berufseinsteigerbonus 200 €.",
+      "Dazu kommt der **{{Sonderausgabenabzug}}** bis {{2.100}} € (§ 10a EStG), das Finanzamt prüft in der Günstigerprüfung, was mehr bringt.",
+      "Für die volle Zulage gilt der **{{Mindesteigenbeitrag}}**: {{4}} % des Vorjahresbruttos minus Zulagen, mindestens 60 €.",
       "Die Leistung wird voll {{nachgelagert}} besteuert."
      ]
     },
@@ -992,10 +993,10 @@
      "titel": "Neugeschäft rückläufig",
      "frage": "Wieso ist das Neugeschäft bei der Riester-Rentenversicherung rückläufig?",
      "s": [
-      "Riester-Verträge müssen eine {{100}}-%-Beitragsgarantie bieten.",
-      "Seit 2022 liegt der Rechnungszins bei {{0,25}} %, deshalb lässt sich die Garantie nach Kosten nicht mehr darstellen.",
-      "Viele Anbieter haben deshalb das {{Neugeschäft}} eingestellt.",
-      "Dazu kommt Kritik an hohen Kosten und daran, dass Riester komplex und {{intransparent}} ist.",
+      "Riester-Verträge müssen eine {{100}}-%-**{{Beitragsgarantie|Garantie}}** bieten.",
+      "Seit 2022 liegt der **{{Rechnungszins|Höchstrechnungszins|Garantiezins}}** bei {{0,25}} %, deshalb lässt sich die Garantie kaum noch erwirtschaften.",
+      "Viele Anbieter haben deshalb das Neugeschäft eingestellt.",
+      "Dazu kommt Kritik an hohen **{{Kosten}}** und daran, dass Riester komplex und {{intransparent}} ist.",
       "Ab 2027 wird Riester durch das {{Altersvorsorgedepot}} abgelöst."
      ]
     },
@@ -1007,10 +1008,10 @@
      "titel": "Personenkreise",
      "frage": "Nennen Sie jeweils drei Beispiele für begünstigte und nicht begünstigte Personen bei der Riester-Rente. Wo ist das geregelt?",
      "s": [
-      "Geregelt ist der begünstigte Personenkreis in § {{10a}} Abs. 1 EStG.",
-      "**Begünstigt** sind zum Beispiel rentenversicherungspflichtige {{Arbeitnehmer}}, Beamte, Kindererziehende und Bezieher von Arbeitslosengeld I.",
-      "**Nicht begünstigt** sind zum Beispiel freiwillig Versicherte, nicht pflichtversicherte Selbständige, Mitglieder von {{Versorgungswerken}} und Altersrentner.",
-      "**Mittelbar** begünstigt ist der {{Ehegatte}} eines Begünstigten (§ 79 EStG)."
+      "Geregelt ist der begünstigte Personenkreis in § **{{10a}}** Abs. 1 EStG.",
+      "**Begünstigt** sind zum Beispiel rentenversicherungspflichtige {{Arbeitnehmer}}, {{Beamte}}, {{Kindererziehende}} und Bezieher von Arbeitslosengeld I.",
+      "**Nicht begünstigt** sind zum Beispiel {{freiwillig}} Versicherte, nicht pflichtversicherte {{Selbständige|Selbstständige}}, Mitglieder von {{Versorgungswerken}} und Altersrentner.",
+      "**Mittelbar** begünstigt ist der {{Ehegatte|Ehepartner}} eines Begünstigten (§ 79 EStG)."
      ]
     },
     {
@@ -1021,8 +1022,8 @@
      "titel": "Dauerzulagenantrag",
      "frage": "Was versteht man unter einem Dauerzulagenantrag?",
      "s": [
-      "Der **Dauerzulagenantrag**, bedeutet der Kunde bevollmächtigt den {{Anbieter}}, die Zulagen jedes Jahr automatisch zu beantragen.",
-      "Der Antrag geht an die {{Zentrale Zulagenstelle|ZfA|Zentralen Zulagenstelle}}.",
+      "Der Dauerzulagenantrag, bedeutet der Kunde bevollmächtigt den **{{Anbieter}}**, die Zulagen jedes Jahr **{{automatisch}}** zu beantragen.",
+      "Der Antrag geht an die {{Zentrale Zulagenstelle|ZfA|Zentralen Zulagenstelle|Zentrale Zulagenstelle für Altersvermögen}}.",
       "Er gilt bis auf {{Widerruf}}.",
       "Der Kunde muss Änderungen {{melden}}, sonst werden Zulagen zurückgefordert."
      ]
@@ -1073,10 +1074,10 @@
      "titel": "Förderung AVD",
      "frage": "Wie hoch sind die Förderungen beim Altersvorsorgedepot?",
      "s": [
-      "Die **Grundzulage** beträgt {{50}} % auf die ersten 360 € Eigenbeitrag, also 180 €.",
-      "Darüber gibt es {{25}} % bis 1.800 € Eigenbeitrag, deshalb beträgt die Grundzulage höchstens 180 € + 360 € = {{540}} €.",
-      "Die **Kinderzulage** beträgt {{300}} € im Jahr je Kind, das ist eine Förderung von 100 %.",
-      "Dazu kommen ein **Berufseinsteigerbonus** von {{200}} € bis 25 Jahre und eine Steuerrückerstattung über den Sonderausgabenabzug."
+      "Die **{{Grundzulage}}** beträgt {{50}} % auf die ersten 360 € Eigenbeitrag, also 180 €.",
+      "Darüber gibt es {{25}} % bis 1.800 € Eigenbeitrag, deshalb beträgt sie höchstens 180 € + 360 € = {{540}} €.",
+      "Die **{{Kinderzulage}}** beträgt {{300}} € im Jahr je Kind, das ist eine Förderung von 100 %.",
+      "Dazu kommen ein **{{Berufseinsteigerbonus}}** von {{200}} € bis 25 Jahre und eine Steuerrückerstattung über den Sonderausgabenabzug."
      ]
     },
     {
@@ -1087,8 +1088,8 @@
      "titel": "Neuer Personenkreis",
      "frage": "Welche Personengruppen können das AVD nutzen, die die Riester-Rente nicht nutzen konnten?",
      "s": [
-      "Neu förderberechtigt sind **Selbständige** mit Einkünften nach § {{15}} oder § {{18}} EStG.",
-      "Außerdem die **Pflichtmitglieder berufsständischer** {{Versorgungswerke}}, zum Beispiel Ärzte und Anwälte."
+      "Neu förderberechtigt sind **{{Selbständige|Selbstständige}}** mit Einkünften nach § 15 oder § 18 EStG.",
+      "Außerdem die Pflichtmitglieder berufsständischer **{{Versorgungswerke|Versorgungswerk}}**, zum Beispiel Ärzte und Anwälte."
      ]
     }
    ]
@@ -1152,9 +1153,9 @@
      "titel": "Definition und Wege",
      "frage": "Wann liegt eine bAV vor und welche Durchführungswege gibt es? Ordnen Sie sie den versicherungsförmigen und nicht versicherungsförmigen Wegen zu.",
      "s": [
-      "Eine **betriebliche Altersvorsorge** liegt vor, wenn der {{Arbeitgeber}} Leistungen der Alters-, Invaliditäts- oder Hinterbliebenenversorgung aus Anlass des {{Arbeitsverhältnisses}} zusagt (§ 1 Abs. 1 BetrAVG).",
-      "**Versicherungsförmig** sind die Direktversicherung, die {{Pensionskasse}} und der Pensionsfonds.",
-      "**Nicht versicherungsförmig** sind die {{Unterstützungskasse}} und die Direktzusage."
+      "Eine betriebliche Altersvorsorge liegt vor, wenn der **{{Arbeitgeber}}** Leistungen der Alters-, Invaliditäts- oder Hinterbliebenenversorgung aus Anlass des **{{Arbeitsverhältnisses}}** zusagt (§ 1 Abs. 1 BetrAVG).",
+      "**Versicherungsförmig** sind die {{Direktversicherung}}, die {{Pensionskasse}} und der {{Pensionsfonds}}.",
+      "**Nicht versicherungsförmig** sind die {{Unterstützungskasse}} und die {{Direktzusage|Pensionszusage}}."
      ]
     },
     {
@@ -1165,10 +1166,10 @@
      "titel": "Entgeltumwandlung",
      "frage": "Was bedeutet der Entgeltumwandlungsanspruch? Erklären Sie die Rahmenbedingungen.",
      "s": [
-      "Der **Entgeltumwandlungsanspruch**, bedeutet rentenversicherungspflichtige Arbeitnehmer haben einen Rechtsanspruch, Gehalt in betriebliche Altersvorsorge umzuwandeln (§ {{1a}} BetrAVG).",
-      "Umgewandelt werden können bis {{4}} % der Beitragsbemessungsgrenze, 2026 sind das {{4.056}} €.",
-      "Der **Arbeitgeber bestimmt** Durchführungsweg und Anbieter, sonst gilt die {{Direktversicherung}}.",
-      "Der Arbeitgeber muss {{15}} % Zuschuss zahlen, soweit er Sozialversicherungsbeiträge spart, und ein Tarifvertrag hat Vorrang."
+      "Der Entgeltumwandlungsanspruch, bedeutet rentenversicherungspflichtige Arbeitnehmer haben einen **{{Rechtsanspruch}}**, Gehalt in betriebliche Altersvorsorge umzuwandeln (§ {{1a}} BetrAVG).",
+      "Umgewandelt werden können bis {{4}} % der {{Beitragsbemessungsgrenze|BBG}}, 2026 sind das 4.056 €.",
+      "Der Arbeitgeber bestimmt Durchführungsweg und Anbieter, sonst gilt die {{Direktversicherung}}.",
+      "Der Arbeitgeber muss {{15}} % **{{Zuschuss}}** zahlen, soweit er Sozialversicherungsbeiträge spart, und ein Tarifvertrag hat Vorrang."
      ]
     },
     {
@@ -1179,8 +1180,8 @@
      "titel": "Vorteile AG und AN",
      "frage": "Nennen Sie die Vorteile einer bAV aus Sicht von Arbeitgeber und Arbeitnehmer.",
      "s": [
-      "Für den **Arbeitgeber**: {{Mitarbeiterbindung}}, besseres Image, weniger Lohnnebenkosten, die Beiträge sind Betriebsausgabe, und er erfüllt seine gesetzliche Pflicht.",
-      "Für den **Arbeitnehmer**: Ersparnis bei Steuern und {{Sozialversicherung}}, Zuschuss vom Arbeitgeber, günstige Kollektivtarife, eine zusätzliche Rente und die Absicherung von Familie und Berufsunfähigkeit."
+      "Für den **Arbeitgeber**: {{Mitarbeiterbindung}}, besseres Image, weniger {{Lohnnebenkosten}}, die Beiträge sind {{Betriebsausgabe}}, und er erfüllt seine gesetzliche Pflicht.",
+      "Für den **Arbeitnehmer**: Ersparnis bei {{Steuern}} und Sozialversicherung, {{Zuschuss}} vom Arbeitgeber, günstige {{Kollektivtarife}}, eine zusätzliche Rente und die Absicherung von Familie und Berufsunfähigkeit."
      ]
     },
     {
@@ -1191,10 +1192,10 @@
      "titel": "BRSG",
      "frage": "Was ist das BRSG und welche Ziele verfolgt die Bundesregierung damit?",
      "s": [
-      "Das **BRSG** ist das Betriebsrentenstärkungsgesetz von {{2018}}.",
-      "Ziel ist die Verbreitung der betrieblichen Altersvorsorge, besonders in kleinen und mittleren Unternehmen und bei {{Geringverdienern}}.",
-      "Dafür gibt es das Sozialpartnermodell mit {{reiner}} Beitragszusage und Opting-out.",
-      "Außerdem wurden der {{15}}-%-Zuschuss Pflicht, der Förderbetrag nach § 100 EStG eingeführt und die Steuerfreiheit auf 8 % angehoben."
+      "Das BRSG ist das **{{Betriebsrentenstärkungsgesetz}}** von {{2018}}.",
+      "Ziel ist die **{{Verbreitung}}** der betrieblichen Altersvorsorge, besonders in kleinen und mittleren Unternehmen und bei {{Geringverdienern}}.",
+      "Dafür gibt es das {{Sozialpartnermodell}} mit reiner Beitragszusage und Opting-out.",
+      "Außerdem wurden der 15-%-Zuschuss Pflicht, der {{Förderbetrag}} nach § 100 EStG eingeführt und die Steuerfreiheit auf {{8}} % angehoben."
      ]
     },
     {
@@ -1205,11 +1206,11 @@
      "titel": "Direktversicherung",
      "frage": "Wie funktioniert eine Direktversicherung vom Abschluss bis zur Auszahlung? Gehen Sie auf Steuer- und SV-Rahmen ein.",
      "s": [
-      "Bei der **Direktversicherung** ist der Arbeitgeber {{Versicherungsnehmer}}, der Arbeitnehmer ist versicherte Person und Bezugsberechtigter.",
-      "Der Beitrag kommt aus dem Brutto: {{8}} % der Beitragsbemessungsgrenze sind steuerfrei und 4 % sozialversicherungsfrei (§ 3 Nr. 63 EStG).",
-      "Für den Arbeitgeber ist der Beitrag Betriebsausgabe, er erscheint nicht in der {{Bilanz}}, und er zahlt 15 % Zuschuss.",
-      "Die Auszahlung ist voll {{steuerpflichtig}} (§ 22 Nr. 5 EStG) und kranken- und pflegeversicherungspflichtig, mit einem Freibetrag von 197,75 €.",
-      "Bei einem Jobwechsel kann der Vertrag privat oder beim neuen Arbeitgeber {{fortgeführt}} werden."
+      "Bei der Direktversicherung ist der **{{Arbeitgeber}}** Versicherungsnehmer, der Arbeitnehmer ist versicherte Person und Bezugsberechtigter.",
+      "Der Beitrag kommt aus dem Brutto: {{8}} % der Beitragsbemessungsgrenze sind steuerfrei und {{4}} % sozialversicherungsfrei (§ 3 Nr. 63 EStG).",
+      "Für das Unternehmen ist der Beitrag {{Betriebsausgabe}}, er erscheint nicht in der Bilanz, und er zahlt 15 % Zuschuss.",
+      "Die Auszahlung ist voll {{steuerpflichtig}} (§ 22 Nr. 5 EStG) und {{kranken}}- und pflegeversicherungspflichtig, mit einem Freibetrag von 197,75 €.",
+      "Bei einem Jobwechsel kann der Vertrag privat oder im neuen Betrieb {{fortgeführt|weitergeführt|übertragen|mitgenommen}} werden."
      ]
     }
    ]
@@ -1258,11 +1259,11 @@
      "titel": "Anlageformen",
      "frage": "Bei der Rentenversicherung in der 3. Schicht gibt es verschiedene Anlageformen. Welche kennen Sie und wie unterscheiden sie sich?",
      "s": [
-      "**Klassisch mit Garantie**, bedeutet Garantiezins plus Überschüsse, angelegt im {{Sicherungsvermögen}}.",
-      "**Klassisch ohne Garantiezins**, bedeutet nur der {{Beitragserhalt}} ist garantiert.",
-      "**Index oder Hybrid**, bedeutet Sicherheit plus Beteiligung an einem {{Index}}.",
-      "**Fondsgebunden oder ETF**, bedeutet keine Garantie, dafür die höchste {{Chance}} und das höchste Risiko.",
-      "Die Formen unterscheiden sich also bei Garantie, Rendite, {{Risiko}} und Kosten."
+      "**{{Klassisch|klassische}}** mit Garantie, bedeutet Garantiezins plus Überschüsse, angelegt im {{Sicherungsvermögen}}.",
+      "**{{Klassisch|klassische}}** ohne Garantiezins, bedeutet nur der {{Beitragserhalt}} ist garantiert.",
+      "**{{Index|indexgebunden|Indexpolice}}** oder Hybrid, bedeutet Sicherheit plus Beteiligung am Aktienmarkt.",
+      "**{{Fondsgebunden|fondsgebundene|Fonds}}** oder ETF, bedeutet keine Garantie, dafür die höchste Chance und das höchste Risiko.",
+      "Die Formen unterscheiden sich also bei Garantie, {{Rendite}}, Risiko und {{Kosten}}."
      ]
     },
     {
@@ -1273,11 +1274,11 @@
      "titel": "Steuern 3. Schicht",
      "frage": "Wie werden Beiträge und Leistungen der 3. Schicht steuer- und sozialversicherungsrechtlich behandelt? Was ist das Privileg der hälftigen Ertragsbesteuerung?",
      "s": [
-      "Die Beiträge der 3. Schicht kommen aus dem {{Netto}} und sind nicht absetzbar.",
-      "Eine Rente wird nur mit dem **Ertragsanteil** besteuert, bei Rentenbeginn mit 67 sind das {{17}} %.",
-      "Bei Kapitalauszahlung wird der Ertrag besteuert, normal mit {{25}} % Abgeltungsteuer.",
-      "Das **Privileg der hälftigen Ertragsbesteuerung**, bedeutet nach mindestens {{12}} Jahren Laufzeit und Auszahlung ab dem {{62}}. Geburtstag wird nur der halbe Ertrag mit dem persönlichen Steuersatz versteuert.",
-      "Für Pflichtversicherte in der Krankenversicherung der Rentner fallen keine {{Kranken}}- und Pflegeversicherungsbeiträge an."
+      "Die Beiträge der 3. Schicht kommen aus dem **{{Netto|Nettoeinkommen}}** und sind nicht absetzbar.",
+      "Eine Rente wird nur mit dem **{{Ertragsanteil}}** besteuert, bei Rentenbeginn mit 67 sind das {{17}} %.",
+      "Bei Kapitalauszahlung wird der Ertrag besteuert, normal mit {{25}} % **{{Abgeltungsteuer|Abgeltungssteuer}}**.",
+      "Das Privileg der hälftigen Ertragsbesteuerung, bedeutet nach mindestens {{12}} Jahren Laufzeit und Auszahlung ab dem {{62}}. Geburtstag wird nur der halbe Ertrag mit dem persönlichen Steuersatz versteuert.",
+      "Für Pflichtversicherte in der Krankenversicherung der Rentner fallen {{keine}} Kranken- und Pflegeversicherungsbeiträge an."
      ]
     }
    ]
@@ -1351,9 +1352,9 @@
      "titel": "BU vs. EU",
      "frage": "Welche Möglichkeiten zur Arbeitskraftabsicherung gibt es? Nennen Sie zwei und grenzen Sie sie ab.",
      "s": [
-      "Die **Berufsunfähigkeitsversicherung**, bedeutet sie zahlt, wenn man den {{zuletzt}} ausgeübten Beruf zu mindestens 50 % für voraussichtlich mindestens 6 Monate nicht mehr ausüben kann.",
-      "Die **Erwerbsunfähigkeitsversicherung**, bedeutet sie zahlt erst, wenn man in {{keinem}} Beruf mehr als 3 Stunden täglich arbeiten kann, deshalb ist sie strenger, aber günstiger.",
-      "Weitere Möglichkeiten sind die Grundfähigkeitsversicherung, die Dread-Disease-Versicherung und die {{Unfallversicherung}}.",
+      "Die **{{Berufsunfähigkeitsversicherung|BU-Versicherung|BU}}**, bedeutet sie zahlt, wenn man den {{zuletzt}} ausgeübten Beruf zu mindestens 50 % für voraussichtlich mindestens 6 Monate nicht mehr ausüben kann.",
+      "Die **{{Erwerbsunfähigkeitsversicherung|EU-Versicherung}}**, bedeutet sie zahlt erst, wenn man in {{keinem}} Beruf mehr als 3 Stunden täglich arbeiten kann, deshalb ist sie strenger, aber günstiger.",
+      "Weitere Möglichkeiten sind die {{Grundfähigkeitsversicherung}}, die Dread-Disease-Versicherung und die Unfallversicherung.",
       "Die Basis ist die gesetzliche {{Erwerbsminderungsrente}}."
      ]
     },
@@ -1365,9 +1366,9 @@
      "titel": "Berufsunfähigkeit",
      "frage": "Was bedeutet Berufsunfähigkeit?",
      "s": [
-      "**Berufsunfähigkeit**, bedeutet man kann den {{zuletzt}} ausgeübten Beruf nicht mehr ausüben.",
-      "Ursache sind Krankheit, Körperverletzung oder {{Kräfteverfall}}.",
-      "Der Zustand ist voraussichtlich dauerhaft, meist sind {{6}} Monate vereinbart (§ 172 VVG).",
+      "Berufsunfähigkeit, bedeutet man kann den **{{zuletzt}}** ausgeübten Beruf nicht mehr ausüben.",
+      "Ursache sind {{Krankheit}}, Körperverletzung oder {{Kräfteverfall}}.",
+      "Der Zustand ist voraussichtlich {{dauerhaft}}, meist sind {{6}} Monate vereinbart (§ 172 VVG).",
       "Geleistet wird meist ab einem Berufsunfähigkeitsgrad von {{50}} %."
      ]
     },
@@ -1379,8 +1380,8 @@
      "titel": "Verweisung",
      "frage": "Was ist der Unterschied zwischen abstrakter und konkreter Verweisbarkeit?",
      "s": [
-      "**Abstrakte Verweisung**, bedeutet der Versicherer darf auf jeden Beruf verweisen, den man ausüben {{könnte}}.",
-      "**Konkrete Verweisung**, bedeutet er darf nur auf einen Beruf verweisen, den man {{tatsächlich}} ausübt und der der bisherigen Lebensstellung entspricht.",
+      "**Abstrakte Verweisung**, bedeutet der Versicherer darf auf {{jeden}} Beruf verweisen, den man ausüben {{könnte}}.",
+      "**Konkrete Verweisung**, bedeutet er darf nur auf einen Beruf verweisen, den man {{tatsächlich}} ausübt und der der bisherigen {{Lebensstellung}} entspricht.",
       "Gute Tarife {{verzichten}} deshalb auf die abstrakte Verweisung."
      ]
     },
@@ -1392,9 +1393,9 @@
      "titel": "Zielgruppe und Höhe",
      "frage": "Wer sollte eine Arbeitskraftabsicherung abschließen und welche Kriterien sind für die BU-Rentenhöhe wichtig?",
      "s": [
-      "Abschließen sollte jeder, der von seinem {{Arbeitseinkommen}} lebt, vor allem junge Menschen, Familien, Alleinverdiener und Selbständige.",
-      "Die Rente sollte etwa {{70}} bis 80 % des Nettoeinkommens betragen.",
-      "Für die Höhe wichtig sind die laufenden Kosten, die bestehende Absicherung, Kranken- und Pflegeversicherung sowie Steuern, die weitere Altersvorsorge und die {{Inflation}}."
+      "Abschließen sollte jeder, der von seinem **{{Arbeitseinkommen|Einkommen}}** lebt, vor allem junge Menschen, Familien, Alleinverdiener und {{Selbständige|Selbstständige}}.",
+      "Die Rente sollte etwa {{70}} bis {{80}} % des Nettoeinkommens betragen.",
+      "Für die Höhe wichtig sind die laufenden {{Kosten}}, die bestehende Absicherung, Kranken- und Pflegeversicherung sowie Steuern, die weitere Altersvorsorge und die {{Inflation}}."
      ]
     },
     {
@@ -1405,9 +1406,9 @@
      "titel": "Beitrag, Annahme, Dynamik",
      "frage": "Welche Merkmale bestimmen den BU-Beitrag, was ist Voraussetzung für die Annahme und was halten Sie von einer Dynamik?",
      "s": [
-      "Den Beitrag bestimmen vor allem der {{Beruf}}, das Eintrittsalter und die Gesundheit, dazu Hobbys, Rentenhöhe, Laufzeit bis zum Endalter, Dynamik und ob man raucht.",
-      "Voraussetzung für die Annahme sind wahrheitsgemäß beantwortete {{Gesundheitsfragen}} (§ 19 VVG) und die Risikoprüfung, deren Ergebnis normal, Zuschlag, Ausschluss oder Ablehnung sein kann.",
-      "Eine **Dynamik**, bedeutet die Rente steigt ohne erneute {{Gesundheitsprüfung}}, deshalb schützt sie vor Inflation und ist besonders bei langer Laufzeit sinnvoll."
+      "Den Beitrag bestimmen vor allem der **{{Beruf}}**, das **{{Eintrittsalter|Alter}}** und die **{{Gesundheit}}**, dazu Hobbys, Rentenhöhe, Laufzeit bis zum Endalter, Dynamik und ob man raucht.",
+      "Voraussetzung für die Annahme sind wahrheitsgemäß beantwortete **{{Gesundheitsfragen}}** (§ 19 VVG) und die {{Risikoprüfung}}, deren Ergebnis normal, Zuschlag, Ausschluss oder Ablehnung sein kann.",
+      "Eine Dynamik, bedeutet die Rente steigt ohne erneute {{Gesundheitsprüfung}}, deshalb schützt sie vor {{Inflation}} und ist besonders bei langer Laufzeit sinnvoll."
      ]
     }
    ]
@@ -1455,10 +1456,10 @@
      "titel": "Todesfallabsicherung",
      "frage": "Welche Formen der Todesfallabsicherung gibt es?",
      "s": [
-      "Die **Risikolebensversicherung mit konstanter Summe** dient der Absicherung der {{Familie}}.",
-      "Die **linear fallende** Risikolebensversicherung sichert einen {{Ratenkredit}} ab.",
-      "Die **annuitätisch fallende** Risikolebensversicherung sichert die Restschuld eines {{Annuitätendarlehens}} ab, zum Beispiel für eine Immobilie.",
-      "Weitere Formen sind die Versicherung auf verbundene Leben, die Kapitallebensversicherung, die {{Sterbegeldversicherung}} und die Restschuldversicherung."
+      "Die Risikolebensversicherung mit **{{konstanter}}** Summe dient der Absicherung der {{Familie}}.",
+      "Die **{{linear}}** fallende Risikolebensversicherung sichert einen {{Ratenkredit}} ab.",
+      "Die **{{annuitätisch}}** fallende Risikolebensversicherung sichert die Restschuld eines Immobiliendarlehens mit gleichbleibender Rate ab.",
+      "Weitere Formen sind die Versicherung auf {{verbundene}} Leben, die Kapitallebensversicherung, die {{Sterbegeldversicherung}} und die Restschuldversicherung."
      ]
     }
    ]

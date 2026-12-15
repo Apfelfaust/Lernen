@@ -71,8 +71,8 @@
      "titel": "Einführung der SPV",
      "frage": "Was war der Grund für die Einführung der SPV im Jahr 1995?",
      "s": [
-      "Die **Soziale Pflegeversicherung** wurde {{1995}} als Reaktion auf die steigende {{Sozialhilfebedürftigkeit}} eingeführt.",
-      "Sie hat nur {{Teilkasko}}-Charakter, deshalb deckt sie nur einen Teil der Pflegekosten.",
+      "Die Soziale Pflegeversicherung wurde 1995 als Reaktion auf die steigende **{{Sozialhilfebedürftigkeit}}** eingeführt.",
+      "Sie hat nur **{{Teilkasko}}**-Charakter, deshalb deckt sie nur einen Teil der Pflegekosten.",
       "Der Grundsatz lautet ambulant vor {{stationär}}, bedeutet Pflege möglichst zu Hause."
      ]
     },
@@ -84,9 +84,9 @@
      "titel": "Pflicht für Beamte und Privatversicherte",
      "frage": "Müssen Beamte und privat versicherte Unternehmer eine Pflegeversicherung haben, und wie hoch ist die Leistung?",
      "s": [
-      "Ja, die Pflegeversicherung ist eine {{Pflichtversicherung}}.",
+      "Ja, die Pflegeversicherung ist eine **{{Pflichtversicherung}}**.",
       "Beamte brauchen trotz {{Beihilfe}} eine private Pflegepflichtversicherung, privat versicherte Unternehmer ebenfalls.",
-      "Die Leistung ist nur so hoch wie die der {{Sozialen Pflegeversicherung|SPV}}."
+      "Die Leistung ist **{{nur so hoch|genauso hoch|gleich hoch|so hoch}}** wie die der Sozialen Pflegeversicherung."
      ]
     }
    ]
@@ -192,10 +192,10 @@
      "titel": "PV-Beitragssätze",
      "frage": "Wie hoch ist der Beitrag zur Pflegeversicherung mit und ohne Kind, und wer zahlt was?",
      "s": [
-      "Mit Kind beträgt der Beitrag {{3,6}} %, Arbeitgeber und Arbeitnehmer zahlen je 1,8 % (§ 55 SGB XI).",
-      "Ohne Kind beträgt er {{4,2}} %, weil der Arbeitnehmer einen Zuschlag von {{0,6}} % allein zahlt.",
+      "Mit Kind beträgt der Beitrag **{{3,6}}** %, Arbeitgeber und Arbeitnehmer zahlen je 1,8 % (§ 55 SGB XI).",
+      "Ohne Kind beträgt er **{{4,2}}** %, weil der Arbeitnehmer einen **{{Zuschlag|Kinderlosenzuschlag}}** von 0,6 % allein zahlt.",
       "Ab dem 2. Kind unter 25 Jahren gibt es je Kind {{0,25}} % Abschlag, bis zum 5. Kind.",
-      "Gezahlt wird höchstens bis zur {{Beitragsbemessungsgrenze}} von 5.812,50 € im Monat (2026)."
+      "Gezahlt wird höchstens bis zur {{Beitragsbemessungsgrenze|BBG}} von 5.812,50 € im Monat (2026)."
      ]
     }
    ]
@@ -269,11 +269,11 @@
      "titel": "Pflege im Vergleich zu anderen Risiken",
      "frage": "Wie bewerten Sie das Pflegerisiko im Hinblick auf andere versicherungstechnischen Risiken?",
      "s": [
-      "Das **Pflegerisiko** ist schwerer zu berechnen als andere versicherungstechnische Risiken wie Berufsunfähigkeit, ein Totalschaden am Haus oder ein Autounfall, deshalb ist es ein {{mehrdimensionales}} Problem.",
-      "Ein **Versicherungsrisiko**, bedeutet die Eintrittswahrscheinlichkeit ist berechenbar, der Eintritt ungewiss und das {{Schadenausmaß}} vorab nicht bestimmbar und nicht beeinflussbar.",
-      "Bei der Pflege hat jeder Pflegegrad eigene Eintrittswahrscheinlichkeiten, dazu kommen {{Übergangswahrscheinlichkeiten|Übergangswahrscheinlichkeit}} zwischen den Pflegegraden.",
-      "Die {{Dauer}} der Pflege bestimmt die Schadenhöhe, sie ist aber vorab nicht bekannt.",
-      "Der Pflegebedürftige wählt die Versorgungsart und seinen Hilfebedarf selbst (§ {{75}} SGB XI), deshalb beeinflusst er die Schadenhöhe."
+      "Das Pflegerisiko ist **{{schwerer}}** zu berechnen als andere versicherungstechnische Risiken wie Berufsunfähigkeit, ein Totalschaden am Haus oder ein Autounfall, deshalb ist es ein **{{mehrdimensionales}}** Problem.",
+      "Ein Versicherungsrisiko, bedeutet die Eintrittswahrscheinlichkeit ist berechenbar, der Eintritt ungewiss und das {{Schadenausmaß}} vorab nicht bestimmbar und nicht beeinflussbar.",
+      "Bei der Pflege hat jeder Pflegegrad eigene Eintrittswahrscheinlichkeiten, dazu kommen **{{Übergangswahrscheinlichkeiten|Übergangswahrscheinlichkeit}}** zwischen den Pflegegraden.",
+      "Die **{{Dauer|Pflegedauer}}** der Pflege bestimmt die Schadenhöhe, sie ist aber vorab nicht bekannt.",
+      "Der Pflegebedürftige wählt die Versorgungsart und seinen Hilfebedarf selbst (§ 75 SGB XI), deshalb **{{beeinflusst}}** er die Schadenhöhe."
      ]
     }
    ]
@@ -388,11 +388,11 @@
      "titel": "Pflegestufen vs. Pflegegrade",
      "frage": "Bis 2017 führte das Gutachten zu Pflegestufen. Fokus: Zeitaufwand. Aktuell führt das Gutachten zu Pflegegraden. Fokus: ?",
      "s": [
-      "Bei den heutigen Pflegegraden liegt der Fokus auf dem Grad der {{Selbstständigkeit}} und der Fähigkeiten.",
-      "Erfasst werden körperliche, {{kognitive}} und psychische Beeinträchtigungen.",
-      "Statt drei Pflegestufen gibt es heute {{fünf}} Pflegegrade.",
+      "Bei den heutigen Pflegegraden liegt der Fokus auf dem Grad der **{{Selbstständigkeit|Selbständigkeit}}** und der Fähigkeiten.",
+      "Erfasst werden körperliche, {{kognitive}} und {{psychische}} Beeinträchtigungen.",
+      "Statt drei Pflegestufen gibt es heute {{fünf|5}} Pflegegrade.",
       "Der Zeitaufwand war ungeeignet, weil unklar ist, wann eine Tätigkeit {{ausreichend}} erledigt ist.",
-      "Begutachtet wird durch den Medizinischen Dienst, das größte Modul ist die {{Selbstversorgung}} mit 40 %."
+      "Begutachtet wird durch den {{Medizinischen Dienst|MD|MDK}}, das größte Modul ist die {{Selbstversorgung}} mit 40 %."
      ]
     }
    ]
@@ -517,10 +517,10 @@
      "titel": "Leistungsarten der SPV",
      "frage": "Welche Leistungsarten zahlt die SPV und wie unterscheiden sie sich?",
      "s": [
-      "**Pflegegeld**, bedeutet Angehörige pflegen, und es gibt eine monatliche Geldleistung ohne {{Kostennachweis}}.",
-      "**Pflegesachleistung**, bedeutet ein ambulanter {{Pflegedienst}} pflegt, und die Kasse rechnet direkt mit ihm ab.",
-      "**Vollstationäre Pflege**, bedeutet die Kasse zahlt an das Heim, der Bewohner trägt den {{einrichtungseinheitlichen Eigenanteil|Eigenanteil}}, die Verpflegung und die Investitionskosten.",
-      "Pflegegeld und Sachleistung können auch {{kombiniert}} werden."
+      "**{{Pflegegeld}}**, bedeutet Angehörige pflegen, und der Pflegebedürftige bekommt monatlich einen Betrag ohne {{Kostennachweis}}.",
+      "**{{Pflegesachleistung|Pflegesachleistungen|Sachleistung}}**, bedeutet ein ambulanter {{Pflegedienst}} pflegt, und die Kasse rechnet direkt mit ihm ab.",
+      "**{{Vollstationäre Pflege|vollstationär|stationäre Pflege}}**, bedeutet die Kasse zahlt an das Heim, der Bewohner trägt den einrichtungseinheitlichen {{Eigenanteil}}, die Verpflegung und die Investitionskosten.",
+      "Die ersten beiden können auch als **{{Kombinationsleistung|Kombination}}** gemischt werden."
      ]
     }
    ]
@@ -572,9 +572,9 @@
      "titel": "Pflege in Zahlen",
      "frage": "Wie wahrscheinlich ist es, ein Pflegefall zu werden, und wo werden Pflegebedürftige versorgt?",
      "s": [
-      "{{3}} von 4 Frauen und 2 von 4 Männern sterben als Pflegefall.",
+      "{{3}} von 4 Frauen und {{2}} von 4 Männern sterben als Pflegefall.",
       "Die Pflege dauert im Durchschnitt {{6}} bis 8 Jahre.",
-      "{{63}} % werden zu Hause durch Angehörige versorgt, 21 % durch ambulante Dienste und 16 % im Heim.",
+      "Die meisten, nämlich {{63}} %, werden **{{zu Hause|daheim|zuhause}}** durch Angehörige versorgt, 21 % durch ambulante Dienste und 16 % im Heim.",
       "Es gibt rund {{5,7}} Millionen Pflegebedürftige (2023)."
      ]
     }
@@ -669,10 +669,10 @@
      "titel": "Konsequenzen fehlender Vorsorge",
      "frage": "Welche Konsequenzen hat eine nicht ausreichende Pflegevorsorge?",
      "s": [
-      "**1. Vermögensverlust**, bedeutet der Eigenanteil zehrt das {{Ersparte}} auf.",
-      "**2. Sozialhilfe**, bedeutet ist das Vermögen aufgebraucht, muss der {{Staat}} einspringen.",
-      "**3. Familiäre Belastung**, bedeutet die Kinder haften, sobald ihr Einkommen über {{100.000}} € im Jahr liegt, nach Einzelfallprüfung.",
-      "Beispiel: 100.000 € sind bei 2.000 € Entnahme im Monat nach 100.000 € ÷ 2.000 € = 50 Monaten aufgebraucht, also im {{5}}. Jahr."
+      "1. **{{Vermögensverlust}}**, bedeutet der {{Eigenanteil}} zehrt das Ersparte auf.",
+      "2. **{{Sozialhilfe}}**, bedeutet ist das Vermögen aufgebraucht, muss der Staat einspringen.",
+      "3. **{{Familiäre Belastung|familiäre Belastung|Belastung der Familie}}**, bedeutet die Kinder haften, sobald ihr Einkommen über {{100.000}} € im Jahr liegt, nach Einzelfallprüfung.",
+      "Beispiel: 100.000 € sind bei 2.000 € Entnahme im Monat nach 100.000 € ÷ 2.000 € = {{50}} Monaten aufgebraucht, also im 5. Jahr."
      ]
     },
     {
@@ -683,9 +683,9 @@
      "titel": "Einwand „lieber sparen“",
      "frage": "Ein Kunde sagt: „Ich lege das Geld lieber zur Seite und spare.“ Was entgegnen Sie?",
      "s": [
-      "Beim Sparen wächst das Geld nur {{langsam}}.",
-      "Der Pflegefall kann aber jederzeit eintreten, auch {{früh}}, dann reicht das Ersparte nicht.",
-      "Die Versicherung leistet dagegen ab Beginn die {{volle}} vereinbarte Summe.",
+      "Beim Sparen wächst das Geld nur **{{langsam}}**.",
+      "Der Pflegefall kann aber **{{jederzeit}}** eintreten, auch früh, dann reicht das Ersparte nicht.",
+      "Die Versicherung leistet dagegen ab Beginn die **{{volle}}** vereinbarte Summe.",
       "Ein frühes Eintrittsalter sichert außerdem günstige {{Beiträge}}."
      ]
     }
@@ -859,10 +859,10 @@
      "titel": "Vier private Varianten",
      "frage": "Welche Varianten der privaten Pflegezusatzversicherung gibt es und worin unterscheiden sie sich?",
      "s": [
-      "**Pflege-Tagegeld**, bedeutet ein vereinbarter {{Tagessatz}} ohne Kostennachweis, die Höhe ist frei wählbar.",
-      "**Pflege-Bahr**, bedeutet staatlich {{gefördert}}, mit fester Leistung nach Eintrittsalter.",
-      "**Pflege-Rente**, bedeutet eine vereinbarte monatliche {{Rente}}.",
-      "**Pflege-Kosten**, bedeutet der Versicherer übernimmt die Restkosten, aber nur mit {{Kostennachweis}}."
+      "**{{Pflege-Tagegeld|Pflegetagegeld}}**, bedeutet ein vereinbarter Betrag pro Tag {{ohne}} Kostennachweis, die Höhe ist frei wählbar.",
+      "**{{Pflege-Bahr|Pflegebahr|Förder-Bahr|FörderBahr}}**, bedeutet staatlich {{gefördert}}, mit fester Leistung nach Eintrittsalter.",
+      "**{{Pflege-Rente|Pflegerente|Pflegerentenversicherung}}**, bedeutet eine vereinbarte monatliche Zahlung, solange die Pflege dauert.",
+      "**{{Pflege-Kosten|Pflegekosten|Pflegekostenversicherung}}**, bedeutet der Versicherer übernimmt die Restkosten, aber nur {{mit}} Kostennachweis."
      ]
     },
     {
@@ -873,9 +873,9 @@
      "titel": "Merkmale des Pflege-Bahr",
      "frage": "Nennen Sie zwei Merkmale der Pflegezusatzvorsorge „FörderBahr“",
      "s": [
-      "Ein Merkmal ist die staatliche Förderung von {{5}} € im Monat.",
-      "Ein zweites Merkmal ist, dass es keine {{Risikoprüfung}} gibt, Voraussetzung ist nur, dass noch kein Pflegegrad vorliegt.",
-      "Weitere Merkmale: Die Wartezeit beträgt {{5}} Jahre und entfällt bei Unfall, versicherbar ist man ab 18 Jahren.",
+      "Ein Merkmal ist die staatliche **{{Förderung|Zulage}}** von {{5}} € im Monat.",
+      "Ein zweites Merkmal ist, dass es keine **{{Risikoprüfung|Gesundheitsprüfung|Gesundheitsfragen}}** gibt, Voraussetzung ist nur, dass noch kein Pflegegrad vorliegt.",
+      "Weitere Merkmale: Die {{Wartezeit}} beträgt {{5}} Jahre und entfällt bei Unfall, versicherbar ist man ab 18 Jahren.",
       "Die Leistung beträgt mindestens {{600}} € im Monat in Pflegegrad 5, die Höhe ist nicht frei wählbar."
      ]
     }
@@ -939,11 +939,11 @@
      "titel": "Warum so wenige vorsorgen",
      "frage": "Nennen Sie denkbare Ursachen, warum so wenige Menschen eine Pflegezusatzversicherung abschließen.",
      "s": [
-      "Eine Ursache sind die Begrifflichkeit und die {{Darbietung}} des Produkts.",
-      "Eine weitere Ursache ist der {{Preis}}.",
-      "Dazu kommen Risikowahrnehmung und Emotionen, deshalb wird das Thema {{verdrängt}}.",
-      "Außerdem gibt es ein {{Informationsdefizit}} und fehlende Kundenansprache.",
-      "Weitere Gründe sind Referenzpunkt, Schadeneinfluss, Assistance-Leistung und {{Risikovermeidung}}."
+      "Eine Ursache sind die **{{Begrifflichkeit}}** und die {{Darbietung}} des Produkts.",
+      "Eine weitere Ursache ist der **{{Preis}}**.",
+      "Dazu kommen **{{Risikowahrnehmung}}** und {{Emotionen}}, deshalb wird das Thema verdrängt.",
+      "Außerdem gibt es ein **{{Informationsdefizit}}** und fehlende {{Kundenansprache}}.",
+      "Weitere Gründe sind {{Referenzpunkt}}, Schadeneinfluss, Assistance-Leistung und Risikovermeidung."
      ]
     }
    ]
@@ -1005,10 +1005,10 @@
      "titel": "Prinzipien der GKV",
      "frage": "Nach welchen Prinzipien arbeitet die GKV, und für wen gilt sie?",
      "s": [
-      "Die gesetzliche Krankenversicherung ist eine {{Pflichtversicherung}} für alle, die nicht versicherungsfrei sind, eine freiwillige Mitgliedschaft ist möglich.",
-      "Das **Solidaritätsprinzip**, bedeutet der Beitrag richtet sich nach dem {{Einkommen}}, nicht nach dem Risiko.",
-      "Das **Sachleistungsprinzip**, bedeutet der Versicherte wird ohne {{Vorleistung}} behandelt (§ 2 SGB V).",
-      "Selbstständige können zwischen gesetzlicher und {{privater}} Krankenversicherung wählen."
+      "Die gesetzliche Krankenversicherung ist eine **{{Pflichtversicherung}}** für alle, die nicht {{versicherungsfrei}} sind, eine freiwillige Mitgliedschaft ist möglich.",
+      "Das **{{Solidaritätsprinzip|Solidarprinzip}}**, bedeutet der Beitrag richtet sich nach dem {{Einkommen}}, nicht nach dem Risiko.",
+      "Das **{{Sachleistungsprinzip}}**, bedeutet der Versicherte wird ohne Vorleistung behandelt (§ 2 SGB V).",
+      "{{Selbstständige|Selbständige}} können zwischen gesetzlicher und privater Krankenversicherung wählen."
      ]
     }
    ]
@@ -1100,8 +1100,8 @@
      "titel": "BBG und JAEG",
      "frage": "Was ist der Unterschied zwischen Beitragsbemessungsgrenze und Jahresarbeitsentgeltgrenze?",
      "s": [
-      "Die **Beitragsbemessungsgrenze**, bedeutet bis zu diesem Einkommen werden höchstens {{Beiträge}} gezahlt, 2026 sind das 5.812,50 € im Monat.",
-      "Die **Jahresarbeitsentgeltgrenze**, auch Versicherungspflichtgrenze, bedeutet wer darüber verdient, kann sich von der Versicherungspflicht befreien und in die {{private}} Krankenversicherung wechseln, 2026 sind das {{77.400}} € im Jahr.",
+      "Die **Beitragsbemessungsgrenze**, bedeutet bis zu dieser Höhe zahlt man Beiträge auf das Einkommen, darüber ist es {{beitragsfrei}}, 2026 sind das {{5.812,50}} € im Monat.",
+      "Die **Jahresarbeitsentgeltgrenze**, auch Versicherungspflichtgrenze, bedeutet wer darüber verdient, kann sich von der Versicherungspflicht befreien und in die {{private|PKV}} Krankenversicherung wechseln, 2026 sind das {{77.400}} € im Jahr.",
       "Die Jahresarbeitsentgeltgrenze liegt {{über}} der Beitragsbemessungsgrenze.",
       "Der Beitrag beträgt {{14,6}} % plus durchschnittlich 2,9 % Zusatzbeitrag, je zur Hälfte von Arbeitnehmer und Arbeitgeber."
      ]
@@ -1194,11 +1194,11 @@
      "titel": "Leistungen und Lücken der GKV",
      "frage": "Was wird von der GKV erstattet und wo hat sie Lücken?",
      "s": [
-      "Erstattet werden Vorsorge, Impfungen und der Kassenarzt mit freier {{Arztwahl}}.",
-      "Im Krankenhaus gibt es keine freie Wahl, ein Mehrbettzimmer und eine Zuzahlung von {{10}} € pro Tag für höchstens 28 Tage.",
+      "Erstattet werden {{Vorsorge}}, Impfungen und der Kassenarzt mit freier Arztwahl.",
+      "Im Krankenhaus gibt es keine freie Wahl, ein {{Mehrbettzimmer}} und eine Zuzahlung von {{10}} € pro Tag für höchstens 28 Tage.",
       "Bei Medikamenten zahlt man {{10}} % zu, mindestens 5 € und höchstens 10 €.",
-      "Krankengeld gibt es ab der 7. Woche: {{70}} % vom Brutto, höchstens 90 % vom Netto, maximal 72 Wochen.",
-      "Lücken: Beim Zahnersatz gibt es nur einen {{Festzuschuss}} und keine Implantate, im Ausland wird nur bis zu den Sätzen der gesetzlichen Krankenversicherung erstattet, ohne Rücktransport, und Heilpraktiker werden nicht bezahlt."
+      "Krankengeld gibt es ab der {{7}}. Woche: {{70}} % vom Brutto, höchstens 90 % vom Netto, maximal 72 Wochen.",
+      "**Lücken**: Beim **{{Zahnersatz}}** gibt es nur einen Festzuschuss und keine Implantate, im Ausland wird nur bis zu den Sätzen der gesetzlichen Krankenversicherung erstattet, ohne **{{Rücktransport}}**, und **{{Heilpraktiker}}** werden nicht bezahlt."
      ]
     }
    ]
@@ -1285,11 +1285,11 @@
      "titel": "Beitrag und Prinzip der PKV",
      "frage": "Wonach berechnet sich der Beitrag in der PKV, und was passiert bei schlechter Gesundheit?",
      "s": [
-      "In der privaten Krankenversicherung gilt das {{Individualprinzip}}, bedeutet der Beitrag richtet sich nach dem persönlichen Risiko.",
-      "Die Faktoren sind Eintrittsalter, {{Gesundheitszustand}}, Berufsgruppe und Tarifvariante.",
-      "Bei schlechter Gesundheit gibt es einen Beitrags{{zuschlag}} oder eine Ablehnung.",
-      "Tipp: Eine kleine {{Anwartschaft}} sichert den heutigen Gesundheitszustand.",
-      "Die **Altersrückstellung**, bedeutet der Mehrbeitrag in jungen Jahren wird verzinslich angelegt und im {{Alter}} verbraucht."
+      "In der privaten Krankenversicherung gilt das **{{Individualprinzip}}**, bedeutet der Beitrag richtet sich nach dem persönlichen Risiko.",
+      "Die Faktoren sind {{Eintrittsalter}}, {{Gesundheitszustand}}, Berufsgruppe und Tarifvariante.",
+      "Bei schlechter Gesundheit gibt es einen **{{Zuschlag|Beitragszuschlag|Risikozuschlag}}** oder eine Ablehnung.",
+      "Tipp: Eine kleine {{Anwartschaft}} sichert die heutige Gesundheit.",
+      "Die **{{Altersrückstellung|Alterungsrückstellung}}**, bedeutet der Mehrbeitrag in jungen Jahren wird verzinslich angelegt und im Alter verbraucht."
      ]
     },
     {
@@ -1300,9 +1300,9 @@
      "titel": "Leistungsvorteile der PKV",
      "frage": "Welche Leistungsvorteile hat die PKV gegenüber der GKV?",
      "s": [
-      "Das Prinzip der **Vertragsfreiheit**, bedeutet der Versicherte bestimmt den {{Leistungsumfang}} selbst.",
-      "Das Prinzip der **Therapiefreiheit**, bedeutet auch {{innovative}} Verfahren und Arzneimittel werden bezahlt.",
-      "Es gibt freie {{Arzt}}- und Krankenhauswahl.",
+      "Das Prinzip der **{{Vertragsfreiheit}}**, bedeutet der Versicherte bestimmt den Leistungsumfang selbst.",
+      "Das Prinzip der **{{Therapiefreiheit}}**, bedeutet auch {{innovative}} Verfahren und Arzneimittel werden bezahlt.",
+      "Es gibt freie Arzt- und {{Krankenhauswahl}}.",
       "Dazu kommen mehr Zeit beim Arzt, kein Verschieben ins nächste Quartal und {{Original}}-Präparate.",
       "Erstattet wird auch über den Satz der Gebührenordnung hinaus, und es gibt eine {{Beitragsrückerstattung}}."
      ]
@@ -1372,10 +1372,10 @@
      "titel": "Beihilfe und Heilfürsorge",
      "frage": "Wie sind Beamte krankenversichert, und was ist bei der Heilfürsorge zu beachten?",
      "s": [
-      "Bei der **Beihilfe** zahlt der Dienstherr {{50}} %, der Rest wird über eine Restkostenversicherung in der privaten Krankenversicherung abgesichert.",
-      "Bei der **Heilfürsorge** zahlt der Dienstherr {{100}} %, zum Beispiel bei Polizei und Berufsfeuerwehr.",
-      "Mit der Pension wird auf Beihilfe umgestellt, deshalb sollte man eine große {{Anwartschaft}} abschließen.",
-      "In der gesetzlichen Krankenversicherung gibt es keine Beihilfe, Ausnahmen sind {{Hamburg}} und Baden-Württemberg.",
+      "Bei der **{{Beihilfe}}** zahlt der Dienstherr {{50}} %, der Rest wird über eine Restkostenversicherung in der privaten Krankenversicherung abgesichert.",
+      "Bei der **{{Heilfürsorge}}** zahlt der Dienstherr {{100}} %, zum Beispiel bei Polizei und Berufsfeuerwehr.",
+      "Mit der Pension endet sie, deshalb sollte man eine große **{{Anwartschaft}}** abschließen.",
+      "In der gesetzlichen Krankenversicherung gibt es keinen Zuschuss vom Dienstherrn, Ausnahmen sind {{Hamburg}} und Baden-Württemberg.",
       "Auch Beamte brauchen eine {{Pflegepflichtversicherung}}."
      ]
     }
@@ -1460,11 +1460,11 @@
      "titel": "Zusatzversicherungen im Überblick",
      "frage": "Welche privaten Krankenzusatzversicherungen gibt es, und welche GKV-Lücke schließen sie?",
      "s": [
-      "Das **Krankentagegeld** schließt die Lücke zwischen Netto und {{Krankengeld}} nach der Lohnfortzahlung.",
-      "Der **Auslandsschutz** zahlt Rücktransport, Bergung und {{100}} % der Kosten im Ausland.",
-      "Die **Zahnzusatzversicherung** zahlt Zahnersatz einschließlich {{Implantaten}} und die professionelle Zahnreinigung.",
-      "Die **Krankenhauszusatzversicherung** zahlt Tagegeld oder {{Chefarzt}}, freie Wahl und Einbettzimmer.",
-      "Dazu kommen Pflegezusatz, Brille und {{Vorsorgeuntersuchungen}}, für privat Versicherte auch eine Beitragsentlastung im Alter."
+      "Das **{{Krankentagegeld}}** schließt die Lücke zwischen Netto und {{Krankengeld}} nach der Lohnfortzahlung.",
+      "Der **{{Auslandsschutz|Auslandskrankenversicherung|Auslandsreisekrankenversicherung}}** zahlt {{Rücktransport}}, Bergung und 100 % der Kosten im Ausland.",
+      "Die **{{Zahnzusatzversicherung}}** zahlt Zahnersatz einschließlich {{Implantaten|Implantate}} und die professionelle Zahnreinigung.",
+      "Die **{{Krankenhauszusatzversicherung}}** zahlt Tagegeld oder {{Chefarzt}}, freie Wahl und Einbettzimmer.",
+      "Dazu kommen Pflegezusatz, Brille und Vorsorgeuntersuchungen, für privat Versicherte auch eine Beitragsentlastung im Alter."
      ]
     }
    ]
@@ -1553,9 +1553,9 @@
      "titel": "100 % beim Zahnersatz",
      "frage": "Ein Zahnzusatztarif wirbt mit „Wir zahlen 100 %“. Was kann das bedeuten, und wo ist die Falle?",
      "s": [
-      "„100 %“ kann sich auf den {{Rechnungsbetrag}}, den Restbetrag oder den Festzuschuss beziehen.",
-      "Oft, gerade bei alten Verträgen, bedeutet es dieselbe Leistung wie die gesetzliche Krankenversicherung, also eine {{Verdopplung}} des Festzuschusses.",
-      "Bei Implantaten zahlt die gesetzliche Krankenversicherung {{0}} €, deshalb sind 100 % davon ebenfalls 0 €.",
+      "„100 %“ kann sich auf den **{{Rechnungsbetrag}}**, den **{{Restbetrag}}** oder den Festzuschuss beziehen.",
+      "Oft, gerade bei alten Verträgen, bedeutet es dieselbe Leistung wie die gesetzliche Krankenversicherung, also eine **{{Verdopplung}}** des Festzuschusses.",
+      "Bei Implantaten zahlt die gesetzliche Krankenversicherung **{{0}}** €, deshalb sind 100 % davon ebenfalls 0 €.",
       "Man muss auf den {{Knochenaufbau}} und die Anzahl der Implantate achten.",
       "Abgerechnet wird nach der Gebührenordnung mit Steigerungssätzen von 1,0 bei der gesetzlichen Krankenversicherung bis {{3,5}} bei privater Vereinbarung."
      ]
@@ -1667,10 +1667,10 @@
      "titel": "Grundidee der Unfallversicherung",
      "frage": "Wann leistet eine Unfallversicherung, und warum reicht der gesetzliche Schutz oft nicht?",
      "s": [
-      "Eine Unfallversicherung leistet nur bei einem {{Invaliditätsgrad}}, der durch einen Unfall entstanden ist.",
-      "{{74,4}} % der Unfälle sind nicht gesetzlich abgesichert, weil sie in Freizeit, Haushalt oder Verkehr passieren.",
-      "Nur 25,6 % sind gesetzlich abgesichert, nämlich in Schule, Arbeit und auf dem {{Arbeitsweg}}.",
-      "Die Leistung beträgt Invaliditätsgrad × {{Grundsumme}}, eventuell mit Progression."
+      "Eine Unfallversicherung leistet nur bei einem **{{Invaliditätsgrad}}**, der durch einen Unfall entstanden ist.",
+      "**{{74,4}}** % der Unfälle sind nicht gesetzlich abgesichert, weil sie in **{{Freizeit}}**, Haushalt oder Verkehr passieren.",
+      "Gesetzlich abgesichert ist nur der Rest, nämlich in Schule, Arbeit und auf dem {{Arbeitsweg}}.",
+      "Die Leistung beträgt Invalidität in Prozent × {{Grundsumme|Versicherungssumme}}, eventuell mit Progression."
      ]
     }
    ]
@@ -1753,11 +1753,10 @@
      "titel": "Grundlagen der GUV",
      "frage": "Wer ist gesetzlich unfallversichert, wer zahlt, und welche Fälle sind geschützt?",
      "s": [
-      "Gesetzlich unfallversichert ist jeder in einem Arbeits- oder {{Ausbildungsverhältnis}}, Grundlage ist das SGB VII.",
-      "Der {{Arbeitgeber}} zahlt den Beitrag allein an die Berufsgenossenschaft.",
-      "Die **Berufsgenossenschaft** ist der {{Leistungsträger}}.",
-      "Geschützt sind Arbeitsunfälle, Wegeunfälle und {{Berufskrankheiten}}, auch Betriebssport und Betriebsfeiern.",
-      "Ausgeschlossen sind Schäden ohne {{äußere}} Einwirkung und in der Regel Sachschäden."
+      "Gesetzlich unfallversichert ist jeder in einem Arbeits- oder **{{Ausbildungsverhältnis}}**, Grundlage ist das SGB VII.",
+      "Den Beitrag zahlt allein der **{{Arbeitgeber}}** an die **{{Berufsgenossenschaft|BG}}**, die auch die Leistungen erbringt.",
+      "Geschützt sind **{{Arbeitsunfälle|Arbeitsunfall}}**, **{{Wegeunfälle|Wegeunfall}}** und **{{Berufskrankheiten|Berufskrankheit}}**, auch Betriebssport und Betriebsfeiern.",
+      "Ausgeschlossen sind Schäden ohne {{äußere}} Einwirkung und in der Regel {{Sachschäden}}."
      ]
     }
    ]
@@ -1810,8 +1809,8 @@
      "frage": "Definieren Sie Arbeitsunfall, Wegeunfall und Berufskrankheit.",
      "s": [
       "Ein **Arbeitsunfall**, bedeutet ein Unfall infolge der {{versicherten}} Tätigkeit.",
-      "Ein **Wegeunfall**, bedeutet ein Unfall auf dem {{direkten}} Weg zur oder von der Arbeit.",
-      "Umwege sind nur versichert bei Unterbringung von {{Kindern}}, Fahrgemeinschaft oder Umleitung.",
+      "Ein **Wegeunfall**, bedeutet ein Unfall auf dem {{direkten|unmittelbaren}} Weg zur oder von der Arbeit.",
+      "Umwege sind nur versichert bei Unterbringung von {{Kindern}}, {{Fahrgemeinschaft}} oder Umleitung.",
       "Eine **Berufskrankheit**, bedeutet eine Erkrankung durch eine Einwirkung, der man beruflich in {{erheblich}} höherem Maß ausgesetzt ist als die übrige Bevölkerung, zum Beispiel Tinnitus durch Lärm."
      ]
     },
@@ -1972,10 +1971,10 @@
      "titel": "BG-Beitrag",
      "frage": "Wie wird der Beitrag zur BG berechnet, und wer zahlt ihn?",
      "s": [
-      "Der Beitrag zur Berufsgenossenschaft beträgt (Lohnsumme × {{Gefahrklasse}} × Beitragsfuß) ÷ 1.000.",
-      "Die **Gefahrklasse** bildet das Risiko der {{Branche}} ab.",
-      "Der **Beitragsfuß** richtet sich nach dem {{Finanzbedarf}} der Berufsgenossenschaft, ist für alle Unternehmen gleich und wird jährlich neu festgelegt.",
-      "Den Beitrag zahlt allein der {{Arbeitgeber}}, und die Berufsgenossenschaft hat keine Gewinnabsicht."
+      "Der Beitrag zur Berufsgenossenschaft beträgt ({{Lohnsumme}} × {{Gefahrklasse}} × {{Beitragsfuß}}) ÷ 1.000.",
+      "Die **{{Gefahrklasse}}** bildet das Risiko der {{Branche}} ab.",
+      "Der **{{Beitragsfuß}}** richtet sich nach dem {{Finanzbedarf}} der Berufsgenossenschaft, ist für alle Unternehmen gleich und wird jährlich neu festgelegt.",
+      "Den Beitrag zahlt allein der **{{Arbeitgeber}}**, und die Berufsgenossenschaft hat keine {{Gewinnabsicht}}."
      ]
     }
    ]
@@ -2052,11 +2051,11 @@
      "titel": "Leistungen der GUV",
      "frage": "Welche Leistungen erbringt die gesetzliche Unfallversicherung nach einem Arbeitsunfall?",
      "s": [
-      "Zur **Wiedereingliederung** zahlt sie Umbau, Hilfsmittel, Arbeitsassistenz und {{Weiterqualifizierung}}.",
-      "Das **Verletztengeld** beträgt {{80}} % vom Regelentgelt nach der Lohnfortzahlung, höchstens 78 Wochen.",
-      "Bei Hilflosigkeit gibt es {{Pflegegeld}}.",
-      "Das **Sterbegeld** beträgt ein Siebtel der Bezugsgröße, rund {{5.000}} €, dazu kommen die Überführungskosten.",
-      "Die **Hinterbliebenenrente** beträgt höchstens {{80}} % des Jahresarbeitsverdienstes und endet bei Wiederheirat."
+      "Zur **{{Wiedereingliederung}}** zahlt sie Umbau, Hilfsmittel, Arbeitsassistenz und Weiterqualifizierung.",
+      "Das **{{Verletztengeld}}** beträgt {{80}} % vom Regelentgelt nach der Lohnfortzahlung, höchstens 78 Wochen.",
+      "Bei Hilflosigkeit gibt es **{{Pflegegeld}}**.",
+      "Das **{{Sterbegeld}}** beträgt ein Siebtel der Bezugsgröße, rund 5.000 €, dazu kommen die Überführungskosten.",
+      "Die **{{Hinterbliebenenrente}}** beträgt höchstens {{80}} % des Jahresarbeitsverdienstes und endet bei Wiederheirat."
      ]
     }
    ]
@@ -2133,10 +2132,10 @@
      "titel": "Unfallbegriff",
      "frage": "Wann liegt in der privaten Unfallversicherung ein Unfall vor, und was umfasst der erweiterte Unfallbegriff?",
      "s": [
-      "Ein **Unfall**, bedeutet ein plötzlich von außen auf den Körper wirkendes Ereignis, durch das man unfreiwillig eine Gesundheitsschädigung erleidet (§ 178 VVG), Eselsbrücke {{PAUKE}}.",
-      "Die {{Unfreiwilligkeit}} wird vermutet.",
-      "Der **erweiterte Unfallbegriff** nach den AUB 2020 umfasst erhöhte {{Kraftanstrengung}}, Dämpfe und Gase, Tauchunfälle und Rettungsmaßnahmen.",
-      "Meniskus und {{Bandscheiben}} sind bei Kraftanstrengung nicht versichert."
+      "Ein **Unfall**, bedeutet ein **{{plötzlich}}** von **{{außen|aussen}}** auf den Körper wirkendes Ereignis, durch das man **{{unfreiwillig}}** eine Gesundheitsschädigung erleidet (§ 178 VVG), Eselsbrücke {{PAUKE}}.",
+      "Dass es ungewollt war, wird {{vermutet}}.",
+      "Der **erweiterte Unfallbegriff** nach den AUB 2020 umfasst erhöhte **{{Kraftanstrengung}}**, Dämpfe und Gase, Tauchunfälle und Rettungsmaßnahmen.",
+      "Meniskus und {{Bandscheiben}} sind dabei nicht versichert."
      ]
     }
    ]
@@ -2228,12 +2227,12 @@
      "titel": "Privat vs. gesetzlich",
      "frage": "Vergleichen Sie die private und die gesetzliche Unfallversicherung. Wann zahlt wer?",
      "s": [
-      "Träger der privaten Unfallversicherung ist ein privater Versicherer, Träger der gesetzlichen die {{Berufsgenossenschaft}}.",
-      "Den Beitrag zahlt privat der Kunde selbst, gesetzlich der {{Arbeitgeber}}.",
-      "Privat gelten 2 Gefahrengruppen A und B, gesetzlich die {{Gefahrklassen}} der Berufsgenossenschaft.",
-      "Privat gilt der Unfallbegriff PAUKE, gesetzlich PAUKE plus {{Berufskrankheit}}.",
-      "Die private gilt {{24}} Stunden weltweit, die gesetzliche nur in der Arbeitszeit und auf Arbeitswegen in Deutschland, dafür gibt es gesetzlich Lohnfortzahlung.",
-      "Deshalb zahlt bei Arbeit und Arbeitsweg die Berufsgenossenschaft, in Freizeit und Haushalt nur die {{private}}, und beide können nebeneinander zahlen."
+      "**Träger**: privat ein privater Versicherer, gesetzlich die {{Berufsgenossenschaft|BG}}.",
+      "**Beitrag**: privat zahlt der Kunde selbst, gesetzlich der {{Arbeitgeber}}.",
+      "**Risiko**: privat gelten 2 Gefahrengruppen A und B, gesetzlich die {{Gefahrklassen}}.",
+      "**Unfallbegriff**: privat PAUKE, gesetzlich PAUKE plus {{Berufskrankheit|Berufskrankheiten}}.",
+      "**Geltung**: privat {{24}} Stunden weltweit, gesetzlich nur in der Arbeitszeit und auf Arbeitswegen, dafür gibt es gesetzlich Lohnfortzahlung.",
+      "Deshalb zahlt bei Arbeit und Arbeitsweg die **{{Berufsgenossenschaft|BG}}**, in Freizeit und Haushalt nur die **{{private|private Unfallversicherung}}**, und beide können **{{nebeneinander}}** zahlen."
      ]
     }
    ]
@@ -2332,11 +2331,11 @@
      "titel": "Wann gibt es eine Unfall-Rente?",
      "frage": "Welche Leistungsarten hat die private Unfallversicherung, und wann bekommt man eine Unfall-Rente?",
      "s": [
-      "Die **Einmalzahlung** gibt es ab {{1}} % Invalidität.",
-      "Die **Unfall-Rente** gibt es ab mindestens {{50}} % Invalidität, lebenslang und monatlich.",
-      "Die **Übergangsleistung** wird gezahlt, bis die {{Invalidität}} feststeht.",
-      "Dazu kommen Tagegeld, in der Regel höchstens 1 Jahr, und {{Krankenhaus}}-Tagegeld.",
-      "Außerdem gibt es Todesfall-Leistung, kosmetische Operationen sowie Such- und {{Bergungskosten}}."
+      "Die **{{Einmalzahlung|Invaliditätsleistung|Kapitalleistung}}** gibt es ab {{1}} % Invalidität.",
+      "Die **{{Unfall-Rente|Unfallrente}}** gibt es ab mindestens {{50}} % Invalidität, lebenslang und monatlich.",
+      "Die **{{Übergangsleistung}}** wird gezahlt, bis die Invalidität feststeht.",
+      "Dazu kommen **{{Tagegeld}}** für höchstens 1 Jahr und **{{Krankenhaustagegeld|Krankenhaus-Tagegeld}}**.",
+      "Außerdem gibt es {{Todesfallleistung|Todesfall-Leistung|Todesfallsumme}}, kosmetische Operationen sowie Such- und Bergungskosten."
      ]
     }
    ]
@@ -2473,9 +2472,9 @@
      "frage": "Wann liegt Invalidität vor, und welche Fristen müssen erfüllt sein?",
      "s": [
       "**Invalidität**, bedeutet die körperliche oder geistige Leistungsfähigkeit ist unfallbedingt {{dauerhaft}} beeinträchtigt.",
-      "Dauerhaft, bedeutet länger als {{3}} Jahre, und es ist keine Veränderung mehr zu erwarten.",
-      "Die Invalidität muss innerhalb von {{15}} Monaten nach dem Unfall eingetreten sein.",
-      "Sie muss innerhalb von 15 Monaten von einem Arzt {{schriftlich}} festgestellt sein, sonst besteht kein Anspruch."
+      "Das bedeutet länger als {{3}} Jahre, und es ist keine Veränderung mehr zu erwarten.",
+      "Die Invalidität muss innerhalb von **{{15}}** Monaten nach dem Unfall eingetreten sein.",
+      "Sie muss ebenfalls innerhalb dieser Frist von einem Arzt **{{schriftlich}}** festgestellt sein, sonst besteht kein Anspruch."
      ]
     }
    ]
@@ -2613,10 +2612,10 @@
      "s": [
       "**Progression**, bedeutet die Leistung steigt {{überproportional}} zum Invaliditätsgrad, oft erst ab 25 %.",
       "Beispiel Progression 300 %: Faktor 1 bis 25 %, Faktor {{3}} von 26 bis 50 %, Faktor 4 ab 51 %.",
-      "**Mehrleistung**, bedeutet zusätzlich X % der Versicherungssumme ab {{Y}} % Invalidität.",
-      "Die meisten Unfälle liegen unter {{50}} % Invalidität, deshalb wirkt eine hohe Progression selten.",
-      "Deshalb ist eine hohe {{Grundsumme}} mit 350 bis 500 % Progression besser als eine kleine Grundsumme mit 1.000 %.",
-      "Als Grundsumme bei Vollinvalidität rechnet man mit 30 Jahren etwa das {{6}}-fache, mit 40 Jahren das 5-fache und mit 50 Jahren das 4-fache Jahresbrutto."
+      "**Mehrleistung**, bedeutet {{zusätzlich}} X % der Versicherungssumme ab Y % Invalidität.",
+      "Die meisten Unfälle liegen unter 50 % Invalidität, deshalb wirkt eine hohe Progression **{{selten}}**.",
+      "Deshalb ist eine hohe **{{Grundsumme}}** mit 350 bis 500 % Progression besser als eine kleine mit 1.000 %.",
+      "Als Faustregel für Vollinvalidität rechnet man mit 30 Jahren etwa das {{6}}-fache, mit 40 Jahren das 5-fache und mit 50 Jahren das 4-fache Jahresbrutto."
      ]
     }
    ]
@@ -2668,11 +2667,11 @@
      "titel": "Betriebliche Unfallversicherung",
      "frage": "Was ist eine betriebliche Unfallversicherung, und was ist steuerlich zu beachten?",
      "s": [
-      "Bei der **betrieblichen Unfallversicherung** bietet der {{Arbeitgeber}} seinen Mitarbeitenden privaten Unfallschutz an.",
-      "Sie ergänzt die Berufsgenossenschaft und schließt die Lücke in der {{Freizeit}}.",
-      "Für den Arbeitgeber ist sie {{Betriebsausgabe}} und ein Personalinstrument.",
+      "Bei der betrieblichen Unfallversicherung bietet der **{{Arbeitgeber}}** seinen Mitarbeitenden privaten Unfallschutz an.",
+      "Sie ergänzt die Berufsgenossenschaft und schließt die Lücke in der **{{Freizeit}}**.",
+      "Für das Unternehmen ist sie {{Betriebsausgabe}} und ein Personalinstrument.",
       "Es gibt keine Doppelversicherung, die Leistung kommt immer {{zusätzlich}} zur Berufsgenossenschaft.",
-      "Für den Arbeitnehmer ist die Leistung ein {{geldwerter}} Vorteil und muss versteuert werden."
+      "Für den Arbeitnehmer ist die Leistung ein **{{geldwerter Vorteil|geldwerten Vorteil}}** und muss versteuert werden."
      ]
     }
    ]

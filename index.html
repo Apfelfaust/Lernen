@@ -43,7 +43,7 @@ nav button.on{color:var(--blue);font-weight:600}
 .head{position:sticky;top:var(--safe);z-index:10;background:var(--bg);margin:-6px -14px 0;padding:2px 14px 0;display:flex;flex-direction:column;gap:6px}
 .head .back{width:34px;height:34px;min-height:34px;background:none;margin-left:-8px}
 .head .bar,.head .bar>div{height:3px}
-.mq{font-size:15px;font-weight:400;line-height:1.45;color:var(--ink);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:pan-y;cursor:pointer;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.mq.open{display:block}
+.mq{font-size:17px;font-weight:500;line-height:1.45;color:var(--ink);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:pan-y;cursor:pointer;display:block}
 .htitle{background:#fff;border-radius:16px 16px 0 0;border-bottom:1px solid var(--line);padding:12px 14px 9px;margin-top:2px}
 .head:has(.htitle)+.card,.head:has(.htitle)+details.card{border-top-left-radius:0;border-top-right-radius:0;margin-top:-12px}
 .stages .wide{flex:2.2}
@@ -94,6 +94,7 @@ table.mx{display:table!important;width:auto;min-width:100%;font-size:13px}
 .zterm{width:100%;background:#fff;color:var(--blue-d);border-radius:14px;padding:14px 16px;font-weight:700;font-size:17px;line-height:1.3;text-align:center;min-height:76px;display:flex;align-items:center;justify-content:center;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere}
 .zdots{display:flex;gap:6px;justify-content:center}.zdots i{width:8px;height:8px;border-radius:4px;background:rgba(255,255,255,.35);display:block}.zdots i.c{background:#fff}.zdots i.d{background:rgba(255,255,255,.75)}.zdots i.c{width:20px}
 .tag{display:inline-block;font-size:11px;font-weight:700;background:var(--blue);color:#fff;border-radius:6px;padding:2px 6px;margin-bottom:4px}
+.gap.gb{font-weight:800}
 .gap{display:inline-block;min-width:80px;max-width:100%;height:34px;border:none;border-bottom:2px solid var(--blue);background:var(--blue-xl);border-radius:6px 6px 0 0;padding:0 8px;font-weight:600;font-size:15px;font-family:inherit;color:var(--blue-d);margin:2px 0}
 .gap.kbhid{background:transparent;border-bottom-color:transparent}
 .gap.bad{background:var(--red-l);border-color:var(--red);color:var(--red-d)}
@@ -135,6 +136,7 @@ textarea{width:100%;min-height:110px;border:1px solid #D5DAE1;border-radius:12px
 .badge.grey{background:#E8EBEF;color:var(--sub)}
 .dots{display:flex;gap:4px;flex-wrap:wrap}.dots i{width:10px;height:10px;border-radius:5px;background:#D5DAE1;display:block}
 .dots i.w{background:#A9C4F5}.dots i.s{background:var(--blue)}
+.mqb{margin:4px 0 8px}.mq .op{}.mq .qn{text-decoration:underline;text-decoration-color:var(--blue);text-decoration-thickness:2px;text-underline-offset:4px}
 .lab{font-size:11px;font-weight:700;color:var(--blue);letter-spacing:.05em;text-transform:uppercase;margin-bottom:6px}
 .step{display:flex;gap:10px;font-size:15px;line-height:1.5;padding:4px 0}.n{flex:none;width:22px;height:22px;border-radius:11px;background:var(--blue-l);color:var(--blue-d);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px}
 .steps{margin:0;padding-left:20px;font-size:14px;line-height:1.5}
@@ -931,6 +933,8 @@ function next(requeue){
   prepItem();render();window.scrollTo(0,0);
 }
 const bh=(t,sub)=>`<div><div style="font-size:17px;font-weight:700;line-height:1.3">${esc(t)}</div>${sub?`<div class="muted" style="margin-top:2px">${esc(sub)}</div>`:""}</div>`;
+const OPW=/\b(Nennen|Beschreiben|Erläutern|Erklären|Definieren|Grenzen|Vergleichen|Bewerten|Ordnen|Bilden|Geben|Gehen|Begründen|Berechnen|Stellen|Unterscheiden|Charakterisieren|abgrenzen|ab(?=[.?!,]| und)|zu(?=[.?!])|ein(?=[.?!])|beschreiben|erläutern|erklären|nennen|bewerten|vergleichen|grenzen)\b/g,QNW=/\b((?:(?:mindestens|je|jeweils) )?(?:zwei|drei|vier|fünf) (?:Punkte|Kriterien|Beispiele|Merkmale|Funktionen|Produkte)|(?:mindestens|je|jeweils) (?:zwei|drei|vier|fünf))(?![\wäöüß])/g,QN2=/(Sie )(zwei|drei|vier|fünf)(?![\wäöüß])/g;
+function opHL(s){return s.replace(OPW,'<span class="op">$1</span>').replace(QNW,'<span class="qn">$1</span>').replace(QN2,'$1<span class="qn">$2</span>')}
 function inject(h,H){return h.replace("<!--T-->",`<div class="htitle">${H}</div>`)}
 function restMin(){let m=0;for(let j=S.i;j<S.q.length;j++)m+=S.q[j].kind==='a'?3:1.5;return Math.max(1,Math.round(m))}
 function ringHTML(p,t){const r=19,c=2*Math.PI*r;return `<div class="ring" aria-label="noch etwa ${t} Minuten"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="${r}" fill="none" stroke="var(--line)" stroke-width="4"/><circle cx="22" cy="22" r="${r}" fill="none" stroke="var(--blue)" stroke-width="4" stroke-linecap="round" stroke-dasharray="${(c*p).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 22 22)"/></svg><b>${t<100?t:(t/60).toFixed(1).replace('.',',')}<small>${t<100?'min':'Std'}</small></b></div>`}
@@ -955,7 +959,7 @@ function mFrage(k,fid){return `<div class="card" style="display:flex;flex-direct
 function renderMuster(it,f,h,H){
   const k=it.k,u=S.ui,fid=it.fid;
   const lab=k.lab?k.lab:k.nr.startsWith("Fall")?k.nr:k.nr==="K"?"Zusatzfrage":k.nr.startsWith("BA")?"Verständnisfrage "+k.nr.slice(3)+" · Bilanzanalyse":"Verständnisfrage "+k.nr;
-  H=`<div class="lab" style="margin:0 0 4px">${esc(lab)}</div><div class="mq">${abk(esc(k.frage),fid)}</div><div id="mqh" class="muted" style="font-size:12px;margin-top:3px;display:none">Gedrückt halten, um die ganze Frage zu lesen</div>`;
+  H=`<div class="lab" style="margin:0 0 4px">${esc(lab)}</div><div class="mqb"><div class="mq">${abk(opHL(esc(k.frage)),fid)}</div></div><div id="mqh" class="muted" style="font-size:12px;margin-top:3px;display:none">Gedrückt halten, um die ganze Frage zu lesen</div>`;
   if(it.stage===1){
     if(k.bild)h+=`<div class="bsp"><div class="bh">Zum Vorstellen</div>${abk(rt(k.bild),fid)}</div>`;
     if(k.hinweis)h+=`<div class="acht"><div class="bh">Achtung</div>${abk(rt(k.hinweis),fid)}</div>`;
@@ -964,10 +968,11 @@ function renderMuster(it,f,h,H){
     let gi=0;const sols=[];
     h+=`<div class="card" style="display:flex;flex-direction:column;gap:12px"><b style="font-size:15px">Fülle die Lücken in der Klausurantwort.</b>`;
     k.s.forEach(x=>{
-      h+=`<div class="cloze">`+x.split(/\{\{(.*?)\}\}/).map((p,j)=>{
+      h+=`<div class="cloze">`+x.replace(/\*\*\{\{(.*?)\}\}\*\*/g,"{{\u0001$1}}").split(/\{\{(.*?)\}\}/).map((p,j)=>{
         if(j%2===0)return abk(rt(p),fid);
+        const gb=p[0]==="\u0001";if(gb)p=p.slice(1);
         const id=gi++;const sol=p.split("|")[0];sols.push(sol);const val=u.vals?.[id]??"";
-        const cls=u.checked&&!u.res[id]?"bad":"";
+        const cls=(u.checked&&!u.res[id]?"bad":"")+(gb?" gb":"");
         return `<input class="gap ${cls}" data-gap="${id}" value="${esc(val)}" size="${Math.max(6,sol.length+1)}" autocomplete="off" autocapitalize="off" spellcheck="false" ${u.checked?"readonly":""} aria-label="Lücke ${id+1}">`+(u.checked&&!u.res[id]?` <span style="color:var(--blue-d);font-weight:600;font-size:14px">→ ${esc(sol)}</span>`:"");
       }).join("")+`</div>`;
     });
@@ -1438,7 +1443,7 @@ async function offAll(){try{if(navigator.storage&&navigator.storage.persist)awai
   localStorage.setItem("offfull","1");const I=await offStatus();if(!I){toast("Keine Verbindung – bitte im WLAN starten");return}
   const fail=await offFetch([...I.changed,...I.unknown,...I.missing],"Lade Inhalte");toast(fail?`${fail} Dateien fehlen noch – später nochmal tippen`:"Alles offline verfügbar")}
 // Beim Start: Änderungen erkennen und nachladen (JSON zuerst, damit die App gleich aktuell ist)
-const APPV="v63";
+const APPV="v64";
 async function appStale(R){ // Inhalte sind neuer als die App: App frisch laden statt mit altem Code weiterzumachen
   if(!R||!R.app||R.app===APPV||R.offline)return false;
   if(sessionStorage.getItem("appreload")===R.app){toast("App-Update wird gerade noch verteilt – in ein paar Minuten neu öffnen");return false}
