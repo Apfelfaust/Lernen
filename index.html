@@ -43,7 +43,7 @@ nav button.on{color:var(--blue);font-weight:600}
 .head{position:sticky;top:var(--safe);z-index:10;background:var(--bg);margin:-6px -14px 0;padding:2px 14px 0;display:flex;flex-direction:column;gap:6px}
 .head .back{width:34px;height:34px;min-height:34px;background:none;margin-left:-8px}
 .head .bar,.head .bar>div{height:3px}
-.mq{font-size:17px;font-weight:500;line-height:1.45;color:var(--ink);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:pan-y;cursor:pointer;display:block}
+.mq{font-size:19px;font-weight:700;letter-spacing:-.01em;line-height:1.45;color:var(--ink);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:pan-y;cursor:pointer;display:block}
 .htitle{background:#fff;border-radius:16px 16px 0 0;border-bottom:1px solid var(--line);padding:12px 14px 9px;margin-top:2px}
 .head:has(.htitle)+.card,.head:has(.htitle)+details.card{border-top-left-radius:0;border-top-right-radius:0;margin-top:-12px}
 .stages .wide{flex:2.2}
@@ -94,7 +94,6 @@ table.mx{display:table!important;width:auto;min-width:100%;font-size:13px}
 .zterm{width:100%;background:#fff;color:var(--blue-d);border-radius:14px;padding:14px 16px;font-weight:700;font-size:17px;line-height:1.3;text-align:center;min-height:76px;display:flex;align-items:center;justify-content:center;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere}
 .zdots{display:flex;gap:6px;justify-content:center}.zdots i{width:8px;height:8px;border-radius:4px;background:rgba(255,255,255,.35);display:block}.zdots i.c{background:#fff}.zdots i.d{background:rgba(255,255,255,.75)}.zdots i.c{width:20px}
 .tag{display:inline-block;font-size:11px;font-weight:700;background:var(--blue);color:#fff;border-radius:6px;padding:2px 6px;margin-bottom:4px}
-.gap.gb{font-weight:800}
 .gap{display:inline-block;min-width:80px;max-width:100%;height:34px;border:none;border-bottom:2px solid var(--blue);background:var(--blue-xl);border-radius:6px 6px 0 0;padding:0 8px;font-weight:600;font-size:15px;font-family:inherit;color:var(--blue-d);margin:2px 0}
 .gap.kbhid{background:transparent;border-bottom-color:transparent}
 .gap.bad{background:var(--red-l);border-color:var(--red);color:var(--red-d)}
@@ -966,7 +965,7 @@ function renderMuster(it,f,h,H){
     h+=`<div class="card" style="display:flex;flex-direction:column;gap:10px">${mAnsHTML(k,fid)}</div><button class="btn-p" data-act="seen">Verstanden – weiter zu den Lücken</button>`;
   }else if(it.stage===2){
     let gi=0;const sols=[];
-    h+=`<div class="card" style="display:flex;flex-direction:column;gap:12px"><b style="font-size:15px">Fülle die Lücken in der Klausurantwort.</b>`;
+    h+=`<div class="card" style="display:flex;flex-direction:column;gap:12px"><span class="muted" style="font-size:13px">Fülle die Lücken in der Klausurantwort.</span>`;
     k.s.forEach(x=>{
       h+=`<div class="cloze">`+x.replace(/\*\*\{\{(.*?)\}\}\*\*/g,"{{\u0001$1}}").split(/\{\{(.*?)\}\}/).map((p,j)=>{
         if(j%2===0)return abk(rt(p),fid);
@@ -1443,7 +1442,7 @@ async function offAll(){try{if(navigator.storage&&navigator.storage.persist)awai
   localStorage.setItem("offfull","1");const I=await offStatus();if(!I){toast("Keine Verbindung – bitte im WLAN starten");return}
   const fail=await offFetch([...I.changed,...I.unknown,...I.missing],"Lade Inhalte");toast(fail?`${fail} Dateien fehlen noch – später nochmal tippen`:"Alles offline verfügbar")}
 // Beim Start: Änderungen erkennen und nachladen (JSON zuerst, damit die App gleich aktuell ist)
-const APPV="v64";
+const APPV="v65";
 async function appStale(R){ // Inhalte sind neuer als die App: App frisch laden statt mit altem Code weiterzumachen
   if(!R||!R.app||R.app===APPV||R.offline)return false;
   if(sessionStorage.getItem("appreload")===R.app){toast("App-Update wird gerade noch verteilt – in ein paar Minuten neu öffnen");return false}
