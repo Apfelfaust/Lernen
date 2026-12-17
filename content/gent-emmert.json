@@ -43,7 +43,7 @@
      "id": "rf-1",
      "typ": "muster",
      "nr": "rf-1",
-     "lab": "Gent-Emmert · Kapitel 3",
+     "lab": "Gent-Emmert · Rechtsformen",
      "titel": "Erlaubte Rechtsformen",
      "frage": "Welche Rechtsformen dürfen ein Versicherungsunternehmen betreiben – und warum ist das geregelt?",
      "s": [
@@ -120,7 +120,7 @@
      "id": "sp-1",
      "typ": "muster",
      "nr": "sp-1",
-     "lab": "Gent-Emmert · Kapitel 3",
+     "lab": "Gent-Emmert · Spartentrennungsprinzip",
      "titel": "Spartentrennung",
      "frage": "Was regelt das Spartentrennungsprinzip – und warum?",
      "s": [
@@ -202,7 +202,7 @@
      "id": "rm-1",
      "typ": "muster",
      "nr": "rm-1",
-     "lab": "Gent-Emmert · Kapitel 6",
+     "lab": "Gent-Emmert · Risikomerkmale",
      "titel": "Objektive und subjektive Merkmale",
      "frage": "Was sind Risikomerkmale – und wofür braucht man sie?",
      "s": [
@@ -314,7 +314,7 @@
      "id": "rvu-1",
      "typ": "muster",
      "nr": "rvu-1",
-     "lab": "Gent-Emmert · Kapitel 6",
+     "lab": "Gent-Emmert · Risiken eines Versicherers",
      "titel": "Vier Risikoarten",
      "frage": "Aus welchen Risikoarten setzt sich das Gesamtrisiko eines Versicherers zusammen?",
      "s": [
@@ -340,7 +340,7 @@
      "id": "rvu-2",
      "typ": "muster",
      "nr": "rvu-2",
-     "lab": "Gent-Emmert · Kapitel 6",
+     "lab": "Gent-Emmert · Versicherungstechnisches Risiko",
      "titel": "Versicherungstechnisches Risiko",
      "frage": "Welche vier Formen hat das versicherungstechnische Risiko?",
      "s": [
@@ -420,7 +420,7 @@
      "id": "farny-1",
      "typ": "muster",
      "nr": "farny-1",
-     "lab": "Gent-Emmert · Kapitel 6",
+     "lab": "Gent-Emmert · Versicherbarkeit nach Farny",
      "titel": "Fünf Kriterien",
      "frage": "Wann ist ein Risiko nach Farny versicherbar?",
      "s": [
@@ -487,7 +487,7 @@
      "id": "asym-1",
      "typ": "muster",
      "nr": "asym-1",
-     "lab": "Gent-Emmert · Kapitel 7",
+     "lab": "Gent-Emmert · Adverse Selektion",
      "titel": "Adverse Selektion",
      "frage": "Was ist Adverse Selektion – und was hilft dagegen?",
      "s": [
@@ -523,7 +523,7 @@
      "id": "asym-2",
      "typ": "muster",
      "nr": "asym-2",
-     "lab": "Gent-Emmert · Kapitel 7",
+     "lab": "Gent-Emmert · Moral Hazard",
      "titel": "Moral Hazard",
      "frage": "Was ist Moral Hazard – und was hilft dagegen?",
      "s": [
@@ -592,7 +592,7 @@
      "id": "aeq-1",
      "typ": "muster",
      "nr": "aeq-1",
-     "lab": "Gent-Emmert · Kapitel 7",
+     "lab": "Gent-Emmert · Äquivalenzprinzip",
      "titel": "Individuell und kollektiv",
      "frage": "Was besagt das Äquivalenzprinzip – individuell und kollektiv?",
      "s": [
@@ -710,7 +710,7 @@
      "id": "cr-1",
      "typ": "muster",
      "nr": "cr-1",
-     "lab": "Gent-Emmert · Kapitel 8",
+     "lab": "Gent-Emmert · Combined Ratio",
      "titel": "Combined Ratio deuten",
      "frage": "Was zeigt die Combined Ratio – und wie deutest du sie?",
      "s": [
@@ -806,7 +806,7 @@
      "id": "rpa-1",
      "typ": "muster",
      "nr": "rpa-1",
-     "lab": "Gent-Emmert · Kapitel 9",
+     "lab": "Gent-Emmert · Robotic Process Automation",
      "titel": "RPA und Kriterien",
      "frage": "Was ist RPA – und welche Prozesse eignen sich dafür?",
      "s": [
@@ -896,7 +896,7 @@
      "id": "bpmn-1",
      "typ": "muster",
      "nr": "bpmn-1",
-     "lab": "Gent-Emmert · Kapitel 9 · Folie 150",
+     "lab": "Gent-Emmert · GENO-BPMN",
      "titel": "Symbole",
      "frage": "Mit welchen Bausteinen zeichnest du einen Prozess in GENO-BPMN?",
      "s": [

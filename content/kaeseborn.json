@@ -45,7 +45,7 @@
      "id": "cr-1",
      "typ": "muster",
      "nr": "cr-1",
-     "lab": "Käseborn · Aufgabe 1 und 2",
+     "lab": "Käseborn · Combined Ratio",
      "titel": "Begriff und Formel",
      "frage": "Was ist die Combined Ratio, wie wird sie berechnet und was sagt sie aus?",
      "s": [
@@ -115,7 +115,7 @@
      "id": "crw-1",
      "typ": "muster",
      "nr": "crw-1",
-     "lab": "Käseborn · Aufgabe 1",
+     "lab": "Käseborn · Combined Ratio verbessern",
      "titel": "Verbessern",
      "frage": "Die CR einer Sparte liegt über 100 %. Mit welchen Maßnahmen kann der Versicherer sie verbessern?",
      "s": [
@@ -142,7 +142,7 @@
      "id": "crw-2",
      "typ": "muster",
      "nr": "crw-2",
-     "lab": "Käseborn · Aufgabe 1",
+     "lab": "Käseborn · Was wirkt auf die Combined Ratio?",
      "titel": "Wirkt oder wirkt nicht?",
      "frage": "Ordnen Sie zu: Welche Sachverhalte wirken auf die CR, welche nicht?",
      "s": [
@@ -216,7 +216,7 @@
      "id": "vt-1",
      "typ": "muster",
      "nr": "vt-1",
-     "lab": "Käseborn · Folie 14",
+     "lab": "Käseborn · Wachstumstreiberbaum",
      "titel": "Wachstumstreiberbaum",
      "frage": "Erklären Sie den Wachstumstreiberbaum im Vertrieb: Welche Zusammenhänge bestehen und welche Treiber gibt es?",
      "s": [
@@ -282,7 +282,7 @@
      "id": "bt-1",
      "typ": "muster",
      "nr": "bt-1",
-     "lab": "Käseborn · Folie 22",
+     "lab": "Käseborn · Kennzahlen-Cockpit",
      "titel": "Kennzahlen-Cockpit",
      "frage": "Nennen Sie die Kennzahlenkategorien zur Steuerung des Versicherungsbetriebs (Kundenservice) mit je mindestens einer Kennzahl und erklären Sie diese.",
      "s": [
@@ -349,7 +349,7 @@
      "id": "sd-1",
      "typ": "muster",
      "nr": "sd-1",
-     "lab": "Käseborn · Folie 39",
+     "lab": "Käseborn · Schadenperformance-Kennzahlen",
      "titel": "Stoßrichtungen",
      "frage": "Nennen und erklären Sie die drei Stoßrichtungen von Schadenperformance-Kennzahlen mit je drei Kennzahlen.",
      "s": [

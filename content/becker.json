@@ -186,7 +186,7 @@
      "id": "modell-2",
      "typ": "muster",
      "nr": "modell-2",
-     "lab": "Becker · Versicherungsmodell",
+     "lab": "Becker · Faire Prämie",
      "titel": "Faire Prämie",
      "frage": "Wann ist eine Prämie fair – und was folgt daraus für die Versicherungsgerade?",
      "s": [
@@ -633,7 +633,7 @@
      "id": "zeichnen-1",
      "typ": "muster",
      "nr": "zeichnen-1",
-     "lab": "Becker · Zeichnen",
+     "lab": "Becker · Zeichnen im Modell",
      "titel": "Zeichnung im Modell",
      "frage": "Wie fertigst du Schritt für Schritt eine Zeichnung im Versicherungsmodell an?",
      "s": [
@@ -874,7 +874,7 @@
      "id": "asym-1",
      "typ": "muster",
      "nr": "asym-1",
-     "lab": "Becker · Asymmetrische Information",
+     "lab": "Becker · Prinzipal und Agent",
      "titel": "Prinzipal und Agent",
      "frage": "Was ist asymmetrische Information – und was ist ein Agentur-Problem?",
      "s": [
@@ -911,7 +911,7 @@
      "id": "asym-2",
      "typ": "muster",
      "nr": "asym-2",
-     "lab": "Becker · Asymmetrische Information",
+     "lab": "Becker · Agentur-Probleme",
      "titel": "Drei Arten von Agentur-Problemen",
      "frage": "Welche drei Formen asymmetrischer Information gibt es – und zu welchem Problem führen sie?",
      "s": [
@@ -1018,7 +1018,7 @@
      "id": "loes-1",
      "typ": "muster",
      "nr": "loes-1",
-     "lab": "Becker · Lösungen Agentur-Probleme",
+     "lab": "Becker · Screening und Signaling",
      "titel": "Screening, Signaling, Reputation",
      "frage": "Was sind Screening, Signaling und Reputation?",
      "s": [
@@ -1065,7 +1065,7 @@
      "id": "loes-2",
      "typ": "muster",
      "nr": "loes-2",
-     "lab": "Becker · Lösungen Agentur-Probleme",
+     "lab": "Becker · Commitment und Bonding",
      "titel": "Anreizkompatible Verträge, Commitment, Bonding",
      "frage": "Welche Lösung passt zu welchem Agentur-Problem? Erkläre auch Commitment und Bonding.",
      "s": [
@@ -1261,7 +1261,7 @@
      "id": "akerlof-1",
      "typ": "muster",
      "nr": "akerlof-1",
-     "lab": "Becker · Akerlof",
+     "lab": "Becker · Market for Lemons",
      "titel": "Warum Lemons den Markt verdrängen",
      "frage": "Warum verdrängen „Lemons“ die guten Autos – und welche Art von Marktversagen ist das?",
      "s": [
@@ -1288,7 +1288,7 @@
      "id": "akerlof-2",
      "typ": "muster",
      "nr": "akerlof-2",
-     "lab": "Becker · Akerlof",
+     "lab": "Becker · Akerlof: weitere Beispiele",
      "titel": "Versicherung, Minderheiten, Gegenmaßnahmen",
      "frage": "Wo zeigt Akerlof das Problem noch – und was hilft dagegen?",
      "s": [
@@ -1360,7 +1360,7 @@
      "id": "as-1",
      "typ": "muster",
      "nr": "as-1",
-     "lab": "Becker · Adverse Selection",
+     "lab": "Becker · Separations- und Pool-Gleichgewicht",
      "titel": "Separations- und Pool-Gleichgewicht",
      "frage": "Was sind Separations- und Pool-Gleichgewicht – und warum sind beide bei symmetrischer Information effizient?",
      "s": [
@@ -1396,7 +1396,7 @@
      "id": "as-2",
      "typ": "muster",
      "nr": "as-2",
-     "lab": "Becker · Adverse Selection",
+     "lab": "Becker · Marktversagen durch Adverse Selection",
      "titel": "Warum Adverse Selection zu Marktversagen führt",
      "frage": "Warum gibt es bei asymmetrischer Information kein effizientes Gleichgewicht?",
      "s": [

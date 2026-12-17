@@ -136,6 +136,7 @@ textarea{width:100%;min-height:110px;border:1px solid #D5DAE1;border-radius:12px
 .dots{display:flex;gap:4px;flex-wrap:wrap}.dots i{width:10px;height:10px;border-radius:5px;background:#D5DAE1;display:block}
 .dots i.w{background:#A9C4F5}.dots i.s{background:var(--blue)}
 .mfol{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 0 12px;-webkit-overflow-scrolling:touch}.mfo{flex:0 0 100%;scroll-snap-align:start;margin:0}.mfm .mfo{flex-basis:88%}.mfi{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff;cursor:zoom-in}.mfi img{display:block;width:100%;height:auto}.mfs{position:absolute;border:2.5px solid #336DE6;border-radius:6px;pointer-events:none}.mfo figcaption{font-size:12px;color:var(--muted);margin-top:4px}
+.mtop{border-bottom-left-radius:0;border-bottom-right-radius:0;padding-top:14px}.mtop .mfol{margin-bottom:14px}.mtop+.card{border-top-left-radius:0;border-top-right-radius:0;margin-top:-12px;border-top:1px solid var(--line)}.mfol{max-width:640px}
 .mqb{margin:4px 0 8px}.mq .op{}.mq .qn{text-decoration:underline;text-decoration-color:var(--blue);text-decoration-thickness:2px;text-underline-offset:4px}
 .lab{font-size:11px;font-weight:700;color:var(--blue);letter-spacing:.05em;text-transform:uppercase;margin-bottom:6px}
 .step{display:flex;gap:10px;font-size:15px;line-height:1.5;padding:4px 0}.n{flex:none;width:22px;height:22px;border-radius:11px;background:var(--blue-l);color:var(--blue-d);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px}
@@ -956,12 +957,12 @@ function mAnsHTML(k,fid){
 }
 function mTab(t){return `<div class="mxw"><table class="mx"><tr>${t.kopf.map(c=>`<th>${rt(c)}</th>`).join("")}</tr>${t.zeilen.map(r=>`<tr>${r.map(c=>`<td>${rt(c)}</td>`).join("")}</tr>`).join("")}</table></div>`}
 function mFrage(k,fid){return `<div class="card" style="display:flex;flex-direction:column;gap:8px"><div class="lab" style="margin:0">${esc(k.lab?k.lab:k.nr.startsWith("Fall")||k.nr==="K"?"Avella":"Verständnisfrage "+k.nr)}</div><b style="font-size:16px;line-height:1.4">${abk(esc(k.frage),fid)}</b></div>`}
-function mFol(k){const n=k.folien.length;return `<div class="mfol${n>1?" mfm":""}">${k.folien.map(f=>`<figure class="mfo"><div class="mfi" data-act="zoom" data-src="content/${esc(f.img)}"><img src="content/${esc(f.img)}" loading="lazy" alt="Folie ${esc(String(f.folie))}" draggable="false"><div class="mfs" style="left:${f.spot[0]}%;top:${f.spot[1]}%;width:${f.spot[2]}%;height:${f.spot[3]}%"></div></div><figcaption>Folie ${esc(String(f.folie))}${n>1?" · wischen für mehr":""} · antippen = groß</figcaption></figure>`).join("")}</div>`}
+function mFol(k){const n=k.folien.length;return `<div class="mfol${n>1?" mfm":""}">${k.folien.map(f=>`<figure class="mfo"><div class="mfi" data-act="zoom" data-src="content/${esc(f.img)}"><img src="content/${esc(f.img)}" loading="lazy" alt="Folie ${esc(String(f.folie))}" draggable="false"><div class="mfs" style="left:${f.spot[0]}%;top:${f.spot[1]}%;width:${f.spot[2]}%;height:${f.spot[3]}%"></div></div><figcaption>Folie ${esc(String(f.folie))}</figcaption></figure>`).join("")}</div>`}
 function renderMuster(it,f,h,H){
   const k=it.k,u=S.ui,fid=it.fid;
   const lab=k.lab?k.lab:k.nr.startsWith("Fall")?k.nr:k.nr==="K"?"Zusatzfrage":k.nr.startsWith("BA")?"Verständnisfrage "+k.nr.slice(3)+" · Bilanzanalyse":"Verständnisfrage "+k.nr;
   H=`<div class="lab" style="margin:0 0 4px">${esc(lab)}</div><div class="mqb"><div class="mq">${abk(opHL(esc(k.frage)),fid)}</div></div><div id="mqh" class="muted" style="font-size:12px;margin-top:3px;display:none">Gedrückt halten, um die ganze Frage zu lesen</div>`;
-  if(k.folien&&k.folien.length)h+=mFol(k);
+  if(k.folien&&k.folien.length){h+=`<div class="card mtop">${mFol(k)}<div class="mqb"><div class="mq">${abk(opHL(esc(k.frage)),fid)}</div></div></div>`;H=`<div class="lab" style="margin:0">${esc(lab)}</div>`}
   if(it.stage===1){
     if(k.bild)h+=`<div class="bsp"><div class="bh">Zum Vorstellen</div>${abk(rt(k.bild),fid)}</div>`;
     if(k.hinweis)h+=`<div class="acht"><div class="bh">Achtung</div>${abk(rt(k.hinweis),fid)}</div>`;
@@ -1445,7 +1446,7 @@ async function offAll(){try{if(navigator.storage&&navigator.storage.persist)awai
   localStorage.setItem("offfull","1");const I=await offStatus();if(!I){toast("Keine Verbindung – bitte im WLAN starten");return}
   const fail=await offFetch([...I.changed,...I.unknown,...I.missing],"Lade Inhalte");toast(fail?`${fail} Dateien fehlen noch – später nochmal tippen`:"Alles offline verfügbar")}
 // Beim Start: Änderungen erkennen und nachladen (JSON zuerst, damit die App gleich aktuell ist)
-const APPV="v67";
+const APPV="v69";
 async function appStale(R){ // Inhalte sind neuer als die App: App frisch laden statt mit altem Code weiterzumachen
   if(!R||!R.app||R.app===APPV||R.offline)return false;
   if(sessionStorage.getItem("appreload")===R.app){toast("App-Update wird gerade noch verteilt – in ein paar Minuten neu öffnen");return false}
