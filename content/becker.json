@@ -1313,6 +1313,58 @@
    ]
   },
   {
+   "id": "vertrieb",
+   "ast": "Versicherungsvertrieb",
+   "titel": "Welche Argumente sprechen für das Provisionsabgabeverbot?",
+   "folien": "PK 1 · Aufgabe 2",
+   "art": "wissen",
+   "relevanz": "kern",
+   "ansehen": [
+    {
+     "typ": "frage",
+     "titel": "Was ist das Provisionsabgabeverbot?",
+     "inhalt": "Vermittler und Versicherer dürfen keinen Teil ihrer Provision als Rabatt an den Kunden weitergeben (§ 48b VAG, Bagatellgrenze 15 € pro Vertrag und Jahr). Becker fragt es in Probeklausur 1 als Rede mit mindestens fünf Argumenten ab (10 Punkte)."
+    }
+   ],
+   "puzzle": [
+    "Provision bezahlt die Beratung",
+    "Gleiches Risiko, gleicher Preis"
+   ],
+   "karten": [
+    {
+     "id": "pav-1",
+     "typ": "muster",
+     "nr": "pav-1",
+     "lab": "Becker · Provisionsabgabeverbot",
+     "titel": "Rede für das Provisionsabgabeverbot",
+     "frage": "Sie wurden zum neuen Präsidenten des GDV gewählt und sind zu einem Hearing des Verbraucherschutzministeriums eingeladen. Schreiben Sie ein kurzes Eingangsstatement, mit dem Sie für die Beibehaltung des Provisionsabgabeverbots plädieren, und greifen Sie dabei mindestens fünf der Ihnen aus der behandelten Literatur bekannten Argumente auf.",
+     "s": [
+      "Das Provisionsabgabeverbot, bedeutet Vermittler und Versicherer dürfen keinen Teil ihrer Provision als Rabatt an den Kunden {{weitergeben}}, geregelt in § {{48b}} VAG.",
+      "**{{Beratungsqualität}}**: Die Provision bezahlt die vorgeschriebene Beratung und {{Dokumentation}}, deshalb fehlen ohne sie Zeit und Geld dafür.",
+      "**{{Fehlanreize|Fehlanreize bei der Produktwahl}}**: Kunden würden den Vertrag mit dem höchsten Nachlass wählen statt den {{passenden|bedarfsgerechten}}.",
+      "**{{Gleichbehandlung}}**: Gleiches Risiko soll gleich viel kosten, sonst bekommen nur {{verhandlungsstarke}} Kunden einen Nachlass.",
+      "**{{Umdeckung|Umdeckung und Storno}}**: Nachlässe locken dazu, Verträge zu kündigen und neu abzuschließen, deshalb entstehen neue {{Abschlusskosten}} für Kunden und Kollektiv.",
+      "**{{Stornohaftung}}**: Kündigt der Kunde früh, muss der Vermittler die Provision zurückzahlen, die er schon weitergegeben hat, deshalb sind vor allem {{kleine}} Vermittler gefährdet.",
+      "**{{Transparenz}}**: Ein Rabattwettbewerb verdeckt die echten {{Tarifunterschiede}}, deshalb können Kunden schlechter vergleichen.",
+      "Gegenargument entkräften: Ein Nachlass spart nur {{kurzfristig}}, langfristig verliert der Kunde durch schlechtere Beratung.",
+      "Schlussappell: Verbraucherschutz heißt gute Beratung, nicht {{Rabattschlacht}}."
+     ],
+     "folien": [
+      {
+       "img": "aufg/becker/a-pk1-2.png",
+       "folie": "Probeklausur 1 · Aufgabe 2",
+       "spot": [
+        0,
+        0,
+        100,
+        100
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "adverse-selection",
    "ast": "Versicherungsmärkte: Adverse Selection und Moral Hazard",
    "titel": "Gibt es bei Adverse Selection ein effizientes Gleichgewicht auf dem Versicherungsmarkt?",
