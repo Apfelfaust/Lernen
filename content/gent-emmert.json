@@ -41,35 +41,16 @@
    "karten": [
     {
      "id": "rf-1",
+     "typ": "muster",
+     "nr": "rf-1",
+     "lab": "Gent-Emmert · Kapitel 3",
      "titel": "Erlaubte Rechtsformen",
      "frage": "Welche Rechtsformen dürfen ein Versicherungsunternehmen betreiben – und warum ist das geregelt?",
-     "kernpunkte": [
-      "Versicherte müssen sich oft jahrzehntelang auf ihren Versicherer verlassen können.",
-      "Deshalb erlaubt § 8 VAG nur dauerhafte, kapitalstarke und streng beaufsichtigte Rechtsformen.",
-      "Erlaubt sind AG (auch SE), VVaG und öffentlich-rechtliche Versicherer.",
-      "Nicht erlaubt sind Einzelkaufleute, Personengesellschaften, GmbH und Genossenschaften."
-     ],
-     "zuordnen": [
-      [
-       "Aktiengesellschaft",
-       "Erlaubte Rechtsform – auch als Europäische Gesellschaft (SE)"
-      ],
-      [
-       "VVaG",
-       "Versicherungsverein auf Gegenseitigkeit – die Versicherten sind zugleich Mitglieder"
-      ],
-      [
-       "öffentlich-rechtlicher Versicherer",
-       "Erlaubt als Körperschaft oder Anstalt des öffentlichen Rechts"
-      ],
-      [
-       "GmbH",
-       "Darf keine Versicherung betreiben"
-      ]
-     ],
-     "luecken": [
-      "Die zulässigen Rechtsformen regelt § {{8}} VAG.",
-      "Ein Versicherungsverein auf Gegenseitigkeit heißt abgekürzt {{VVaG}}."
+     "s": [
+      "Versicherte müssen sich oft {{jahrzehntelang}} auf ihren Versicherer verlassen können.",
+      "Deshalb erlaubt § {{8}} VAG nur dauerhafte, kapitalstarke und streng beaufsichtigte Rechtsformen.",
+      "Erlaubt sind die **{{Aktiengesellschaft|AG}}**, auch als Europäische Gesellschaft (SE), der **{{Versicherungsverein auf Gegenseitigkeit|VVaG}}** und **{{öffentlich-rechtliche|öffentlich rechtliche}}** Versicherer.",
+      "Nicht erlaubt sind Einzelkaufleute, Personengesellschaften, die {{GmbH}} und Genossenschaften."
      ]
     }
    ]
@@ -105,17 +86,16 @@
    "karten": [
     {
      "id": "sp-1",
+     "typ": "muster",
+     "nr": "sp-1",
+     "lab": "Gent-Emmert · Kapitel 3",
      "titel": "Spartentrennung",
      "frage": "Was regelt das Spartentrennungsprinzip – und warum?",
-     "kernpunkte": [
-      "Lebensversicherung und substitutive Krankenversicherung dürfen nicht mit anderen Sparten in einem Unternehmen betrieben werden.",
-      "Das angesparte Geld der Versicherten soll keine anderen Sparten mitfinanzieren – keine Quersubventionierung.",
-      "Deshalb haben Konzerne eigene Gesellschaften je Sparte.",
-      "Beim Rechtsschutz muss ein Kompositversicherer die Schadenregulierung auslagern, um Interessenkonflikte zu vermeiden."
-     ],
-     "luecken": [
-      "Lebensversicherung und {{substitutive Krankenversicherung|Krankenversicherung}} müssen getrennt betrieben werden.",
-      "Ziel ist, eine {{Quersubventionierung}} anderer Sparten zu verhindern."
+     "s": [
+      "Das Spartentrennungsprinzip, bedeutet die **{{Lebensversicherung}}** und die **{{substitutive Krankenversicherung|Krankenversicherung|substitutive KV}}** dürfen nicht mit anderen Sparten in einem Unternehmen betrieben werden.",
+      "Der Grund: Das angesparte Geld der Versicherten soll keine anderen Sparten mitfinanzieren, also keine **{{Quersubventionierung}}**.",
+      "Deshalb haben Konzerne eigene {{Gesellschaften}} je Sparte.",
+      "Beim **Rechtsschutz** muss ein Kompositversicherer die {{Schadenregulierung}} auslagern, um {{Interessenkonflikte}} zu vermeiden."
      ]
     }
    ]
@@ -156,35 +136,16 @@
    "karten": [
     {
      "id": "rm-1",
+     "typ": "muster",
+     "nr": "rm-1",
+     "lab": "Gent-Emmert · Kapitel 6",
      "titel": "Objektive und subjektive Merkmale",
      "frage": "Was sind Risikomerkmale – und wofür braucht man sie?",
-     "kernpunkte": [
-      "Risikomerkmale sind Eigenschaften, die mit Schadenhäufigkeit und Schadenhöhe zusammenhängen.",
-      "Mit ihnen bildet der Versicherer Risikoklassen – die Grundlage für die Prämie.",
-      "Objektive Merkmale hängen nicht vom Verhalten ab, z. B. Alter oder Bauart.",
-      "Subjektive Merkmale hängen vom Verhalten ab, z. B. Fahrleistung – hier spielt Moral Hazard hinein."
-     ],
-     "zuordnen": [
-      [
-       "objektives Risikomerkmal",
-       "Hängt nicht vom Verhalten ab, z. B. das Alter oder die Bauart eines Gebäudes"
-      ],
-      [
-       "subjektives Risikomerkmal",
-       "Hängt vom Verhalten ab, z. B. jährliche Fahrleistung oder Abstellplatz"
-      ],
-      [
-       "Risikoklasse",
-       "Gruppe möglichst gleichartiger Risiken, für die dieselbe Prämie gilt"
-      ],
-      [
-       "Moral Hazard",
-       "Der Kunde verhält sich wegen der Versicherung weniger vorsichtig"
-      ]
-     ],
-     "luecken": [
-      "Mit Risikomerkmalen bildet der Versicherer {{Risikoklassen}}.",
-      "Die jährliche Fahrleistung ist ein {{subjektives}} Risikomerkmal."
+     "s": [
+      "Risikomerkmale, bedeutet Eigenschaften, die mit Schaden{{häufigkeit}} und Schaden{{höhe}} zusammenhängen.",
+      "Mit ihnen bildet der Versicherer **{{Risikoklassen}}**, deshalb sind sie die Grundlage für die {{Prämie}}.",
+      "**{{Objektive}}** Merkmale hängen nicht vom Verhalten ab, zum Beispiel Alter oder {{Bauart}}.",
+      "**{{Subjektive}}** Merkmale hängen vom Verhalten ab, zum Beispiel die Fahrleistung, deshalb spielt hier {{Moral Hazard}} hinein."
      ]
     }
    ]
@@ -265,64 +226,30 @@
    "karten": [
     {
      "id": "rvu-1",
+     "typ": "muster",
+     "nr": "rvu-1",
+     "lab": "Gent-Emmert · Kapitel 6",
      "titel": "Vier Risikoarten",
      "frage": "Aus welchen Risikoarten setzt sich das Gesamtrisiko eines Versicherers zusammen?",
-     "kernpunkte": [
-      "Allgemeines Unternehmensrisiko, z. B. falsche Strategie.",
-      "Versicherungstechnisches Risiko: Die Schäden fallen anders aus als kalkuliert.",
-      "Kapitalanlagerisiko: Angelegte Gelder verlieren an Wert.",
-      "Sonstige bzw. operationelle Risiken, z. B. IT-Ausfälle."
-     ],
-     "zuordnen": [
-      [
-       "allgemeines Unternehmensrisiko",
-       "Risiken, die jedes Unternehmen hat, z. B. eine falsche Strategie"
-      ],
-      [
-       "versicherungstechnisches Risiko",
-       "Die Schäden fallen anders aus als kalkuliert"
-      ],
-      [
-       "Kapitalanlagerisiko",
-       "Die angelegten Gelder verlieren durch Kurs- oder Zinsänderungen an Wert"
-      ],
-      [
-       "operationelles Risiko",
-       "Übrige Risiken wie IT-Ausfälle oder rechtliche Probleme"
-      ]
+     "s": [
+      "Das **{{allgemeine Unternehmensrisiko|Unternehmensrisiko}}**, zum Beispiel eine falsche {{Strategie}}.",
+      "Das **{{versicherungstechnische Risiko|versicherungstechnische}}**, bedeutet die Schäden fallen anders aus als {{kalkuliert}}.",
+      "Das **{{Kapitalanlagerisiko}}**, bedeutet angelegte Gelder verlieren an {{Wert}}.",
+      "Die **{{sonstigen|operationellen|sonstige|operationelle}}** bzw. operationellen Risiken, zum Beispiel {{IT-Ausfälle|IT-Ausfall}}."
      ]
     },
     {
      "id": "rvu-2",
+     "typ": "muster",
+     "nr": "rvu-2",
+     "lab": "Gent-Emmert · Kapitel 6",
      "titel": "Versicherungstechnisches Risiko",
      "frage": "Welche vier Formen hat das versicherungstechnische Risiko?",
-     "kernpunkte": [
-      "Zufallsrisiko: Schäden schwanken zufällig in Anzahl und Höhe.",
-      "Änderungsrisiko: Bedingungen ändern sich nach der Kalkulation, z. B. Klimawandel.",
-      "Irrtumsrisiko: Die Kalkulation ist von Anfang an falsch.",
-      "Asymmetrische Information: Adverse Selektion und Moral Hazard."
-     ],
-     "zuordnen": [
-      [
-       "Zufallsrisiko",
-       "Schadenanzahl und Schadenhöhe schwanken rein zufällig"
-      ],
-      [
-       "Änderungsrisiko",
-       "Nach der Kalkulation ändern sich die Bedingungen, z. B. durch Klimawandel"
-      ],
-      [
-       "Irrtumsrisiko",
-       "Die Kalkulation war von Anfang an falsch, z. B. wegen falscher Daten"
-      ],
-      [
-       "asymmetrische Information",
-       "Der Kunde weiß mehr über sein Risiko als der Versicherer"
-      ]
-     ],
-     "luecken": [
-      "Steigende Schäden durch Klimawandel sind ein {{Änderungsrisiko}}.",
-      "Eine Kalkulation mit falschen Daten ist ein {{Irrtumsrisiko}}."
+     "s": [
+      "Das **{{Zufallsrisiko}}**, bedeutet die Schäden schwanken zufällig in Anzahl und Höhe.",
+      "Das **{{Änderungsrisiko}}**, bedeutet die Bedingungen ändern sich nach der Kalkulation, zum Beispiel durch den {{Klimawandel}}.",
+      "Das **{{Irrtumsrisiko}}**, bedeutet die Kalkulation ist von Anfang an falsch.",
+      "Die **{{asymmetrische Information|asymmetrische Informationen}}**, bedeutet {{Adverse Selektion}} und Moral Hazard."
      ]
     }
    ]
@@ -381,40 +308,17 @@
    "karten": [
     {
      "id": "farny-1",
+     "typ": "muster",
+     "nr": "farny-1",
+     "lab": "Gent-Emmert · Kapitel 6",
      "titel": "Fünf Kriterien",
      "frage": "Wann ist ein Risiko nach Farny versicherbar?",
-     "kernpunkte": [
-      "Zufälligkeit: Ob, wann und wie hoch ein Schaden entsteht, ist ungewiss.",
-      "Schätzbarkeit: Wahrscheinlichkeit und Höhe lassen sich schätzen.",
-      "Eindeutigkeit: Es ist klar, was versichert ist.",
-      "Unabhängigkeit: Schäden treten nicht alle gleichzeitig auf – kein Kumul.",
-      "Größe: Der mögliche Schaden bleibt unter einer tragbaren Obergrenze."
-     ],
-     "zuordnen": [
-      [
-       "Zufälligkeit",
-       "Ob und wann ein Schaden entsteht, ist ungewiss und nicht vom Kunden steuerbar"
-      ],
-      [
-       "Schätzbarkeit",
-       "Wahrscheinlichkeit und Höhe der Schäden lassen sich berechnen"
-      ],
-      [
-       "Eindeutigkeit",
-       "Es ist klar festgelegt, welche Gefahren, Personen und Sachen versichert sind"
-      ],
-      [
-       "Unabhängigkeit",
-       "Die Schäden treten nicht alle gleichzeitig auf, wie es bei einer Pandemie wäre"
-      ],
-      [
-       "Größe",
-       "Der mögliche Schaden bleibt unter dem, was der Versicherer tragen kann"
-      ]
-     ],
-     "luecken": [
-      "Eine Pandemie verletzt das Kriterium der {{Unabhängigkeit}}.",
-      "Farny nennt {{5|fünf}} Kriterien der Versicherbarkeit."
+     "s": [
+      "Die **{{Zufälligkeit}}**, bedeutet ob, wann und wie hoch ein Schaden entsteht, ist ungewiss.",
+      "Die **{{Schätzbarkeit}}**, bedeutet Wahrscheinlichkeit und Höhe lassen sich abschätzen.",
+      "Die **{{Eindeutigkeit}}**, bedeutet es ist klar, was versichert ist.",
+      "Die **{{Unabhängigkeit}}**, bedeutet Schäden treten nicht alle gleichzeitig auf, also kein {{Kumul}}, deshalb verletzt zum Beispiel eine Pandemie dieses Kriterium.",
+      "Die **{{Größe}}**, bedeutet der mögliche Schaden bleibt unter einer tragbaren {{Obergrenze}}."
      ]
     }
    ]
@@ -459,49 +363,29 @@
    "karten": [
     {
      "id": "asym-1",
+     "typ": "muster",
+     "nr": "asym-1",
+     "lab": "Gent-Emmert · Kapitel 7",
      "titel": "Adverse Selektion",
      "frage": "Was ist Adverse Selektion – und was hilft dagegen?",
-     "kernpunkte": [
-      "Adverse Selektion entsteht vor Vertragsabschluss: Der Kunde kennt sein Risiko besser.",
-      "Der Versicherer verlangt einen Durchschnittspreis, für gute Risiken ist er zu teuer.",
-      "Gute Risiken verzichten, übrig bleiben die schlechten.",
-      "Dagegen helfen Screening, z. B. Gesundheitsfragen, und Tarifdifferenzierung."
-     ],
-     "zuordnen": [
-      [
-       "Screening",
-       "Der Versicherer fragt Informationen ab, z. B. Gesundheitsfragen vor Vertragsschluss"
-      ],
-      [
-       "Tarifdifferenzierung",
-       "Unterschiedliche Preise je nach Risikomerkmal, z. B. nach Alter"
-      ],
-      [
-       "Selbstbeteiligung",
-       "Der Kunde trägt einen Teil des Schadens selbst und wird dadurch vorsichtiger"
-      ],
-      [
-       "Bonus-Malus-System",
-       "Schadenfreie Kunden zahlen weniger, z. B. über Schadenfreiheitsklassen in Kfz"
-      ]
-     ],
-     "luecken": [
-      "Adverse Selektion entsteht {{vor}} Vertragsabschluss.",
-      "Gesundheitsfragen sind ein Beispiel für {{Screening}}."
+     "s": [
+      "Adverse Selektion, bedeutet sie entsteht **{{vor}}** Vertragsabschluss, weil der Kunde sein Risiko {{besser}} kennt als der Versicherer.",
+      "Der Versicherer verlangt deshalb einen {{Durchschnittspreis}}, und für gute Risiken ist der zu teuer.",
+      "Gute Risiken verzichten, übrig bleiben die {{schlechten}}.",
+      "Dagegen helfen **{{Screening}}**, zum Beispiel {{Gesundheitsfragen}}, und **{{Tarifdifferenzierung}}**."
      ]
     },
     {
      "id": "asym-2",
+     "typ": "muster",
+     "nr": "asym-2",
+     "lab": "Gent-Emmert · Kapitel 7",
      "titel": "Moral Hazard",
      "frage": "Was ist Moral Hazard – und was hilft dagegen?",
-     "kernpunkte": [
-      "Moral Hazard entsteht nach Vertragsabschluss: Der Kunde wird weniger vorsichtig, weil er versichert ist.",
-      "Beispiel: das nicht abgeschlossene Fahrrad in der WG.",
-      "Dagegen helfen Selbstbeteiligung, Obliegenheiten mit Leistungskürzung und Bonus-Malus-Systeme."
-     ],
-     "luecken": [
-      "Moral Hazard entsteht {{nach}} Vertragsabschluss.",
-      "Die Pflicht, das Fahrrad abzuschließen, ist eine {{Obliegenheit}}."
+     "s": [
+      "Moral Hazard, bedeutet er entsteht **{{nach}}** Vertragsabschluss, weil der Kunde weniger {{vorsichtig}} ist, sobald er versichert ist.",
+      "Beispiel: das nicht abgeschlossene {{Fahrrad}} in der WG.",
+      "Dagegen helfen **{{Selbstbeteiligung|Selbstbehalt}}**, **{{Obliegenheiten|Obliegenheit}}** mit Leistungskürzung und **{{Bonus-Malus-Systeme|Bonus-Malus|Bonus-Malus-System}}**."
      ]
     }
    ]
@@ -550,35 +434,16 @@
    "karten": [
     {
      "id": "aeq-1",
+     "typ": "muster",
+     "nr": "aeq-1",
+     "lab": "Gent-Emmert · Kapitel 7",
      "titel": "Individuell und kollektiv",
      "frage": "Was besagt das Äquivalenzprinzip – individuell und kollektiv?",
-     "kernpunkte": [
-      "Die reine Risikoprämie soll dem Erwartungswert der Schäden entsprechen – eine faire Wette.",
-      "Individuell: Jedes einzelne Risiko zahlt genau seinen eigenen Schadenerwartungswert.",
-      "Kollektiv: Der ganze Bestand bringt mindestens so viel Prämie auf, wie Schäden erwartet werden.",
-      "Beispiel Glücksrad: 1/100 · 500 € = 5 € fairer Einsatz."
-     ],
-     "zuordnen": [
-      [
-       "individuelles Äquivalenzprinzip",
-       "Jedes einzelne Risiko zahlt genau seinen eigenen Schadenerwartungswert"
-      ],
-      [
-       "kollektives Äquivalenzprinzip",
-       "Der ganze Bestand zahlt mindestens so viel, wie insgesamt an Schäden erwartet wird"
-      ],
-      [
-       "reine Risikoprämie",
-       "Prämienteil, der nur den erwarteten Schaden deckt – ohne Kosten und Gewinn"
-      ],
-      [
-       "faire Wette",
-       "Einsatz entspricht genau dem erwarteten Gewinn"
-      ]
-     ],
-     "luecken": [
-      "Die reine Risikoprämie entspricht dem {{Erwartungswert|Schadenerwartungswert}} der Schäden.",
-      "Beim individuellen Äquivalenzprinzip zahlt jedes Risiko {{genau|exakt|gleich}} seinen Erwartungswert."
+     "s": [
+      "Das Äquivalenzprinzip, bedeutet die reine Risikoprämie entspricht dem **{{Erwartungswert|Schadenerwartungswert}}** der Schäden, also einer {{fairen}} Wette.",
+      "**{{Individuell}}**, bedeutet jedes einzelne Risiko zahlt genau seinen eigenen erwarteten Schaden.",
+      "**{{Kollektiv}}**, bedeutet der ganze Bestand bringt {{mindestens}} so viel Prämie auf, wie Schäden erwartet werden.",
+      "Beispiel Glücksrad: 1/100 × 500 € = {{5}} € fairer Einsatz."
      ]
     }
    ]
@@ -665,17 +530,16 @@
    "karten": [
     {
      "id": "cr-1",
+     "typ": "muster",
+     "nr": "cr-1",
+     "lab": "Gent-Emmert · Kapitel 8",
      "titel": "Combined Ratio deuten",
      "frage": "Was zeigt die Combined Ratio – und wie deutest du sie?",
-     "kernpunkte": [
-      "CR = (Schäden + Verwaltungskosten + Abschlusskosten) ÷ Nettoprämien.",
-      "Sie zeigt, ob das reine Versicherungsgeschäft profitabel ist; Kapitalerträge bleiben außen vor.",
-      "Unter 100 %: Das Versicherungsgeschäft macht Gewinn.",
-      "Über 100 %: Das Kerngeschäft macht Verlust, Gewinn nur über Kapitalerträge."
-     ],
-     "luecken": [
-      "Eine CR über 100 % bedeutet einen {{Verlust}} im Kerngeschäft.",
-      "In der Combined Ratio bleiben die {{Kapitalerträge}} außen vor."
+     "s": [
+      "Die Combined Ratio = (Schäden + {{Verwaltungskosten}} + {{Abschlusskosten}}) ÷ {{Nettoprämien|Prämien|Beiträge}}.",
+      "Sie zeigt, ob das reine {{Versicherungsgeschäft}} profitabel ist, deshalb bleiben die **{{Kapitalerträge}}** außen vor.",
+      "Unter {{100}} %, bedeutet das Kerngeschäft macht {{Gewinn}}.",
+      "Über 100 %, bedeutet das Kerngeschäft macht {{Verlust}}, und Geld verdient der Versicherer nur noch über die Geldanlage."
      ]
     }
    ]
@@ -740,35 +604,16 @@
    "karten": [
     {
      "id": "rpa-1",
+     "typ": "muster",
+     "nr": "rpa-1",
+     "lab": "Gent-Emmert · Kapitel 9",
      "titel": "RPA und Kriterien",
      "frage": "Was ist RPA – und welche Prozesse eignen sich dafür?",
-     "kernpunkte": [
-      "RPA ist eine Software, die Programme über die Benutzeroberfläche bedient wie ein Mensch.",
-      "Sie übernimmt wiederkehrende, regelbasierte Aufgaben ohne tiefe Eingriffe in die IT.",
-      "Nutzen: mehr Effizienz und Qualität, geringere Kosten, zufriedenere Kunden.",
-      "Geeignet sind Prozesse mit hohem Volumen, klaren Regeln, standardisiertem Input, Stabilität und Wirtschaftlichkeit."
-     ],
-     "zuordnen": [
-      [
-       "Regelbasiert",
-       "Der Prozess folgt klaren Anweisungen ohne individuelle Entscheidungen"
-      ],
-      [
-       "Standardisierter Input",
-       "Die Eingangsdaten sind einheitlich und digital lesbar"
-      ],
-      [
-       "Stabilität",
-       "Der Prozess hat wenige Ausnahmen und es sind keine Änderungen geplant"
-      ],
-      [
-       "Wirtschaftlichkeit",
-       "Die Automatisierung spart so viel, dass sich der Aufwand lohnt"
-      ]
-     ],
-     "luecken": [
-      "RPA bedient Programme über die {{Benutzeroberfläche|Oberfläche}} wie ein Mensch.",
-      "RPA ist eine {{Software}}, kein echter Roboter."
+     "s": [
+      "RPA, bedeutet Robotic Process Automation, also eine **{{Software}}**, die Programme über die **{{Benutzeroberfläche|Oberfläche}}** bedient wie ein Mensch.",
+      "Sie übernimmt {{wiederkehrende}}, {{regelbasierte}} Aufgaben ohne tiefe Eingriffe in die IT.",
+      "Der Nutzen: mehr {{Effizienz}} und Qualität, geringere Kosten und zufriedenere Kunden.",
+      "Geeignet sind Prozesse mit hohem **{{Volumen}}**, klaren **{{Regeln}}**, **{{standardisiertem}}** Input, Stabilität und Wirtschaftlichkeit."
      ]
     }
    ]
@@ -827,36 +672,17 @@
    "karten": [
     {
      "id": "bpmn-1",
+     "typ": "muster",
+     "nr": "bpmn-1",
+     "lab": "Gent-Emmert · Kapitel 9 · Folie 150",
      "titel": "Symbole",
      "frage": "Mit welchen Bausteinen zeichnest du einen Prozess in GENO-BPMN?",
-     "kernpunkte": [
-      "Aktivität: eine einzelne Tätigkeit, als Rechteck.",
-      "Ereignis: Start, Zwischenereignis oder Ende, als Kreis.",
-      "Teilprozess: ausgelagerter Prozessteil, Rechteck mit Plus.",
-      "Gateway: UND- oder ODER-Weiche, als Raute.",
-      "Datenobjekt sowie Pool und Lane für Beteiligte und Abteilungen."
-     ],
-     "zuordnen": [
-      [
-       "Aktivität",
-       "Eine einzelne Tätigkeit, gezeichnet als Rechteck"
-      ],
-      [
-       "Ereignis",
-       "Start, Zwischenereignis oder Ende, gezeichnet als Kreis"
-      ],
-      [
-       "Gateway",
-       "UND- oder ODER-Weiche, gezeichnet als Raute"
-      ],
-      [
-       "Teilprozess",
-       "Ausgelagerter Prozessteil, Rechteck mit Plus-Zeichen"
-      ],
-      [
-       "Lane",
-       "Bahn für einen Beteiligten oder eine Abteilung im Prozess"
-      ]
+     "s": [
+      "Die **{{Aktivität}}**, bedeutet eine einzelne Tätigkeit, gezeichnet als {{Rechteck}}.",
+      "Das **{{Ereignis}}**, bedeutet Start, Zwischenschritt oder Ende eines Ablaufs, gezeichnet als {{Kreis}}.",
+      "Der **{{Teilprozess}}**, bedeutet ein ausgelagerter Prozessteil, gezeichnet wie eine Tätigkeit, aber mit {{Plus}}.",
+      "Das **{{Gateway}}**, bedeutet eine UND- oder ODER-Weiche, gezeichnet als {{Raute}}.",
+      "Dazu kommen das **{{Datenobjekt}}** sowie **{{Pool}}** und **{{Lane}}** für Beteiligte und Abteilungen."
      ]
     }
    ]

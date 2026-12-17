@@ -43,32 +43,17 @@
    "karten": [
     {
      "id": "cr-1",
+     "typ": "muster",
+     "nr": "cr-1",
+     "lab": "Käseborn · Aufgabe 1 und 2",
      "titel": "Begriff und Formel",
      "frage": "Was ist die Combined Ratio, wie wird sie berechnet und was sagt sie aus?",
-     "kernpunkte": [
-      "**Schaden-Kosten-Quote**, versicherungstechnische Rentabilitätskennzahl (Schaden/Unfall).",
-      "**CR = Schadenquote + Kostenquote**, jeweils bezogen auf die verdienten Beiträge.",
-      "**Unter 100 %** → Gewinn aus dem Versicherungsgeschäft; über 100 % → technischer Verlust.",
-      "Misst **ausschließlich**, ob die Versicherungslösung funktioniert – **ohne** Kapitalanlage und Steuern.",
-      "Kritik: über Schadenreservierung beeinflussbar, Kapitalanlageergebnis fehlt."
-     ],
-     "zuordnen": [
-      [
-       "Schadenquote",
-       "Schadenaufwand ÷ Beiträge"
-      ],
-      [
-       "Kostenquote",
-       "Betriebsaufwand ÷ Beiträge"
-      ],
-      [
-       "Combined Ratio",
-       "Schadenquote + Kostenquote"
-      ]
-     ],
-     "luecken": [
-      "Die Combined Ratio heißt auf Deutsch {{Schaden-Kosten-Quote|Schadenkostenquote}}.",
-      "Liegt die CR unter {{100}} %, verdient das VU mit dem Versicherungsgeschäft Geld."
+     "s": [
+      "Die Combined Ratio, bedeutet **{{Schaden-Kosten-Quote|Schadenkostenquote|Schaden-Kostenquote}}**, deshalb ist sie die Kennzahl für die Rentabilität des **{{versicherungstechnischen|versicherungstechnisch}}** Geschäfts in der Schaden- und Unfallversicherung.",
+      "Berechnet wird sie als {{Schadenquote}} + {{Kostenquote}}: Schadenaufwand geteilt durch die verdienten Beiträge plus Betriebsaufwand geteilt durch die verdienten Beiträge.",
+      "Liegt sie unter {{100}} %, verdient der Versicherer mit dem Versicherungsgeschäft {{Geld|Gewinn}}, darüber macht er einen technischen Verlust.",
+      "Sie misst ausschließlich, ob die Versicherungslösung funktioniert, deshalb bleiben **{{Kapitalanlage|Kapitalanlageergebnis|Kapitalerträge}}** und **{{Steuern}}** draußen.",
+      "Kritik: Sie ist über die {{Schadenreservierung|Schadenrückstellung|Reservierung}} beeinflussbar, und das Anlageergebnis fehlt."
      ]
     }
    ]
@@ -116,49 +101,31 @@
    "karten": [
     {
      "id": "crw-1",
+     "typ": "muster",
+     "nr": "crw-1",
+     "lab": "Käseborn · Aufgabe 1",
      "titel": "Verbessern",
      "frage": "Die CR einer Sparte liegt über 100 %. Mit welchen Maßnahmen kann der Versicherer sie verbessern?",
-     "kernpunkte": [
-      "**Schäden senken**: Schadenregulierung verschärfen, Betrug erkennen, Partnernetzwerke (Werkstätten), Prävention.",
-      "**Abschlusskosten senken**: Provisionen/Courtage nachverhandeln, weniger Werbung, keine Rabattaktionen.",
-      "**Verwaltungskosten senken**: Outsourcing (Kantine, Druck, Rechenzentrum), Mails statt Briefe, Geschäftsstellen schließen, Digitalisierung, Abfindungsprogramm.",
-      "**Beiträge erhöhen**.",
-      "Rückversicherung anpassen (netto)."
+     "s": [
+      "Den **{{Schadenaufwand|Schäden}}** senken: Regulierung verschärfen, {{Betrug}} erkennen, Partnernetzwerke wie Werkstätten nutzen und Prävention betreiben.",
+      "Die **{{Abschlusskosten}}** senken: Provisionen und Courtage nachverhandeln, weniger {{Werbung}}, keine Rabattaktionen.",
+      "Die **{{Verwaltungskosten}}** senken: {{Outsourcing}} von Kantine, Druck oder Rechenzentrum, Mails statt Briefe, Geschäftsstellen schließen, Digitalisierung und Abfindungsprogramme.",
+      "Die **{{Beiträge}}** erhöhen, deshalb wird die Bezugsgröße der Quoten größer.",
+      "Außerdem kann die {{Rückversicherung}} angepasst werden, weil die Combined Ratio netto betrachtet wird."
      ]
     },
     {
      "id": "crw-2",
+     "typ": "muster",
+     "nr": "crw-2",
+     "lab": "Käseborn · Aufgabe 1",
      "titel": "Wirkt oder wirkt nicht?",
      "frage": "Ordnen Sie zu: Welche Sachverhalte wirken auf die CR, welche nicht?",
-     "kernpunkte": [
-      "Wirkt: Schadeninflation, Klimaschäden, Provisionen/Courtage, Werbung, Rabatte, Bestandsverwaltung, Inkasso, Heiz-/Stromkosten, Brand im Rechenzentrum, Fehlzeiten/Überstunden.",
-      "Wirkt nicht: Kapitalanlage (Asset Management, Bankgebühren der Kapitalanlage, Kapitalanlagecontrolling, Beteiligungsmanagement), Steuern."
-     ],
-     "zuordnen": [
-      [
-       "Höhere Maklercourtage",
-       "wirkt auf die CR"
-      ],
-      [
-       "Mehr Werbung",
-       "wirkt auf die CR"
-      ],
-      [
-       "Kosten der Bestandsverwaltung",
-       "wirkt auf die CR"
-      ],
-      [
-       "Asset Management outsourcen",
-       "wirkt nicht auf die CR"
-      ],
-      [
-       "Steuern",
-       "wirken nicht auf die CR"
-      ],
-      [
-       "Mehr Personal im Kapitalanlagecontrolling",
-       "wirkt nicht auf die CR"
-      ]
+     "s": [
+      "Auf die Combined Ratio **wirkt** alles, was **{{Schäden|Schaden}}**, **{{Kosten}}** oder **{{Beiträge}}** verändert.",
+      "Zum Beispiel Schadeninflation, Klimaschäden, Provisionen und {{Courtage}}, Werbung, Rabatte, Bestandsverwaltung, {{Inkasso}}, Heiz- und Stromkosten, ein Brand im Rechenzentrum sowie Fehlzeiten und Überstunden.",
+      "**Nicht** auf die Combined Ratio wirken die **{{Kapitalanlage}}** und die **{{Steuern}}**.",
+      "Zum Beispiel Asset Management, Bankgebühren und Controlling für die Geldanlage sowie das {{Beteiligungsmanagement}}."
      ]
     }
    ]
@@ -201,40 +168,18 @@
    "karten": [
     {
      "id": "vt-1",
+     "typ": "muster",
+     "nr": "vt-1",
+     "lab": "Käseborn · Folie 14",
      "titel": "Wachstumstreiberbaum",
      "frage": "Erklären Sie den Wachstumstreiberbaum im Vertrieb: Welche Zusammenhänge bestehen und welche Treiber gibt es?",
-     "kernpunkte": [
-      "Spitze: **Ø Erlös je AD-Mitarbeiter** = Anzahl Kunden × Ø Erlös je Kunde ÷ Anzahl AD-Mitarbeiter.",
-      "**Anzahl Kunden** = Bestandskunden + Neukunden; **Neukunden** = Kundentermine × Kundengewinnungsquote; **Termine** = Kundenansprachen × Terminquote.",
-      "**Ø Erlös je Kunde** = Verträge je Kunde × Ø Erlös je Vertrag.",
-      "**Verträge** = Bestand + Neuabschlüsse − Stornierungen.",
-      "Nutzen: Stellhebel erkennen und gezielt steuern."
-     ],
-     "zuordnen": [
-      [
-       "Neukunden",
-       "Kundentermine × Kundengewinnungsquote"
-      ],
-      [
-       "Kundentermine",
-       "Kundenansprachen × Terminquote"
-      ],
-      [
-       "Anzahl Kunden",
-       "Bestandskunden + Neukunden"
-      ],
-      [
-       "Ø Erlös je Kunde",
-       "Verträge je Kunde × Ø Erlös je Vertrag"
-      ],
-      [
-       "Verträge",
-       "Bestand + Neuabschlüsse − Stornierungen"
-      ]
-     ],
-     "luecken": [
-      "Die Spitzenkennzahl des Baums ist der Ø Erlös je {{AD-Mitarbeiter|Außendienstmitarbeiter}}.",
-      "Neukunden ergeben sich aus Kundenterminen mal {{Kundengewinnungsquote}}."
+     "s": [
+      "Die Spitze des Baums ist der Ø Erlös je {{Außendienstmitarbeiter|AD-Mitarbeiter|AD Mitarbeiter|Außendienst-Mitarbeiter}}, bedeutet Anzahl Kunden × Ø Erlös je Kunde geteilt durch die Zahl dieser Mitarbeiter.",
+      "Die **Anzahl Kunden** ergibt sich aus {{Bestandskunden}} + Neukunden.",
+      "**Neukunden** = Kundentermine × {{Kundengewinnungsquote}}, und **Kundentermine** = Kundenansprachen × {{Terminquote}}.",
+      "Der **Ø Erlös je Kunde** ergibt sich aus {{Verträge je Kunde|Verträgen je Kunde|Verträge pro Kunde}} × Ø Erlös je {{Vertrag}}.",
+      "Die **Verträge** ergeben sich aus Bestand + Neuabschlüsse − {{Stornierungen|Storno|Stornos}}.",
+      "Der Nutzen: Man erkennt die **{{Stellhebel|Hebel}}** und kann sie gezielt steuern."
      ]
     }
    ]
@@ -277,50 +222,19 @@
    "karten": [
     {
      "id": "bt-1",
+     "typ": "muster",
+     "nr": "bt-1",
+     "lab": "Käseborn · Folie 22",
      "titel": "Kennzahlen-Cockpit",
      "frage": "Nennen Sie die Kennzahlenkategorien zur Steuerung des Versicherungsbetriebs (Kundenservice) mit je mindestens einer Kennzahl und erklären Sie diese.",
-     "kernpunkte": [
-      "**Finanzen/Kosten**: Betriebskostenquote, Stückkosten je Bestandsvertrag.",
-      "**Kunde/V-Partner**: Kunden- und Vertriebspartnerzufriedenheit.",
-      "**Prozesse/Effizienz**: Calls und Arbeitsvolumen je AK, Weiterleitungs- und Abgabequote.",
-      "**Prozesse/Service**: fachliche Qualität, Beschwerden, SLA-Erreichung.",
-      "**Prozesse/Autom.-Digit.**: Dunkelverarbeitungs-, Self-Service-, Einwilligungsquote.",
-      "**Prozesse/Vertriebssupport**: Cross-/Upselling-, Angebotsquote.",
-      "**Mitarbeiter**: Fluktuation, Anwesenheit."
-     ],
-     "zuordnen": [
-      [
-       "Betriebskostenquote",
-       "Finanzen/Kosten"
-      ],
-      [
-       "Vertriebspartnerzufriedenheit",
-       "Kunde/V-Partner"
-      ],
-      [
-       "Weiterleitungsquote intern",
-       "Prozesse/Effizienz"
-      ],
-      [
-       "Beschwerden",
-       "Prozesse/Service"
-      ],
-      [
-       "Self-Service-Quote",
-       "Prozesse/Automatisierung"
-      ],
-      [
-       "Angebotsquote",
-       "Prozesse/Vertriebssupport"
-      ],
-      [
-       "Anwesenheit",
-       "Mitarbeiter"
-      ]
-     ],
-     "luecken": [
-      "Der Anteil der Vorgänge, die ohne Menschen durchlaufen, heißt {{Dunkelverarbeitungsquote}}.",
-      "SLA steht für {{Service-Level-Agreement|Service Level Agreement}}."
+     "s": [
+      "**{{Finanzen/Kosten|Finanzen|Kosten}}**: Die {{Betriebskostenquote}} und die Stückkosten je Bestandsvertrag zeigen, was der Betrieb kostet.",
+      "**{{Kunde/Vertriebspartner|Kunde|Kunden|Kunde/V-Partner}}**: Die Kunden- und {{Vertriebspartnerzufriedenheit}} zeigt, wie gut der Service ankommt.",
+      "Prozesse – **{{Effizienz}}**: Calls und Arbeitsvolumen je Arbeitskraft sowie die {{Weiterleitungsquote}} und die Abgabequote zeigen, wie produktiv gearbeitet wird.",
+      "Prozesse – **{{Service}}**: Die fachliche Qualität, die {{Beschwerden}} und die SLA-Erreichung, also ob vereinbarte Bearbeitungszeiten eingehalten werden, zeigen, wie gut Kunden betreut werden.",
+      "Prozesse – **{{Automatisierung|Digitalisierung|Automatisierung/Digitalisierung}}**: Die {{Dunkelverarbeitungsquote}}, also der Anteil der Vorgänge ohne menschliche Bearbeitung, sowie die Self-Service- und die Einwilligungsquote.",
+      "Prozesse – **{{Vertriebssupport|Vertriebsunterstützung}}**: Die {{Cross-Selling-Quote|Cross-/Upselling-Quote|Crossselling-Quote|Cross-Selling|Upselling-Quote}} und die Angebotsquote zeigen, wie der Betrieb beim Verkauf hilft.",
+      "**{{Mitarbeiter}}**: {{Fluktuation}} und Anwesenheit zeigen, wie stabil das Team ist."
      ]
     }
    ]
@@ -363,41 +277,15 @@
    "karten": [
     {
      "id": "sd-1",
+     "typ": "muster",
+     "nr": "sd-1",
+     "lab": "Käseborn · Folie 39",
      "titel": "Stoßrichtungen",
      "frage": "Nennen und erklären Sie die drei Stoßrichtungen von Schadenperformance-Kennzahlen mit je drei Kennzahlen.",
-     "kernpunkte": [
-      "**1. Optimierung der Schadenbearbeitung**: Schadenabschlussquote, Durchlaufzeiten, Anzahl Wiedereröffnungen.",
-      "**2. Reduzierung des Schadenaufwands**: Schadendurchschnitt, Schadenfrequenz, Betrugsfälle.",
-      "**3. Performanceanalyse von Partnernetzwerken**: Einhaltung Service Level, Kundenzufriedenheit, Kosten pro Schaden."
-     ],
-     "zuordnen": [
-      [
-       "Schadenabschlussquote",
-       "Optimierung der Schadenbearbeitung"
-      ],
-      [
-       "Anzahl Wiedereröffnungen",
-       "Optimierung der Schadenbearbeitung"
-      ],
-      [
-       "Schadendurchschnitt",
-       "Reduzierung des Schadenaufwands"
-      ],
-      [
-       "Betrugsfälle",
-       "Reduzierung des Schadenaufwands"
-      ],
-      [
-       "Einhaltung Service Level",
-       "Partnernetzwerke"
-      ],
-      [
-       "Kosten pro Schaden",
-       "Partnernetzwerke"
-      ]
-     ],
-     "luecken": [
-      "Die drei Stoßrichtungen sind Optimierung der Schadenbearbeitung, Reduzierung des {{Schadenaufwands}} und Performanceanalyse von {{Partnernetzwerken}}."
+     "s": [
+      "1. **{{Optimierung der Schadenbearbeitung|Schadenbearbeitung|Optimierung Schadenbearbeitung}}**: {{Schadenabschlussquote}}, Durchlaufzeiten und Anzahl Wiedereröffnungen, deshalb wird die Bearbeitung schneller und sauberer.",
+      "2. **{{Reduzierung des Schadenaufwands|Schadenaufwand|Reduzierung Schadenaufwand}}**: Schadendurchschnitt, Schadenfrequenz und {{Betrugsfälle}}, deshalb sinken die Schadenkosten.",
+      "3. **{{Performanceanalyse von Partnernetzwerken|Partnernetzwerke|Performanceanalyse Partnernetzwerke}}**: Einhaltung Service Level, {{Kundenzufriedenheit}} und Kosten pro Schaden, deshalb werden Partner wie Werkstätten gezielt gesteuert."
      ]
     }
    ]

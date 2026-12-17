@@ -137,51 +137,31 @@
    "karten": [
     {
      "id": "modell-1",
+     "typ": "muster",
+     "nr": "modell-1",
+     "lab": "Becker · Versicherungsmodell",
      "titel": "Begriffe des Modells",
      "frage": "Wie ist Beckers Versicherungsmodell aufgebaut? Erkläre Anfangsausstattungspunkt, Sicherheitslinie, Erwartungswertgerade und Versicherungsgerade.",
-     "kernpunkte": [
-      "Der Anfangsausstattungspunkt A ist die unsichere Lage ohne Versicherung: gesund W, krank W − L.",
-      "Die Sicherheitslinie enthält alle Punkte mit Wk = Wg – die 45°-Linie ohne Risiko.",
-      "Die Erwartungswertgerade enthält alle Punkte mit demselben Erwartungswert wie A; Steigung −(1 − k) / k.",
-      "Die Versicherungsgerade enthält alle Punkte, die der VN mit Versicherung erreichen kann; Steigung −(1 − p) / p."
-     ],
-     "zuordnen": [
-      [
-       "Sicherheitslinie",
-       "Alle Punkte mit Wk = Wg – der VN trägt kein Risiko mehr, die 45°-Linie"
-      ],
-      [
-       "Erwartungswertgerade",
-       "Alle Vermögenslagen, die im Erwartungswert genauso viel wert sind wie die Ausgangslage"
-      ],
-      [
-       "Versicherungsgerade",
-       "Alle Vermögenslagen, die der VN durch Kauf von mehr oder weniger Schadenersatz erreichen kann"
-      ],
-      [
-       "Anfangsausstattungspunkt",
-       "Die unsichere Lage ohne Versicherung: gesund W, krank W − L"
-      ]
-     ],
-     "luecken": [
-      "Mit Versicherung gilt im gesunden Zustand: Wg = W − {{p·S|pS|p*S}}",
-      "Im kranken Zustand gilt: Wk = W − L − p·S + {{S}}",
-      "Die Sicherheitslinie ist die {{45°-Linie|45-Grad-Linie|45°|Winkelhalbierende}}."
+     "s": [
+      "Der **{{Anfangsausstattungspunkt|Anfangsausstattung|Punkt A}}** A ist die unsichere Lage ohne Versicherung: gesund hat man W, krank W − {{L}}.",
+      "Die **{{Sicherheitslinie}}** enthält alle Punkte mit Wk = Wg, also die {{45°-Linie|45-Grad-Linie|45°|Winkelhalbierende}} ohne Risiko.",
+      "Die **{{Erwartungswertgerade|Erwartungswertgeraden|EWG}}** enthält alle Punkte mit demselben Erwartungswert wie A, ihre Steigung ist −(1 − {{k}}) / k.",
+      "Die **{{Versicherungsgerade|Versicherungsgeraden|VG}}** enthält alle Punkte, die der VN mit Versicherung erreichen kann, ihre Steigung ist −(1 − {{p}}) / p.",
+      "Mit Versicherung gilt gesund Wg = W − {{p·S|pS|p*S|p S}} und krank Wk = W − L − p·S + {{S}}."
      ]
     },
     {
      "id": "modell-2",
+     "typ": "muster",
+     "nr": "modell-2",
+     "lab": "Becker · Versicherungsmodell",
      "titel": "Faire Prämie",
      "frage": "Wann ist eine Prämie fair – und was folgt daraus für die Versicherungsgerade?",
-     "kernpunkte": [
-      "Fair heißt p = k: Das VU macht im Erwartungswert keinen Gewinn.",
-      "Das entspricht der Nullgewinnbedingung bei vollständiger Konkurrenz.",
-      "Dann liegt die Versicherungsgerade genau auf der Erwartungswertgeraden.",
-      "Ist p > k, liegt die Versicherungsgerade darunter."
-     ],
-     "luecken": [
-      "Eine faire Prämie liegt vor, wenn {{p = k|p=k|k = p}} gilt.",
-      "Bei fairer Prämie liegt die Versicherungsgerade auf der {{Erwartungswertgeraden|EWG}}."
+     "s": [
+      "Eine Prämie ist fair, wenn {{p = k|p=k|k = p|k=p}} gilt, bedeutet das VU macht im Erwartungswert {{keinen}} Gewinn.",
+      "Das entspricht der **{{Nullgewinnbedingung}}** bei vollständiger Konkurrenz.",
+      "Dann liegt die Versicherungsgerade genau **auf** der {{Erwartungswertgeraden|EWG|Erwartungswertgerade}}.",
+      "Ist p > k, liegt die Versicherungsgerade {{darunter|unter der Erwartungswertgeraden|unterhalb}}."
      ]
     }
    ]
@@ -305,47 +285,31 @@
    "karten": [
     {
      "id": "eusae-1",
+     "typ": "muster",
+     "nr": "eusae-1",
+     "lab": "Becker · Erwartungsnutzen",
      "titel": "Erwartungsnutzen",
      "frage": "Wie berechnest du den Erwartungsnutzen – und welcher Fehler passiert dabei oft?",
-     "kernpunkte": [
-      "Zuerst den Nutzen in jedem Zustand berechnen.",
-      "Dann mit k und 1 − k gewichten und addieren: EU = k · u(Wk) + (1 − k) · u(Wg).",
-      "Typischer Fehler: zuerst den Erwartungswert bilden und dann die Wurzel ziehen.",
-      "Risikoprämie = Erwartungswert − Sicherheitsäquivalent."
-     ],
-     "zuordnen": [
-      [
-       "Erwartungsnutzen",
-       "Mit den Wahrscheinlichkeiten gewichteter Nutzen der beiden Zustände"
-      ],
-      [
-       "Sicherheitsäquivalent",
-       "Das sichere Vermögen, das genauso viel Nutzen bringt wie die unsichere Lage"
-      ],
-      [
-       "Zahlungsbereitschaft",
-       "So viel würde der VN höchstens für eine Vollversicherung zahlen: W − SÄ"
-      ],
-      [
-       "Risikoprämie",
-       "Der Betrag über dem erwarteten Schaden, den er für Sicherheit zu zahlen bereit ist: EW − SÄ"
-      ]
-     ],
-     "luecken": [
-      "EU = k · u(Wk) + ({{1 − k|1-k|1 - k}}) · u(Wg)",
+     "s": [
+      "Zuerst berechnet man den **{{Nutzen}}** in jedem Zustand.",
+      "Dann gewichtet man mit den Wahrscheinlichkeiten und addiert: EU = k · u(Wk) + ({{1 − k|1-k|1 - k}}) · u(Wg).",
+      "Typischer Fehler: zuerst den Erwartungswert bilden und dann die {{Wurzel}} ziehen.",
       "Bei u(W) = √W gilt: SÄ = EU hoch {{2|zwei}}.",
-      "Maximale Zahlungsbereitschaft = W − {{SÄ|Sicherheitsäquivalent}}"
+      "Die **{{Risikoprämie}}** = Erwartungswert − Sicherheitsäquivalent, und die maximale Zahlungsbereitschaft = W − {{SÄ|Sicherheitsäquivalent}}."
      ]
     },
     {
      "id": "eusae-2",
+     "typ": "muster",
+     "nr": "eusae-2",
+     "lab": "Becker · Sicherheitsäquivalent",
      "titel": "Sicherheitsäquivalent",
      "frage": "Was ist das Sicherheitsäquivalent – und wie entscheidest du damit, ob sich eine Versicherung lohnt?",
-     "kernpunkte": [
-      "Das Sicherheitsäquivalent ist das sichere Vermögen, das genauso viel Nutzen bringt wie die unsichere Lage.",
-      "Man findet es, indem man die Nutzenfunktion umkehrt: SÄ = u⁻¹(EU).",
-      "Die höchste Prämie, die der VN zahlt, ist W − SÄ.",
-      "Liegt die verlangte Prämie darunter, lohnt sich die Versicherung."
+     "s": [
+      "Das Sicherheitsäquivalent, bedeutet das **{{sichere}}** Vermögen, das genauso viel {{Nutzen}} bringt wie die unsichere Lage.",
+      "Man findet es, indem man die Nutzenfunktion {{umkehrt}}: SÄ = u⁻¹(EU).",
+      "Die höchste Prämie, die der VN zahlt, ist W − {{SÄ|Sicherheitsäquivalent}}.",
+      "Liegt die verlangte Prämie {{darunter|unter W − SÄ|niedriger}}, lohnt sich die Versicherung."
      ]
     }
    ]
@@ -395,36 +359,16 @@
    "karten": [
     {
      "id": "risiko-1",
+     "typ": "muster",
+     "nr": "risiko-1",
+     "lab": "Becker · Risikoeinstellung",
      "titel": "Drei Risikoeinstellungen",
      "frage": "Woran erkennt man Risikoaversion, Risikoneutralität und Risikofreude?",
-     "kernpunkte": [
-      "Risikoavers: Das SÄ liegt unter der Erwartungswertgeraden, die Indifferenzkurven sind nach außen gekrümmt.",
-      "Je stärker die Aversion, desto tiefer das SÄ und desto stärker die Krümmung.",
-      "Risikoneutral: SÄ = Erwartungswert, die Indifferenzkurven sind Geraden – übliche Annahme für Versicherer.",
-      "Risikofreudig: Das SÄ liegt über der Erwartungswertgeraden, z. B. bei Casino oder Lotto."
-     ],
-     "zuordnen": [
-      [
-       "risikoavers",
-       "Verzichtet auf Erwartungswert, um eine sichere Lage zu erreichen – das SÄ liegt unter der EWG"
-      ],
-      [
-       "risikoneutral",
-       "Bewertet nur den Erwartungswert – die Indifferenzkurven sind Geraden"
-      ],
-      [
-       "risikofreudig",
-       "Zieht die unsichere Lage einer sicheren mit gleichem Erwartungswert vor"
-      ],
-      [
-       "Versicherungsunternehmen",
-       "Wird im Modell üblicherweise als risikoneutral angenommen"
-      ]
-     ],
-     "luecken": [
-      "Bei Risikoaversion liegt das SÄ {{unter|unterhalb}} der Erwartungswertgeraden.",
-      "Je stärker die Risikoaversion, desto stärker ist die {{Krümmung}} der Indifferenzkurve.",
-      "Roulettespielen erklärt man mit {{Risikofreude|Risikoliebe}}."
+     "s": [
+      "**{{Risikoavers}}**, bedeutet das SÄ liegt {{unter|unterhalb}} der Erwartungswertgeraden, und die Indifferenzkurven sind nach außen gekrümmt.",
+      "Je stärker die Aversion, desto tiefer das SÄ und desto stärker die {{Krümmung}}.",
+      "**{{Risikoneutral}}**, bedeutet SÄ = Erwartungswert, und die Indifferenzkurven sind {{Geraden|Gerade}}, das nimmt man üblicherweise für {{Versicherer}} an.",
+      "**{{Risikofreudig|Risikofreude|risikoliebend}}**, bedeutet das SÄ liegt {{über|oberhalb}} der Erwartungswertgeraden, zum Beispiel bei Casino oder Lotto."
      ]
     }
    ]
@@ -470,35 +414,16 @@
    "karten": [
     {
      "id": "nachfrage-1",
+     "typ": "muster",
+     "nr": "nachfrage-1",
+     "lab": "Becker · Versicherungsnachfrage",
      "titel": "Drei Fälle",
      "frage": "Welche Versicherung wählt ein risikoaverser VN bei fairer, unfairer und subventionierter Prämie?",
-     "kernpunkte": [
-      "Bei p = k wählt er eine Vollversicherung (S = L); das Optimum liegt auf der Sicherheitslinie.",
-      "Bei p > k wählt er eine Teilversicherung (S < L); ein Restrisiko bleibt bei ihm.",
-      "Bei p < k würde er sich überversichern (S > L) – das verbietet das Bereicherungsverbot.",
-      "Grund: Auf der Sicherheitslinie hat die Indifferenzkurve die Steigung der Erwartungswertgeraden."
-     ],
-     "zuordnen": [
-      [
-       "p = k",
-       "Der VN wählt eine Vollversicherung, sein Optimum liegt auf der Sicherheitslinie"
-      ],
-      [
-       "p > k",
-       "Der VN wählt eine Teilversicherung, ein Restrisiko bleibt bei ihm"
-      ],
-      [
-       "p < k",
-       "Der VN würde sich überversichern, mehr als den Schaden absichern"
-      ],
-      [
-       "Pareto-Verbesserung",
-       "Mindestens einer stellt sich besser, keiner schlechter – z. B. VN höhere IK, VU Gewinn null"
-      ]
-     ],
-     "luecken": [
-      "Bei fairer Prämie wählt der VN eine {{Vollversicherung}}, also S = L.",
-      "Bei unfairer Prämie gilt S {{<|kleiner|kleiner als}} L."
+     "s": [
+      "Bei **fairer** Prämie (p = k) wählt er eine **{{Vollversicherung}}**, also S = L, und das Optimum liegt auf der {{Sicherheitslinie}}.",
+      "Bei **unfairer** Prämie (p > k) wählt er eine **{{Teilversicherung}}**, also S {{<|kleiner|kleiner als}} L, und ein Restrisiko bleibt bei ihm.",
+      "Bei **subventionierter** Prämie (p < k) würde er sich **{{überversichern|Überversicherung}}**, also S > L, das verbietet aber das {{Bereicherungsverbot}}.",
+      "Der Grund: Auf der 45°-Linie hat die Indifferenzkurve die Steigung der {{Erwartungswertgeraden|EWG|Erwartungswertgerade}}."
      ]
     }
    ]
@@ -564,18 +489,17 @@
    "karten": [
     {
      "id": "zeichnen-1",
+     "typ": "muster",
+     "nr": "zeichnen-1",
+     "lab": "Becker · Zeichnen",
      "titel": "Zeichnung im Modell",
      "frage": "Wie fertigst du Schritt für Schritt eine Zeichnung im Versicherungsmodell an?",
-     "kernpunkte": [
-      "Beide Achsen gleich skalieren: Wg waagrecht, Wk senkrecht.",
-      "Den Anfangspunkt A eintragen und die Sicherheitslinie als 45°-Linie zeichnen.",
-      "EWG durch A und W − k·L auf der SL, VG durch A und W − p·L auf der SL zeichnen.",
-      "Das SÄ auf der Sicherheitslinie eintragen und Indifferenzkurven durch die Punkte legen.",
-      "Mit den echten Werten, Lineal und farbigen Stiften zeichnen."
-     ],
-     "luecken": [
-      "Die EWG schneidet die Sicherheitslinie bei W − {{k·L|kL|k*L}}.",
-      "Die VG schneidet die Sicherheitslinie bei W − {{p·L|pL|p*L}}."
+     "s": [
+      "Beide Achsen {{gleich}} skalieren: Wg waagrecht, Wk senkrecht.",
+      "Den **{{Anfangspunkt|Anfangsausstattungspunkt|Punkt A}}** A eintragen und die Sicherheitslinie als {{45°-Linie|45-Grad-Linie|45°}} zeichnen.",
+      "Die **Erwartungswertgerade** durch A und W − {{k·L|kL|k*L|k L}} auf der Sicherheitslinie zeichnen, die **Versicherungsgerade** durch A und W − {{p·L|pL|p*L|p L}}.",
+      "Das {{SÄ|Sicherheitsäquivalent}} auf der Sicherheitslinie eintragen und {{Indifferenzkurven}} durch die Punkte legen.",
+      "Mit den echten Werten, {{Lineal}} und farbigen Stiften zeichnen."
      ]
     },
     {
@@ -784,68 +708,30 @@
    "karten": [
     {
      "id": "asym-1",
+     "typ": "muster",
+     "nr": "asym-1",
+     "lab": "Becker · Asymmetrische Information",
      "titel": "Prinzipal und Agent",
      "frage": "Was ist asymmetrische Information – und was ist ein Agentur-Problem?",
-     "kernpunkte": [
-      "Zwei Vertragsparteien wissen unterschiedlich viel über wichtige Dinge.",
-      "Das tritt nur bei Arbeitsteilung auf: Ein Prinzipal beauftragt einen Agenten.",
-      "Der Prinzipal kann das Handeln des Agenten nicht genau beobachten.",
-      "Der Agent hat einen Anreiz, opportunistisch im eigenen Interesse zu handeln.",
-      "Beispiele: VU–VN, Aktionär–Manager, Autobesitzer–Mechaniker."
-     ],
-     "zuordnen": [
-      [
-       "Prinzipal",
-       "Die schlechter informierte Partei, die einen anderen mit einer Aufgabe beauftragt"
-      ],
-      [
-       "Agent",
-       "Die besser informierte Partei, die die Aufgabe ausführt und eigene Interessen verfolgen kann"
-      ],
-      [
-       "Aktionär – Manager",
-       "Agentur-Beziehung mit der Aufgabe, den Shareholder Value zu maximieren"
-      ],
-      [
-       "VU – VN",
-       "Agentur-Beziehung, in der der VN sorgfältig sein und seine Risikomerkmale ehrlich angeben soll"
-      ]
+     "s": [
+      "Asymmetrische Information, bedeutet zwei Vertragsparteien wissen {{unterschiedlich}} viel über wichtige Dinge.",
+      "Das tritt nur bei **{{Arbeitsteilung}}** auf: Ein **{{Prinzipal}}** beauftragt einen **{{Agenten|Agent}}**.",
+      "Der Auftraggeber kann das Handeln des Beauftragten nicht genau {{beobachten}}.",
+      "Der Beauftragte hat einen Anreiz, **{{opportunistisch}}** im eigenen Interesse zu handeln, das ist das Agentur-Problem.",
+      "Beispiele: VU und VN, Aktionär und {{Manager}}, Autobesitzer und Mechaniker."
      ]
     },
     {
      "id": "asym-2",
+     "typ": "muster",
+     "nr": "asym-2",
+     "lab": "Becker · Asymmetrische Information",
      "titel": "Drei Arten von Agentur-Problemen",
      "frage": "Welche drei Formen asymmetrischer Information gibt es – und zu welchem Problem führen sie?",
-     "kernpunkte": [
-      "Hidden Characteristics: Vor Vertragsschluss sind die Eigenschaften unbekannt → Adverse Selektion.",
-      "Hidden Action: Nach Vertragsschluss ist das Handeln nicht beobachtbar → Moral Hazard.",
-      "Hidden Information: Das Handeln ist beobachtbar, aber nicht beurteilbar → Moral Hazard."
-     ],
-     "zuordnen": [
-      [
-       "Hidden Characteristics",
-       "Vor Vertragsschluss sind Eigenschaften des Partners unbekannt – Gefahr der falschen Auswahl"
-      ],
-      [
-       "Hidden Action",
-       "Nach Vertragsschluss kann der Prinzipal das Handeln des Agenten nicht beobachten"
-      ],
-      [
-       "Hidden Information",
-       "Das Handeln ist sichtbar, aber der Prinzipal kann nicht beurteilen, ob es gut war"
-      ],
-      [
-       "Adverse Selektion",
-       "Ineffiziente Auswahl der Vertragspartner wegen versteckter Eigenschaften"
-      ],
-      [
-       "Moral Hazard",
-       "Opportunistisches Verhalten nach Vertragsschluss gegen Geist und Inhalt des Vertrags"
-      ]
-     ],
-     "luecken": [
-      "Hidden Characteristics führen zu {{Adverser Selektion|Adverse Selektion|adverser Selektion}}.",
-      "Hidden Action und Hidden Information führen zu {{Moral Hazard}}."
+     "s": [
+      "**{{Hidden Characteristics}}**, bedeutet {{vor}} Vertragsschluss sind die Eigenschaften unbekannt, deshalb führt es zu **{{Adverser Selektion|Adverse Selektion|adverser Selektion}}**.",
+      "**{{Hidden Action}}**, bedeutet {{nach}} Vertragsschluss ist das Handeln nicht beobachtbar, deshalb führt es zu **{{Moral Hazard}}**.",
+      "**{{Hidden Information}}**, bedeutet das Handeln ist beobachtbar, aber nicht {{beurteilbar}}, deshalb führt es zum selben Problem wie im Fall davor."
      ]
     }
    ]
@@ -932,70 +818,32 @@
    "karten": [
     {
      "id": "loes-1",
+     "typ": "muster",
+     "nr": "loes-1",
+     "lab": "Becker · Lösungen Agentur-Probleme",
      "titel": "Screening, Signaling, Reputation",
      "frage": "Was sind Screening, Signaling und Reputation?",
-     "kernpunkte": [
-      "Screening: Der schlechter Informierte beschafft sich Informationen, z. B. Gesundheitsfragen; nach Vertragsschluss heißt das Monitoring.",
-      "Screening lohnt sich nur, solange der Grenznutzen größer ist als die Grenzkosten.",
-      "Signaling: Der besser Informierte gibt glaubwürdig Informationen weiter, z. B. über einen Selbstbehalt.",
-      "Glaubwürdig ist ein Signal nur, wenn ein falsches Signal teurer ist als sein Vorteil.",
-      "Reputation: Ein guter Ruf ist ein starkes, schwer zu fälschendes Signal."
-     ],
-     "zuordnen": [
-      [
-       "Screening",
-       "Der schlechter Informierte beschafft sich selbst Informationen, z. B. Gesundheitsfragen des Versicherers"
-      ],
-      [
-       "Signaling",
-       "Der besser Informierte gibt glaubwürdig Informationen weiter, z. B. indem er freiwillig einen Selbstbehalt wählt"
-      ],
-      [
-       "Monitoring",
-       "Screening nach Vertragsschluss: Der Prinzipal überwacht den Agenten"
-      ],
-      [
-       "Reputation",
-       "Ein guter Ruf, der über wiederholt hohe Qualität aufgebaut wird und schwer zu fälschen ist"
-      ]
-     ],
-     "luecken": [
-      "Ein Signal ist nur glaubwürdig, wenn ein falsches Signal {{teurer|kostspieliger}} ist als sein Vorteil.",
-      "Screening lohnt sich nur, solange der Grenznutzen größer ist als die {{Grenzkosten}}."
+     "s": [
+      "**{{Screening}}**, bedeutet der {{schlechter}} Informierte beschafft sich Informationen, zum Beispiel über Gesundheitsfragen, nach Vertragsschluss heißt das {{Monitoring}}.",
+      "Das lohnt sich nur, solange der Grenznutzen größer ist als die {{Grenzkosten}}.",
+      "**{{Signaling}}**, bedeutet der {{besser}} Informierte gibt glaubwürdig Informationen weiter, zum Beispiel über einen Selbstbehalt.",
+      "Glaubwürdig ist ein Signal nur, wenn ein falsches Signal {{teurer|kostspieliger}} ist als sein Vorteil.",
+      "**{{Reputation}}**, bedeutet ein guter Ruf ist ein starkes, schwer zu fälschendes Signal."
      ]
     },
     {
      "id": "loes-2",
+     "typ": "muster",
+     "nr": "loes-2",
+     "lab": "Becker · Lösungen Agentur-Probleme",
      "titel": "Anreizkompatible Verträge, Commitment, Bonding",
      "frage": "Welche Lösung passt zu welchem Agentur-Problem? Erkläre auch Commitment und Bonding.",
-     "kernpunkte": [
-      "Gegen Adverse Selektion: Signaling, Selbstauswahl und Screening.",
-      "Gegen Moral Hazard: Monitoring, Bonding und Anreize.",
-      "Commitment: Selbstbindung durch eine transaktionsspezifische Investition, z. B. eine Spezialmaschine.",
-      "Bonding: freiwilliges Pfand, das bei Fehlverhalten verfällt, z. B. Mietkaution.",
-      "Der Staat kann zusätzlich eingreifen, z. B. mit Pflichtversicherungen."
-     ],
-     "zuordnen": [
-      [
-       "Commitment",
-       "Der Agent bindet sich über eine Investition, die nur in dieser Beziehung Wert hat, z. B. eine Spezialmaschine"
-      ],
-      [
-       "Bonding",
-       "Der Agent hinterlegt freiwillig ein Pfand, das bei Fehlverhalten verfällt, z. B. eine Mietkaution"
-      ],
-      [
-       "Selbstauswahl",
-       "Der besser Informierte wählt zwischen risikospezifischen Verträgen und verrät so seinen Typ"
-      ],
-      [
-       "Pflichtversicherung",
-       "Staatliche Maßnahme gegen Marktversagen, z. B. Kfz-Haftpflicht"
-      ]
-     ],
-     "luecken": [
-      "Gegen Moral Hazard helfen Monitoring, {{Bonding}} und Anreize.",
-      "Beim {{Bonding}} hinterlegt der Agent freiwillig ein Pfand."
+     "s": [
+      "Gegen **Adverse Selektion** helfen {{Signaling}}, {{Selbstauswahl}} und Screening.",
+      "Gegen **Moral Hazard** helfen {{Monitoring}}, {{Bonding}} und {{Anreize}}.",
+      "**{{Commitment}}**, bedeutet Selbstbindung durch eine {{transaktionsspezifische}} Investition, zum Beispiel eine Spezialmaschine.",
+      "**{{Bonding}}**, bedeutet ein freiwilliges {{Pfand}}, das bei Fehlverhalten verfällt, zum Beispiel eine Mietkaution.",
+      "Der {{Staat}} kann zusätzlich eingreifen, zum Beispiel mit Pflichtversicherungen."
      ]
     }
    ]
@@ -1071,18 +919,17 @@
    "karten": [
     {
      "id": "anreiz-1",
+     "typ": "muster",
+     "nr": "anreiz-1",
+     "lab": "Becker · Anreizverträge",
      "titel": "Fester Lohn vs. Profit Sharing",
      "frage": "Warum setzt ein fester Lohn bei Hidden Action keinen Anreiz – und wie hilft eine Erfolgsbeteiligung?",
-     "kernpunkte": [
-      "Bei festem Lohn bringt hoher Einsatz dem Mitarbeiter nur Kosten, er wählt geringen Einsatz.",
-      "Der Eigentümer bekommt dann nur 7.000.",
-      "Bei 10 % Erfolgsbeteiligung verdient der Mitarbeiter mit hohem Einsatz 1.100 statt 750.",
-      "Er wählt hohen Einsatz, und der Eigentümer bekommt 13.500.",
-      "Die Erfolgsbeteiligung bringt die Ziele von Prinzipal und Agent in Einklang."
-     ],
-     "luecken": [
-      "Bei festem Lohn wählt M {{geringen|niedrigen}} Einsatz.",
-      "Bei 10 % Beteiligung verdient M mit hohem Einsatz {{1.100|1100}}."
+     "s": [
+      "Bei **festem Lohn** bringt hoher Einsatz dem Mitarbeiter nur {{Kosten}}, deshalb wählt er {{geringen|niedrigen}} Einsatz.",
+      "Der Eigentümer bekommt dann nur {{7.000|7000}}.",
+      "Bei 10 % **Erfolgsbeteiligung** verdient der Mitarbeiter mit hohem Einsatz {{1.100|1100}} statt 750.",
+      "Deshalb wählt er {{hohen}} Einsatz, und der Eigentümer bekommt {{13.500|13500}}.",
+      "Die Erfolgsbeteiligung bringt die **{{Ziele}}** von Prinzipal und Agent in Einklang."
      ]
     }
    ]
@@ -1128,47 +975,31 @@
    "karten": [
     {
      "id": "akerlof-1",
+     "typ": "muster",
+     "nr": "akerlof-1",
+     "lab": "Becker · Akerlof",
      "titel": "Warum Lemons den Markt verdrängen",
      "frage": "Warum verdrängen „Lemons“ die guten Autos – und welche Art von Marktversagen ist das?",
-     "kernpunkte": [
-      "Käufer erkennen die Qualität nicht und zahlen nur einen Durchschnittspreis.",
-      "Für gute Autos ist der zu niedrig, ihre Besitzer ziehen sich zurück.",
-      "Dadurch sinken Durchschnittsqualität und Preis weiter.",
-      "Am Ende verdrängt schlechte Qualität die gute.",
-      "Das ist Marktversagen durch asymmetrische Information, genauer Adverse Selektion."
-     ],
-     "zuordnen": [
-      [
-       "Lemon",
-       "Ein Gebrauchtwagen mit verstecktem Mangel, dessen Qualität nur der Verkäufer kennt"
-      ],
-      [
-       "Durchschnittspreis",
-       "Mehr zahlt der Käufer nicht, weil er gute und schlechte Autos nicht unterscheiden kann"
-      ],
-      [
-       "Adverse Selektion",
-       "Gute Anbieter verlassen den Markt, zurück bleiben die schlechten"
-      ],
-      [
-       "Statistische Diskriminierung",
-       "Arbeitgeber beurteilen Bewerber nach Gruppenmerkmalen statt nach ihrer Leistung"
-      ]
-     ],
-     "luecken": [
-      "Bei Akerlof verdrängt schlechte Qualität die {{gute|gute Qualität}}.",
-      "Käufer zahlen nur einen {{Durchschnittspreis}}."
+     "s": [
+      "Käufer erkennen nicht, ob ein Auto gut oder schlecht ist, und zahlen deshalb nur einen **{{Durchschnittspreis}}**.",
+      "Für gute Autos ist der zu {{niedrig}}, deshalb ziehen sich ihre Besitzer zurück.",
+      "Dadurch sinken {{Durchschnittsqualität}} und Preis weiter.",
+      "Am Ende verdrängt {{schlechte}} Qualität die gute.",
+      "Das ist **Marktversagen** durch asymmetrische Information, genauer **{{Adverse Selektion|adverse Selektion|Adverse Selection}}**."
      ]
     },
     {
      "id": "akerlof-2",
+     "typ": "muster",
+     "nr": "akerlof-2",
+     "lab": "Becker · Akerlof",
      "titel": "Versicherung, Minderheiten, Gegenmaßnahmen",
      "frage": "Wo zeigt Akerlof das Problem noch – und was hilft dagegen?",
-     "kernpunkte": [
-      "Krankenversicherung für über 65-Jährige: Die Prämie richtet sich nach dem Durchschnittsrisiko, Gesunde steigen aus, die Prämie steigt.",
-      "Arbeitsmarkt für Minderheiten: Arbeitgeber greifen auf Gruppenmerkmale zurück (statistische Diskriminierung).",
-      "Dadurch werden auch Leistungsfähige schlechter bezahlt, und Bildung lohnt sich weniger.",
-      "Gegenmaßnahmen: Garantien, Marken, Lizenzen und Zertifikate, Händlerketten, unabhängige Prüfer, Gruppenversicherungen."
+     "s": [
+      "**{{Krankenversicherung}}** für über 65-Jährige: Die Prämie richtet sich nach dem Durchschnittsrisiko, deshalb steigen {{Gesunde}} aus, und die Prämie steigt.",
+      "Arbeitsmarkt für **{{Minderheiten}}**: Arbeitgeber greifen auf Gruppenmerkmale zurück, das ist {{statistische Diskriminierung}}.",
+      "Dadurch werden auch Leistungsfähige schlechter bezahlt, und {{Bildung}} lohnt sich weniger.",
+      "Dagegen helfen **{{Garantien|Garantie}}**, Marken, Lizenzen und {{Zertifikate}}, Händlerketten, unabhängige Prüfer und Gruppenversicherungen."
      ]
     }
    ]
@@ -1219,51 +1050,31 @@
    "karten": [
     {
      "id": "as-1",
+     "typ": "muster",
+     "nr": "as-1",
+     "lab": "Becker · Adverse Selection",
      "titel": "Separations- und Pool-Gleichgewicht",
      "frage": "Was sind Separations- und Pool-Gleichgewicht – und warum sind beide bei symmetrischer Information effizient?",
-     "kernpunkte": [
-      "Separationsgleichgewicht: Jede Risikogruppe bekommt eine faire Vollversicherung (pg = κg, ph = κh).",
-      "Pool-Gleichgewicht: Alle zahlen die Durchschnittsprämie p = λκh + (1 − λ)κg.",
-      "Bei symmetrischer Information sind alle voll versichert, und zwar zu fairer Prämie.",
-      "Effizient heißt: Beim risikoaversen VN bleibt kein Risiko."
-     ],
-     "zuordnen": [
-      [
-       "Separationsgleichgewicht",
-       "Jede Risikogruppe bekommt einen eigenen Vertrag zu ihrer fairen Prämie"
-      ],
-      [
-       "Pool-Gleichgewicht",
-       "Alle zahlen dieselbe Durchschnittsprämie, gute Risiken subventionieren schlechte"
-      ],
-      [
-       "λ (Lambda)",
-       "Anteil der VN mit hohem Risiko am gesamten Bestand"
-      ],
-      [
-       "Nullgewinnbedingung",
-       "Bei vollständiger Konkurrenz macht das VU im Erwartungswert keinen Gewinn"
-      ]
-     ],
-     "luecken": [
-      "Die Pool-Prämie lautet p = λκh + (1 − {{λ|Lambda}})κg.",
-      "Bei symmetrischer Information ist das Separationsgleichgewicht {{effizient}}."
+     "s": [
+      "**{{Separationsgleichgewicht}}**, bedeutet jede Risikogruppe bekommt eine {{faire}} Vollversicherung (pg = κg, ph = κh).",
+      "**{{Pool-Gleichgewicht|Poolgleichgewicht|Pooling-Gleichgewicht}}**, bedeutet alle zahlen die {{Durchschnittsprämie}} p = λκh + (1 − λ)κg.",
+      "Bei {{symmetrischer}} Information sind alle voll versichert.",
+      "Effizient, bedeutet beim risikoaversen VN bleibt kein {{Restrisiko|Risiko}}."
      ]
     },
     {
      "id": "as-2",
+     "typ": "muster",
+     "nr": "as-2",
+     "lab": "Becker · Adverse Selection",
      "titel": "Warum Adverse Selection zu Marktversagen führt",
      "frage": "Warum gibt es bei asymmetrischer Information kein effizientes Gleichgewicht?",
-     "kernpunkte": [
-      "Faires Separationsgleichgewicht: Alle geben sich als niedriges Risiko aus, das VU bietet den g-Vertrag nicht an.",
-      "Pool mit frei wählbarer Deckung: Niedrige Risiken versichern sich unter, hohe über – die VU machen Verlust.",
-      "Pool mit fester Deckung: Ein Konkurrent lockt die niedrigen Risiken weg, λ steigt – instabil.",
-      "Bestenfalls entsteht ein ineffizientes Separationsgleichgewicht mit Teilversicherung für die niedrigen Risiken.",
-      "Bei hohem Anteil niedriger Risiken gibt es eventuell gar kein stabiles Gleichgewicht."
-     ],
-     "luecken": [
-      "Im ineffizienten Separationsgleichgewicht bekommen die niedrigen Risiken nur eine {{Teilversicherung}}.",
-      "Bei frei wählbarer Deckung versichern sich die hohen Risiken {{über|Überversicherung}}."
+     "s": [
+      "**Faires Separationsgleichgewicht**: Alle geben sich als {{niedriges}} Risiko aus, deshalb bietet das VU den g-Vertrag nicht an.",
+      "**Pool mit frei wählbarer Deckung**: Niedrige Risiken versichern sich {{unter|unterversichern}}, hohe {{über|überversichern}}, deshalb machen die VU {{Verlust}}.",
+      "**Pool mit fester Deckung**: Ein {{Konkurrent}} lockt die niedrigen Risiken weg, λ steigt, deshalb ist er {{instabil}}.",
+      "Bestenfalls entsteht ein **{{ineffizientes}}** Separationsgleichgewicht mit {{Teilversicherung}} für die niedrigen Risiken.",
+      "Bei hohem Anteil niedriger Risiken gibt es eventuell {{kein}} stabiles Gleichgewicht."
      ]
     },
     {
