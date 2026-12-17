@@ -148,6 +148,38 @@
       "Die **{{Erwartungswertgerade|Erwartungswertgeraden|EWG}}** enthält alle Punkte mit demselben Erwartungswert wie A, ihre Steigung ist −(1 − {{k}}) / k.",
       "Die **{{Versicherungsgerade|Versicherungsgeraden|VG}}** enthält alle Punkte, die der VN mit Versicherung erreichen kann, ihre Steigung ist −(1 − {{p}}) / p.",
       "Mit Versicherung gilt gesund Wg = W − {{p·S|pS|p*S|p S}} und krank Wk = W − L − p·S + {{S}}."
+     ],
+     "folien": [
+      {
+       "img": "tour/becker/b11.jpg",
+       "folie": "11",
+       "spot": [
+        5.13,
+        25.93,
+        89.74,
+        70.37
+       ]
+      },
+      {
+       "img": "tour/becker/b12.jpg",
+       "folie": "12",
+       "spot": [
+        4.49,
+        49.63,
+        87.18,
+        41.48
+       ]
+      },
+      {
+       "img": "tour/becker/b16.jpg",
+       "folie": "16",
+       "spot": [
+        5.13,
+        24.07,
+        84.62,
+        72.22
+       ]
+      }
      ]
     },
     {
@@ -162,6 +194,18 @@
       "Das entspricht der **{{Nullgewinnbedingung}}** bei vollständiger Konkurrenz.",
       "Dann liegt die Versicherungsgerade genau **auf** der {{Erwartungswertgeraden|EWG|Erwartungswertgerade}}.",
       "Ist p > k, liegt die Versicherungsgerade {{darunter|unter der Erwartungswertgeraden|unterhalb}}."
+     ],
+     "folien": [
+      {
+       "img": "tour/becker/b17.jpg",
+       "folie": "17",
+       "spot": [
+        4.49,
+        53.33,
+        80.77,
+        31.85
+       ]
+      }
      ]
     }
    ]
@@ -296,6 +340,28 @@
       "Typischer Fehler: zuerst den Erwartungswert bilden und dann die {{Wurzel}} ziehen.",
       "Bei u(W) = √W gilt: SÄ = EU hoch {{2|zwei}}.",
       "Die **{{Risikoprämie}}** = Erwartungswert − Sicherheitsäquivalent, und die maximale Zahlungsbereitschaft = W − {{SÄ|Sicherheitsäquivalent}}."
+     ],
+     "folien": [
+      {
+       "img": "tour/becker/b20.jpg",
+       "folie": "20",
+       "spot": [
+        4.49,
+        48.52,
+        87.82,
+        41.3
+       ]
+      },
+      {
+       "img": "tour/becker/b26.jpg",
+       "folie": "26",
+       "spot": [
+        4.49,
+        48.52,
+        82.69,
+        14.81
+       ]
+      }
      ]
     },
     {
@@ -310,6 +376,28 @@
       "Man findet es, indem man die Nutzenfunktion {{umkehrt}}: SÄ = u⁻¹(EU).",
       "Die höchste Prämie, die der VN zahlt, ist W − {{SÄ|Sicherheitsäquivalent}}.",
       "Liegt die verlangte Prämie {{darunter|unter W − SÄ|niedriger}}, lohnt sich die Versicherung."
+     ],
+     "folien": [
+      {
+       "img": "tour/becker/b26.jpg",
+       "folie": "26",
+       "spot": [
+        4.49,
+        48.52,
+        82.69,
+        14.81
+       ]
+      },
+      {
+       "img": "tour/becker/b27.jpg",
+       "folie": "27",
+       "spot": [
+        5.13,
+        24.07,
+        89.74,
+        72.22
+       ]
+      }
      ]
     }
    ]
@@ -369,6 +457,28 @@
       "Je stärker die Aversion, desto tiefer das SÄ und desto stärker die {{Krümmung}}.",
       "**{{Risikoneutral}}**, bedeutet SÄ = Erwartungswert, und die Indifferenzkurven sind {{Geraden|Gerade}}, das nimmt man üblicherweise für {{Versicherer}} an.",
       "**{{Risikofreudig|Risikofreude|risikoliebend}}**, bedeutet das SÄ liegt {{über|oberhalb}} der Erwartungswertgeraden, zum Beispiel bei Casino oder Lotto."
+     ],
+     "folien": [
+      {
+       "img": "tour/becker/b28.jpg",
+       "folie": "28",
+       "spot": [
+        4.49,
+        31.11,
+        90.38,
+        45.19
+       ]
+      },
+      {
+       "img": "tour/becker/b31.jpg",
+       "folie": "31",
+       "spot": [
+        5.13,
+        24.07,
+        84.62,
+        72.22
+       ]
+      }
      ]
     }
    ]
@@ -424,6 +534,38 @@
       "Bei **unfairer** Prämie (p > k) wählt er eine **{{Teilversicherung}}**, also S {{<|kleiner|kleiner als}} L, und ein Restrisiko bleibt bei ihm.",
       "Bei **subventionierter** Prämie (p < k) würde er sich **{{überversichern|Überversicherung}}**, also S > L, das verbietet aber das {{Bereicherungsverbot}}.",
       "Der Grund: Auf der 45°-Linie hat die Indifferenzkurve die Steigung der {{Erwartungswertgeraden|EWG|Erwartungswertgerade}}."
+     ],
+     "folien": [
+      {
+       "img": "tour/becker/b33.jpg",
+       "folie": "33",
+       "spot": [
+        5.13,
+        24.07,
+        89.74,
+        72.22
+       ]
+      },
+      {
+       "img": "tour/becker/b36.jpg",
+       "folie": "36",
+       "spot": [
+        0.38,
+        24.07,
+        97.05,
+        72.22
+       ]
+      },
+      {
+       "img": "tour/becker/b37.jpg",
+       "folie": "37",
+       "spot": [
+        4.49,
+        26.85,
+        89.74,
+        22.78
+       ]
+      }
      ]
     }
    ]
@@ -500,6 +642,28 @@
       "Die **Erwartungswertgerade** durch A und W − {{k·L|kL|k*L|k L}} auf der Sicherheitslinie zeichnen, die **Versicherungsgerade** durch A und W − {{p·L|pL|p*L|p L}}.",
       "Das {{SÄ|Sicherheitsäquivalent}} auf der Sicherheitslinie eintragen und {{Indifferenzkurven}} durch die Punkte legen.",
       "Mit den echten Werten, {{Lineal}} und farbigen Stiften zeichnen."
+     ],
+     "folien": [
+      {
+       "img": "tour/becker/b16.jpg",
+       "folie": "16",
+       "spot": [
+        5.13,
+        24.07,
+        84.62,
+        72.22
+       ]
+      },
+      {
+       "img": "tour/becker/b123.jpg",
+       "folie": "136",
+       "spot": [
+        7.95,
+        36.11,
+        82.44,
+        55.56
+       ]
+      }
      ]
     },
     {
@@ -719,6 +883,28 @@
       "Der Auftraggeber kann das Handeln des Beauftragten nicht genau {{beobachten}}.",
       "Der Beauftragte hat einen Anreiz, **{{opportunistisch}}** im eigenen Interesse zu handeln, das ist das Agentur-Problem.",
       "Beispiele: VU und VN, Aktionär und {{Manager}}, Autobesitzer und Mechaniker."
+     ],
+     "folien": [
+      {
+       "img": "tour/becker/b41.jpg",
+       "folie": "41",
+       "spot": [
+        7.69,
+        51.85,
+        85.26,
+        33.33
+       ]
+      },
+      {
+       "img": "tour/becker/b42.jpg",
+       "folie": "42",
+       "spot": [
+        7.69,
+        60.19,
+        65.38,
+        17.22
+       ]
+      }
      ]
     },
     {
@@ -732,6 +918,18 @@
       "**{{Hidden Characteristics}}**, bedeutet {{vor}} Vertragsschluss sind die Eigenschaften unbekannt, deshalb führt es zu **{{Adverser Selektion|Adverse Selektion|adverser Selektion}}**.",
       "**{{Hidden Action}}**, bedeutet {{nach}} Vertragsschluss ist das Handeln nicht beobachtbar, deshalb führt es zu **{{Moral Hazard}}**.",
       "**{{Hidden Information}}**, bedeutet das Handeln ist beobachtbar, aber nicht {{beurteilbar}}, deshalb führt es zum selben Problem wie im Fall davor."
+     ],
+     "folien": [
+      {
+       "img": "tour/becker/b48.jpg",
+       "folie": "48",
+       "spot": [
+        5.38,
+        27.78,
+        90.77,
+        61.11
+       ]
+      }
      ]
     }
    ]
@@ -829,6 +1027,38 @@
       "**{{Signaling}}**, bedeutet der {{besser}} Informierte gibt glaubwürdig Informationen weiter, zum Beispiel über einen Selbstbehalt.",
       "Glaubwürdig ist ein Signal nur, wenn ein falsches Signal {{teurer|kostspieliger}} ist als sein Vorteil.",
       "**{{Reputation}}**, bedeutet ein guter Ruf ist ein starkes, schwer zu fälschendes Signal."
+     ],
+     "folien": [
+      {
+       "img": "tour/becker/b53.jpg",
+       "folie": "53",
+       "spot": [
+        3.21,
+        20.0,
+        77.56,
+        72.22
+       ]
+      },
+      {
+       "img": "tour/becker/b54.jpg",
+       "folie": "54",
+       "spot": [
+        4.1,
+        20.74,
+        91.79,
+        70.93
+       ]
+      },
+      {
+       "img": "tour/becker/b55.jpg",
+       "folie": "55",
+       "spot": [
+        3.85,
+        26.85,
+        93.59,
+        60.19
+       ]
+      }
      ]
     },
     {
@@ -844,6 +1074,38 @@
       "**{{Commitment}}**, bedeutet Selbstbindung durch eine {{transaktionsspezifische}} Investition, zum Beispiel eine Spezialmaschine.",
       "**{{Bonding}}**, bedeutet ein freiwilliges {{Pfand}}, das bei Fehlverhalten verfällt, zum Beispiel eine Mietkaution.",
       "Der {{Staat}} kann zusätzlich eingreifen, zum Beispiel mit Pflichtversicherungen."
+     ],
+     "folien": [
+      {
+       "img": "tour/becker/b64.jpg",
+       "folie": "64",
+       "spot": [
+        4.1,
+        24.81,
+        93.72,
+        59.44
+       ]
+      },
+      {
+       "img": "tour/becker/b65.jpg",
+       "folie": "65",
+       "spot": [
+        4.1,
+        23.89,
+        93.72,
+        50.56
+       ]
+      },
+      {
+       "img": "tour/becker/b66.jpg",
+       "folie": "66",
+       "spot": [
+        4.1,
+        23.15,
+        93.72,
+        68.33
+       ]
+      }
      ]
     }
    ]
@@ -930,6 +1192,28 @@
       "Bei 10 % **Erfolgsbeteiligung** verdient der Mitarbeiter mit hohem Einsatz {{1.100|1100}} statt 750.",
       "Deshalb wählt er {{hohen}} Einsatz, und der Eigentümer bekommt {{13.500|13500}}.",
       "Die Erfolgsbeteiligung bringt die **{{Ziele}}** von Prinzipal und Agent in Einklang."
+     ],
+     "folien": [
+      {
+       "img": "tour/becker/b60.jpg",
+       "folie": "60",
+       "spot": [
+        4.1,
+        37.04,
+        93.97,
+        51.85
+       ]
+      },
+      {
+       "img": "tour/becker/b62.jpg",
+       "folie": "62",
+       "spot": [
+        3.85,
+        17.59,
+        91.03,
+        67.59
+       ]
+      }
      ]
     }
    ]
@@ -986,6 +1270,18 @@
       "Dadurch sinken {{Durchschnittsqualität}} und Preis weiter.",
       "Am Ende verdrängt {{schlechte}} Qualität die gute.",
       "Das ist **Marktversagen** durch asymmetrische Information, genauer **{{Adverse Selektion|adverse Selektion|Adverse Selection}}**."
+     ],
+     "folien": [
+      {
+       "img": "tour/becker/b49.jpg",
+       "folie": "49",
+       "spot": [
+        4.49,
+        20.37,
+        92.95,
+        76.85
+       ]
+      }
      ]
     },
     {
@@ -1000,6 +1296,18 @@
       "Arbeitsmarkt für **{{Minderheiten}}**: Arbeitgeber greifen auf Gruppenmerkmale zurück, das ist {{statistische Diskriminierung}}.",
       "Dadurch werden auch Leistungsfähige schlechter bezahlt, und {{Bildung}} lohnt sich weniger.",
       "Dagegen helfen **{{Garantien|Garantie}}**, Marken, Lizenzen und {{Zertifikate}}, Händlerketten, unabhängige Prüfer und Gruppenversicherungen."
+     ],
+     "folien": [
+      {
+       "img": "tour/becker/b47.jpg",
+       "folie": "47",
+       "spot": [
+        7.44,
+        47.78,
+        83.85,
+        40.19
+       ]
+      }
      ]
     }
    ]
@@ -1060,6 +1368,28 @@
       "**{{Pool-Gleichgewicht|Poolgleichgewicht|Pooling-Gleichgewicht}}**, bedeutet alle zahlen die {{Durchschnittsprämie}} p = λκh + (1 − λ)κg.",
       "Bei {{symmetrischer}} Information sind alle voll versichert.",
       "Effizient, bedeutet beim risikoaversen VN bleibt kein {{Restrisiko|Risiko}}."
+     ],
+     "folien": [
+      {
+       "img": "tour/becker/b71.jpg",
+       "folie": "77",
+       "spot": [
+        4.49,
+        51.3,
+        86.79,
+        45.37
+       ]
+      },
+      {
+       "img": "tour/becker/b72.jpg",
+       "folie": "78",
+       "spot": [
+        3.85,
+        24.07,
+        91.03,
+        72.22
+       ]
+      }
      ]
     },
     {
@@ -1075,6 +1405,48 @@
       "**Pool mit fester Deckung**: Ein {{Konkurrent}} lockt die niedrigen Risiken weg, λ steigt, deshalb ist er {{instabil}}.",
       "Bestenfalls entsteht ein **{{ineffizientes}}** Separationsgleichgewicht mit {{Teilversicherung}} für die niedrigen Risiken.",
       "Bei hohem Anteil niedriger Risiken gibt es eventuell {{kein}} stabiles Gleichgewicht."
+     ],
+     "folien": [
+      {
+       "img": "tour/becker/b81.jpg",
+       "folie": "81",
+       "spot": [
+        3.85,
+        22.22,
+        94.87,
+        70.37
+       ]
+      },
+      {
+       "img": "tour/becker/b87.jpg",
+       "folie": "93",
+       "spot": [
+        4.49,
+        29.07,
+        87.95,
+        55.19
+       ]
+      },
+      {
+       "img": "tour/becker/b92.jpg",
+       "folie": "98",
+       "spot": [
+        4.49,
+        27.22,
+        86.79,
+        64.63
+       ]
+      },
+      {
+       "img": "tour/becker/b97.jpg",
+       "folie": "103",
+       "spot": [
+        3.85,
+        24.07,
+        95.77,
+        72.22
+       ]
+      }
      ]
     },
     {

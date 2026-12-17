@@ -51,6 +51,38 @@
       "Deshalb erlaubt § {{8}} VAG nur dauerhafte, kapitalstarke und streng beaufsichtigte Rechtsformen.",
       "Erlaubt sind die **{{Aktiengesellschaft|AG}}**, auch als Europäische Gesellschaft (SE), der **{{Versicherungsverein auf Gegenseitigkeit|VVaG}}** und **{{öffentlich-rechtliche|öffentlich rechtliche}}** Versicherer.",
       "Nicht erlaubt sind Einzelkaufleute, Personengesellschaften, die {{GmbH}} und Genossenschaften."
+     ],
+     "folien": [
+      {
+       "img": "tour/gent/s37.jpg",
+       "folie": "37",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      },
+      {
+       "img": "tour/gent/s38.jpg",
+       "folie": "38",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      },
+      {
+       "img": "tour/gent/s39.jpg",
+       "folie": "39",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      }
      ]
     }
    ]
@@ -96,6 +128,38 @@
       "Der Grund: Das angesparte Geld der Versicherten soll keine anderen Sparten mitfinanzieren, also keine **{{Quersubventionierung}}**.",
       "Deshalb haben Konzerne eigene {{Gesellschaften}} je Sparte.",
       "Beim **Rechtsschutz** muss ein Kompositversicherer die {{Schadenregulierung}} auslagern, um {{Interessenkonflikte}} zu vermeiden."
+     ],
+     "folien": [
+      {
+       "img": "tour/gent/s42.jpg",
+       "folie": "42",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      },
+      {
+       "img": "tour/gent/s43.jpg",
+       "folie": "43",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      },
+      {
+       "img": "tour/gent/s44.jpg",
+       "folie": "44",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      }
      ]
     }
    ]
@@ -146,6 +210,28 @@
       "Mit ihnen bildet der Versicherer **{{Risikoklassen}}**, deshalb sind sie die Grundlage für die {{Prämie}}.",
       "**{{Objektive}}** Merkmale hängen nicht vom Verhalten ab, zum Beispiel Alter oder {{Bauart}}.",
       "**{{Subjektive}}** Merkmale hängen vom Verhalten ab, zum Beispiel die Fahrleistung, deshalb spielt hier {{Moral Hazard}} hinein."
+     ],
+     "folien": [
+      {
+       "img": "tour/gent/s82.jpg",
+       "folie": "82",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      },
+      {
+       "img": "tour/gent/s83.jpg",
+       "folie": "83",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      }
      ]
     }
    ]
@@ -236,6 +322,18 @@
       "Das **{{versicherungstechnische Risiko|versicherungstechnische}}**, bedeutet die Schäden fallen anders aus als {{kalkuliert}}.",
       "Das **{{Kapitalanlagerisiko}}**, bedeutet angelegte Gelder verlieren an {{Wert}}.",
       "Die **{{sonstigen|operationellen|sonstige|operationelle}}** bzw. operationellen Risiken, zum Beispiel {{IT-Ausfälle|IT-Ausfall}}."
+     ],
+     "folien": [
+      {
+       "img": "tour/gent/s85.jpg",
+       "folie": "85",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      }
      ]
     },
     {
@@ -250,6 +348,18 @@
       "Das **{{Änderungsrisiko}}**, bedeutet die Bedingungen ändern sich nach der Kalkulation, zum Beispiel durch den {{Klimawandel}}.",
       "Das **{{Irrtumsrisiko}}**, bedeutet die Kalkulation ist von Anfang an falsch.",
       "Die **{{asymmetrische Information|asymmetrische Informationen}}**, bedeutet {{Adverse Selektion}} und Moral Hazard."
+     ],
+     "folien": [
+      {
+       "img": "tour/gent/s87.jpg",
+       "folie": "87",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      }
      ]
     }
    ]
@@ -319,6 +429,18 @@
       "Die **{{Eindeutigkeit}}**, bedeutet es ist klar, was versichert ist.",
       "Die **{{Unabhängigkeit}}**, bedeutet Schäden treten nicht alle gleichzeitig auf, also kein {{Kumul}}, deshalb verletzt zum Beispiel eine Pandemie dieses Kriterium.",
       "Die **{{Größe}}**, bedeutet der mögliche Schaden bleibt unter einer tragbaren {{Obergrenze}}."
+     ],
+     "folien": [
+      {
+       "img": "tour/gent/s95.jpg",
+       "folie": "95",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      }
      ]
     }
    ]
@@ -373,6 +495,28 @@
       "Der Versicherer verlangt deshalb einen {{Durchschnittspreis}}, und für gute Risiken ist der zu teuer.",
       "Gute Risiken verzichten, übrig bleiben die {{schlechten}}.",
       "Dagegen helfen **{{Screening}}**, zum Beispiel {{Gesundheitsfragen}}, und **{{Tarifdifferenzierung}}**."
+     ],
+     "folien": [
+      {
+       "img": "tour/gent/s88.jpg",
+       "folie": "88",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      },
+      {
+       "img": "tour/gent/s89.jpg",
+       "folie": "89",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      }
      ]
     },
     {
@@ -386,6 +530,18 @@
       "Moral Hazard, bedeutet er entsteht **{{nach}}** Vertragsabschluss, weil der Kunde weniger {{vorsichtig}} ist, sobald er versichert ist.",
       "Beispiel: das nicht abgeschlossene {{Fahrrad}} in der WG.",
       "Dagegen helfen **{{Selbstbeteiligung|Selbstbehalt}}**, **{{Obliegenheiten|Obliegenheit}}** mit Leistungskürzung und **{{Bonus-Malus-Systeme|Bonus-Malus|Bonus-Malus-System}}**."
+     ],
+     "folien": [
+      {
+       "img": "tour/gent/s90.jpg",
+       "folie": "90",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      }
      ]
     }
    ]
@@ -444,6 +600,28 @@
       "**{{Individuell}}**, bedeutet jedes einzelne Risiko zahlt genau seinen eigenen erwarteten Schaden.",
       "**{{Kollektiv}}**, bedeutet der ganze Bestand bringt {{mindestens}} so viel Prämie auf, wie Schäden erwartet werden.",
       "Beispiel Glücksrad: 1/100 × 500 € = {{5}} € fairer Einsatz."
+     ],
+     "folien": [
+      {
+       "img": "tour/gent/s115.jpg",
+       "folie": "115",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      },
+      {
+       "img": "tour/gent/s116.jpg",
+       "folie": "116",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      }
      ]
     }
    ]
@@ -540,6 +718,28 @@
       "Sie zeigt, ob das reine {{Versicherungsgeschäft}} profitabel ist, deshalb bleiben die **{{Kapitalerträge}}** außen vor.",
       "Unter {{100}} %, bedeutet das Kerngeschäft macht {{Gewinn}}.",
       "Über 100 %, bedeutet das Kerngeschäft macht {{Verlust}}, und Geld verdient der Versicherer nur noch über die Geldanlage."
+     ],
+     "folien": [
+      {
+       "img": "tour/gent/s130.jpg",
+       "folie": "130",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      },
+      {
+       "img": "tour/gent/s131.jpg",
+       "folie": "131",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      }
      ]
     }
    ]
@@ -614,6 +814,28 @@
       "Sie übernimmt {{wiederkehrende}}, {{regelbasierte}} Aufgaben ohne tiefe Eingriffe in die IT.",
       "Der Nutzen: mehr {{Effizienz}} und Qualität, geringere Kosten und zufriedenere Kunden.",
       "Geeignet sind Prozesse mit hohem **{{Volumen}}**, klaren **{{Regeln}}**, **{{standardisiertem}}** Input, Stabilität und Wirtschaftlichkeit."
+     ],
+     "folien": [
+      {
+       "img": "tour/gent/s144.jpg",
+       "folie": "144",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      },
+      {
+       "img": "tour/gent/s148.jpg",
+       "folie": "148",
+       "spot": [
+        3,
+        14,
+        94,
+        74
+       ]
+      }
      ]
     }
    ]
@@ -683,6 +905,18 @@
       "Der **{{Teilprozess}}**, bedeutet ein ausgelagerter Prozessteil, gezeichnet wie eine Tätigkeit, aber mit {{Plus}}.",
       "Das **{{Gateway}}**, bedeutet eine UND- oder ODER-Weiche, gezeichnet als {{Raute}}.",
       "Dazu kommen das **{{Datenobjekt}}** sowie **{{Pool}}** und **{{Lane}}** für Beteiligte und Abteilungen."
+     ],
+     "folien": [
+      {
+       "img": "tour/gent/s150.jpg",
+       "folie": "150",
+       "spot": [
+        0,
+        0,
+        100,
+        100
+       ]
+      }
      ]
     }
    ]

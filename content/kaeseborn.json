@@ -50,10 +50,22 @@
      "frage": "Was ist die Combined Ratio, wie wird sie berechnet und was sagt sie aus?",
      "s": [
       "Die Combined Ratio, bedeutet **{{Schaden-Kosten-Quote|Schadenkostenquote|Schaden-Kostenquote}}**, deshalb ist sie die Kennzahl für die Rentabilität des **{{versicherungstechnischen|versicherungstechnisch}}** Geschäfts in der Schaden- und Unfallversicherung.",
-      "Berechnet wird sie als {{Schadenquote}} + {{Kostenquote}}: Schadenaufwand geteilt durch die verdienten Beiträge plus Betriebsaufwand geteilt durch die verdienten Beiträge.",
-      "Liegt sie unter {{100}} %, verdient der Versicherer mit dem Versicherungsgeschäft {{Geld|Gewinn}}, darüber macht er einen technischen Verlust.",
+      "Berechnet wird sie als {{Schadenquote}} + {{Betriebskostenquote|Kostenquote|Betriebsaufwandsquote}}, jeweils im Verhältnis zu den Prämien, genauer mit den Aufwendungen für den Versicherungsbetrieb aus dem {{Jahresabschluss}}.",
+      "Liegt sie unter {{100}} %, verdient der Versicherer mit dem Versicherungsgeschäft {{Geld|Gewinn}}, darüber macht er einen technischen Verlust, deshalb ermöglicht sie {{Wettbewerbsvergleiche|Wettbewerbsvergleich|Vergleiche}}.",
       "Sie misst ausschließlich, ob die Versicherungslösung funktioniert, deshalb bleiben **{{Kapitalanlage|Kapitalanlageergebnis|Kapitalerträge}}** und **{{Steuern}}** draußen.",
       "Kritik: Sie ist über die {{Schadenreservierung|Schadenrückstellung|Reservierung}} beeinflussbar, und das Anlageergebnis fehlt."
+     ],
+     "folien": [
+      {
+       "img": "tour/kaeseborn/s40.jpg",
+       "folie": "40",
+       "spot": [
+        3,
+        15,
+        94,
+        75
+       ]
+      }
      ]
     }
    ]
@@ -112,6 +124,18 @@
       "Die **{{Verwaltungskosten}}** senken: {{Outsourcing}} von Kantine, Druck oder Rechenzentrum, Mails statt Briefe, Geschäftsstellen schließen, Digitalisierung und Abfindungsprogramme.",
       "Die **{{Beiträge}}** erhöhen, deshalb wird die Bezugsgröße der Quoten größer.",
       "Außerdem kann die {{Rückversicherung}} angepasst werden, weil die Combined Ratio netto betrachtet wird."
+     ],
+     "folien": [
+      {
+       "img": "tour/kaeseborn/s42.jpg",
+       "folie": "42",
+       "spot": [
+        3,
+        15,
+        94,
+        80
+       ]
+      }
      ]
     },
     {
@@ -126,6 +150,28 @@
       "Zum Beispiel Schadeninflation, Klimaschäden, Provisionen und {{Courtage}}, Werbung, Rabatte, Bestandsverwaltung, {{Inkasso}}, Heiz- und Stromkosten, ein Brand im Rechenzentrum sowie Fehlzeiten und Überstunden.",
       "**Nicht** auf die Combined Ratio wirken die **{{Kapitalanlage}}** und die **{{Steuern}}**.",
       "Zum Beispiel Asset Management, Bankgebühren und Controlling für die Geldanlage sowie das {{Beteiligungsmanagement}}."
+     ],
+     "folien": [
+      {
+       "img": "tour/kaeseborn/s42.jpg",
+       "folie": "42",
+       "spot": [
+        3,
+        15,
+        94,
+        80
+       ]
+      },
+      {
+       "img": "tour/kaeseborn/s43.jpg",
+       "folie": "43",
+       "spot": [
+        3,
+        15,
+        94,
+        80
+       ]
+      }
      ]
     }
    ]
@@ -180,6 +226,18 @@
       "Der **Ø Erlös je Kunde** ergibt sich aus {{Verträge je Kunde|Verträgen je Kunde|Verträge pro Kunde}} × Ø Erlös je {{Vertrag}}.",
       "Die **Verträge** ergeben sich aus Bestand + Neuabschlüsse − {{Stornierungen|Storno|Stornos}}.",
       "Der Nutzen: Man erkennt die **{{Stellhebel|Hebel}}** und kann sie gezielt steuern."
+     ],
+     "folien": [
+      {
+       "img": "tour/kaeseborn/d14.jpg",
+       "folie": "14",
+       "spot": [
+        3,
+        20,
+        68,
+        72
+       ]
+      }
      ]
     }
    ]
@@ -235,6 +293,18 @@
       "Prozesse – **{{Automatisierung|Digitalisierung|Automatisierung/Digitalisierung}}**: Die {{Dunkelverarbeitungsquote}}, also der Anteil der Vorgänge ohne menschliche Bearbeitung, sowie die Self-Service- und die Einwilligungsquote.",
       "Prozesse – **{{Vertriebssupport|Vertriebsunterstützung}}**: Die {{Cross-Selling-Quote|Cross-/Upselling-Quote|Crossselling-Quote|Cross-Selling|Upselling-Quote}} und die Angebotsquote zeigen, wie der Betrieb beim Verkauf hilft.",
       "**{{Mitarbeiter}}**: {{Fluktuation}} und Anwesenheit zeigen, wie stabil das Team ist."
+     ],
+     "folien": [
+      {
+       "img": "tour/kaeseborn/d22.jpg",
+       "folie": "22",
+       "spot": [
+        11,
+        42,
+        22,
+        55
+       ]
+      }
      ]
     }
    ]
@@ -286,6 +356,18 @@
       "1. **{{Optimierung der Schadenbearbeitung|Schadenbearbeitung|Optimierung Schadenbearbeitung}}**: {{Schadenabschlussquote}}, Durchlaufzeiten und Anzahl Wiedereröffnungen, deshalb wird die Bearbeitung schneller und sauberer.",
       "2. **{{Reduzierung des Schadenaufwands|Schadenaufwand|Reduzierung Schadenaufwand}}**: Schadendurchschnitt, Schadenfrequenz und {{Betrugsfälle}}, deshalb sinken die Schadenkosten.",
       "3. **{{Performanceanalyse von Partnernetzwerken|Partnernetzwerke|Performanceanalyse Partnernetzwerke}}**: Einhaltung Service Level, {{Kundenzufriedenheit}} und Kosten pro Schaden, deshalb werden Partner wie Werkstätten gezielt gesteuert."
+     ],
+     "folien": [
+      {
+       "img": "tour/kaeseborn/d39.jpg",
+       "folie": "39",
+       "spot": [
+        2,
+        24,
+        80,
+        67
+       ]
+      }
      ]
     }
    ]
